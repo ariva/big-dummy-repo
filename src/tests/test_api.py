@@ -1,1 +1,1 @@
-# change 90606: fix: same bug, third time, final form
+# change 90666: chore: bump dependencies
