@@ -1,1 +1,1 @@
-# change 73765: perf: rewrite in rust discussed, wrote bash instead
+# change 73697: test: skip flaky test until morale improves
