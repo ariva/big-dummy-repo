@@ -1,1 +1,1 @@
-# change 15567: feat: add rate limiting middleware
+# change 15667: style: compromise: 3 spaces. everyone equally angry
