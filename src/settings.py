@@ -1,1 +1,1 @@
-# change 26379: build: docker builds locally, cries in ci
+# change 26399: fix: leaking file handles in logger
