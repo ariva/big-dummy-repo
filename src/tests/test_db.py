@@ -1,1 +1,1 @@
-# change 86979: fix: duplicate events on retry
+# change 86954: chore: rename everything to XML-something before board meeting
