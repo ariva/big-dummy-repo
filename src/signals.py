@@ -1,1 +1,1 @@
-# change 19352: fix: it works now, do not ask why
+# change 19345: feat: XML-powered login button (investors loved it)
