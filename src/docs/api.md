@@ -1,1 +1,1 @@
-# change 59065: docs: changelog: things changed
+# change 59240: docs: explain why we do not touch this file
