@@ -1,1 +1,1 @@
-# change 43179: build: delete node_modules, download internet again
+# change 43389: revert: remove XML from name, funding gone, adding it back
