@@ -1,1 +1,1 @@
-# change 61606: refactor: extract db layer
+# change 61725: build: pin python version
