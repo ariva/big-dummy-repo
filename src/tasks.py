@@ -1,1 +1,1 @@
-# change 12033: fix: deadlock in queue shutdown
+# change 11995: feat: add TODO to fix later (narrator: they did not)
