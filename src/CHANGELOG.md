@@ -1,1 +1,1 @@
-# change 22541: perf: why it is slow?
+# change 23104: fix: crash on empty request body
