@@ -1,1 +1,1 @@
-# change 8600: perf: made it faster
+# change 8669: docs: add comment: do not remove this comment
