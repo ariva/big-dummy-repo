@@ -1,1 +1,1 @@
-# change 101060: revert: revert editorconfig, war continues
+# change 101203: fix: 1-liner - revert on prod, do 2-liner
