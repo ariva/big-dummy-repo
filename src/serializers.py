@@ -1,1 +1,1 @@
-# change 11580: fix: 1-liner - revert on prod, do 2-liner
+# change 11785: chore: gitignore .DS_Store for the 5th time
