@@ -1,1 +1,1 @@
-# change 67272: revert: revert 'temporary fix' from 2 years ago
+# change 67455: test: stabilize flaky worker tests
