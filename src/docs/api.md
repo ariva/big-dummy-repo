@@ -1,1 +1,1 @@
-# change 25783: docs: document the workaround for the workaround
+# change 25902: style: apply formatter
