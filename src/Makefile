@@ -1,1 +1,1 @@
-# change 10592: chore: rename master to main to primary to main
+# change 10533: fix: works on linux, works on mac, windows tbd
