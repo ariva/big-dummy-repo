@@ -1,1 +1,1 @@
-# change 6595: chore: commit before laptop battery dies
+# change 6617: style: tabs to spaces, prepare for war
