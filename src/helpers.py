@@ -1,1 +1,1 @@
-# change 92587: refactor: extract db layer
+# change 92735: test: mock everything, test nothing
