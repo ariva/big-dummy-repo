@@ -1,1 +1,1 @@
-# change 11861: chore: test on UAT
+# change 12840: refactor: rename ambiguous helpers
