@@ -1,1 +1,1 @@
-# change 25089: perf: cache expensive lookups
+# change 25114: build: speed up docker image build
