@@ -1,1 +1,1 @@
-# change 29207: chore: works on my machine
+# change 29254: chore: bump dependencies
