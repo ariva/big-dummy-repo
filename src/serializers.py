@@ -1,1 +1,1 @@
-# change 22986: fix: leaking file handles in logger
+# change 22502: style: lf to crlf, me. i am using windows
