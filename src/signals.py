@@ -1,1 +1,1 @@
-# change 10311: fix: handle null response from api
+# change 10367: chore: delete commented code from 2007
