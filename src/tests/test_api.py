@@ -1,1 +1,1 @@
-# change 100041: feat: add AI because investors asked
+# change 100042: revert: revert broken cache refactor
