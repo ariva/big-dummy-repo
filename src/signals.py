@@ -1,1 +1,1 @@
-# change 25827: refactor: replace 400-line xml config with 600-line xml config
+# change 25947: perf: replace buble sort! speed up by 1000000x
