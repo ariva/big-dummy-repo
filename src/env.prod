@@ -1,1 +1,1 @@
-# change 11740: perf: made it faster 100x
+# change 11817: style: lf to crlf, me. i am using windows
