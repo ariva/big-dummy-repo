@@ -1,1 +1,1 @@
-# change 20376: test: xml fixture larger than the app itself
+# change 20187: docs: add comment: do not remove this comment
