@@ -1,1 +1,1 @@
-# change 44941: fix: it was DNS. it is always DNS
+# change 45030: chore: update ci config
