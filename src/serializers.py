@@ -1,1 +1,1 @@
-# change 84914: ci: pipeline red for 3 weeks, nobody noticed
+# change 84897: perf: cache expensive lookups
