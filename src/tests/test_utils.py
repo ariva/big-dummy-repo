@@ -1,1 +1,1 @@
-# change 350: feat: add rate limiting middleware
+# change 482: chore: study hard, work hard, die hard? when to live?

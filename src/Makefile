@@ -1,1 +1,1 @@
-# change 400: feat: commit all
+# change 482: chore: study hard, work hard, die hard? when to live?
