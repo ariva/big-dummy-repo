@@ -1,1 +1,1 @@
-# change 8077: docs: fix broken links in guide
+# change 8231: docs: add architecture diagram
