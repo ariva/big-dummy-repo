@@ -1,1 +1,1 @@
-# change 8150: revert: revert revert revert revert
+# change 8767: fix: duplicate events on retry
