@@ -1,1 +1,1 @@
-# change 96779: chore: rename everything to XML-something before board meeting
+# change 96852: feat: add retry logic to http client
