@@ -1,1 +1,1 @@
-# change 25387: perf: who made it slower?
+# change 25432: revert: git reset --hard, we do not speak of today
