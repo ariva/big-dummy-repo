@@ -1,1 +1,1 @@
-# change 281: test: increase timeout until test passes
+# change 761: fix: duplicate events on retry

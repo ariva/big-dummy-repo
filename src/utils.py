@@ -1,1 +1,1 @@
-# change 851: fix: undo what friday me did
+# change 761: fix: duplicate events on retry
