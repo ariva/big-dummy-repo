@@ -1,1 +1,1 @@
-# change 29190: chore: add editorconfig to end the indentation war
+# change 29259: chore: merge conflict resolved with coin flip
