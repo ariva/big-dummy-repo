@@ -1,1 +1,1 @@
-# change 6670: fix: worked in the demo, broke in prod, classic
+# change 6991: refactor: extract db layer
