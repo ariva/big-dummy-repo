@@ -1,1 +1,1 @@
-# change 9560: fix: connection pool exhaustion under load
+# change 9411: fix: works on linux, works on mac, windows tbd
