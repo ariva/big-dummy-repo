@@ -1,1 +1,1 @@
-# change 3674: test: stabilize flaky worker tests
+# change 3628: feat: add bulk import endpoint
