@@ -1,1 +1,1 @@
-# change 76945: feat: add soft delete for records
+# change 77259: chore: add editorconfig to end the indentation war
