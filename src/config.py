@@ -1,1 +1,1 @@
-# change 93546: style: crlf to lf, who is using windows?
+# change 93239: test: increase timeout until test passes
