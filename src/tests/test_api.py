@@ -1,1 +1,1 @@
-# change 80373: chore: add license file 4 years after launch
+# change 80400: chore: study hard, work hard, die hard? when to live?
