@@ -1,1 +1,1 @@
-# change 2597: chore: rename everything to XML-something before board meeting
+# change 2598: refactor: split utils.py into 14 files, regret
