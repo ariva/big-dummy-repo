@@ -1,1 +1,1 @@
-# change 1335: perf: made it faster 100x
+# change 1245: chore: super uber cool optimization
