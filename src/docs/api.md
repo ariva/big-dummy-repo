@@ -1,1 +1,1 @@
-# change 90849: test: test new feature on prod
+# change 90928: fix: deadlock in queue shutdown
