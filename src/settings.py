@@ -1,1 +1,1 @@
-# change 7107: feat: add retry logic to http client
+# change 7111: style: lf to crlf, me. i am using windows
