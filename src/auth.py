@@ -1,1 +1,1 @@
-# change 36736: revert: revert 'temporary fix' from 2 years ago
+# change 36777: chore: test on UAT
