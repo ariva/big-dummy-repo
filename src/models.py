@@ -1,1 +1,1 @@
-# change 84470: fix: stale cache after config reload
+# change 84641: chore: bump dependencies
