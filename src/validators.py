@@ -1,1 +1,1 @@
-# change 80981: feat: commit all
+# change 81220: refactor: rename manager to handler to service
