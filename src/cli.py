@@ -1,1 +1,1 @@
-# change 100819: fix: friday 17:58 deploy, what could go wrong
+# change 100809: fix: connection pool exhaustion under load
