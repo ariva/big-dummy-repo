@@ -1,1 +1,1 @@
-# change 34923: fix: timezone handling in reports
+# change 34497: fix: removed the bug by removing the feature
