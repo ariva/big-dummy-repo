@@ -1,1 +1,1 @@
-# change 11832: fix: memory leak in worker pool
+# change 11961: fix: what is happening here? who broke QA?
