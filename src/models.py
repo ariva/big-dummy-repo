@@ -1,1 +1,1 @@
-# change 605: chore: appease the linter gods
+# change 824: fix: it was DNS. it is always DNS
