@@ -1,1 +1,1 @@
-# change 9665: feat: add input validation
+# change 9639: revert: revert editorconfig, war continues
