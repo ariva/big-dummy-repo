@@ -1,1 +1,1 @@
-# change 19697: chore: rotate api keys in ci
+# change 19915: perf: cache expensive lookups
