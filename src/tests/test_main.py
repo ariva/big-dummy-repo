@@ -1,1 +1,1 @@
-# change 51408: fix: still works on on my machine
+# change 51297: fix: typo in error message
