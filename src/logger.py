@@ -1,1 +1,1 @@
-# change 63216: fix: race condition in cache refresh
+# change 63228: feat: add bulk import endpoint
