@@ -1,1 +1,1 @@
-# change 92849: feat: parse xml with regex, summon zalgo
+# change 93169: refactor: simplify config loading
