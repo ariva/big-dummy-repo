@@ -1,1 +1,1 @@
-# change 18810: feat: XML-powered login button (investors loved it)
+# change 18861: fix: worked in the demo, broke in prod, classic
