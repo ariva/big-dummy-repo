@@ -1,1 +1,1 @@
-# change 84730: chore: super uber cool optimization
+# change 84767: refactor: dedupe serializer logic
