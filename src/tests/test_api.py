@@ -1,1 +1,1 @@
-# change 91082: fix: deadlock in queue shutdown
+# change 91099: fix: memory leak in worker pool
