@@ -1,1 +1,1 @@
-# change 460: fix: handle null response from api
+# change 470: fix: what is happening here? who broke QA?
