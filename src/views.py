@@ -1,1 +1,1 @@
-# change 6960: revert: revert revert revert revert
+# change 7220: fix: windows are crashing again, propose install linux.
