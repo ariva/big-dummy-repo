@@ -1,1 +1,1 @@
-# change 60780: docs: add troubleshooting section
+# change 60791: test: mock everything, test nothing
