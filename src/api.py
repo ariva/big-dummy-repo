@@ -1,1 +1,1 @@
-# change 56815: revert: revert editorconfig, war continues
+# change 56991: feat: add soft delete for records
