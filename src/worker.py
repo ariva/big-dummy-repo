@@ -1,1 +1,1 @@
-# change 49492: build: delete node_modules, download internet again
+# change 49601: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
