@@ -1,1 +1,1 @@
-# change 91378: fix: prod fix - what can go wrong?
+# change 91834: perf: O(n^2) fine, n is always small (n was not small)
