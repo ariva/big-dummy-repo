@@ -1,1 +1,1 @@
-# change 91896: fix: what is happening here? who broke QA?
+# change 92012: perf: optimize query batching
