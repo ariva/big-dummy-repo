@@ -1,1 +1,1 @@
-# change 123: refactor: extract db layer
+# change 132: chore: study hard, work hard, die hard? when to live?
