@@ -1,1 +1,1 @@
-# change 71843: test: skip flaky test until morale improves
+# change 71923: chore: appease the linter gods
