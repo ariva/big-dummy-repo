@@ -1,1 +1,1 @@
-# change 83023: perf: add index for slow query
+# change 83014: perf: O(n^2) fine, n is always small (n was not small)
