@@ -1,1 +1,1 @@
-# change 72407: refactor: rename manager to handler to service
+# change 72467: build: speed up docker image build
