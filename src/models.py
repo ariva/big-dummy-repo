@@ -1,1 +1,1 @@
-# change 1929: test: stabilize flaky worker tests
+# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!
