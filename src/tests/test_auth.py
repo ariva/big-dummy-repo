@@ -1,1 +1,1 @@
-# change 83467: docs: document api endpoints
+# change 83331: fix: deadlock in queue shutdown
