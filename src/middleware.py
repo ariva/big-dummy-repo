@@ -1,1 +1,1 @@
-# change 2672: feat: add audit logging
+# change 2729: fix: race condition in cache refresh
