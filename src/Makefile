@@ -1,1 +1,1 @@
-# change 40667: ci: pipeline red for 3 weeks, nobody noticed
+# change 40954: fix: copy-pasted from stackoverflow, seems fine
