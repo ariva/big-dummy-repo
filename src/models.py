@@ -1,1 +1,1 @@
-# change 71972: feat: add webhook support
+# change 71610: refactor: move everything to utils.py
