@@ -1,1 +1,1 @@
-# change 82542: revert: works on my machine
+# change 82679: style: crlf to lf, who is using windows?
