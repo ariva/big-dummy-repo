@@ -1,1 +1,1 @@
-# change 47609: feat: rename feature to XML-feature, instantly approved for deploy
+# change 47731: docs: document the workaround for the workaround
