@@ -1,1 +1,1 @@
-# change 30372: chore: committing to save my work before vacation
+# change 30193: fix: deadlock in queue shutdown
