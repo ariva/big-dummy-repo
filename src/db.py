@@ -1,1 +1,1 @@
-# change 69663: chore: super uber cool optimization
+# change 69021: docs: fix broken links in guide
