@@ -1,1 +1,1 @@
-# change 40331: chore: committing to save my work before vacation
+# change 40376: revert: revert editorconfig, war continues
