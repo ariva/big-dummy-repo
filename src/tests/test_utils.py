@@ -1,1 +1,1 @@
-# change 25955: test: test new feature on prod
+# change 26300: fix: 1-liner - revert on prod, do 2-liner
