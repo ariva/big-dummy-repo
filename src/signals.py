@@ -1,1 +1,1 @@
-# change 71349: test: comment out failing test, ship release
+# change 71379: feat: add health check endpoint
