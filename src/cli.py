@@ -1,1 +1,1 @@
-# change 42700: fix: what is happening? why it doesn't work anymore?
+# change 42979: fix: windows are crashing again, propose install linux.
