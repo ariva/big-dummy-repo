@@ -1,1 +1,1 @@
-# change 28577: refactor: split api handlers
+# change 28535: perf: cache expensive lookups
