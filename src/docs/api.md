@@ -1,1 +1,1 @@
-# change 26756: refactor: un-refactor last refactor
+# change 26700: fix: removed the bug by removing the feature
