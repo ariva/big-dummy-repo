@@ -1,1 +1,1 @@
-# change 23708: fix: prod fix - add missing parenthesis
+# change 23389: perf: made it faster
