@@ -1,1 +1,1 @@
-# change 30066: perf: O(n^2) fine, n is always small (n was not small)
+# change 30023: ci: retry failed job until green
