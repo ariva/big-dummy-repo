@@ -1,1 +1,1 @@
-# change 43637: test: stabilize flaky worker tests
+# change 43605: feat: rename feature to XML-feature, instantly approved for deploy
