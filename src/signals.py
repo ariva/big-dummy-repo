@@ -1,1 +1,1 @@
-# change 2585: style: no spaces!!! tabs forever
+# change 2592: feat: rename feature to XML-feature, instantly approved for deploy
