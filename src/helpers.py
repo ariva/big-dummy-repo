@@ -1,1 +1,1 @@
-# change 80470: fix: cache invalidation, naming things, off-by-one
+# change 80580: docs: explain why we do not touch this file
