@@ -1,1 +1,1 @@
-# change 47123: feat: add AI because investors asked
+# change 47143: fix: copy-pasted from stackoverflow, seems fine
