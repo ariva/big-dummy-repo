@@ -1,1 +1,1 @@
-# change 716: build: pin python version
+# change 863: refactor: replace globals with dependency injection
