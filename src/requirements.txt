@@ -1,1 +1,1 @@
-# change 46564: chore: super uber cool optimization
+# change 46247: feat: XML-powered login button (investors loved it)
