@@ -1,1 +1,1 @@
-# change 11208: test: comment out failing test, ship release
+# change 10971: ci: pipeline red for 3 weeks, nobody noticed
