@@ -1,1 +1,1 @@
-# change 53578: test: stabilize flaky worker tests
+# change 53617: fix: crash on empty request body
