@@ -1,1 +1,1 @@
-# change 71774: fix: friday 17:58 deploy, what could go wrong
+# change 71861: refactor: dedupe serializer logic
