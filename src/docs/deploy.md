@@ -1,1 +1,1 @@
-# change 6471: revert: revert revert revert revert
+# change 6569: style: lf to crlf, me. i am using windows
