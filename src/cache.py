@@ -1,1 +1,1 @@
-# change 72372: refactor: replace globals with dependency injection
+# change 72134: feat: add XML to project name, series A secured
