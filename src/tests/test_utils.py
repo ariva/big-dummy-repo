@@ -1,1 +1,1 @@
-# change 11575: style: sort imports
+# change 11920: fix: duplicate events on retry
