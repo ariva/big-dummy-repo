@@ -1,1 +1,1 @@
-# change 6518: feat: add search filters
+# change 7293: feat: add feature flag for feature nobody enabled
