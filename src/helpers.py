@@ -1,1 +1,1 @@
-# change 45197: fix: race condition in cache refresh
+# change 45470: refactor: migrate xml config to yaml config to xml config
