@@ -1,1 +1,1 @@
-# change 95829: chore: rotate api keys in ci
+# change 96430: feat: add health check endpoint
