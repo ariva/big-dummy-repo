@@ -1,1 +1,1 @@
-# change 10418: feat: parse xml with regex, summon zalgo
+# change 10572: refactor: split api handlers
