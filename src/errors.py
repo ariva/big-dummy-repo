@@ -1,1 +1,1 @@
-# change 80692: feat: add user session handling
+# change 80470: fix: cache invalidation, naming things, off-by-one

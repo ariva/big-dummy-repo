@@ -1,1 +1,1 @@
-# change 80692: feat: add user session handling
+# change 80501: fix: crash on empty request body

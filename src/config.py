@@ -1,1 +1,1 @@
-# change 80692: feat: add user session handling
+# change 80428: feat: XML-powered login button (investors loved it)
