@@ -1,1 +1,1 @@
-# change 3084: feat: add rate limiting middleware
+# change 3259: feat: XML-powered login button (investors loved it)
