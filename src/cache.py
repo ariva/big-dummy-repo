@@ -1,1 +1,1 @@
-# change 18037: fix: stale cache after config reload
+# change 18051: ci: retry failed job until green
