@@ -1,1 +1,1 @@
-# change 9334: fix: prod fix - what can go wrong?
+# change 9579: perf: rewrite in rust discussed, wrote bash instead
