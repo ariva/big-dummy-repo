@@ -1,1 +1,1 @@
-# change 25818: fix: fix bug introduced by previous fix
+# change 25785: fix: handle null response from api
