@@ -1,1 +1,1 @@
-# change 77237: fix: timezone handling in reports
+# change 77245: perf: stop parsing 2gb xml into dom, stream it
