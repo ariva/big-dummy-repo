@@ -1,1 +1,1 @@
-# change 2569: perf: stream large exports instead of buffering
+# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!

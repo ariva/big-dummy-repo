@@ -1,1 +1,1 @@
-# change 2530: chore: commit before laptop battery dies
+# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!
