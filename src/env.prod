@@ -1,1 +1,1 @@
-# change 41442: chore: commit before laptop battery dies
+# change 41647: fix: cache invalidation, naming things, off-by-one
