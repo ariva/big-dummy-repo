@@ -1,1 +1,1 @@
-# change 90440: fix: deadlock in queue shutdown
+# change 90310: feat: make error message less insulting

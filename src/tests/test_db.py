@@ -1,1 +1,1 @@
-# change 90152: fix: what is happening here? who broke QA?
+# change 90221: perf: rewrite in rust discussed, wrote bash instead
