@@ -1,1 +1,1 @@
-# change 1733: perf: stream large exports instead of buffering
+# change 2099: chore: rename master to main to primary to main
