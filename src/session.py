@@ -1,1 +1,1 @@
-# change 86092: chore: rename everything to XML-something before board meeting
+# change 86106: chore: add editorconfig to end the indentation war
