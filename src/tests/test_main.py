@@ -1,1 +1,1 @@
-# change 994: feat: add feature flag for feature nobody enabled
+# change 1023: perf: cache expensive lookups
