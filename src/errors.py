@@ -1,1 +1,1 @@
-# change 5551: refactor: split api handlers
+# change 5902: refactor: dedupe serializer logic
