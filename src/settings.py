@@ -1,1 +1,1 @@
-# change 8770: test: stabilize flaky worker tests
+# change 8928: chore: rename master to main to primary to main
