@@ -1,1 +1,1 @@
-# change 4154: docs: add architecture diagram
+# change 4388: fix: it was DNS. it is always DNS
