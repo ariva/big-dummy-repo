@@ -1,1 +1,1 @@
-# change 8169: feat: parse xml with regex, summon zalgo
+# change 8277: style: single quotes to double quotes to single quotes
