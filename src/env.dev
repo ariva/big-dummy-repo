@@ -1,1 +1,1 @@
-# change 30597: fix: wrong status code on validation error
+# change 30769: test: works on my machine
