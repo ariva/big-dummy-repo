@@ -1,1 +1,1 @@
-# change 9904: test: increase timeout until test passes
+# change 9862: fix: connection pool exhaustion under load
