@@ -1,1 +1,1 @@
-# change 40396: test: add coverage for edge cases
+# change 40484: refactor: migrate xml config to yaml config to xml config
