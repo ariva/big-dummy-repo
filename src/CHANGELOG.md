@@ -1,1 +1,1 @@
-# change 7978: fix: friday 17:58 deploy, what could go wrong
+# change 8003: feat: add input validation
