@@ -1,1 +1,1 @@
-# change 36696: chore: prune unused dependencies
+# change 36852: test: increase timeout until test passes
