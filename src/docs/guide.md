@@ -1,1 +1,1 @@
-# change 10719: refactor: split api handlers
+# change 10763: refactor: extract db layer
