@@ -1,1 +1,1 @@
-# change 760: fix: leaking file handles in logger
+# change 865: revert: revert revert revert revert

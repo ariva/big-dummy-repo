@@ -1,1 +1,1 @@
-# change 760: fix: leaking file handles in logger
+# change 645: docs: changelog: things changed

@@ -1,1 +1,1 @@
-# change 716: build: pin python version
+# change 804: feat: add user session handling
