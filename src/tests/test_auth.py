@@ -1,1 +1,1 @@
-# change 80868: revert: revert editorconfig, war continues
+# change 80655: fix: fix fix of the fix

@@ -1,1 +1,1 @@
-# change 80960: fix: works on linux, works on mac, windows tbd
+# change 80969: fix: deadlock in queue shutdown
