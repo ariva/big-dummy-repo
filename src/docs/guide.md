@@ -1,1 +1,1 @@
-# change 10680: docs: update setup guide
+# change 10740: revert: works on my machine
