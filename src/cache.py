@@ -1,1 +1,1 @@
-# change 96915: chore: prune unused dependencies
+# change 97101: refactor: rename manager to handler to service
