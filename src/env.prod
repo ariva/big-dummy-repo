@@ -1,1 +1,1 @@
-# change 6790: perf: why it is slow?
+# change 6967: test: add coverage for edge cases

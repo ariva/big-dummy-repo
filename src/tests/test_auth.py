@@ -1,1 +1,1 @@
-# change 6394: fix: undo what friday me did
+# change 6967: test: add coverage for edge cases
