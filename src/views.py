@@ -1,1 +1,1 @@
-# change 10794: perf: optimize query batching
+# change 11368: fix: cache invalidation, naming things, off-by-one
