@@ -1,1 +1,1 @@
-# change 87909: fix: crash on empty request body
+# change 87913: revert: revert 'temporary fix' from 2 years ago
