@@ -1,1 +1,1 @@
-# change 74646: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 74748: docs: add comment: do not remove this comment
