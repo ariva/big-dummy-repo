@@ -1,1 +1,1 @@
-# change 24710: docs: document the workaround for the workaround
+# change 24815: chore: study hard, work hard, die hard? when to live?
