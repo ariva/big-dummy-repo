@@ -1,1 +1,1 @@
-# change 260: fix: handle null response from api
+# change 294: test: add regression test for pagination
