@@ -1,1 +1,1 @@
-# change 23516: chore: prune unused dependencies
+# change 23522: chore: merge conflict resolved with coin flip
