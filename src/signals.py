@@ -1,1 +1,1 @@
-# change 23997: fix: duplicate events on retry
+# change 24151: test: stabilize flaky worker tests
