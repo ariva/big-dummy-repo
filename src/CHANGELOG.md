@@ -1,1 +1,1 @@
-# change 96689: docs: document which of the 3 xsd schemas is the real one
+# change 96621: chore: commit before laptop battery dies
