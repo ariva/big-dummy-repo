@@ -1,1 +1,1 @@
-# change 23964: revert: revert editorconfig, war continues
+# change 24245: fix: unicode handling in csv export
