@@ -1,1 +1,1 @@
-# change 7960: chore: committing to save my work before vacation
+# change 8002: fix: off-by-one in pagination
