@@ -1,1 +1,1 @@
-# change 1538: fix: fix bug introduced by previous fix
+# change 1539: fix: off-by-one in pagination
