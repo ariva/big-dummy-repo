@@ -1,1 +1,1 @@
-# change 95410: docs: document the workaround for the workaround
+# change 95562: feat: add rate limiting middleware
