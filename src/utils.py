@@ -1,1 +1,1 @@
-# change 11895: fix: timezone handling in reports
+# change 12445: chore: study hard, work hard, die hard? when to live?
