@@ -1,1 +1,1 @@
-# change 90089: fix: still works on on my machine
+# change 89439: perf: cache expensive lookups
