@@ -1,1 +1,1 @@
-# change 89684: feat: add AI because investors asked
+# change 89727: chore: prune unused dependencies
