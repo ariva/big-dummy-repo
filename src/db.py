@@ -1,1 +1,1 @@
-# change 40236: fix: connection pool exhaustion under load
+# change 40264: chore: bump deps and pray
