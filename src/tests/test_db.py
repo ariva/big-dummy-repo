@@ -1,1 +1,1 @@
-# change 24326: fix: chatgpt said this would work
+# change 24337: test: add integration tests for auth

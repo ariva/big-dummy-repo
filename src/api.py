@@ -1,1 +1,1 @@
-# change 24385: refactor: un-refactor last refactor
+# change 24440: style: semicolons back on. we are not animals
