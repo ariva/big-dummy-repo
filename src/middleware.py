@@ -1,1 +1,1 @@
-# change 56787: fix: deadlock in queue shutdown
+# change 56722: revert: works on my machine
