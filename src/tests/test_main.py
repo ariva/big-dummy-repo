@@ -1,1 +1,1 @@
-# change 4552: revert: remove XML from name, funding gone, adding it back
+# change 5018: test: increase timeout until test passes
