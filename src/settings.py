@@ -1,1 +1,1 @@
-# change 210: fix: windows are crashing again, propose install linux.
+# change 360: feat: XML-powered login button (investors loved it)

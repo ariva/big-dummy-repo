@@ -1,1 +1,1 @@
-# change 301: chore: appease the linter gods
+# change 360: feat: XML-powered login button (investors loved it)
