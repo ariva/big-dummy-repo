@@ -1,1 +1,1 @@
-# change 6382: build: delete node_modules, download internet again
+# change 6387: style: apply formatter

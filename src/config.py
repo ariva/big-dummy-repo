@@ -1,1 +1,1 @@
-# change 6408: feat: add blockchain (marketing made me)
+# change 6455: test: comment out failing test, ship release
