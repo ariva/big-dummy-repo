@@ -1,1 +1,1 @@
-# change 899: fix: deadlock in queue shutdown
+# change 936: perf: add caching. now two problems
