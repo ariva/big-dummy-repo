@@ -1,1 +1,1 @@
-# change 22175: refactor: dedupe serializer logic
+# change 21956: docs: document api endpoints
