@@ -1,1 +1,1 @@
-# change 4987: revert: what a day
+# change 5133: perf: add index for slow query
