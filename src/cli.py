@@ -1,1 +1,1 @@
-# change 90526: chore: update ci config
+# change 90792: refactor: migrate xml config to yaml config to xml config
