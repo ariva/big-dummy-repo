@@ -1,1 +1,1 @@
-# change 21189: fix: prod fix - add missing parenthesis
+# change 21489: fix: <tag> opened in 2004, closed today</tag>
