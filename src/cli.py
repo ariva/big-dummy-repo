@@ -1,1 +1,1 @@
-# change 58386: fix: crash on empty request body
+# change 58480: fix: bom character broke the parser. thanks notepad
