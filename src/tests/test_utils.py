@@ -1,1 +1,1 @@
-# change 20894: fix: timezone handling in reports
+# change 20810: perf: rewrite in rust discussed, wrote bash instead
