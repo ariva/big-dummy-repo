@@ -1,1 +1,1 @@
-# change 52465: fix: remove debug print left in prod for 3 years
+# change 52524: feat: add button nobody asked for
