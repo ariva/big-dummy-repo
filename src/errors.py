@@ -1,1 +1,1 @@
-# change 30978: revert: what a day
+# change 30975: chore: appease the linter gods
