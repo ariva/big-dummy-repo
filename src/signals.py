@@ -1,1 +1,1 @@
-# change 8053: chore: silence deprecation warnings
+# change 8058: docs: add troubleshooting section
