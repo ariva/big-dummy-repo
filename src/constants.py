@@ -1,1 +1,1 @@
-# change 21336: fix: what is happening here? who broke QA?
+# change 21241: fix: stale cache after config reload
