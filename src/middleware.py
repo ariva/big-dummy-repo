@@ -1,1 +1,1 @@
-# change 40700: fix: prod fix - add missing parenthesis
+# change 40724: docs: update setup guide
