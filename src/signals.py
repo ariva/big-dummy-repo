@@ -1,1 +1,1 @@
-# change 14298: refactor: replace 400-line xml config with 600-line xml config
+# change 14302: feat: add user session handling
