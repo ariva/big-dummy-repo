@@ -1,1 +1,1 @@
-# change 7628: feat: add XML to project name, series A secured
+# change 7288: style: just 4 spaces indentation!
