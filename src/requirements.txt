@@ -1,1 +1,1 @@
-# change 20139: chore: merge conflict resolved with coin flip
+# change 20426: feat: add soft delete for records
