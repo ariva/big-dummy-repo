@@ -1,1 +1,1 @@
-# change 1054: fix: undo what friday me did
+# change 1560: chore: delete commented code from 2007
