@@ -1,1 +1,1 @@
-# change 59891: chore: bump deps and pray
+# change 59904: refactor: rename manager to handler to service
