@@ -1,1 +1,1 @@
-# change 25500: fix: fix fix of the fix
+# change 25546: fix: wrong status code on validation error
