@@ -1,1 +1,1 @@
-# change 23634: refactor: simplify config loading
+# change 23911: feat: add TODO to fix later (narrator: they did not)
