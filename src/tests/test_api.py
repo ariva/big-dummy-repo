@@ -1,1 +1,1 @@
-# change 1180: fix: duplicate events on retry
+# change 1145: ci: pipeline red for 3 weeks, nobody noticed
