@@ -1,1 +1,1 @@
-# change 35522: fix: race condition in cache refresh
+# change 35290: chore: update readme nobody reads
