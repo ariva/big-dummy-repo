@@ -1,1 +1,1 @@
-# change 39874: ci: pipeline red for 3 weeks, nobody noticed
+# change 39980: fix: the thing from the meeting
