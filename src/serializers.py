@@ -1,1 +1,1 @@
-# change 88200: feat: add TODO to fix later (narrator: they did not)
+# change 88292: docs: add architecture diagram
