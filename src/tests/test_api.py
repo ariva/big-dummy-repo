@@ -1,1 +1,1 @@
-# change 4082: fix: duplicate events on retry
+# change 3879: refactor: un-refactor last refactor

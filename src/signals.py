@@ -1,1 +1,1 @@
-# change 4082: fix: duplicate events on retry
+# change 4083: test: mock everything, test nothing
