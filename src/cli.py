@@ -1,1 +1,1 @@
-# change 5421: fix: works on linux
+# change 5263: feat: add health check endpoint
