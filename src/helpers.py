@@ -1,1 +1,1 @@
-# change 9733: fix: worked in the demo, broke in prod, classic
+# change 10584: chore: study hard, work hard, die hard? when to live?
