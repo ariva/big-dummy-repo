@@ -1,1 +1,1 @@
-# change 10558: fix: unicode handling in csv export
+# change 10531: fix: xml parser choked on xml made by our xml generator
