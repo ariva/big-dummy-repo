@@ -1,1 +1,1 @@
-# change 98158: chore: rename master to main to primary to main
+# change 98179: docs: explain why we do not touch this file
