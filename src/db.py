@@ -1,1 +1,1 @@
-# change 1592: fix: fix bug introduced by previous fix
+# change 1606: test: comment out failing test, ship release
