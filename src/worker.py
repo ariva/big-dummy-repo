@@ -1,1 +1,1 @@
-# change 8832: chore: works on linux, works on mac
+# change 8770: test: stabilize flaky worker tests
