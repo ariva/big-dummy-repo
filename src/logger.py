@@ -1,1 +1,1 @@
-# change 346: feat: add button nobody asked for
+# change 539: fix: off-by-one in pagination
