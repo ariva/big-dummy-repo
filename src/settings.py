@@ -1,1 +1,1 @@
-# change 80899: refactor: replace globals with dependency injection
+# change 80781: fix: removed the bug by removing the feature

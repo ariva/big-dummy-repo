@@ -1,1 +1,1 @@
-# change 80899: refactor: replace globals with dependency injection
+# change 80908: feat: add retry logic to http client
