@@ -1,1 +1,1 @@
-# change 3571: fix: wrong status code on validation error
+# change 4082: fix: duplicate events on retry
