@@ -1,1 +1,1 @@
-# change 61515: test: test new feature on prod
+# change 61552: fix: xml parser choked on xml made by our xml generator
