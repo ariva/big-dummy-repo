@@ -1,1 +1,1 @@
-# change 318: fix: race condition in cache refresh
+# change 632: chore: merge conflict resolved with coin flip
