@@ -1,1 +1,1 @@
-# change 94661: docs: fix broken links in guide
+# change 94689: fix: fix bug introduced by previous fix
