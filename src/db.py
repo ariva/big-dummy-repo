@@ -1,1 +1,1 @@
-# change 36227: style: apply formatter
+# change 36134: chore: delete commented code from 2007
