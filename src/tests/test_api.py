@@ -1,1 +1,1 @@
-# change 71348: chore: works on my machine
+# change 71366: feat: add webhook support
