@@ -1,1 +1,1 @@
-# change 27713: test: stabilize flaky worker tests
+# change 27788: feat: add retry logic to http client
