@@ -1,1 +1,1 @@
-# change 95559: fix: stale cache after config reload
+# change 95585: chore: gitignore .DS_Store for the 5th time
