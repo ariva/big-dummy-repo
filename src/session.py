@@ -1,1 +1,1 @@
-# change 25418: test: add regression test for pagination
+# change 25424: chore: rename everything to XML-something before board meeting
