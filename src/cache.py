@@ -1,1 +1,1 @@
-# change 51477: fix: cache invalidation, naming things, off-by-one
+# change 51390: feat: add loading spinner to hide slowness
