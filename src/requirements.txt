@@ -1,1 +1,1 @@
-# change 77701: build: delete node_modules, download internet again
+# change 77896: fix: xml parser choked on xml made by our xml generator
