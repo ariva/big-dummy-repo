@@ -1,1 +1,1 @@
-# change 23511: ci: cache dependencies between runs
+# change 23525: fix: leaking file handles in logger
