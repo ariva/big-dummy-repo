@@ -1,1 +1,1 @@
-# change 26286: chore: rename master to main to primary to main
+# change 26376: fix: crash on empty request body
