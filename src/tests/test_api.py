@@ -1,1 +1,1 @@
-# change 49048: fix: prod fix - what can go wrong?
+# change 49399: docs: explain why we do not touch this file
