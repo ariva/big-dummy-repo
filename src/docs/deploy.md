@@ -1,1 +1,1 @@
-# change 101062: revert: remove XML from name, funding gone, adding it back
+# change 100945: build: docker builds locally, cries in ci
