@@ -1,1 +1,1 @@
-# change 67687: test: stabilize flaky worker tests
+# change 67748: fix: wrong status code on validation error
