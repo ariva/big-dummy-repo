@@ -1,1 +1,1 @@
-# change 13645: docs: document api endpoints
+# change 13647: feat: XML-powered login button (investors loved it)
