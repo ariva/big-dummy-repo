@@ -1,1 +1,1 @@
-# change 54305: build: speed up docker image build
+# change 54271: feat: add soft delete for records
