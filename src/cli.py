@@ -1,1 +1,1 @@
-# change 78643: revert: what a day
+# change 78690: feat: make error message less insulting
