@@ -1,1 +1,1 @@
-# change 22797: fix: remove debug print left in prod for 3 years
+# change 22380: test: assert true equals true
