@@ -1,1 +1,1 @@
-# change 92254: feat: add webhook support
+# change 92283: fix: crash on empty request body
