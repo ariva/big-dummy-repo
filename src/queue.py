@@ -1,1 +1,1 @@
-# change 16040: chore: committing to save my work before vacation
+# change 16374: refactor: rename manager to handler to service
