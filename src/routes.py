@@ -1,1 +1,1 @@
-# change 48097: perf: rewrite in rust discussed, wrote bash instead
+# change 48315: fix: deadlock in queue shutdown
