@@ -1,1 +1,1 @@
-# change 24833: feat: add TODO to fix later (narrator: they did not)
+# change 25216: style: semicolons back on. we are not animals
