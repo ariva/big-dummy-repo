@@ -1,1 +1,1 @@
-# change 9726: docs: add troubleshooting section
+# change 9524: ci: parallelize test matrix
