@@ -1,1 +1,1 @@
-# change 40330: fix: cache invalidation, naming things, off-by-one
+# change 40488: feat: parse xml with regex, summon zalgo
