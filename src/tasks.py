@@ -1,1 +1,1 @@
-# change 6373: fix: what is happening? why it doesn't work anymore?
+# change 6620: fix: null is not an object. neither am i at this point
