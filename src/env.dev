@@ -1,1 +1,1 @@
-# change 69197: fix: timezone handling in reports
+# change 69288: revert: remove XML from name, funding gone, adding it back
