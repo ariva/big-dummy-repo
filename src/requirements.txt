@@ -1,1 +1,1 @@
-# change 7063: fix: off-by-one in pagination
+# change 7498: style: semicolons back on. we are not animals
