@@ -1,1 +1,1 @@
-# change 24555: perf: made it faster
+# change 25151: chore: bump dependencies
