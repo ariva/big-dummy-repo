@@ -1,1 +1,1 @@
-# change 3262: feat: add button nobody asked for
+# change 2912: docs: explain why we do not touch this file
