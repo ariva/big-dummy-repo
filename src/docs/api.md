@@ -1,1 +1,1 @@
-# change 1986: test: add coverage for edge cases
+# change 1988: chore: bump deps and pray
