@@ -1,1 +1,1 @@
-# change 7446: fix: duplicate events on retry
+# change 7315: ci: parallelize test matrix
