@@ -1,1 +1,1 @@
-# change 40114: fix: deadlock in queue shutdown
+# change 40201: test: add coverage for edge cases
