@@ -1,1 +1,1 @@
-# change 8026: refactor: flatten nested error handling
+# change 8025: build: pin python version
