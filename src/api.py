@@ -1,1 +1,1 @@
-# change 17148: fix: typo in error message
+# change 17195: fix: crash on empty request body
