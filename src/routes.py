@@ -1,1 +1,1 @@
-# change 79320: build: pin python version
+# change 79492: fix: handle null response from api
