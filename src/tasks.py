@@ -1,1 +1,1 @@
-# change 78776: style: just 4 spaces indentation!
+# change 78842: test: mock everything, test nothing
