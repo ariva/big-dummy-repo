@@ -1,1 +1,1 @@
-# change 478: style: lf to crlf, me. i am using windows
+# change 506: style: apply formatter
