@@ -1,1 +1,1 @@
-# change 17152: fix: unescaped ampersand took down prod & staging
+# change 17158: fix: memory leak in worker pool
