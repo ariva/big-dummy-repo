@@ -1,1 +1,1 @@
-# change 1858: test: increase timeout until test passes
+# change 1888: chore: appease the linter gods
