@@ -1,1 +1,1 @@
-# change 24097: chore: here we go again
+# change 24379: chore: prune unused dependencies
