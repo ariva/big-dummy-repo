@@ -1,1 +1,1 @@
-# change 27598: fix: works on linux, works on mac, windows tbd
+# change 27750: chore: add editorconfig to end the indentation war
