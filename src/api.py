@@ -1,1 +1,1 @@
-# change 12876: feat: add feature flag for feature nobody enabled
+# change 12952: refactor: rename manager to handler to service
