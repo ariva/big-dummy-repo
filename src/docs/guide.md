@@ -1,1 +1,1 @@
-# change 24676: ci: pipeline red for 3 weeks, nobody noticed
+# change 24723: refactor: un-refactor last refactor
