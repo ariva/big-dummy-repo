@@ -1,1 +1,1 @@
-# change 9263: fix: fix fix of the fix
+# change 9341: revert: remove XML from name, funding gone, adding it back
