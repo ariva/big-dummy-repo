@@ -1,1 +1,1 @@
-# change 79916: fix: it was DNS. it is always DNS
+# change 79993: refactor: flatten nested error handling
