@@ -1,1 +1,1 @@
-# change 78275: chore: test on UAT
+# change 78334: revert: git reset --hard, we do not speak of today
