@@ -1,1 +1,1 @@
-# change 66181: feat: XML-powered login button (investors loved it)
+# change 66239: fix: handle null response from api
