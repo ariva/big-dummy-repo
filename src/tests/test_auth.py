@@ -1,1 +1,1 @@
-# change 20695: fix: same bug, third time, final form
+# change 20676: fix: crash on empty request body
