@@ -1,1 +1,1 @@
-# change 26487: style: tabs to spaces, prepare for war
+# change 26518: perf: stream large exports instead of buffering
