@@ -1,1 +1,1 @@
-# change 30151: perf: why it is slow?
+# change 30026: fix: windows are crashing again, propose install linux.
