@@ -1,1 +1,1 @@
-# change 9575: fix: leaking file handles in logger
+# change 9641: test: add coverage for edge cases
