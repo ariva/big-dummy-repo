@@ -1,1 +1,1 @@
-# change 2181: fix: unicode handling in csv export
+# change 1930: perf: add caching. now two problems

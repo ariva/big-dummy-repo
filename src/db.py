@@ -1,1 +1,1 @@
-# change 2006: style: apply formatter
+# change 1982: ci: parallelize test matrix
