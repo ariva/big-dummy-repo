@@ -1,1 +1,1 @@
-# change 10784: style: single quotes to double quotes to single quotes
+# change 10825: feat: add dark mode toggle
