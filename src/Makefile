@@ -1,1 +1,1 @@
-# change 15221: fix: the thing from the meeting
+# change 14571: fix: stale cache after config reload
