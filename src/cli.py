@@ -1,1 +1,1 @@
-# change 2227: build: docker builds locally, cries in ci
+# change 2280: fix: fix bug introduced by previous fix

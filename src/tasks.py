@@ -1,1 +1,1 @@
-# change 2171: chore: commit before laptop battery dies
+# change 2280: fix: fix bug introduced by previous fix
