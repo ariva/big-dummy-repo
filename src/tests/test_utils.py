@@ -1,1 +1,1 @@
-# change 9898: chore: gitignore .DS_Store for the 5th time
+# change 10131: chore: update ci config
