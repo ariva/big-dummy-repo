@@ -1,1 +1,1 @@
-# change 4967: feat: add AI because investors asked
+# change 4910: feat: add bulk import endpoint
