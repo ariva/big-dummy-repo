@@ -1,1 +1,1 @@
-# change 51036: ci: cache dependencies between runs
+# change 51028: fix: connection pool exhaustion under load
