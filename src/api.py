@@ -1,1 +1,1 @@
-# change 23800: chore: add license file 4 years after launch
+# change 23847: fix: null is not an object. neither am i at this point
