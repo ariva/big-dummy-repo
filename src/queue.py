@@ -1,1 +1,1 @@
-# change 1413: feat: add password reset flow
+# change 1025: fix: works on linux, works on mac, windows tbd
