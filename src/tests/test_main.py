@@ -1,1 +1,1 @@
-# change 80477: fix: wrong status code on validation error
+# change 80572: fix: connection pool exhaustion under load
