@@ -1,1 +1,1 @@
-# change 8013: fix: prod fix - what can go wrong?
+# change 8226: chore: update ci config
