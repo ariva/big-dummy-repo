@@ -1,1 +1,1 @@
-# change 60353: docs: document which of the 3 xsd schemas is the real one
+# change 60362: refactor: rename ambiguous helpers
