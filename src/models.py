@@ -1,1 +1,1 @@
-# change 80530: feat: add user session handling
+# change 80854: refactor: simplify config loading
