@@ -1,1 +1,1 @@
-# change 25709: feat: parse xml with regex, summon zalgo
+# change 25859: fix: 1-liner - direct prod fix
