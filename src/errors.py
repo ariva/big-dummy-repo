@@ -1,1 +1,1 @@
-# change 40974: feat: add AI because investors asked
+# change 40917: fix: leaking file handles in logger
