@@ -1,1 +1,1 @@
-# change 37687: test: skip flaky test until morale improves
+# change 37350: build: speed up docker image build
