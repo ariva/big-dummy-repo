@@ -1,1 +1,1 @@
-# change 39110: refactor: split utils.py into 14 files, regret
+# change 39266: refactor: dedupe serializer logic

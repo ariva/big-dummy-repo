@@ -1,1 +1,1 @@
-# change 39183: docs: document the workaround for the workaround
+# change 39266: refactor: dedupe serializer logic
