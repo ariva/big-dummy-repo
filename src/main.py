@@ -1,1 +1,1 @@
-# change 1428: fix: removed the bug by removing the feature
+# change 1482: test: mock everything, test nothing
