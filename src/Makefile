@@ -1,1 +1,1 @@
-# change 70677: fix: off-by-one in pagination
+# change 70662: chore: works on linux, works on mac
