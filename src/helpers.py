@@ -1,1 +1,1 @@
-# change 348: refactor: move everything to utils.py
+# change 508: feat: add health check endpoint
