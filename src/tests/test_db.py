@@ -1,1 +1,1 @@
-# change 6544: refactor: extract db layer
+# change 6119: fix: bom character broke the parser. thanks notepad
