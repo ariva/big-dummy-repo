@@ -1,1 +1,1 @@
-# change 12838: chore: super uber cool optimization
+# change 12568: chore: delete commented code from 2007

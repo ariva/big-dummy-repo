@@ -1,1 +1,1 @@
-# change 12935: chore: silence deprecation warnings
+# change 12875: fix: removed the bug by removing the feature
