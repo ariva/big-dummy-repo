@@ -1,1 +1,1 @@
-# change 9870: feat: make error message less insulting
+# change 10066: fix: what is happening here? who broke QA?
