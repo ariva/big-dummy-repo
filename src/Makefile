@@ -1,1 +1,1 @@
-# change 47644: fix: works on linux
+# change 47370: refactor: rename manager to handler to service
