@@ -1,1 +1,1 @@
-# change 73237: perf: add index for slow query
+# change 73415: ci: parallelize test matrix
