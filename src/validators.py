@@ -1,1 +1,1 @@
-# change 24430: chore: rotate api keys in ci
+# change 24253: docs: document the workaround for the workaround

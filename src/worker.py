@@ -1,1 +1,1 @@
-# change 24430: chore: rotate api keys in ci
+# change 24449: fix: prod fix - add missing parenthesis

@@ -1,1 +1,1 @@
-# change 24257: style: no spaces!!! tabs forever
+# change 24384: chore: works on linux, works on mac
