@@ -1,1 +1,1 @@
-# change 24408: chore: works on my machine
+# change 24427: fix: race condition in cache refresh
