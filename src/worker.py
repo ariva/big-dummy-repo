@@ -1,1 +1,1 @@
-# change 90414: test: assert true equals true
+# change 90515: fix: stale cache after config reload
