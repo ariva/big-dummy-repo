@@ -1,1 +1,1 @@
-# change 53762: fix: removed the bug by removing the feature
+# change 53500: fix: connection pool exhaustion under load
