@@ -1,1 +1,1 @@
-# change 456: ci: cache dependencies between runs
+# change 562: fix: unescaped ampersand took down prod & staging
