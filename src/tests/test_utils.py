@@ -1,1 +1,1 @@
-# change 45883: chore: gitignore .DS_Store for the 5th time
+# change 46437: refactor: replace 400-line xml config with 600-line xml config
