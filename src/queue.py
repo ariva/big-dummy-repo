@@ -1,1 +1,1 @@
-# change 2381: fix: 1-liner - direct prod fix
+# change 1731: style: semicolons back on. we are not animals
