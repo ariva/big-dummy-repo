@@ -1,1 +1,1 @@
-# change 4100: fix: wrong status code on validation error
+# change 4338: fix: connection pool exhaustion under load
