@@ -1,1 +1,1 @@
-# change 80264: feat: add AI because investors asked
+# change 80029: docs: explain why we do not touch this file
