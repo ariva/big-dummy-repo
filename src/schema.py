@@ -1,1 +1,1 @@
-# change 80367: fix: deadlock in queue shutdown
+# change 80418: fix: ups! undo, undo, undo, remove prod api secrets!
