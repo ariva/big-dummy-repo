@@ -1,1 +1,1 @@
-# change 23804: perf: who made it slower?
+# change 23777: chore: bump deps and pray

@@ -1,1 +1,1 @@
-# change 23804: perf: who made it slower?
+# change 23389: perf: made it faster
