@@ -1,1 +1,1 @@
-# change 80287: chore: works on my machine
+# change 80321: fix: cache invalidation, naming things, off-by-one

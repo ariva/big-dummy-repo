@@ -1,1 +1,1 @@
-# change 80099: feat: add soft delete for records
+# change 80173: ci: pipeline red for 3 weeks, nobody noticed
