@@ -1,1 +1,1 @@
-# change 25984: ci: parallelize test matrix
+# change 26291: style: crlf to lf, who is using windows?
