@@ -1,1 +1,1 @@
-# change 408: perf: who made it slower?
+# change 807: chore: rename master to main to primary to main
