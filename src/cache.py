@@ -1,1 +1,1 @@
-# change 40325: fix: windows are crashing again, propose install linux.
+# change 40505: chore: appease the linter gods

@@ -1,1 +1,1 @@
-# change 40304: fix: it was DNS. it is always DNS
+# change 40505: chore: appease the linter gods
