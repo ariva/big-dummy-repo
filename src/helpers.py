@@ -1,1 +1,1 @@
-# change 9524: ci: parallelize test matrix
+# change 9869: test: add integration tests for auth
