@@ -1,1 +1,1 @@
-# change 8221: test: mock everything, test nothing
+# change 8233: chore: bump deps and pray

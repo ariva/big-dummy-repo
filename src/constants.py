@@ -1,1 +1,1 @@
-# change 7810: fix: prod fix - what can go wrong?
+# change 8233: chore: bump deps and pray
