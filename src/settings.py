@@ -1,1 +1,1 @@
-# change 6517: docs: add comment: do not remove this comment
+# change 6534: feat: same feature, now with XML in the name, +2M funding
