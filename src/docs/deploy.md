@@ -1,1 +1,1 @@
-# change 59049: fix: wrong status code on validation error
+# change 59154: docs: document which of the 3 xsd schemas is the real one
