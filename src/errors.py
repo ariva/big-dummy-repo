@@ -1,1 +1,1 @@
-# change 80618: feat: add soft delete for records
+# change 80750: perf: add caching. now two problems
