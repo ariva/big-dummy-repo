@@ -1,1 +1,1 @@
-# change 74594: chore: works on my machine
+# change 74400: chore: bump deps and pray
