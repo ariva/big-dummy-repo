@@ -1,1 +1,1 @@
-# change 80067: fix: off-by-one in pagination
+# change 80230: chore: study hard, work hard, die hard? when to live?
