@@ -1,1 +1,1 @@
-# change 51855: chore: appease the linter gods
+# change 52032: style: semicolons back on. we are not animals
