@@ -1,1 +1,1 @@
-# change 90508: chore: update readme nobody reads
+# change 90952: fix: connection pool exhaustion under load
