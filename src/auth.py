@@ -1,1 +1,1 @@
-# change 1515: chore: add license file 4 years after launch
+# change 1484: fix: race condition in cache refresh

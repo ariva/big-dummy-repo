@@ -1,1 +1,1 @@
-# change 1362: ci: cache dependencies between runs
+# change 1484: fix: race condition in cache refresh
