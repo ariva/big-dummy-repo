@@ -1,1 +1,1 @@
-# change 128: feat: add user session handling
+# change 383: fix: handle null response from api
