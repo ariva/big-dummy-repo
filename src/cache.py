@@ -1,1 +1,1 @@
-# change 66473: ci: retry failed job until green
+# change 66478: chore: prune unused dependencies
