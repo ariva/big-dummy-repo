@@ -1,1 +1,1 @@
-# change 19216: fix: same bug, third time, final form
+# change 18509: docs: document which of the 3 xsd schemas is the real one
