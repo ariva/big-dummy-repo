@@ -1,1 +1,1 @@
-# change 882: perf: who made it slower?
+# change 1246: test: add regression test for pagination
