@@ -1,1 +1,1 @@
-# change 12368: perf: add caching. now two problems
+# change 11895: fix: timezone handling in reports
