@@ -1,1 +1,1 @@
-# change 16472: fix: works on linux
+# change 16619: feat: add user session handling
