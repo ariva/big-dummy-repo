@@ -1,1 +1,1 @@
-# change 1133: refactor: delete microservices, hello monolith my old friend
+# change 1260: chore: gitignore .DS_Store for the 5th time
