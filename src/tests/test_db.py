@@ -1,1 +1,1 @@
-# change 52902: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 52906: feat: add XML to project name, series A secured
