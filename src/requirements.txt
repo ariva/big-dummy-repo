@@ -1,1 +1,1 @@
-# change 7740: test: add regression test for pagination
+# change 7902: perf: why it is slow?
