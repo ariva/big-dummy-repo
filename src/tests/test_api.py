@@ -1,1 +1,1 @@
-# change 10124: feat: same feature, now with XML in the name, +2M funding
+# change 10251: feat: add rate limiting middleware
