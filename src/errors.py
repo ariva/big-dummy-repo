@@ -1,1 +1,1 @@
-# change 6307: test: comment out failing test, ship release
+# change 6367: chore: rename everything to XML-something before board meeting
