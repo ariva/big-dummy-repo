@@ -1,1 +1,1 @@
-# change 58003: style: no spaces!!! tabs forever
+# change 58059: fix: unicode handling in csv export
