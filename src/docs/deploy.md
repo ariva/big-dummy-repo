@@ -1,1 +1,1 @@
-# change 80485: perf: made it faster
+# change 80632: refactor: simplify config loading
