@@ -1,1 +1,1 @@
-# change 90838: docs: changelog: things changed
+# change 90821: chore: bump dependencies
