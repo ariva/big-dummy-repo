@@ -1,1 +1,1 @@
-# change 12945: feat: add input validation
+# change 12888: perf: stop parsing 2gb xml into dom, stream it
