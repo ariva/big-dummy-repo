@@ -1,1 +1,1 @@
-# change 76348: fix: unescaped ampersand took down prod & staging
+# change 76885: chore: gitignore .DS_Store for the 5th time
