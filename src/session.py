@@ -1,1 +1,1 @@
-# change 7577: revert: revert broken cache refactor
+# change 7678: fix: fix bug introduced by previous fix
