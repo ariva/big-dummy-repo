@@ -1,1 +1,1 @@
-# change 7247: style: no spaces!!! tabs forever
+# change 7502: docs: explain regex to future me (good luck)
