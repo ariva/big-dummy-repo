@@ -1,1 +1,1 @@
-# change 15573: feat: add health check endpoint
+# change 15635: fix: stale cache after config reload
