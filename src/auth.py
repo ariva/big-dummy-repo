@@ -1,1 +1,1 @@
-# change 85560: chore: silence deprecation warnings
+# change 85799: test: mock everything, test nothing
