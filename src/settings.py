@@ -1,1 +1,1 @@
-# change 77607: fix: prod fix - add missing parenthesis
+# change 77691: revert: what a day
