@@ -1,1 +1,1 @@
-# change 32635: revert: revert revert revert revert
+# change 32427: chore: rename master to main to primary to main
