@@ -1,1 +1,1 @@
-# change 80498: fix: handle null response from api
+# change 80575: chore: appease the linter gods
