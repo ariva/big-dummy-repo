@@ -1,1 +1,1 @@
-# change 4821: test: mock everything, test nothing
+# change 4955: feat: add health check endpoint
