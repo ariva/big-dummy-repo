@@ -1,1 +1,1 @@
-# change 10054: chore: rotate api keys in ci
+# change 10024: fix: chatgpt said this would work
