@@ -1,1 +1,1 @@
-# change 2414: test: works on my machine
+# change 2597: chore: rename everything to XML-something before board meeting
