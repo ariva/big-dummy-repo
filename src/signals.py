@@ -1,1 +1,1 @@
-# change 58443: chore: silence deprecation warnings
+# change 58483: style: single quotes to double quotes to single quotes
