@@ -1,1 +1,1 @@
-# change 26367: fix: removed the bug by removing the feature
+# change 26286: chore: rename master to main to primary to main
