@@ -1,1 +1,1 @@
-# change 64532: fix: timezone handling in reports
+# change 64476: refactor: migrate xml config to yaml config to xml config
