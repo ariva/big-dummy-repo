@@ -1,1 +1,1 @@
-# change 50511: chore: prune unused dependencies
+# change 50589: fix: same bug, third time, final form
