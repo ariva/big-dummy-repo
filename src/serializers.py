@@ -1,1 +1,1 @@
-# change 5386: perf: why it is slow?
+# change 5324: refactor: rename ambiguous helpers
