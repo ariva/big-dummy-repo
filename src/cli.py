@@ -1,1 +1,1 @@
-# change 82499: chore: bump deps and pray
+# change 82575: perf: cache expensive lookups
