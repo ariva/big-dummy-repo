@@ -1,1 +1,1 @@
-# change 71287: fix: unicode handling in csv export
+# change 71393: feat: add retry logic to http client
