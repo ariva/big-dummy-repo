@@ -1,1 +1,1 @@
-# change 2224: chore: rotate api keys in ci
+# change 2045: ci: pipeline red for 3 weeks, nobody noticed
