@@ -1,1 +1,1 @@
-# change 65540: fix: windows are crashing again, propose install linux.
+# change 66130: feat: add health check endpoint
