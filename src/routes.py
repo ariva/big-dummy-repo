@@ -1,1 +1,1 @@
-# change 83100: feat: XML-powered login button (investors loved it)
+# change 83280: test: increase timeout until test passes
