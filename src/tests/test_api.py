@@ -1,1 +1,1 @@
-# change 33307: build: pin python version
+# change 33755: style: apply formatter
