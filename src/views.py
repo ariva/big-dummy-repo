@@ -1,1 +1,1 @@
-# change 66968: fix: what is happening here? who broke QA?
+# change 67076: fix: crash on empty request body
