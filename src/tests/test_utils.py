@@ -1,1 +1,1 @@
-# change 80321: fix: cache invalidation, naming things, off-by-one
+# change 80304: docs: explain regex to future me (good luck)

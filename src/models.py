@@ -1,1 +1,1 @@
-# change 80311: test: assert true equals true
+# change 80474: fix: same bug, third time, final form
