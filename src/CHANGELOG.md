@@ -1,1 +1,1 @@
-# change 6668: chore: super uber cool optimization
+# change 6817: test: add integration tests for auth
