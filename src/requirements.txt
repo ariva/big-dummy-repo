@@ -1,1 +1,1 @@
-# change 1486: feat: add XML to project name, series A secured
+# change 2035: fix: what is happening? why it doesn't work anymore?
