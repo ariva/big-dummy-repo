@@ -1,1 +1,1 @@
-# change 57746: build: delete node_modules, download internet again
+# change 57527: revert: works on my machine
