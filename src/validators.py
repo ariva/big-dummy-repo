@@ -1,1 +1,1 @@
-# change 15750: revert: revert revert revert revert
+# change 15925: fix: deadlock in queue shutdown
