@@ -1,1 +1,1 @@
-# change 80240: refactor: flatten nested error handling
+# change 80433: feat: add user session handling

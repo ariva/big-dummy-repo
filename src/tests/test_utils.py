@@ -1,1 +1,1 @@
-# change 80164: feat: add bulk import endpoint
+# change 80433: feat: add user session handling
