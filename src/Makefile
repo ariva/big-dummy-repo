@@ -1,1 +1,1 @@
-# change 40837: fix: handle null response from api
+# change 40793: fix: leaking file handles in logger
