@@ -1,1 +1,1 @@
-# change 5714: style: sort imports
+# change 5752: chore: bump dependencies
