@@ -1,1 +1,1 @@
-# change 20536: feat: add password reset flow
+# change 20599: feat: rename feature to XML-feature, instantly approved for deploy
