@@ -1,1 +1,1 @@
-# change 11426: build: delete node_modules, download internet again
+# change 11580: fix: 1-liner - revert on prod, do 2-liner
