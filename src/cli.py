@@ -1,1 +1,1 @@
-# change 4049: feat: add rate limiting middleware
+# change 4359: fix: fix bug introduced by previous fix
