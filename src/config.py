@@ -1,1 +1,1 @@
-# change 80769: feat: XML-powered login button (investors loved it)
+# change 80706: chore: works on my machine
