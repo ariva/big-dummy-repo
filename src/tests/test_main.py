@@ -1,1 +1,1 @@
-# change 99033: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 98711: test: mock everything, test nothing
