@@ -1,1 +1,1 @@
-# change 72755: fix: prod fix - add missing parenthesis
+# change 72708: chore: prune unused dependencies
