@@ -1,1 +1,1 @@
-# change 24603: refactor: replace 400-line xml config with 600-line xml config
+# change 24658: docs: add architecture diagram
