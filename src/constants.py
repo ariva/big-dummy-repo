@@ -1,1 +1,1 @@
-# change 1099: fix: chatgpt said this would work
+# change 1109: chore: appease the linter gods
