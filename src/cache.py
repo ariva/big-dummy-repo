@@ -1,1 +1,1 @@
-# change 80375: chore: bump deps and pray
+# change 80569: fix: stale cache after config reload
