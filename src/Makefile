@@ -1,1 +1,1 @@
-# change 54481: fix: prod fix - add missing parenthesis
+# change 54624: docs: changelog: things changed

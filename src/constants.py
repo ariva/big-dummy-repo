@@ -1,1 +1,1 @@
-# change 54543: feat: add user session handling
+# change 54624: docs: changelog: things changed
