@@ -1,1 +1,1 @@
-# change 31421: test: skip flaky test until morale improves
+# change 31596: fix: stale cache after config reload
