@@ -1,1 +1,1 @@
-# change 99888: fix: connection pool exhaustion under load
+# change 99898: docs: changelog: things changed
