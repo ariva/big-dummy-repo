@@ -1,1 +1,1 @@
-# change 26290: build: pin python version
+# change 26803: style: compromise: 3 spaces. everyone equally angry
