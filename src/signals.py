@@ -1,1 +1,1 @@
-# change 8109: test: works on my machine
+# change 7888: test: add coverage for edge cases
