@@ -1,1 +1,1 @@
-# change 91680: chore: bump deps and pray
+# change 91635: perf: O(n^2) fine, n is always small (n was not small)
