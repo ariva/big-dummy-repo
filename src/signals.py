@@ -1,1 +1,1 @@
-# change 40844: fix: what is happening? why it doesn't work anymore?
+# change 40888: fix: handle null response from api
