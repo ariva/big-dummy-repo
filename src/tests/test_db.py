@@ -1,1 +1,1 @@
-# change 1300: refactor: simplify config loading
+# change 1374: fix: windows are crashing again, propose install linux.
