@@ -1,1 +1,1 @@
-# change 6520: feat: add user session handling
+# change 6528: fix: 1-liner - direct prod fix

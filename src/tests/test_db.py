@@ -1,1 +1,1 @@
-# change 6524: chore: update readme nobody reads
+# change 6528: fix: 1-liner - direct prod fix
