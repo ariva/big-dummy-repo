@@ -1,1 +1,1 @@
-# change 8611: fix: timezone handling in reports
+# change 9133: fix: bom character broke the parser. thanks notepad
