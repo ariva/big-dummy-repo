@@ -1,1 +1,1 @@
-# change 7710: fix: the thing from the meeting
+# change 7290: fix: deadlock in queue shutdown
