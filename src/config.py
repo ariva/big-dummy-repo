@@ -1,1 +1,1 @@
-# change 72581: chore: prune unused dependencies
+# change 72382: test: xml fixture larger than the app itself
