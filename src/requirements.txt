@@ -1,1 +1,1 @@
-# change 40106: fix: handle null response from api
+# change 40118: refactor: simplify config loading
