@@ -1,1 +1,1 @@
-# change 30487: build: delete node_modules, download internet again
+# change 30502: fix: the thing from the meeting
