@@ -1,1 +1,1 @@
-# change 7317: revert: works on my machine
+# change 7288: style: just 4 spaces indentation!
