@@ -1,1 +1,1 @@
-# change 12355: chore: convert soap to rest, only took 4 years
+# change 12394: refactor: split api handlers
