@@ -1,1 +1,1 @@
-# change 886: perf: add index for slow query
+# change 1158: feat: add audit logging
