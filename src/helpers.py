@@ -1,1 +1,1 @@
-# change 27629: chore: here we go again
+# change 27589: fix: deadlock in queue shutdown

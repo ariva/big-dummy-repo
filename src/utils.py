@@ -1,1 +1,1 @@
-# change 27573: docs: add troubleshooting section
+# change 27620: feat: add input validation
