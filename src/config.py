@@ -1,1 +1,1 @@
-# change 9059: fix: prod fix - add missing parenthesis
+# change 8584: fix: same bug, third time, final form
