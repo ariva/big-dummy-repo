@@ -1,1 +1,1 @@
-# change 88544: fix: fix bug introduced by previous fix
+# change 88599: docs: fix broken links in guide
