@@ -1,1 +1,1 @@
-# change 15241: ci: parallelize test matrix
+# change 15842: feat: same feature, now with XML in the name, +2M funding
