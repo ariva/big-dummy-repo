@@ -1,1 +1,1 @@
-# change 76603: feat: add pagination to list endpoint
+# change 77029: chore: rename master to main to primary to main
