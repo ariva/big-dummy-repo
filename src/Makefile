@@ -1,1 +1,1 @@
-# change 22333: fix: cache invalidation, naming things, off-by-one
+# change 22127: fix: duplicate events on retry
