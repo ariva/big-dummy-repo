@@ -1,1 +1,1 @@
-# change 12828: ci: cache dependencies between runs
+# change 12867: feat: add dark mode toggle
