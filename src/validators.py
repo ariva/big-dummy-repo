@@ -1,1 +1,1 @@
-# change 1543: feat: add webhook support
+# change 1498: feat: add AI because investors asked
