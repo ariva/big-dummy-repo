@@ -1,1 +1,1 @@
-# change 68854: fix: xml parser choked on xml made by our xml generator
+# change 68570: test: add regression test for pagination
