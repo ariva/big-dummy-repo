@@ -1,1 +1,1 @@
-# change 4049: feat: add rate limiting middleware
+# change 4369: feat: rename feature to XML-feature, instantly approved for deploy

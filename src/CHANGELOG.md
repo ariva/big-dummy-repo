@@ -1,1 +1,1 @@
-# change 4129: feat: add AI because investors asked
+# change 4369: feat: rename feature to XML-feature, instantly approved for deploy
