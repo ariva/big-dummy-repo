@@ -1,1 +1,1 @@
-# change 82542: revert: works on my machine
+# change 82478: docs: add comment: do not remove this comment
