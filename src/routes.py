@@ -1,1 +1,1 @@
-# change 2300: perf: who made it slower?
+# change 2380: feat: add password reset flow
