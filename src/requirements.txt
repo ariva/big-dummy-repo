@@ -1,1 +1,1 @@
-# change 47713: feat: add webhook support
+# change 47743: revert: git reset --hard, we do not speak of today
