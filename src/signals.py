@@ -1,1 +1,1 @@
-# change 32522: fix: timezone handling in reports
+# change 32569: feat: add health check endpoint
