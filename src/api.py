@@ -1,1 +1,1 @@
-# change 2736: chore: rotate api keys in ci
+# change 2739: test: increase timeout until test passes
