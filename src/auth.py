@@ -1,1 +1,1 @@
-# change 39341: feat: add password reset flow
+# change 39364: refactor: flatten nested error handling
