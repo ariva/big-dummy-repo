@@ -1,1 +1,1 @@
-# change 65051: feat: add health check endpoint
+# change 65331: fix: wrong status code on validation error
