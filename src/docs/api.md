@@ -1,1 +1,1 @@
-# change 30641: fix: race condition in cache refresh
+# change 30678: build: speed up docker image build
