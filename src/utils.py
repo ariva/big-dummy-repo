@@ -1,1 +1,1 @@
-# change 6541: feat: add dark mode toggle
+# change 6676: test: comment out failing test, ship release
