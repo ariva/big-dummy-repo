@@ -1,1 +1,1 @@
-# change 19013: fix: duplicate events on retry
+# change 19213: fix: wrong status code on validation error
