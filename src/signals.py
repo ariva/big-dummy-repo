@@ -1,1 +1,1 @@
-# change 10680: docs: update setup guide
+# change 10773: docs: explain why we do not touch this file
