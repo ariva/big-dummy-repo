@@ -1,1 +1,1 @@
-# change 9078: fix: race condition in cache refresh
+# change 8902: test: assert true equals true
