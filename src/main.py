@@ -1,1 +1,1 @@
-# change 2026: test: add coverage for edge cases
+# change 1930: perf: add caching. now two problems
