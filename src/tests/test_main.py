@@ -1,1 +1,1 @@
-# change 46632: chore: add license file 4 years after launch
+# change 47061: chore: merge conflict resolved with coin flip
