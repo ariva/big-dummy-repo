@@ -1,1 +1,1 @@
-# change 69838: revert: works on my machine
+# change 70516: fix: <tag> opened in 2004, closed today</tag>
