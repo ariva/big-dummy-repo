@@ -1,1 +1,1 @@
-# change 18483: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 18518: fix: wrong status code on validation error
