@@ -1,1 +1,1 @@
-# change 9970: ci: cache dependencies between runs
+# change 9923: docs: document api endpoints
