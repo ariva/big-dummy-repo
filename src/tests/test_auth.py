@@ -1,1 +1,1 @@
-# change 15790: fix: fix fix of the fix
+# change 15981: docs: document api endpoints
