@@ -1,1 +1,1 @@
-# change 100036: fix: leaking file handles in logger
+# change 100025: fix: cache invalidation, naming things, off-by-one
