@@ -1,1 +1,1 @@
-# change 20750: chore: gitignore .DS_Store for the 5th time
+# change 20399: style: just 4 spaces indentation!
