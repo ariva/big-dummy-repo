@@ -1,1 +1,1 @@
-# change 6582: chore: bump deps and pray
+# change 6608: chore: merge conflict resolved with coin flip
