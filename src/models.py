@@ -1,1 +1,1 @@
-# change 691: chore: commit before laptop battery dies
+# change 234: fix: deadlock in queue shutdown
