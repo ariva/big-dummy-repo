@@ -1,1 +1,1 @@
-# change 2414: test: works on my machine
+# change 2602: chore: add license file 4 years after launch
