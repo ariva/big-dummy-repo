@@ -1,1 +1,1 @@
-# change 27548: style: sort imports
+# change 27726: build: speed up docker image build
