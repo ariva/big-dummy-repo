@@ -1,1 +1,1 @@
-# change 11758: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 11764: perf: cache expensive lookups
