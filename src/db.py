@@ -1,1 +1,1 @@
-# change 6776: chore: super uber cool optimization
+# change 6794: test: stabilize flaky worker tests

@@ -1,1 +1,1 @@
-# change 6804: docs: update setup guide
+# change 6650: chore: works on linux, works on mac
