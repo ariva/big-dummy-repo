@@ -1,1 +1,1 @@
-# change 93245: chore: works on my machine
+# change 93333: docs: document which of the 3 xsd schemas is the real one
