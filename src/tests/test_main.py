@@ -1,1 +1,1 @@
-# change 7443: fix: cache invalidation, naming things, off-by-one
+# change 7675: refactor: un-refactor last refactor
