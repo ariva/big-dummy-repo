@@ -1,1 +1,1 @@
-# change 24790: refactor: split api handlers
+# change 25086: feat: add user session handling
