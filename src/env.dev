@@ -1,1 +1,1 @@
-# change 76514: feat: add audit logging
+# change 76586: fix: cache invalidation, naming things, off-by-one
