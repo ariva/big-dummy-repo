@@ -1,1 +1,1 @@
-# change 47342: feat: make error message less insulting
+# change 47674: test: assert true equals true
