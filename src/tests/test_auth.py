@@ -1,1 +1,1 @@
-# change 101185: feat: add XML to project name, series A secured
+# change 101781: docs: explain why we do not touch this file
