@@ -1,1 +1,1 @@
-# change 6794: test: stabilize flaky worker tests
+# change 6741: chore: merge conflict resolved with coin flip
