@@ -1,1 +1,1 @@
-# change 65741: perf: optimize query batching
+# change 66099: fix: xml parser choked on xml made by our xml generator
