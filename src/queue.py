@@ -1,1 +1,1 @@
-# change 645: docs: changelog: things changed
+# change 804: feat: add user session handling
