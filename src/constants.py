@@ -1,1 +1,1 @@
-# change 18136: fix: stale cache after config reload
+# change 18292: test: xml fixture larger than the app itself
