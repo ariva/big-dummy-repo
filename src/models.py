@@ -1,1 +1,1 @@
-# change 19695: fix: prod fix - add missing parenthesis
+# change 19729: style: compromise: 3 spaces. everyone equally angry
