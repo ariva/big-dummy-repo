@@ -1,1 +1,1 @@
-# change 56240: feat: add button nobody asked for
+# change 55943: feat: XML-powered login button (investors loved it)
