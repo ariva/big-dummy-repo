@@ -1,1 +1,1 @@
-# change 4434: feat: add AI because investors asked
+# change 4372: feat: parse xml with regex, summon zalgo
