@@ -1,1 +1,1 @@
-# change 50515: chore: update readme nobody reads
+# change 50530: docs: add comment: do not remove this comment
