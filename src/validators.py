@@ -1,1 +1,1 @@
-# change 71412: chore: committing to save my work before vacation
+# change 71440: fix: typo in error message
