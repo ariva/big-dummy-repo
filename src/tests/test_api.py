@@ -1,1 +1,1 @@
-# change 6981: fix: what is happening here? who broke QA?
+# change 7028: perf: cache expensive lookups
