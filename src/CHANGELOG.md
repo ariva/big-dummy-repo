@@ -1,1 +1,1 @@
-# change 11454: feat: add soft delete for records
+# change 10926: style: 2 spaces is a standard!
