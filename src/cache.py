@@ -1,1 +1,1 @@
-# change 576: revert: works on my machine
+# change 318: fix: race condition in cache refresh
