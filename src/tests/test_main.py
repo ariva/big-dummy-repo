@@ -1,1 +1,1 @@
-# change 48816: feat: parse xml with regex, summon zalgo
+# change 48822: docs: explain why we do not touch this file
