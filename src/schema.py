@@ -1,1 +1,1 @@
-# change 90835: docs: update setup guide
+# change 90706: fix: works on linux
