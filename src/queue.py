@@ -1,1 +1,1 @@
-# change 5249: fix: timezone handling in reports
+# change 5313: docs: explain why we do not touch this file
