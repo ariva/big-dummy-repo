@@ -1,1 +1,1 @@
-# change 6871: refactor: split api handlers
+# change 6703: test: skip flaky test until morale improves

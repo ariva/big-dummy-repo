@@ -1,1 +1,1 @@
-# change 6912: fix: undo what friday me did
+# change 6703: test: skip flaky test until morale improves
