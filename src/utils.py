@@ -1,1 +1,1 @@
-# change 3745: build: delete node_modules, download internet again
+# change 3698: refactor: replace globals with dependency injection
