@@ -1,1 +1,1 @@
-# change 38928: test: add coverage for edge cases
+# change 38806: chore: rename master to main to primary to main
