@@ -1,1 +1,1 @@
-# change 30530: style: no spaces!!! tabs forever
+# change 30026: fix: windows are crashing again, propose install linux.
