@@ -1,1 +1,1 @@
-# change 47872: fix: still works on on my machine
+# change 48110: docs: explain why we do not touch this file
