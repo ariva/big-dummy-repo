@@ -1,1 +1,1 @@
-# change 11369: perf: stream large exports instead of buffering
+# change 11434: fix: fix bug introduced by previous fix
