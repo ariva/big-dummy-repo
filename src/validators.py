@@ -1,1 +1,1 @@
-# change 31916: fix: 1-liner - direct prod fix
+# change 32219: feat: add loading spinner to hide slowness
