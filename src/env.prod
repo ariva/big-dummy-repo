@@ -1,1 +1,1 @@
-# change 1931: perf: add caching. now two problems
+# change 1703: chore: study hard, work hard, die hard? when to live?
