@@ -1,1 +1,1 @@
-# change 41871: feat: add audit logging
+# change 42083: fix: null is not an object. neither am i at this point
