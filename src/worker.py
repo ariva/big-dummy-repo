@@ -1,1 +1,1 @@
-# change 9000: chore: prune unused dependencies
+# change 8770: test: stabilize flaky worker tests
