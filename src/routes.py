@@ -1,1 +1,1 @@
-# change 7365: docs: update setup guide
+# change 7415: fix: <tag> opened in 2004, closed today</tag>
