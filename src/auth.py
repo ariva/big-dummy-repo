@@ -1,1 +1,1 @@
-# change 33563: fix: deadlock in queue shutdown
+# change 33602: feat: add rate limiting middleware
