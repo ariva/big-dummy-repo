@@ -1,1 +1,1 @@
-# change 17381: fix: fix bug introduced by previous fix
+# change 17393: chore: bump dependencies
