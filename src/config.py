@@ -1,1 +1,1 @@
-# change 100926: revert: revert revert revert revert
+# change 100945: build: docker builds locally, cries in ci
