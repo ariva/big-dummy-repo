@@ -1,1 +1,1 @@
-# change 7185: chore: commit before laptop battery dies
+# change 7260: feat: add search filters
