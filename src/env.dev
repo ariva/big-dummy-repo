@@ -1,1 +1,1 @@
-# change 70445: docs: add troubleshooting section
+# change 70697: fix: removed the bug by removing the feature
