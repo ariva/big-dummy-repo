@@ -1,1 +1,1 @@
-# change 20514: feat: add XML to project name, series A secured
+# change 20695: fix: same bug, third time, final form
