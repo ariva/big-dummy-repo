@@ -1,1 +1,1 @@
-# change 99674: fix: 1-liner - direct prod fix
+# change 99690: fix: copy-pasted from stackoverflow, seems fine
