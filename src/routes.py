@@ -1,1 +1,1 @@
-# change 53604: perf: optimize query batching
+# change 53815: feat: add health check endpoint
