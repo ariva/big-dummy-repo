@@ -1,1 +1,1 @@
-# change 57734: revert: revert broken cache refactor
+# change 57763: fix: crash on empty request body
