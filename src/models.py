@@ -1,1 +1,1 @@
-# change 68115: style: apply formatter
+# change 68526: docs: explain why we do not touch this file
