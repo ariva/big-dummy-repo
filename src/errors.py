@@ -1,1 +1,1 @@
-# change 10797: fix: memory leak in worker pool
+# change 11102: fix: it was DNS. it is always DNS
