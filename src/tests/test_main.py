@@ -1,1 +1,1 @@
-# change 67558: chore: here we go again
+# change 67837: fix: crash on empty request body
