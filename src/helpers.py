@@ -1,1 +1,1 @@
-# change 25909: chore: appease the linter gods
+# change 26011: docs: add comment: do not remove this comment
