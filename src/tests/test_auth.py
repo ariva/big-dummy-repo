@@ -1,1 +1,1 @@
-# change 8800: fix: windows are crashing again, propose install linux.
+# change 9069: revert: git reset --hard, we do not speak of today
