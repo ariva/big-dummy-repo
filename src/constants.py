@@ -1,1 +1,1 @@
-# change 9426: feat: add XML to project name, series A secured
+# change 9533: feat: commit all
