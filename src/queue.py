@@ -1,1 +1,1 @@
-# change 6790: perf: why it is slow?
+# change 6928: feat: commit all
