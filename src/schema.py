@@ -1,1 +1,1 @@
-# change 3024: feat: add AI because investors asked
+# change 3110: chore: delete commented code from 2007
