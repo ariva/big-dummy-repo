@@ -1,1 +1,1 @@
-# change 46432: refactor: replace 400-line xml config with 600-line xml config
+# change 46622: fix: xml parser choked on xml made by our xml generator
