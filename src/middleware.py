@@ -1,1 +1,1 @@
-# change 1393: style: lf to crlf, me. i am using windows
+# change 1571: fix: race condition in cache refresh
