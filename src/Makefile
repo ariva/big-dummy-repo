@@ -1,1 +1,1 @@
-# change 4095: revert: remove XML from name, funding gone, adding it back
+# change 4400: perf: add caching. now two problems
