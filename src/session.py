@@ -1,1 +1,1 @@
-# change 6509: docs: explain regex to future me (good luck)
+# change 6610: test: comment out failing test, ship release
