@@ -1,1 +1,1 @@
-# change 101012: ci: parallelize test matrix
+# change 100990: docs: fix broken links in guide
