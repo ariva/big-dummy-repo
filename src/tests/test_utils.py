@@ -1,1 +1,1 @@
-# change 100406: feat: add pagination to list endpoint
+# change 100703: revert: revert revert revert revert
