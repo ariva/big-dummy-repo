@@ -1,1 +1,1 @@
-# change 10188: ci: cache dependencies between runs
+# change 10406: fix: copy-pasted from stackoverflow, seems fine

@@ -1,1 +1,1 @@
-# change 10276: build: docker builds locally, cries in ci
+# change 10406: fix: copy-pasted from stackoverflow, seems fine
