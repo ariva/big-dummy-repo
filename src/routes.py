@@ -1,1 +1,1 @@
-# change 26694: fix: handle null response from api
+# change 26711: fix: leaking file handles in logger
