@@ -1,1 +1,1 @@
-# change 24682: test: add coverage for edge cases
+# change 24802: build: speed up docker image build
