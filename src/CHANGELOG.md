@@ -1,1 +1,1 @@
-# change 6175: fix: prod fix - what can go wrong?
+# change 6388: docs: document which of the 3 xsd schemas is the real one
