@@ -1,1 +1,1 @@
-# change 26915: perf: add index for slow query
+# change 26521: revert: revert editorconfig, war continues
