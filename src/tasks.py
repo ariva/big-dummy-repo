@@ -1,1 +1,1 @@
-# change 80889: revert: works on my machine
+# change 80899: refactor: replace globals with dependency injection
