@@ -1,1 +1,1 @@
-# change 24944: perf: stream large exports instead of buffering
+# change 24955: feat: commit all
