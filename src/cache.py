@@ -1,1 +1,1 @@
-# change 80622: revert: works on my machine
+# change 80498: fix: handle null response from api

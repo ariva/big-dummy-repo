@@ -1,1 +1,1 @@
-# change 80633: feat: add soft delete for records
+# change 80672: fix: memory leak in worker pool
