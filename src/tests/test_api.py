@@ -1,1 +1,1 @@
-# change 29747: refactor: simplify config loading
+# change 29790: fix: ups! undo, undo, undo, remove prod api secrets!
