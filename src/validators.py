@@ -1,1 +1,1 @@
-# change 80046: build: speed up docker image build
+# change 80358: fix: friday 17:58 deploy, what could go wrong
