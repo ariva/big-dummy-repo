@@ -1,1 +1,1 @@
-# change 40410: refactor: simplify config loading
+# change 40076: chore: works on my machine

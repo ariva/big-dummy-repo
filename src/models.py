@@ -1,1 +1,1 @@
-# change 40410: refactor: simplify config loading
+# change 40400: revert: revert revert revert revert
