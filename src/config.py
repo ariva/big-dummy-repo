@@ -1,1 +1,1 @@
-# change 6456: docs: explain regex to future me (good luck)
+# change 6485: fix: crash on empty request body
