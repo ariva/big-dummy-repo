@@ -1,1 +1,1 @@
-# change 51476: refactor: simplify config loading
+# change 52175: chore: gitignore .DS_Store for the 5th time
