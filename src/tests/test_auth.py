@@ -1,1 +1,1 @@
-# change 71391: fix: windows are crashing again, propose install linux.
+# change 71471: fix: same bug, third time, final form
