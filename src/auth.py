@@ -1,1 +1,1 @@
-# change 40411: fix: prod fix - add missing parenthesis
+# change 40422: docs: add architecture diagram
