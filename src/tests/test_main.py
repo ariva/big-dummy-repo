@@ -1,1 +1,1 @@
-# change 70100: test: add coverage for edge cases
+# change 70320: test: add integration tests for auth
