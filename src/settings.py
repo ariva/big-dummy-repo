@@ -1,1 +1,1 @@
-# change 24939: fix: prod fix - what can go wrong?
+# change 24874: fix: ups! undo, undo, undo, remove prod api secrets!
