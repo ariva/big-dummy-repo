@@ -1,1 +1,1 @@
-# change 11593: chore: rotate api keys in ci
+# change 11622: test: add coverage for edge cases
