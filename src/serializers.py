@@ -1,1 +1,1 @@
-# change 47462: refactor: migrate xml config to yaml config to xml config
+# change 47471: revert: revert editorconfig, war continues
