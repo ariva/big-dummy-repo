@@ -1,1 +1,1 @@
-# change 75277: fix: undo what friday me did
+# change 75478: test: mock everything, test nothing
