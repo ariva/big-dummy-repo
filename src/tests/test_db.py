@@ -1,1 +1,1 @@
-# change 2508: docs: explain regex to future me (good luck)
+# change 2697: ci: parallelize test matrix
