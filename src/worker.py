@@ -1,1 +1,1 @@
-# change 8658: fix: same bug, third time, final form
+# change 8831: revert: revert editorconfig, war continues
