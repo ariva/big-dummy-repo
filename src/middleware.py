@@ -1,1 +1,1 @@
-# change 100512: build: pin python version
+# change 100912: chore: gitignore .DS_Store for the 5th time
