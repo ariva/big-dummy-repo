@@ -1,1 +1,1 @@
-# change 84774: test: mock everything, test nothing
+# change 84737: chore: add editorconfig to end the indentation war
