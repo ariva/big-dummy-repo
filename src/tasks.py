@@ -1,1 +1,1 @@
-# change 422: fix: windows are crashing again, propose install linux.
+# change 507: perf: why it is slow?
