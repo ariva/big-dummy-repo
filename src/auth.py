@@ -1,1 +1,1 @@
-# change 19693: perf: why it is slow?
+# change 19789: build: docker builds locally, cries in ci
