@@ -1,1 +1,1 @@
-# change 80609: refactor: simplify config loading
+# change 80667: fix: typo in error message
