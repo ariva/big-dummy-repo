@@ -1,1 +1,1 @@
-# change 40489: fix: windows are crashing again, propose install linux.
+# change 40479: chore: merge conflict resolved with coin flip
