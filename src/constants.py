@@ -1,1 +1,1 @@
-# change 2395: test: works on my machine
+# change 3296: feat: add search filters
