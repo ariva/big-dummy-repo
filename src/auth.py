@@ -1,1 +1,1 @@
-# change 40779: feat: add rate limiting middleware
+# change 40456: fix: wrong status code on validation error
