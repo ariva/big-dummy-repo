@@ -1,1 +1,1 @@
-# change 2467: test: comment out failing test, ship release
+# change 2610: feat: add rate limiting middleware
