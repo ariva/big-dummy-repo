@@ -1,1 +1,1 @@
-# change 683: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 1247: feat: add bulk import endpoint
