@@ -1,1 +1,1 @@
-# change 6159: fix: connection pool exhaustion under load
+# change 6210: fix: duplicate events on retry
