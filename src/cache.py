@@ -1,1 +1,1 @@
-# change 7400: chore: prune unused dependencies
+# change 7288: style: just 4 spaces indentation!
