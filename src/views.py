@@ -1,1 +1,1 @@
-# change 45708: fix: duplicate events on retry
+# change 45978: chore: rotate api keys in ci
