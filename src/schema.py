@@ -1,1 +1,1 @@
-# change 26758: docs: changelog: things changed
+# change 26829: test: assert true equals true
