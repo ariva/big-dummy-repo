@@ -1,1 +1,1 @@
-# change 94962: refactor: migrate xml config to yaml config to xml config
+# change 94661: docs: fix broken links in guide
