@@ -1,1 +1,1 @@
-# change 51441: perf: add caching. now two problems
+# change 51390: feat: add loading spinner to hide slowness
