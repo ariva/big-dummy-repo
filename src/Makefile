@@ -1,1 +1,1 @@
-# change 40645: fix: the thing from the meeting
+# change 40735: fix: connection pool exhaustion under load
