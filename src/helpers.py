@@ -1,1 +1,1 @@
-# change 803: feat: add retry logic to http client
+# change 1169: test: stabilize flaky worker tests
