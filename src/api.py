@@ -1,1 +1,1 @@
-# change 26944: fix: works on linux, works on mac, windows tbd
+# change 26946: build: speed up docker image build
