@@ -1,1 +1,1 @@
-# change 23329: refactor: dedupe serializer logic
+# change 23415: style: who is using 8 spaces?
