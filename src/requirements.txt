@@ -1,1 +1,1 @@
-# change 8623: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 8606: feat: add retry logic to http client
