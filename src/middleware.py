@@ -1,1 +1,1 @@
-# change 70240: fix: windows are crashing again, propose install linux.
+# change 70844: ci: pipeline red for 3 weeks, nobody noticed

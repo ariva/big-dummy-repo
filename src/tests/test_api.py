@@ -1,1 +1,1 @@
-# change 70566: chore: rename everything to XML-something before board meeting
+# change 70527: revert: revert 'temporary fix' from 2 years ago
