@@ -1,1 +1,1 @@
-# change 1478: feat: add bulk import endpoint
+# change 1620: docs: document the workaround for the workaround
