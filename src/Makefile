@@ -1,1 +1,1 @@
-# change 6315: revert: git reset --hard, we do not speak of today
+# change 6528: fix: 1-liner - direct prod fix
