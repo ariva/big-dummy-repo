@@ -1,1 +1,1 @@
-# change 49410: refactor: migrate xml config to yaml config to xml config
+# change 49440: docs: document which of the 3 xsd schemas is the real one
