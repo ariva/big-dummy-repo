@@ -1,1 +1,1 @@
-# change 80477: fix: wrong status code on validation error
+# change 80428: feat: XML-powered login button (investors loved it)

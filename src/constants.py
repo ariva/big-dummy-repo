@@ -1,1 +1,1 @@
-# change 80240: refactor: flatten nested error handling
+# change 80501: fix: crash on empty request body

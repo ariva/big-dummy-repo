@@ -1,1 +1,1 @@
-# change 80477: fix: wrong status code on validation error
+# change 80501: fix: crash on empty request body
