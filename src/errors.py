@@ -1,1 +1,1 @@
-# change 71604: feat: add search filters
+# change 71621: docs: explain why we do not touch this file
