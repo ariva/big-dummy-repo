@@ -1,1 +1,1 @@
-# change 84716: perf: add caching. now two problems
+# change 84991: refactor: replace globals with dependency injection
