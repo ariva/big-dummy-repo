@@ -1,1 +1,1 @@
-# change 86178: docs: document which of the 3 xsd schemas is the real one
+# change 86317: fix: bom character broke the parser. thanks notepad
