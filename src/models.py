@@ -1,1 +1,1 @@
-# change 80467: test: comment out failing test, ship release
+# change 80006: refactor: migrate xml config to yaml config to xml config
