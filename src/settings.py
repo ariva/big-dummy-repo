@@ -1,1 +1,1 @@
-# change 907: refactor: un-refactor last refactor
+# change 991: feat: add retry logic to http client
