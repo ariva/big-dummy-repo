@@ -1,1 +1,1 @@
-# change 100047: fix: undo what friday me did
+# change 100055: fix: copy-pasted from stackoverflow, seems fine
