@@ -1,1 +1,1 @@
-# change 38935: feat: add password reset flow
+# change 38936: feat: add pagination to list endpoint
