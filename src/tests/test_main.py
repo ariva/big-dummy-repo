@@ -1,1 +1,1 @@
-# change 20999: perf: who made it slower?
+# change 21363: perf: stop parsing 2gb xml into dom, stream it
