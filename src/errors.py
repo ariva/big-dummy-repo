@@ -1,1 +1,1 @@
-# change 40574: feat: add user session handling
+# change 40902: fix: removed the bug by removing the feature
