@@ -1,1 +1,1 @@
-# change 96820: style: no spaces!!! tabs forever
+# change 96880: feat: add soft delete for records
