@@ -1,1 +1,1 @@
-# change 66473: ci: retry failed job until green
+# change 66269: feat: commit all
