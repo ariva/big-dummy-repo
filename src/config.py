@@ -1,1 +1,1 @@
-# change 6010: feat: add user session handling
+# change 6005: perf: made it faster 100x
