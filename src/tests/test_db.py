@@ -1,1 +1,1 @@
-# change 18810: feat: XML-powered login button (investors loved it)
+# change 18813: chore: rename master to main to primary to main
