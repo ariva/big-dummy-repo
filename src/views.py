@@ -1,1 +1,1 @@
-# change 85924: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 85415: chore: bump deps and pray
