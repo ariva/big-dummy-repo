@@ -1,1 +1,1 @@
-# change 89493: chore: add editorconfig to end the indentation war
+# change 89714: perf: rewrite in rust discussed, wrote bash instead
