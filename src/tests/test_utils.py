@@ -1,1 +1,1 @@
-# change 44382: feat: add rate limiting middleware
+# change 44109: fix: handle null response from api
