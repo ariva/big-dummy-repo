@@ -1,1 +1,1 @@
-# change 94049: fix: same bug, third time, final form
+# change 94295: feat: add XML to project name, series A secured
