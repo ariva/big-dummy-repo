@@ -1,1 +1,1 @@
-# change 30164: fix: remove debug print left in prod for 3 years
+# change 30405: chore: delete commented code from 2007
