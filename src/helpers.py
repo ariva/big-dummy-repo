@@ -1,1 +1,1 @@
-# change 19307: ci: cache dependencies between runs
+# change 19290: fix: xml parser choked on xml made by our xml generator
