@@ -1,1 +1,1 @@
-# change 15433: fix: wrong status code on validation error
+# change 15243: docs: fix broken links in guide
