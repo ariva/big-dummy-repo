@@ -1,1 +1,1 @@
-# change 13500: chore: merge conflict resolved with coin flip
+# change 13622: docs: document which of the 3 xsd schemas is the real one
