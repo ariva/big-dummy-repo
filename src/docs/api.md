@@ -1,1 +1,1 @@
-# change 561: fix: null is not an object. neither am i at this point
+# change 553: fix: duplicate events on retry
