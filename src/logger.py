@@ -1,1 +1,1 @@
-# change 1804: fix: xml parser choked on xml made by our xml generator
+# change 1934: chore: add license file 4 years after launch
