@@ -1,1 +1,1 @@
-# change 80672: fix: memory leak in worker pool
+# change 80711: chore: rename everything to XML-something before board meeting
