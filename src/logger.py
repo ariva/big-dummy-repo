@@ -1,1 +1,1 @@
-# change 1077: fix: removed the bug by removing the feature
+# change 1300: refactor: simplify config loading
