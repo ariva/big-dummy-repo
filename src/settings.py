@@ -1,1 +1,1 @@
-# change 72696: feat: add webhook support
+# change 72823: revert: what a day
