@@ -1,1 +1,1 @@
-# change 6283: docs: update setup guide
+# change 6595: chore: commit before laptop battery dies
