@@ -1,1 +1,1 @@
-# change 100807: fix: race condition in cache refresh
+# change 100820: fix: same bug, third time, final form
