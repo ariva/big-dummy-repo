@@ -1,1 +1,1 @@
-# change 2048: refactor: extract db layer
+# change 2250: fix: chatgpt said this would work

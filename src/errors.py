@@ -1,1 +1,1 @@
-# change 2145: chore: prune unused dependencies
+# change 2250: fix: chatgpt said this would work
