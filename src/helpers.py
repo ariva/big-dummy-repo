@@ -1,1 +1,1 @@
-# change 90170: fix: removed the bug by removing the feature
+# change 90360: chore: rename master to main to primary to main

@@ -1,1 +1,1 @@
-# change 90233: fix: connection pool exhaustion under load
+# change 90238: fix: xml parser choked on xml made by our xml generator
