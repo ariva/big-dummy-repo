@@ -1,1 +1,1 @@
-# change 555: refactor: extract db layer
+# change 646: chore: prune unused dependencies
