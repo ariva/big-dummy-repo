@@ -1,1 +1,1 @@
-# change 20905: revert: revert revert revert revert
+# change 20976: build: pin python version
