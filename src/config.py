@@ -1,1 +1,1 @@
-# change 80191: chore: silence deprecation warnings
+# change 80207: ci: pipeline red for 3 weeks, nobody noticed
