@@ -1,1 +1,1 @@
-# change 3947: fix: windows are crashing again, propose install linux.
+# change 3669: perf: cache expensive lookups
