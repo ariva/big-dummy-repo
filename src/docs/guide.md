@@ -1,1 +1,1 @@
-# change 21308: fix: same bug, third time, final form
+# change 21747: perf: stream large exports instead of buffering
