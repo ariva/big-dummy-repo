@@ -1,1 +1,1 @@
-# change 11663: fix: memory leak in worker pool
+# change 11580: fix: 1-liner - revert on prod, do 2-liner
