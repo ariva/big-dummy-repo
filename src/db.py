@@ -1,1 +1,1 @@
-# change 1640: fix: windows are crashing again, propose install linux.
+# change 492: test: mock everything, test nothing
