@@ -1,1 +1,1 @@
-# change 18779: build: delete node_modules, download internet again
+# change 18813: chore: rename master to main to primary to main
