@@ -1,1 +1,1 @@
-# change 9330: docs: add architecture diagram
+# change 9474: perf: remove sleep(5) someone added to debug
