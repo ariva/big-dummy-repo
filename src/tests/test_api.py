@@ -1,1 +1,1 @@
-# change 8821: perf: cache expensive lookups
+# change 8843: fix: same bug, third time, final form
