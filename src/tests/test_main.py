@@ -1,1 +1,1 @@
-# change 92287: fix: undo what friday me did
+# change 92389: chore: bump deps and pray
