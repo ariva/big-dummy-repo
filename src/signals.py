@@ -1,1 +1,1 @@
-# change 101024: fix: prod fix - what can go wrong?
+# change 100606: chore: works on linux, works on mac
