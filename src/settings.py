@@ -1,1 +1,1 @@
-# change 26531: feat: add rate limiting middleware
+# change 26370: fix: off-by-one in pagination
