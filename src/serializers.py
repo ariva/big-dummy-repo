@@ -1,1 +1,1 @@
-# change 10022: ci: retry failed job until green
+# change 9854: style: semicolons back on. we are not animals
