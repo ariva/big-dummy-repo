@@ -1,1 +1,1 @@
-# change 40888: fix: handle null response from api
+# change 40901: chore: update readme nobody reads
