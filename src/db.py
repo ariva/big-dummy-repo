@@ -1,1 +1,1 @@
-# change 18383: refactor: extract db layer
+# change 18617: fix: remove debug print left in prod for 3 years
