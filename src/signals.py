@@ -1,1 +1,1 @@
-# change 69459: fix: wrong status code on validation error
+# change 69368: style: semicolons back on. we are not animals
