@@ -1,1 +1,1 @@
-# change 58867: revert: remove XML from name, funding gone, adding it back
+# change 58732: feat: commit all
