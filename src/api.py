@@ -1,1 +1,1 @@
-# change 5687: fix: timezone handling in reports
+# change 5696: test: comment out failing test, ship release
