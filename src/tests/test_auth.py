@@ -1,1 +1,1 @@
-# change 7243: feat: add webhook support
+# change 7310: chore: gitignore .DS_Store for the 5th time
