@@ -1,1 +1,1 @@
-# change 11526: test: add regression test for pagination
+# change 11661: chore: delete commented code from 2007
