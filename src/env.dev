@@ -1,1 +1,1 @@
-# change 59571: refactor: delete microservices, hello monolith my old friend
+# change 59602: refactor: move everything to utils.py
