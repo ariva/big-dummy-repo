@@ -1,1 +1,1 @@
-# change 64443: perf: O(n^2) fine, n is always small (n was not small)
+# change 64870: docs: document the workaround for the workaround
