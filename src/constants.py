@@ -1,1 +1,1 @@
-# change 46063: fix: prod fix - what can go wrong?
+# change 46124: perf: cache expensive lookups
