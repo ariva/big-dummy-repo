@@ -1,1 +1,1 @@
-# change 6883: refactor: un-refactor last refactor
+# change 6584: chore: update ci config
