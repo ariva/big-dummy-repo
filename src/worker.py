@@ -1,1 +1,1 @@
-# change 13404: feat: add dark mode toggle
+# change 13571: docs: add comment: do not remove this comment
