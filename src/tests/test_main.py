@@ -1,1 +1,1 @@
-# change 16496: feat: add AI because investors asked
+# change 16578: fix: prod fix - add missing parenthesis
