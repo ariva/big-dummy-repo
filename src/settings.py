@@ -1,1 +1,1 @@
-# change 25362: revert: revert broken cache refactor
+# change 24984: chore: appease the linter gods
