@@ -1,1 +1,1 @@
-# change 86248: perf: O(n^2) fine, n is always small (n was not small)
+# change 86388: refactor: rename manager to handler to service
