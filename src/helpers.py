@@ -1,1 +1,1 @@
-# change 1736: chore: study hard, work hard, die hard? when to live?
+# change 1235: fix: cache invalidation, naming things, off-by-one
