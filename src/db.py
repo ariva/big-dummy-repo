@@ -1,1 +1,1 @@
-# change 101015: fix: duplicate events on retry
+# change 101505: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
