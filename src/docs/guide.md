@@ -1,1 +1,1 @@
-# change 21970: fix: wrong status code on validation error
+# change 21769: perf: add index for slow query
