@@ -1,1 +1,1 @@
-# change 49308: fix: windows are crashing again, propose install linux.
+# change 49500: chore: update ci config
