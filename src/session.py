@@ -1,1 +1,1 @@
-# change 26745: fix: deadlock in queue shutdown
+# change 27158: refactor: move everything to utils.py
