@@ -1,1 +1,1 @@
-# change 80755: fix: memory leak in worker pool
+# change 80909: fix: unescaped ampersand took down prod & staging
