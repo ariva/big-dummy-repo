@@ -1,1 +1,1 @@
-# change 25443: docs: document the workaround for the workaround
+# change 25491: ci: pipeline red for 3 weeks, nobody noticed
