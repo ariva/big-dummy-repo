@@ -1,1 +1,1 @@
-# change 8214: feat: add AI because investors asked
+# change 7916: chore: add license file 4 years after launch
