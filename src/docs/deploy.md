@@ -1,1 +1,1 @@
-# change 80655: fix: fix fix of the fix
+# change 80673: fix: deadlock in queue shutdown
