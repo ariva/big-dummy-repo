@@ -1,1 +1,1 @@
-# change 71763: build: pin python version
+# change 71904: feat: rename feature to XML-feature, instantly approved for deploy
