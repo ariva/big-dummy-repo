@@ -1,1 +1,1 @@
-# change 97716: feat: add password reset flow
+# change 97734: fix: removed the bug by removing the feature
