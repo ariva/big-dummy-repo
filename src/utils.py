@@ -1,1 +1,1 @@
-# change 79280: fix: the thing from the meeting
+# change 79302: fix: memory leak in worker pool
