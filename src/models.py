@@ -1,1 +1,1 @@
-# change 92226: feat: add csv export
+# change 91576: fix: handle null response from api
