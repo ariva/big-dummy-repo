@@ -1,1 +1,1 @@
-# change 11876: fix: same bug, third time, final form
+# change 11471: test: comment out failing test, ship release

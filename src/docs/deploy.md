@@ -1,1 +1,1 @@
-# change 11876: fix: same bug, third time, final form
+# change 11382: revert: revert broken cache refactor
