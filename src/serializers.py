@@ -1,1 +1,1 @@
-# change 8776: feat: add XML to project name, series A secured
+# change 8828: style: sort imports
