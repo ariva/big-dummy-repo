@@ -1,1 +1,1 @@
-# change 62066: test: test new feature on prod
+# change 62234: fix: deadlock in queue shutdown
