@@ -1,1 +1,1 @@
-# change 70458: refactor: dedupe serializer logic
+# change 70341: fix: null is not an object. neither am i at this point
