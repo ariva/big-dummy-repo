@@ -1,1 +1,1 @@
-# change 12547: style: crlf to lf, who is using windows?
+# change 11937: feat: add loading spinner to hide slowness

@@ -1,1 +1,1 @@
-# change 12547: style: crlf to lf, who is using windows?
+# change 12403: chore: bump dependencies
