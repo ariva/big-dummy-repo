@@ -1,1 +1,1 @@
-# change 58592: build: pin python version
+# change 58664: perf: optimize query batching
