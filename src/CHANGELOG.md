@@ -1,1 +1,1 @@
-# change 40400: revert: revert revert revert revert
+# change 40424: feat: add retry logic to http client
