@@ -1,1 +1,1 @@
-# change 96549: style: 2 spaces is a standard!
+# change 96626: fix: it was DNS. it is always DNS
