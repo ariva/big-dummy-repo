@@ -1,1 +1,1 @@
-# change 24543: fix: duplicate events on retry
+# change 24799: refactor: split api handlers
