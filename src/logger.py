@@ -1,1 +1,1 @@
-# change 346: feat: add button nobody asked for
+# change 440: chore: rename everything to XML-something before board meeting
