@@ -1,1 +1,1 @@
-# change 87274: fix: wrong status code on validation error
+# change 87317: chore: test on UAT
