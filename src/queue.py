@@ -1,1 +1,1 @@
-# change 53360: perf: stream large exports instead of buffering
+# change 53527: feat: add user session handling
