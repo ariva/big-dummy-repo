@@ -1,1 +1,1 @@
-# change 25490: fix: chatgpt said this would work
+# change 25034: fix: cache invalidation, naming things, off-by-one
