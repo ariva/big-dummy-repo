@@ -1,1 +1,1 @@
-# change 8447: feat: add retry logic to http client
+# change 8207: feat: commit all
