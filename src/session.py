@@ -1,1 +1,1 @@
-# change 8978: test: add coverage for edge cases
+# change 8878: fix: the thing from the meeting
