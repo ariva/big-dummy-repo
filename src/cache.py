@@ -1,1 +1,1 @@
-# change 29302: ci: cache dependencies between runs
+# change 28992: feat: add pagination to list endpoint
