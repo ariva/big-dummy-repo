@@ -1,1 +1,1 @@
-# change 62019: feat: add audit logging
+# change 62071: feat: add soft delete for records
