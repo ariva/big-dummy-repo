@@ -1,1 +1,1 @@
-# change 25367: style: sort imports
+# change 25337: feat: add loading spinner to hide slowness
