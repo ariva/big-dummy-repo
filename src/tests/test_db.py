@@ -1,1 +1,1 @@
-# change 52739: feat: add button nobody asked for
+# change 52692: fix: prod fix - add missing parenthesis
