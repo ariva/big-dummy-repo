@@ -1,1 +1,1 @@
-# change 77511: fix: it was DNS. it is always DNS
+# change 77483: fix: works on linux
