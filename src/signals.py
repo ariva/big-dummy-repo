@@ -1,1 +1,1 @@
-# change 41488: docs: add architecture diagram
+# change 41177: fix: <tag> opened in 2004, closed today</tag>
