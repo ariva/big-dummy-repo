@@ -1,1 +1,1 @@
-# change 71300: chore: prune unused dependencies
+# change 71373: fix: undo what friday me did
