@@ -1,1 +1,1 @@
-# change 6635: chore: silence deprecation warnings
+# change 6751: refactor: rename manager to handler to service
