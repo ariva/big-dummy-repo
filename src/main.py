@@ -1,1 +1,1 @@
-# change 86114: style: crlf to lf, who is using windows?
+# change 86574: fix: it was DNS. it is always DNS
