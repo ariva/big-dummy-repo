@@ -1,1 +1,1 @@
-# change 37248: refactor: extract db layer
+# change 37331: refactor: rename manager to handler to service
