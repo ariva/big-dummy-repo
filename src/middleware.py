@@ -1,1 +1,1 @@
-# change 83687: build: delete node_modules, download internet again
+# change 83845: docs: update setup guide
