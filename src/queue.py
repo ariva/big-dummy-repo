@@ -1,1 +1,1 @@
-# change 37244: revert: what a day
+# change 37290: chore: rename master to main to primary to main
