@@ -1,1 +1,1 @@
-# change 26903: fix: chatgpt said this would work
+# change 27010: fix: wrong status code on validation error
