@@ -1,1 +1,1 @@
-# change 20715: fix: memory leak in worker pool
+# change 20732: chore: commit before laptop battery dies
