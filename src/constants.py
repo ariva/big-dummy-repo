@@ -1,1 +1,1 @@
-# change 60192: style: no spaces!!! tabs forever
+# change 60237: feat: add bulk import endpoint
