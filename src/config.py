@@ -1,1 +1,1 @@
-# change 7353: feat: add password reset flow
+# change 7266: refactor: un-refactor last refactor
