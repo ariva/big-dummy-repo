@@ -1,1 +1,1 @@
-# change 26397: feat: add TODO to fix later (narrator: they did not)
+# change 26478: chore: add license file 4 years after launch
