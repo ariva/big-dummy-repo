@@ -1,1 +1,1 @@
-# change 25276: feat: add input validation
+# change 25584: docs: document api endpoints
