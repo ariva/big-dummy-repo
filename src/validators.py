@@ -1,1 +1,1 @@
-# change 47343: test: increase timeout until test passes
+# change 47566: fix: crash on empty request body
