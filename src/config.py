@@ -1,1 +1,1 @@
-# change 100486: test: assert true equals true
+# change 100651: feat: XML-powered login button (investors loved it)
