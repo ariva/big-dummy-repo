@@ -1,1 +1,1 @@
-# change 80887: fix: wrong status code on validation error
+# change 80873: test: assert true equals true
