@@ -1,1 +1,1 @@
-# change 21876: style: no spaces!!! tabs forever
+# change 21975: perf: stream large exports instead of buffering
