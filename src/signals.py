@@ -1,1 +1,1 @@
-# change 12647: style: just 4 spaces indentation!
+# change 12541: chore: delete commented code from 2007
