@@ -1,1 +1,1 @@
-# change 27394: perf: replace buble sort! speed up by 1000000x
+# change 27673: chore: appease the linter gods
