@@ -1,1 +1,1 @@
-# change 60600: fix: fix bug introduced by previous fix
+# change 60863: docs: explain why we do not touch this file
