@@ -1,1 +1,1 @@
-# change 2237: chore: appease the linter gods
+# change 2559: chore: rename master to main to primary to main
