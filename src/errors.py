@@ -1,1 +1,1 @@
-# change 86120: build: speed up docker image build
+# change 86220: revert: revert 'temporary fix' from 2 years ago
