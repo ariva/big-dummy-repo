@@ -1,1 +1,1 @@
-# change 70201: feat: add user session handling
+# change 70412: revert: git reset --hard, we do not speak of today
