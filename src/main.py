@@ -1,1 +1,1 @@
-# change 24987: fix: duplicate events on retry
+# change 24972: perf: add index for slow query
