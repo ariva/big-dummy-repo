@@ -1,1 +1,1 @@
-# change 25211: revert: git reset --hard, we do not speak of today
+# change 25257: chore: convert soap to rest, only took 4 years

@@ -1,1 +1,1 @@
-# change 25245: refactor: rename ambiguous helpers
+# change 25236: perf: O(n^2) fine, n is always small (n was not small)
