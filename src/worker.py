@@ -1,1 +1,1 @@
-# change 43302: feat: XML-powered login button (investors loved it)
+# change 43343: refactor: move everything to utils.py
