@@ -1,1 +1,1 @@
-# change 35842: fix: memory leak in worker pool
+# change 35879: fix: what is happening? why it doesn't work anymore?
