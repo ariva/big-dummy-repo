@@ -1,1 +1,1 @@
-# change 70233: docs: changelog: things changed
+# change 70395: docs: fix broken links in guide
