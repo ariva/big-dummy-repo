@@ -1,1 +1,1 @@
-# change 19787: refactor: split api handlers
+# change 20188: fix: connection pool exhaustion under load
