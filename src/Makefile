@@ -1,1 +1,1 @@
-# change 16397: refactor: delete microservices, hello monolith my old friend
+# change 16749: style: apply formatter
