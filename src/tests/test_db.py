@@ -1,1 +1,1 @@
-# change 12802: chore: update readme nobody reads
+# change 12815: fix: it was DNS. it is always DNS
