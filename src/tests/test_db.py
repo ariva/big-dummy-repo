@@ -1,1 +1,1 @@
-# change 80809: chore: works on my machine
+# change 80968: fix: windows are crashing again, propose install linux.

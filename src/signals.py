@@ -1,1 +1,1 @@
-# change 80788: chore: update readme nobody reads
+# change 80968: fix: windows are crashing again, propose install linux.
