@@ -1,1 +1,1 @@
-# change 100820: fix: same bug, third time, final form
+# change 100804: fix: windows are crashing again, propose install linux.
