@@ -1,1 +1,1 @@
-# change 70400: fix: memory leak in worker pool
+# change 70393: test: stabilize flaky worker tests
