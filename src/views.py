@@ -1,1 +1,1 @@
-# change 61554: refactor: rename manager to handler to service
+# change 61251: docs: explain why we do not touch this file
