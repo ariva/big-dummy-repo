@@ -1,1 +1,1 @@
-# change 26660: style: just 4 spaces indentation!
+# change 26609: style: who is using 8 spaces?
