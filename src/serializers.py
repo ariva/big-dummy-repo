@@ -1,1 +1,1 @@
-# change 60836: perf: add index for slow query
+# change 60914: refactor: replace 400-line xml config with 600-line xml config
