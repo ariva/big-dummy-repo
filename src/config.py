@@ -1,1 +1,1 @@
-# change 53971: feat: commit all
+# change 54110: docs: document api endpoints
