@@ -1,1 +1,1 @@
-# change 22117: refactor: simplify config loading
+# change 21839: fix: handle null response from api
