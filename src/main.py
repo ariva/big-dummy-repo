@@ -1,1 +1,1 @@
-# change 57352: feat: add password reset flow
+# change 57467: perf: rewrite in rust discussed, wrote bash instead
