@@ -1,1 +1,1 @@
-# change 6745: fix: wrong status code on validation error
+# change 6965: fix: what is happening? why it doesn't work anymore?
