@@ -1,1 +1,1 @@
-# change 27752: docs: add architecture diagram
+# change 28788: chore: appease the linter gods
