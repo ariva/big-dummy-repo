@@ -1,1 +1,1 @@
-# change 44929: feat: add loading spinner to hide slowness
+# change 44869: feat: add retry logic to http client
