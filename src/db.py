@@ -1,1 +1,1 @@
-# change 17923: chore: rotate api keys in ci
+# change 17628: refactor: extract db layer
