@@ -1,1 +1,1 @@
-# change 80007: fix: handle null response from api
+# change 80077: docs: changelog: things changed
