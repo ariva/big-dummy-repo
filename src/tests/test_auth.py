@@ -1,1 +1,1 @@
-# change 66062: docs: update setup guide
+# change 65821: chore: bump deps and pray
