@@ -1,1 +1,1 @@
-# change 66299: fix: leaking file handles in logger
+# change 66281: refactor: extract db layer
