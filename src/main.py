@@ -1,1 +1,1 @@
-# change 80755: fix: memory leak in worker pool
+# change 80798: fix: bom character broke the parser. thanks notepad
