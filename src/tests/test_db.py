@@ -1,1 +1,1 @@
-# change 1972: docs: fix broken links in guide
+# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!
