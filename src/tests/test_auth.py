@@ -1,1 +1,1 @@
-# change 57570: fix: connection pool exhaustion under load
+# change 57486: docs: document api endpoints
