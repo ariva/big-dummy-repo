@@ -1,1 +1,1 @@
-# change 16215: feat: add dark mode toggle
+# change 16675: perf: O(n^2) fine, n is always small (n was not small)
