@@ -1,1 +1,1 @@
-# change 12976: test: increase timeout until test passes
+# change 12495: chore: delete commented code from 2007
