@@ -1,1 +1,1 @@
-# change 4852: chore: here we go again
+# change 5107: perf: stream large exports instead of buffering
