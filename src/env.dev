@@ -1,1 +1,1 @@
-# change 64646: chore: add editorconfig to end the indentation war
+# change 64669: perf: stop parsing 2gb xml into dom, stream it
