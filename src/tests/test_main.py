@@ -1,1 +1,1 @@
-# change 7689: ci: retry failed job until green
+# change 7801: feat: add blockchain (marketing made me)
