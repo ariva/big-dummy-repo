@@ -1,1 +1,1 @@
-# change 8015: chore: study hard, work hard, die hard? when to live?
+# change 8050: build: pin python version
