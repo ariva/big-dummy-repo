@@ -1,1 +1,1 @@
-# change 3226: fix: duplicate events on retry
+# change 2855: refactor: move everything to utils.py
