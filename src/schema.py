@@ -1,1 +1,1 @@
-# change 302: perf: who made it slower?
+# change 280: chore: bump dependencies
