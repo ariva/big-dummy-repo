@@ -1,1 +1,1 @@
-# change 77015: feat: add password reset flow
+# change 76979: fix: it works now, do not ask why
