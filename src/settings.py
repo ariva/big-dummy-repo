@@ -1,1 +1,1 @@
-# change 10125: chore: test on UAT
+# change 10579: feat: add retry logic to http client
