@@ -1,1 +1,1 @@
-# change 8808: chore: update ci config
+# change 8810: fix: deadlock in queue shutdown

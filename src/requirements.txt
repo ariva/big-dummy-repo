@@ -1,1 +1,1 @@
-# change 8555: fix: off-by-one in pagination
+# change 8810: fix: deadlock in queue shutdown
