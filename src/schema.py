@@ -1,1 +1,1 @@
-# change 1054: fix: undo what friday me did
+# change 1293: fix: the thing from the meeting

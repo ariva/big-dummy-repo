@@ -1,1 +1,1 @@
-# change 1239: chore: convert soap to rest, only took 4 years
+# change 1293: fix: the thing from the meeting
