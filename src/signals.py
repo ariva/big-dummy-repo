@@ -1,1 +1,1 @@
-# change 9803: style: crlf to lf, who is using windows?
+# change 9874: revert: revert 'temporary fix' from 2 years ago
