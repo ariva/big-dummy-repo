@@ -1,1 +1,1 @@
-# change 7365: docs: update setup guide
+# change 7497: fix: removed the bug by removing the feature

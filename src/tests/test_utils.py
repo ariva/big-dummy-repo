@@ -1,1 +1,1 @@
-# change 7317: revert: works on my machine
+# change 7497: fix: removed the bug by removing the feature

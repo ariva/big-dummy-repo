@@ -1,1 +1,1 @@
-# change 7388: fix: fix bug introduced by previous fix
+# change 7497: fix: removed the bug by removing the feature
