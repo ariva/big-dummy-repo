@@ -1,1 +1,1 @@
-# change 25379: chore: add license file 4 years after launch
+# change 25496: chore: test on UAT

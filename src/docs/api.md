@@ -1,1 +1,1 @@
-# change 25277: fix: off-by-one in pagination
+# change 25496: chore: test on UAT
