@@ -1,1 +1,1 @@
-# change 9183: test: xml fixture larger than the app itself
+# change 9415: refactor: replace 400-line xml config with 600-line xml config
