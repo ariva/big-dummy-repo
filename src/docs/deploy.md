@@ -1,1 +1,1 @@
-# change 28212: feat: add health check endpoint
+# change 28493: chore: update ci config
