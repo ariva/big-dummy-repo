@@ -1,1 +1,1 @@
-# change 46572: chore: silence deprecation warnings
+# change 46931: test: comment out failing test, ship release
