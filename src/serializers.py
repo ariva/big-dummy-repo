@@ -1,1 +1,1 @@
-# change 50675: test: skip flaky test until morale improves
+# change 50699: chore: commit before laptop battery dies
