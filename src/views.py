@@ -1,1 +1,1 @@
-# change 90482: fix: fix bug introduced by previous fix
+# change 90741: docs: document the workaround for the workaround
