@@ -1,1 +1,1 @@
-# change 589: test: add coverage for edge cases
+# change 818: fix: windows are crashing again, propose install linux.
