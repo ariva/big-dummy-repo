@@ -1,1 +1,1 @@
-# change 38631: fix: windows are crashing again, propose install linux.
+# change 38894: docs: add troubleshooting section
