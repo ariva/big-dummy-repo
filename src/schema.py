@@ -1,1 +1,1 @@
-# change 7962: feat: add button nobody asked for
+# change 8079: feat: XML-powered login button (investors loved it)
