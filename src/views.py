@@ -1,1 +1,1 @@
-# change 47360: build: delete node_modules, download internet again
+# change 47289: revert: revert 'temporary fix' from 2 years ago
