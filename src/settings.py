@@ -1,1 +1,1 @@
-# change 44501: feat: add loading spinner to hide slowness
+# change 44620: perf: optimize query batching
