@@ -1,1 +1,1 @@
-# change 42720: feat: add health check endpoint
+# change 42558: refactor: replace globals with dependency injection
