@@ -1,1 +1,1 @@
-# change 30244: chore: works on my machine
+# change 30260: docs: explain regex to future me (good luck)
