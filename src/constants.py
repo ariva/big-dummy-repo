@@ -1,1 +1,1 @@
-# change 309: chore: wip wip wip do not look
+# change 241: feat: add retry logic to http client
