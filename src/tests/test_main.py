@@ -1,1 +1,1 @@
-# change 46771: build: docker builds locally, cries in ci
+# change 46793: refactor: replace globals with dependency injection
