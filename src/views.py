@@ -1,1 +1,1 @@
-# change 100214: docs: explain regex to future me (good luck)
+# change 100217: style: lf to crlf, me. i am using windows
