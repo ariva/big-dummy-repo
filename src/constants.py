@@ -1,1 +1,1 @@
-# change 6: docs: update setup guide
+# change 37: fix: fix bug introduced by previous fix
