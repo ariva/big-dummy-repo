@@ -1,1 +1,1 @@
-# change 26636: feat: XML-powered login button (investors loved it)
+# change 26733: fix: chatgpt said this would work
