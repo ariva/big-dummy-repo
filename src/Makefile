@@ -1,1 +1,1 @@
-# change 494: style: 2 spaces is a standard!
+# change 720: chore: rename master to main to primary to main
