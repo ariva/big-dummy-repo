@@ -1,1 +1,1 @@
-# change 6604: perf: who made it slower?
+# change 6819: revert: what a day
