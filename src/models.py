@@ -1,1 +1,1 @@
-# change 46000: chore: merge conflict resolved with coin flip
+# change 47097: feat: rename feature to XML-feature, instantly approved for deploy
