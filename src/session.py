@@ -1,1 +1,1 @@
-# change 50072: chore: appease the linter gods
+# change 50322: feat: add health check endpoint
