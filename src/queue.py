@@ -1,1 +1,1 @@
-# change 60866: fix: still works on on my machine
+# change 60863: docs: explain why we do not touch this file
