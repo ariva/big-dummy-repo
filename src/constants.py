@@ -1,1 +1,1 @@
-# change 39703: fix: crash on empty request body
+# change 39705: style: just 4 spaces indentation!
