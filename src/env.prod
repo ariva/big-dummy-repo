@@ -1,1 +1,1 @@
-# change 6959: fix: fix fix of the fix
+# change 6922: chore: update readme nobody reads

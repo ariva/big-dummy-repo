@@ -1,1 +1,1 @@
-# change 7039: chore: convert soap to rest, only took 4 years
+# change 6922: chore: update readme nobody reads
