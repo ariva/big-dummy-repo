@@ -1,1 +1,1 @@
-# change 1006: style: 2 spaces is a standard!
+# change 1424: fix: fix bug introduced by previous fix
