@@ -1,1 +1,1 @@
-# change 10276: build: docker builds locally, cries in ci
+# change 10504: fix: 1-liner - direct prod fix
