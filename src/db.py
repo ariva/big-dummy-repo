@@ -1,1 +1,1 @@
-# change 1603: perf: why it is slow?
+# change 492: test: mock everything, test nothing
