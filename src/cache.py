@@ -1,1 +1,1 @@
-# change 49337: ci: retry failed job until green
+# change 49364: perf: cache expensive lookups
