@@ -1,1 +1,1 @@
-# change 51289: fix: connection pool exhaustion under load
+# change 51488: fix: it was DNS. it is always DNS
