@@ -1,1 +1,1 @@
-# change 837: revert: what a day
+# change 804: feat: add user session handling
