@@ -1,1 +1,1 @@
-# change 77052: chore: gitignore .DS_Store for the 5th time
+# change 77068: fix: <tag> opened in 2004, closed today</tag>
