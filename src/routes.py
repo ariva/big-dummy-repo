@@ -1,1 +1,1 @@
-# change 61799: revert: works on my machine
+# change 61830: refactor: simplify config loading
