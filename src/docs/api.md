@@ -1,1 +1,1 @@
-# change 19381: revert: what a day
+# change 19285: docs: add comment: do not remove this comment
