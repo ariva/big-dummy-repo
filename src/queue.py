@@ -1,1 +1,1 @@
-# change 68963: build: speed up docker image build
+# change 69797: fix: connection pool exhaustion under load
