@@ -1,1 +1,1 @@
-# change 6030: revert: remove XML from name, funding gone, adding it back
+# change 6093: chore: here we go again
