@@ -1,1 +1,1 @@
-# change 13205: chore: update readme nobody reads
+# change 13558: fix: leaking file handles in logger
