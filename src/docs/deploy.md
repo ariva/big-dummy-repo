@@ -1,1 +1,1 @@
-# change 6722: test: works on my machine
+# change 6822: refactor: delete microservices, hello monolith my old friend
