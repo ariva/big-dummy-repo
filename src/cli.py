@@ -1,1 +1,1 @@
-# change 10463: fix: handle null response from api
+# change 10485: chore: add license file 4 years after launch
