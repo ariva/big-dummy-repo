@@ -1,1 +1,1 @@
-# change 280: chore: bump dependencies
+# change 314: test: add coverage for edge cases
