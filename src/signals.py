@@ -1,1 +1,1 @@
-# change 100586: revert: revert revert revert revert
+# change 100581: refactor: move everything to utils.py
