@@ -1,1 +1,1 @@
-# change 93944: fix: race condition in cache refresh
+# change 94070: docs: update setup guide
