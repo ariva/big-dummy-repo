@@ -1,1 +1,1 @@
-# change 61280: feat: add dark mode toggle
+# change 61040: chore: works on linux, works on mac
