@@ -1,1 +1,1 @@
-# change 80278: feat: add blockchain (marketing made me)
+# change 80422: fix: xml parser choked on xml made by our xml generator
