@@ -1,1 +1,1 @@
-# change 100220: feat: add password reset flow
+# change 100038: fix: bom character broke the parser. thanks notepad

@@ -1,1 +1,1 @@
-# change 100212: chore: commit before laptop battery dies
+# change 100240: revert: what a day
