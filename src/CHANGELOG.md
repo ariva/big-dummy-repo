@@ -1,1 +1,1 @@
-# change 27887: chore: appease the linter gods
+# change 27923: refactor: simplify config loading
