@@ -1,1 +1,1 @@
-# change 69639: chore: rotate api keys in ci
+# change 69783: chore: works on linux, works on mac
