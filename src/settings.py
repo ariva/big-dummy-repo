@@ -1,1 +1,1 @@
-# change 80713: fix: duplicate events on retry
+# change 80899: refactor: replace globals with dependency injection
