@@ -1,1 +1,1 @@
-# change 37122: fix: it was DNS. it is always DNS
+# change 37252: fix: removed the bug by removing the feature
