@@ -1,1 +1,1 @@
-# change 4860: ci: pipeline red for 3 weeks, nobody noticed
+# change 4862: fix: wrong status code on validation error
