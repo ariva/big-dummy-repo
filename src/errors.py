@@ -1,1 +1,1 @@
-# change 7654: perf: cache expensive lookups
+# change 8088: test: mock everything, test nothing
