@@ -1,1 +1,1 @@
-# change 93001: fix: connection pool exhaustion under load
+# change 93131: test: increase timeout until test passes
