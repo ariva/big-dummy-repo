@@ -1,1 +1,1 @@
-# change 502: docs: update setup guide
+# change 596: fix: same bug, third time, final form
