@@ -1,1 +1,1 @@
-# change 7945: perf: cache expensive lookups
+# change 8077: docs: fix broken links in guide

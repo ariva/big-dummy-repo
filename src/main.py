@@ -1,1 +1,1 @@
-# change 8075: fix: off-by-one in pagination
+# change 8077: docs: fix broken links in guide
