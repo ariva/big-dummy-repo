@@ -1,1 +1,1 @@
-# change 41649: fix: wrong status code on validation error
+# change 41600: fix: fix bug introduced by previous fix
