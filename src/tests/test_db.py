@@ -1,1 +1,1 @@
-# change 25910: feat: add input validation
+# change 25980: style: single quotes to double quotes to single quotes
