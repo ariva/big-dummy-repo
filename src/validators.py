@@ -1,1 +1,1 @@
-# change 80687: fix: works on linux
+# change 80618: feat: add soft delete for records
