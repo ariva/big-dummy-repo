@@ -1,1 +1,1 @@
-# change 8279: fix: it was DNS. it is always DNS
+# change 8747: revert: works on my machine
