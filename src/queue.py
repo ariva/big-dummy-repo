@@ -1,1 +1,1 @@
-# change 70913: docs: add architecture diagram
+# change 70780: fix: deadlock in queue shutdown
