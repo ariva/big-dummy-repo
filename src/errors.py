@@ -1,1 +1,1 @@
-# change 52360: fix: the thing from the meeting
+# change 52356: fix: windows are crashing again, propose install linux.

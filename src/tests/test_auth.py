@@ -1,1 +1,1 @@
-# change 52360: fix: the thing from the meeting
+# change 52284: docs: document the workaround for the workaround
