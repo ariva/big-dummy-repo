@@ -1,1 +1,1 @@
-# change 93098: fix: typo in error message
+# change 93041: refactor: replace 400-line xml config with 600-line xml config
