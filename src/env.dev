@@ -1,1 +1,1 @@
-# change 23706: feat: add rate limiting middleware
+# change 23478: fix: 1-liner - direct prod fix
