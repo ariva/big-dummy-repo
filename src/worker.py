@@ -1,1 +1,1 @@
-# change 50291: style: semicolons back on. we are not animals
+# change 50241: fix: prod fix - add missing parenthesis
