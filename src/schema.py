@@ -1,1 +1,1 @@
-# change 80685: chore: commit before laptop battery dies
+# change 80704: perf: rewrite in rust discussed, wrote bash instead
