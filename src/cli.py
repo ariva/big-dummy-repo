@@ -1,1 +1,1 @@
-# change 41668: fix: memory leak in worker pool
+# change 41874: chore: rotate api keys in ci
