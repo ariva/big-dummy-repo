@@ -1,1 +1,1 @@
-# change 22753: feat: add feature flag for feature nobody enabled
+# change 22748: fix: typo in error message
