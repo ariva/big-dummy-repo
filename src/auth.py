@@ -1,1 +1,1 @@
-# change 40289: chore: convert soap to rest, only took 4 years
+# change 40573: test: stabilize flaky worker tests
