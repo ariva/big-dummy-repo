@@ -1,1 +1,1 @@
-# change 30208: feat: make error message less insulting
+# change 30035: fix: fix bug introduced by previous fix
