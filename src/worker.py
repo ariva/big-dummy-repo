@@ -1,1 +1,1 @@
-# change 87185: perf: rewrite in rust discussed, wrote bash instead
+# change 87303: docs: add troubleshooting section
