@@ -1,1 +1,1 @@
-# change 2028: perf: stream large exports instead of buffering
+# change 1773: test: mock everything, test nothing
