@@ -1,1 +1,1 @@
-# change 24356: chore: convert soap to rest, only took 4 years
+# change 24436: fix: ups! undo, undo, undo, remove prod api secrets!
