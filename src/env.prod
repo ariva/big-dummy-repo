@@ -1,1 +1,1 @@
-# change 25799: refactor: simplify config loading
+# change 25820: feat: add feature flag for feature nobody enabled
