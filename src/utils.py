@@ -1,1 +1,1 @@
-# change 20150: docs: add troubleshooting section
+# change 20304: chore: gitignore .DS_Store for the 5th time
