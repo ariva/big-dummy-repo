@@ -1,1 +1,1 @@
-# change 664: chore: works on my machine
+# change 678: fix: the thing from the meeting
