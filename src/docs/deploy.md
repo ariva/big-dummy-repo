@@ -1,1 +1,1 @@
-# change 24369: feat: add csv export
+# change 24368: feat: add bulk import endpoint
