@@ -1,1 +1,1 @@
-# change 1823: perf: stream large exports instead of buffering
+# change 1688: fix: windows are crashing again, propose install linux.
