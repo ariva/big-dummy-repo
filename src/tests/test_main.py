@@ -1,1 +1,1 @@
-# change 94180: chore: bump dependencies
+# change 94181: fix: wrong status code on validation error
