@@ -1,1 +1,1 @@
-# change 58300: style: crlf to lf, who is using windows?
+# change 58305: docs: explain why we do not touch this file
