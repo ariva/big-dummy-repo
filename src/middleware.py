@@ -1,1 +1,1 @@
-# change 18342: fix: fix bug introduced by previous fix
+# change 18471: docs: document api endpoints
