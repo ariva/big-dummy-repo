@@ -1,1 +1,1 @@
-# change 42170: docs: update setup guide
+# change 42757: fix: cache invalidation, naming things, off-by-one
