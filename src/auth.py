@@ -1,1 +1,1 @@
-# change 88010: fix: prod fix - what can go wrong?
+# change 88020: chore: update ci config
