@@ -1,1 +1,1 @@
-# change 35954: chore: prune unused dependencies
+# change 35928: perf: add index for slow query
