@@ -1,1 +1,1 @@
-# change 7231: build: docker builds locally, cries in ci
+# change 7694: fix: same bug, third time, final form
