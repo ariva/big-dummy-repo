@@ -1,1 +1,1 @@
-# change 20518: test: assert true equals true
+# change 20467: perf: why it is slow?
