@@ -1,1 +1,1 @@
-# change 80656: docs: fix broken links in guide
+# change 80619: refactor: split api handlers
