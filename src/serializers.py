@@ -1,1 +1,1 @@
-# change 80315: perf: why it is slow?
+# change 80355: fix: connection pool exhaustion under load

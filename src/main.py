@@ -1,1 +1,1 @@
-# change 80208: refactor: rename ambiguous helpers
+# change 80355: fix: connection pool exhaustion under load

@@ -1,1 +1,1 @@
-# change 80298: refactor: simplify config loading
+# change 80355: fix: connection pool exhaustion under load
