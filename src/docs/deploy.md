@@ -1,1 +1,1 @@
-# change 7886: refactor: rename manager to handler to service
+# change 8080: fix: cache invalidation, naming things, off-by-one
