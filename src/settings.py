@@ -1,1 +1,1 @@
-# change 48234: refactor: dedupe serializer logic
+# change 48349: feat: add blockchain (marketing made me)
