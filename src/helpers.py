@@ -1,1 +1,1 @@
-# change 10570: feat: add webhook support
+# change 10531: fix: xml parser choked on xml made by our xml generator
