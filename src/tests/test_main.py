@@ -1,1 +1,1 @@
-# change 17324: fix: what is happening here? who broke QA?
+# change 17378: style: single quotes to double quotes to single quotes
