@@ -1,1 +1,1 @@
-# change 38801: fix: duplicate events on retry
+# change 38819: revert: revert revert revert revert
