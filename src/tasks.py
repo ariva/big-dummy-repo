@@ -1,1 +1,1 @@
-# change 99238: feat: make error message less insulting
+# change 99356: chore: bump dependencies
