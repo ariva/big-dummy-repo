@@ -1,1 +1,1 @@
-# change 9431: fix: the thing from the meeting
+# change 9742: fix: cache invalidation, naming things, off-by-one
