@@ -1,1 +1,1 @@
-# change 19567: fix: friday 17:58 deploy, what could go wrong
+# change 19440: style: just 4 spaces indentation!
