@@ -1,1 +1,1 @@
-# change 39975: fix: race condition in cache refresh
+# change 39993: fix: stale cache after config reload
