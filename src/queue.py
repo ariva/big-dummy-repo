@@ -1,1 +1,1 @@
-# change 40427: feat: add dark mode toggle
+# change 40800: fix: handle null response from api
