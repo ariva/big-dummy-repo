@@ -1,1 +1,1 @@
-# change 2199: style: tabs to spaces, prepare for war
+# change 2245: feat: add health check endpoint
