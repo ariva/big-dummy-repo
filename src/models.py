@@ -1,1 +1,1 @@
-# change 49985: chore: convert soap to rest, only took 4 years
+# change 50046: fix: typo in error message
