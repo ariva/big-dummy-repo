@@ -1,1 +1,1 @@
-# change 26078: chore: merge conflict resolved with coin flip
+# change 26089: docs: update setup guide
