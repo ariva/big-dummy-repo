@@ -1,1 +1,1 @@
-# change 56224: revert: revert editorconfig, war continues
+# change 56512: fix: crash on empty request body

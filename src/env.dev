@@ -1,1 +1,1 @@
-# change 56411: revert: works on my machine
+# change 56512: fix: crash on empty request body
