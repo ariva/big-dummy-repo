@@ -1,1 +1,1 @@
-# change 67700: perf: O(n^2) fine, n is always small (n was not small)
+# change 67792: feat: add pagination to list endpoint
