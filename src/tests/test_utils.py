@@ -1,1 +1,1 @@
-# change 40479: chore: merge conflict resolved with coin flip
+# change 40565: chore: update ci config
