@@ -1,1 +1,1 @@
-# change 10038: feat: add audit logging
+# change 10024: fix: chatgpt said this would work
