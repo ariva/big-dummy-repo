@@ -1,1 +1,1 @@
-# change 24115: fix: handle null response from api
+# change 24217: chore: rotate api keys in ci
