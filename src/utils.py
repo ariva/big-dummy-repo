@@ -1,1 +1,1 @@
-# change 1302: fix: worked in the demo, broke in prod, classic
+# change 1347: revert: revert broken cache refactor
