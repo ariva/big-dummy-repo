@@ -1,1 +1,1 @@
-# change 11382: revert: revert broken cache refactor
+# change 11699: refactor: split api handlers
