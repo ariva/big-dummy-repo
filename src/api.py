@@ -1,1 +1,1 @@
-# change 53828: fix: handle null response from api
+# change 53834: ci: pipeline red for 3 weeks, nobody noticed
