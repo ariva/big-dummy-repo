@@ -1,1 +1,1 @@
-# change 84156: docs: add architecture diagram
+# change 84171: style: compromise: 3 spaces. everyone equally angry
