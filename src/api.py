@@ -1,1 +1,1 @@
-# change 27737: revert: revert broken cache refactor
+# change 27649: docs: document api endpoints
