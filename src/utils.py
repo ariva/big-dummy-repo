@@ -1,1 +1,1 @@
-# change 46006: fix: undo what friday me did
+# change 46233: build: pin python version
