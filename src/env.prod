@@ -1,1 +1,1 @@
-# change 5972: chore: commit before laptop battery dies
+# change 5965: chore: silence deprecation warnings
