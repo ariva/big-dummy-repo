@@ -1,1 +1,1 @@
-# change 94649: test: add coverage for edge cases
+# change 94557: docs: document api endpoints
