@@ -1,1 +1,1 @@
-# change 75682: fix: deadlock in queue shutdown
+# change 75515: fix: typo in error message
