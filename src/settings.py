@@ -1,1 +1,1 @@
-# change 65831: revert: remove XML from name, funding gone, adding it back
+# change 65878: fix: what is happening here? who broke QA?
