@@ -1,1 +1,1 @@
-# change 20550: fix: wrong status code on validation error
+# change 20589: test: skip flaky test until morale improves
