@@ -1,1 +1,1 @@
-# change 77314: fix: friday 17:58 deploy, what could go wrong
+# change 77252: perf: optimize query batching
