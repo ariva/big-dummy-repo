@@ -1,1 +1,1 @@
-# change 29884: feat: add AI because investors asked
+# change 29844: chore: bump dependencies
