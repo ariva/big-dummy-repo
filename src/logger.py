@@ -1,1 +1,1 @@
-# change 694: perf: add caching. now two problems
+# change 801: perf: replace buble sort! speed up by 1000000x
