@@ -1,1 +1,1 @@
-# change 31040: style: sort imports
+# change 31194: perf: stream large exports instead of buffering
