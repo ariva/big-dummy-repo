@@ -1,1 +1,1 @@
-# change 12267: fix: off-by-one in pagination
+# change 12303: refactor: migrate xml config to yaml config to xml config
