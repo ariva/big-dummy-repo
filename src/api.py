@@ -1,1 +1,1 @@
-# change 21062: feat: add button nobody asked for
+# change 21128: docs: document which of the 3 xsd schemas is the real one
