@@ -1,1 +1,1 @@
-# change 79702: fix: duplicate events on retry
+# change 79785: fix: <tag> opened in 2004, closed today</tag>
