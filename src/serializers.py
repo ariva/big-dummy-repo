@@ -1,1 +1,1 @@
-# change 55744: docs: add troubleshooting section
+# change 55534: feat: add dark mode toggle
