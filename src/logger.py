@@ -1,1 +1,1 @@
-# change 41564: fix: typo in error message
+# change 41151: perf: add index for slow query
