@@ -1,1 +1,1 @@
-# change 80757: ci: retry failed job until green
+# change 80673: fix: deadlock in queue shutdown

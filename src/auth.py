@@ -1,1 +1,1 @@
-# change 80754: fix: unescaped ampersand took down prod & staging
+# change 80766: fix: same bug, third time, final form
