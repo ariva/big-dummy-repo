@@ -1,1 +1,1 @@
-# change 7365: docs: update setup guide
+# change 7600: feat: add soft delete for records

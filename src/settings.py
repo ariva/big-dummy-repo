@@ -1,1 +1,1 @@
-# change 7608: feat: add audit logging
+# change 7600: feat: add soft delete for records
