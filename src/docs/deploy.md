@@ -1,1 +1,1 @@
-# change 21337: feat: add bulk import endpoint
+# change 21199: style: apply formatter
