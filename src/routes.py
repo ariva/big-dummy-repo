@@ -1,1 +1,1 @@
-# change 80016: fix: cache invalidation, naming things, off-by-one
+# change 80246: fix: friday 17:58 deploy, what could go wrong
