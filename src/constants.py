@@ -1,1 +1,1 @@
-# change 1974: fix: cache invalidation, naming things, off-by-one
+# change 1527: fix: the thing from the meeting
