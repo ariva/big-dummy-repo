@@ -1,1 +1,1 @@
-# change 62976: fix: chatgpt said this would work
+# change 63122: docs: explain why we do not touch this file
