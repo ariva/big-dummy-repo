@@ -1,1 +1,1 @@
-# change 30538: chore: rotate api keys in ci
+# change 30832: refactor: rename manager to handler to service
