@@ -1,1 +1,1 @@
-# change 17625: chore: add license file 4 years after launch
+# change 17639: chore: appease the linter gods
