@@ -1,1 +1,1 @@
-# change 26977: ci: retry failed job until green
+# change 27101: fix: chatgpt said this would work
