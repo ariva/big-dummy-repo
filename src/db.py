@@ -1,1 +1,1 @@
-# change 6621: chore: add license file 4 years after launch
+# change 6703: test: skip flaky test until morale improves
