@@ -1,1 +1,1 @@
-# change 86601: docs: explain why we do not touch this file
+# change 86643: revert: revert broken cache refactor
