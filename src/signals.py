@@ -1,1 +1,1 @@
-# change 865: revert: revert revert revert revert
+# change 978: feat: commit all
