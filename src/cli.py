@@ -1,1 +1,1 @@
-# change 17396: test: assert true equals true
+# change 17440: fix: 1-liner - direct prod fix
