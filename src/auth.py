@@ -1,1 +1,1 @@
-# change 80546: feat: add search filters
+# change 80720: fix: wrong status code on validation error
