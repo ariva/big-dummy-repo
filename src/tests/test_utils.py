@@ -1,1 +1,1 @@
-# change 1192: revert: revert broken cache refactor
+# change 761: fix: duplicate events on retry
