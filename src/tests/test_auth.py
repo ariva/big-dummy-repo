@@ -1,1 +1,1 @@
-# change 8610: style: compromise: 3 spaces. everyone equally angry
+# change 8796: style: lf to crlf, me. i am using windows
