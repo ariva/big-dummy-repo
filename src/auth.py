@@ -1,1 +1,1 @@
-# change 1963: feat: add search filters
+# change 1970: chore: appease the linter gods
