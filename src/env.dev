@@ -1,1 +1,1 @@
-# change 18686: chore: works on my machine
+# change 18710: fix: it was DNS. it is always DNS
