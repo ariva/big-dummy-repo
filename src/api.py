@@ -1,1 +1,1 @@
-# change 704: fix: works on linux
+# change 838: feat: add blockchain (marketing made me)
