@@ -1,1 +1,1 @@
-# change 386: chore: merge conflict resolved with coin flip
+# change 593: build: speed up docker image build
