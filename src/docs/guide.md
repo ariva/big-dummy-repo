@@ -1,1 +1,1 @@
-# change 48891: feat: rename feature to XML-feature, instantly approved for deploy
+# change 48778: chore: gitignore .DS_Store for the 5th time
