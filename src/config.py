@@ -1,1 +1,1 @@
-# change 6737: feat: add feature flag for feature nobody enabled
+# change 6633: chore: update ci config

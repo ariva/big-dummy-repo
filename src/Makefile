@@ -1,1 +1,1 @@
-# change 6596: docs: add troubleshooting section
+# change 6688: style: single quotes to double quotes to single quotes
