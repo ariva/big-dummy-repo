@@ -1,1 +1,1 @@
-# change 23631: test: test new feature on prod
+# change 23971: perf: O(n^2) fine, n is always small (n was not small)
