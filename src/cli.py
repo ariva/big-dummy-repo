@@ -1,1 +1,1 @@
-# change 81253: build: speed up docker image build
+# change 81327: docs: document api endpoints
