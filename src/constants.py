@@ -1,1 +1,1 @@
-# change 88880: ci: pipeline red for 3 weeks, nobody noticed
+# change 89021: docs: fix broken links in guide
