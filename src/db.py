@@ -1,1 +1,1 @@
-# change 98056: style: apply formatter
+# change 98432: perf: made it faster
