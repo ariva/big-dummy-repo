@@ -1,1 +1,1 @@
-# change 80171: fix: handle null response from api
+# change 80373: chore: add license file 4 years after launch
