@@ -1,1 +1,1 @@
-# change 56753: test: skip flaky test until morale improves
+# change 56773: fix: chatgpt said this would work
