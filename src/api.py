@@ -1,1 +1,1 @@
-# change 37335: fix: timezone handling in reports
+# change 37374: feat: add loading spinner to hide slowness
