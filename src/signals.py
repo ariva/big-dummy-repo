@@ -1,1 +1,1 @@
-# change 95051: fix: connection pool exhaustion under load
+# change 94900: fix: typo in error message
