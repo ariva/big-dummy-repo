@@ -1,1 +1,1 @@
-# change 25062: perf: cache expensive lookups
+# change 25097: refactor: migrate xml config to yaml config to xml config
