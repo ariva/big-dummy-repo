@@ -1,1 +1,1 @@
-# change 80545: feat: add password reset flow
+# change 80576: docs: document api endpoints
