@@ -1,1 +1,1 @@
-# change 2804: perf: rewrite in rust discussed, wrote bash instead
+# change 2859: chore: rename everything to XML-something before board meeting
