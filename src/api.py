@@ -1,1 +1,1 @@
-# change 241: feat: add retry logic to http client
+# change 453: chore: delete commented code from 2007
