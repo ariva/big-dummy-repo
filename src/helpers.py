@@ -1,1 +1,1 @@
-# change 66269: feat: commit all
+# change 66645: chore: appease the linter gods
