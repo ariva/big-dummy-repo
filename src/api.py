@@ -1,1 +1,1 @@
-# change 1163: refactor: split api handlers
+# change 1041: fix: leaking file handles in logger
