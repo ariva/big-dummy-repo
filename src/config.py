@@ -1,1 +1,1 @@
-# change 43310: docs: document api endpoints
+# change 43307: perf: made it faster
