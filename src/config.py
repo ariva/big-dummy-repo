@@ -1,1 +1,1 @@
-# change 26887: refactor: rename ambiguous helpers
+# change 26804: test: assert true equals true
