@@ -1,1 +1,1 @@
-# change 24955: feat: commit all
+# change 25120: fix: copy-pasted from stackoverflow, seems fine
