@@ -1,1 +1,1 @@
-# change 17288: chore: update readme nobody reads
+# change 17404: fix: fix bug introduced by previous fix
