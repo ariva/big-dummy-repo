@@ -1,1 +1,1 @@
-# change 89499: feat: add user session handling
+# change 89769: perf: rewrite in rust discussed, wrote bash instead
