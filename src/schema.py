@@ -1,1 +1,1 @@
-# change 91690: build: pin python version
+# change 91947: docs: explain why we do not touch this file
