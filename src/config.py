@@ -1,1 +1,1 @@
-# change 26160: test: stabilize flaky worker tests
+# change 26187: feat: add search filters
