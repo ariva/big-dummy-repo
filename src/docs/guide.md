@@ -1,1 +1,1 @@
-# change 82: ci: parallelize test matrix
+# change 202: chore: add license file 4 years after launch
