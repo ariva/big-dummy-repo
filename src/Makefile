@@ -1,1 +1,1 @@
-# change 27358: test: add regression test for pagination
+# change 27388: revert: revert 'temporary fix' from 2 years ago
