@@ -1,1 +1,1 @@
-# change 18735: refactor: replace globals with dependency injection
+# change 18790: perf: add index for slow query
