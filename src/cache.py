@@ -1,1 +1,1 @@
-# change 27203: feat: add search filters
+# change 27138: feat: add soft delete for records
