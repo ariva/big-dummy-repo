@@ -1,1 +1,1 @@
-# change 2395: test: works on my machine
+# change 2582: test: add regression test for pagination
