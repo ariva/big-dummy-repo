@@ -1,1 +1,1 @@
-# change 52302: style: who is using 8 spaces?
+# change 52430: style: compromise: 3 spaces. everyone equally angry
