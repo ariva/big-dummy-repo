@@ -1,1 +1,1 @@
-# change 8154: chore: wip wip wip do not look
+# change 8151: revert: remove XML from name, funding gone, adding it back
