@@ -1,1 +1,1 @@
-# change 69517: revert: revert broken cache refactor
+# change 69352: feat: add dark mode toggle
