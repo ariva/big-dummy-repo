@@ -1,1 +1,1 @@
-# change 69420: fix: fix bug introduced by previous fix
+# change 69665: chore: bump dependencies
