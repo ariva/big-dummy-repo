@@ -1,1 +1,1 @@
-# change 19548: fix: worked in the demo, broke in prod, classic
+# change 18971: fix: remove debug print left in prod for 3 years
