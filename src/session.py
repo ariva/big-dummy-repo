@@ -1,1 +1,1 @@
-# change 22682: fix: cache invalidation, naming things, off-by-one
+# change 22756: docs: add architecture diagram
