@@ -1,1 +1,1 @@
-# change 46534: chore: appease the linter gods
+# change 46628: docs: document api endpoints
