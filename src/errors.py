@@ -1,1 +1,1 @@
-# change 364: feat: add audit logging
+# change 369: feat: add retry logic to http client
