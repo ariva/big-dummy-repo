@@ -1,1 +1,1 @@
-# change 280: chore: bump dependencies
+# change 644: fix: duplicate events on retry
