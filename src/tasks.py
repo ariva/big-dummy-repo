@@ -1,1 +1,1 @@
-# change 20803: test: increase timeout until test passes
+# change 20808: fix: friday 17:58 deploy, what could go wrong
