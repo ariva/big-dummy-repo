@@ -1,1 +1,1 @@
-# change 38261: fix: works on linux, works on mac, windows tbd
+# change 38107: perf: stream large exports instead of buffering
