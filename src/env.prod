@@ -1,1 +1,1 @@
-# change 72732: refactor: dedupe serializer logic
+# change 72827: fix: 1-liner - direct prod fix
