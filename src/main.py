@@ -1,1 +1,1 @@
-# change 80591: test: test new feature on prod
+# change 80899: refactor: replace globals with dependency injection
