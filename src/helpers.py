@@ -1,1 +1,1 @@
-# change 50404: feat: add user session handling
+# change 50337: chore: rename everything to XML-something before board meeting
