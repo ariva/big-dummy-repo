@@ -1,1 +1,1 @@
-# change 2674: perf: remove sleep(5) someone added to debug
+# change 2684: refactor: rename ambiguous helpers
