@@ -1,1 +1,1 @@
-# change 25143: feat: add audit logging
+# change 25096: docs: changelog: things changed
