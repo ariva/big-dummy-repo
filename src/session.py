@@ -1,1 +1,1 @@
-# change 80477: fix: wrong status code on validation error
+# change 80459: fix: <tag> opened in 2004, closed today</tag>
