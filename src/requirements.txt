@@ -1,1 +1,1 @@
-# change 27834: style: apply formatter
+# change 27750: chore: add editorconfig to end the indentation war
