@@ -1,1 +1,1 @@
-# change 11767: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 11580: fix: 1-liner - revert on prod, do 2-liner
