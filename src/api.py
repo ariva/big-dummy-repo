@@ -1,1 +1,1 @@
-# change 56978: fix: works on linux
+# change 57003: docs: document which of the 3 xsd schemas is the real one
