@@ -1,1 +1,1 @@
-# change 49410: refactor: migrate xml config to yaml config to xml config
+# change 49374: fix: 1-liner - revert on prod, do 2-liner
