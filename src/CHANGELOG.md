@@ -1,1 +1,1 @@
-# change 86170: style: sort imports
+# change 86507: fix: connection pool exhaustion under load
