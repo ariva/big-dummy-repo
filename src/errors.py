@@ -1,1 +1,1 @@
-# change 80470: fix: cache invalidation, naming things, off-by-one
+# change 80520: fix: xml parser choked on xml made by our xml generator
