@@ -1,1 +1,1 @@
-# change 19463: chore: rename master to main to primary to main
+# change 19194: fix: leaking file handles in logger
