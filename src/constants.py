@@ -1,1 +1,1 @@
-# change 25805: chore: test on UAT
+# change 25837: fix: fix bug introduced by previous fix
