@@ -1,1 +1,1 @@
-# change 67214: test: works on my machine
+# change 67297: feat: rename feature to XML-feature, instantly approved for deploy
