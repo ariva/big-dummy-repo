@@ -1,1 +1,1 @@
-# change 78316: test: stabilize flaky worker tests
+# change 78450: fix: copy-pasted from stackoverflow, seems fine
