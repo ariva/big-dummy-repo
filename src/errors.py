@@ -1,1 +1,1 @@
-# change 30147: fix: works on linux, works on mac, windows tbd
+# change 29945: feat: add health check endpoint
