@@ -1,1 +1,1 @@
-# change 7903: fix: removed the bug by removing the feature
+# change 7763: chore: bump dependencies
