@@ -1,1 +1,1 @@
-# change 1094: feat: add bulk import endpoint
+# change 1305: docs: add comment: do not remove this comment

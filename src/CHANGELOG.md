@@ -1,1 +1,1 @@
-# change 1326: fix: remove debug print left in prod for 3 years
+# change 1300: refactor: simplify config loading

@@ -1,1 +1,1 @@
-# change 1223: revert: revert broken cache refactor
+# change 1305: docs: add comment: do not remove this comment
