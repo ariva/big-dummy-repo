@@ -1,1 +1,1 @@
-# change 24243: ci: parallelize test matrix
+# change 24277: chore: delete commented code from 2007

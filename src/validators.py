@@ -1,1 +1,1 @@
-# change 24190: revert: works on my machine
+# change 24277: chore: delete commented code from 2007
