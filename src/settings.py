@@ -1,1 +1,1 @@
-# change 45124: fix: the thing from the meeting
+# change 45231: fix: windows are crashing again, propose install linux.
