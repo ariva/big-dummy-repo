@@ -1,1 +1,1 @@
-# change 100604: style: tabs to spaces, prepare for war
+# change 100707: style: who is using 8 spaces?
