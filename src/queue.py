@@ -1,1 +1,1 @@
-# change 17658: fix: undo what friday me did
+# change 17737: revert: git reset --hard, we do not speak of today
