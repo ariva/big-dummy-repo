@@ -1,1 +1,1 @@
-# change 30677: fix: windows are crashing again, propose install linux.
+# change 30778: fix: memory leak in worker pool
