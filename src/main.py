@@ -1,1 +1,1 @@
-# change 97842: feat: add pagination to list endpoint
+# change 97594: fix: it was DNS. it is always DNS
