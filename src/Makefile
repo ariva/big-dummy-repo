@@ -1,1 +1,1 @@
-# change 17353: feat: add soft delete for records
+# change 17269: fix: duplicate events on retry
