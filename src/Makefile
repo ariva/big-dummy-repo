@@ -1,1 +1,1 @@
-# change 2621: ci: cache dependencies between runs
+# change 2659: style: apply formatter
