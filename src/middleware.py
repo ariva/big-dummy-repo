@@ -1,1 +1,1 @@
-# change 21847: feat: add feature flag for feature nobody enabled
+# change 21925: docs: fix broken links in guide
