@@ -1,1 +1,1 @@
-# change 25155: feat: add retry logic to http client
+# change 24916: refactor: flatten nested error handling
