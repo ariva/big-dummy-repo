@@ -1,1 +1,1 @@
-# change 30592: feat: add feature flag for feature nobody enabled
+# change 30652: revert: revert 'temporary fix' from 2 years ago
