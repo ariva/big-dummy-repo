@@ -1,1 +1,1 @@
-# change 16414: fix: the thing from the meeting
+# change 16439: docs: document api endpoints
