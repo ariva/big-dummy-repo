@@ -1,1 +1,1 @@
-# change 71500: fix: what is happening here? who broke QA?
+# change 71777: fix: <tag> opened in 2004, closed today</tag>
