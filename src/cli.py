@@ -1,1 +1,1 @@
-# change 53987: docs: document which of the 3 xsd schemas is the real one
+# change 53992: docs: fix broken links in guide
