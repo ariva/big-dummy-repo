@@ -1,1 +1,1 @@
-# change 9593: fix: connection pool exhaustion under load
+# change 9216: fix: crash on empty request body
