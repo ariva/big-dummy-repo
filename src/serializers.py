@@ -1,1 +1,1 @@
-# change 53273: chore: gitignore .DS_Store for the 5th time
+# change 53405: fix: handle null response from api
