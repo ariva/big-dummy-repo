@@ -1,1 +1,1 @@
-# change 50784: docs: update setup guide
+# change 50680: fix: it was DNS. it is always DNS
