@@ -1,1 +1,1 @@
-# change 9024: fix: friday 17:58 deploy, what could go wrong
+# change 9053: docs: explain why we do not touch this file
