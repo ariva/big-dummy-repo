@@ -1,1 +1,1 @@
-# change 82157: fix: windows are crashing again, propose install linux.
+# change 82069: feat: add TODO to fix later (narrator: they did not)
