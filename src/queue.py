@@ -1,1 +1,1 @@
-# change 17519: fix: same bug, third time, final form
+# change 17598: docs: document the workaround for the workaround
