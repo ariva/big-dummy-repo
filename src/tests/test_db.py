@@ -1,1 +1,1 @@
-# change 5457: docs: add troubleshooting section
+# change 5602: test: increase timeout until test passes
