@@ -1,1 +1,1 @@
-# change 30256: feat: add webhook support
+# change 30490: fix: windows are crashing again, propose install linux.
