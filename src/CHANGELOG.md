@@ -1,1 +1,1 @@
-# change 80226: fix: prod fix - what can go wrong?
+# change 80631: revert: revert editorconfig, war continues

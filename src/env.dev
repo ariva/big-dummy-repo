@@ -1,1 +1,1 @@
-# change 80629: fix: fix bug introduced by previous fix
+# change 80631: revert: revert editorconfig, war continues
