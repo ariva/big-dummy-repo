@@ -1,1 +1,1 @@
-# change 26874: chore: commit before laptop battery dies
+# change 26880: perf: add index for slow query
