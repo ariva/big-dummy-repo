@@ -1,1 +1,1 @@
-# change 605: chore: appease the linter gods
+# change 846: chore: commit before laptop battery dies

@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 846: chore: commit before laptop battery dies

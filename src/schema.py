@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 518: chore: rename everything to XML-something before board meeting

@@ -1,1 +1,1 @@
-# change 849: feat: add csv export
+# change 846: chore: commit before laptop battery dies
