@@ -1,1 +1,1 @@
-# change 16756: fix: what is happening here? who broke QA?
+# change 17283: docs: explain why we do not touch this file
