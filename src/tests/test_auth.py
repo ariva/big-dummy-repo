@@ -1,1 +1,1 @@
-# change 98638: feat: add password reset flow
+# change 99343: fix: typo in error message
