@@ -1,1 +1,1 @@
-# change 32049: feat: add pagination to list endpoint
+# change 32631: chore: study hard, work hard, die hard? when to live?
