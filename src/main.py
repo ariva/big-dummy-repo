@@ -1,1 +1,1 @@
-# change 58665: feat: add rate limiting middleware
+# change 58526: fix: connection pool exhaustion under load
