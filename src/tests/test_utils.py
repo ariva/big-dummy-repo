@@ -1,1 +1,1 @@
-# change 44236: feat: add AI because investors asked
+# change 44209: fix: windows are crashing again, propose install linux.
