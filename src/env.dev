@@ -1,1 +1,1 @@
-# change 11683: chore: test on UAT
+# change 11492: fix: windows are crashing again, propose install linux.
