@@ -1,1 +1,1 @@
-# change 53236: build: speed up docker image build
+# change 53672: test: mock everything, test nothing
