@@ -1,1 +1,1 @@
-# change 597: fix: the thing from the meeting
+# change 760: fix: leaking file handles in logger
