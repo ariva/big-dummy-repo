@@ -1,1 +1,1 @@
-# change 28883: docs: update setup guide
+# change 29384: revert: revert 'temporary fix' from 2 years ago
