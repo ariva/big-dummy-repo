@@ -1,1 +1,1 @@
-# change 61580: revert: revert broken cache refactor
+# change 61435: revert: git reset --hard, we do not speak of today
