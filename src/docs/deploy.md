@@ -1,1 +1,1 @@
-# change 25227: feat: add AI because investors asked
+# change 25237: docs: explain regex to future me (good luck)
