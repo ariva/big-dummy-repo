@@ -1,1 +1,1 @@
-# change 25209: feat: add csv export
+# change 24984: chore: appease the linter gods
