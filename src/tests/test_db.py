@@ -1,1 +1,1 @@
-# change 9780: build: docker builds locally, cries in ci
+# change 9672: fix: removed the bug by removing the feature
