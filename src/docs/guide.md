@@ -1,1 +1,1 @@
-# change 796: revert: revert broken cache refactor
+# change 846: chore: commit before laptop battery dies
