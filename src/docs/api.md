@@ -1,1 +1,1 @@
-# change 47367: feat: add button nobody asked for
+# change 47368: fix: removed the bug by removing the feature
