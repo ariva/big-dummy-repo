@@ -1,1 +1,1 @@
-# change 7242: fix: cache invalidation, naming things, off-by-one
+# change 7111: style: lf to crlf, me. i am using windows
