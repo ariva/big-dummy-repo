@@ -1,1 +1,1 @@
-# change 8314: refactor: delete microservices, hello monolith my old friend
+# change 8348: chore: silence deprecation warnings
