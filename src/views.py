@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 774: fix: handle null response from api

@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 703: perf: stop parsing 2gb xml into dom, stream it
