@@ -1,1 +1,1 @@
-# change 61523: ci: cache dependencies between runs
+# change 61595: feat: XML-powered login button (investors loved it)
