@@ -1,1 +1,1 @@
-# change 75294: feat: add soft delete for records
+# change 75309: refactor: replace 400-line xml config with 600-line xml config
