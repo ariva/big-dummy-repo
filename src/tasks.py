@@ -1,1 +1,1 @@
-# change 66239: fix: handle null response from api
+# change 66366: style: compromise: 3 spaces. everyone equally angry
