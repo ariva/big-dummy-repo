@@ -1,1 +1,1 @@
-# change 80413: docs: fix broken links in guide
+# change 80394: test: add integration tests for auth
