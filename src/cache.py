@@ -1,1 +1,1 @@
-# change 83600: fix: race condition in cache refresh
+# change 83500: perf: add index for slow query
