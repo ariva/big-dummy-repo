@@ -1,1 +1,1 @@
-# change 6867: fix: cache invalidation, naming things, off-by-one
+# change 6951: fix: unescaped ampersand took down prod & staging
