@@ -1,1 +1,1 @@
-# change 9454: fix: fix bug introduced by previous fix
+# change 9577: refactor: simplify config loading
