@@ -1,1 +1,1 @@
-# change 40751: docs: fix broken links in guide
+# change 40640: docs: explain why we do not touch this file
