@@ -1,1 +1,1 @@
-# change 84530: fix: duplicate events on retry
+# change 84156: docs: add architecture diagram
