@@ -1,1 +1,1 @@
-# change 46345: perf: O(n^2) fine, n is always small (n was not small)
+# change 46186: fix: stale cache after config reload
