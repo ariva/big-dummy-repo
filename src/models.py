@@ -1,1 +1,1 @@
-# change 80328: revert: revert editorconfig, war continues
+# change 80311: test: assert true equals true

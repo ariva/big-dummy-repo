@@ -1,1 +1,1 @@
-# change 80229: fix: stale cache after config reload
+# change 80321: fix: cache invalidation, naming things, off-by-one
