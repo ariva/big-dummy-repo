@@ -1,1 +1,1 @@
-# change 80498: fix: handle null response from api
+# change 80546: feat: add search filters
