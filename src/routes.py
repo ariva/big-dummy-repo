@@ -1,1 +1,1 @@
-# change 80454: chore: appease the linter gods
+# change 80501: fix: crash on empty request body
