@@ -1,1 +1,1 @@
-# change 19748: ci: retry failed job until green
+# change 19605: perf: remove sleep(5) someone added to debug
