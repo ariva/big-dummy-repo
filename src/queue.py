@@ -1,1 +1,1 @@
-# change 73499: fix: what is happening here? who broke QA?
+# change 73417: fix: deadlock in queue shutdown
