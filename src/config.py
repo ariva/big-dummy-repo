@@ -1,1 +1,1 @@
-# change 3355: fix: undo what friday me did
+# change 3538: feat: add search filters
