@@ -1,1 +1,1 @@
-# change 14211: docs: update setup guide
+# change 14321: chore: gitignore .DS_Store for the 5th time
