@@ -1,1 +1,1 @@
-# change 48829: feat: make error message less insulting
+# change 48876: style: single quotes to double quotes to single quotes
