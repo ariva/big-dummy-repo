@@ -1,1 +1,1 @@
-# change 5533: perf: replace buble sort! speed up by 1000000x
+# change 5587: docs: add comment: do not remove this comment
