@@ -1,1 +1,1 @@
-# change 94181: fix: wrong status code on validation error
+# change 94260: feat: add loading spinner to hide slowness
