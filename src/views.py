@@ -1,1 +1,1 @@
-# change 54417: refactor: split utils.py into 14 files, regret
+# change 54052: revert: revert 'temporary fix' from 2 years ago
