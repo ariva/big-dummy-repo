@@ -1,1 +1,1 @@
-# change 3341: refactor: rename manager to handler to service
+# change 3343: fix: leaking file handles in logger
