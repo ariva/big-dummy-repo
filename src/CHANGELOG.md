@@ -1,1 +1,1 @@
-# change 77732: fix: timezone handling in reports
+# change 77780: fix: cache invalidation, naming things, off-by-one
