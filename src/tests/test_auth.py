@@ -1,1 +1,1 @@
-# change 20356: fix: prod fix - what can go wrong?
+# change 20673: chore: add license file 4 years after launch
