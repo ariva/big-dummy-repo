@@ -1,1 +1,1 @@
-# change 11313: feat: XML-powered login button (investors loved it)
+# change 11442: chore: add license file 4 years after launch
