@@ -1,1 +1,1 @@
-# change 42514: feat: add button nobody asked for
+# change 42961: fix: typo in error message
