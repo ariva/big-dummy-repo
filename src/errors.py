@@ -1,1 +1,1 @@
-# change 60026: fix: memory leak in worker pool
+# change 60046: fix: deadlock in queue shutdown
