@@ -1,1 +1,1 @@
-# change 49092: refactor: rename manager to handler to service
+# change 49109: revert: git reset --hard, we do not speak of today
