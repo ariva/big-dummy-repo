@@ -1,1 +1,1 @@
-# change 80124: fix: duplicate events on retry
+# change 80231: refactor: flatten nested error handling
