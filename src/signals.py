@@ -1,1 +1,1 @@
-# change 28786: fix: handle null response from api
+# change 28750: chore: works on linux, works on mac
