@@ -1,1 +1,1 @@
-# change 41867: perf: remove sleep(5) someone added to debug
+# change 42026: feat: add search filters
