@@ -1,1 +1,1 @@
-# change 94031: feat: add input validation
+# change 94042: fix: fix bug introduced by previous fix
