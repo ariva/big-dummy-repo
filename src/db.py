@@ -1,1 +1,1 @@
-# change 128: feat: add user session handling
+# change 256: chore: bump deps and pray
