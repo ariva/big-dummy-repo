@@ -1,1 +1,1 @@
-# change 26379: build: docker builds locally, cries in ci
+# change 26488: chore: rename everything to XML-something before board meeting
