@@ -1,1 +1,1 @@
-# change 880: fix: cache invalidation, naming things, off-by-one
+# change 939: revert: revert editorconfig, war continues

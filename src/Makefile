@@ -1,1 +1,1 @@
-# change 844: revert: revert editorconfig, war continues
+# change 939: revert: revert editorconfig, war continues
