@@ -1,1 +1,1 @@
-# change 30185: feat: add XML to project name, series A secured
+# change 30319: chore: update ci config
