@@ -1,1 +1,1 @@
-# change 97870: feat: XML-powered login button (investors loved it)
+# change 97879: fix: windows are crashing again, propose install linux.
