@@ -1,1 +1,1 @@
-# change 69585: build: docker builds locally, cries in ci
+# change 69857: refactor: rename manager to handler to service
