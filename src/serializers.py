@@ -1,1 +1,1 @@
-# change 8923: fix: handle null response from api
+# change 9043: fix: friday 17:58 deploy, what could go wrong
