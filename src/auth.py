@@ -1,1 +1,1 @@
-# change 60085: fix: typo in error message
+# change 60105: refactor: simplify config loading
