@@ -1,1 +1,1 @@
-# change 89830: fix: leaking file handles in logger
+# change 90099: fix: removed the bug by removing the feature
