@@ -1,1 +1,1 @@
-# change 20945: chore: rotate api keys in ci
+# change 20947: fix: 1-liner - revert on prod, do 2-liner
