@@ -1,1 +1,1 @@
-# change 8615: chore: bump dependencies
+# change 8673: fix: it works now, do not ask why
