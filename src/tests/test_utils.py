@@ -1,1 +1,1 @@
-# change 10154: test: add regression test for pagination
+# change 10286: chore: delete commented code from 2007
