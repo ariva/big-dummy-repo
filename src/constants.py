@@ -1,1 +1,1 @@
-# change 43620: chore: rename master to main to primary to main
+# change 43236: style: compromise: 3 spaces. everyone equally angry
