@@ -1,1 +1,1 @@
-# change 80322: docs: add architecture diagram
+# change 80385: fix: deadlock in queue shutdown
