@@ -1,1 +1,1 @@
-# change 11854: test: add integration tests for auth
+# change 12249: fix: fix bug introduced by previous fix
