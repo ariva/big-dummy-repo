@@ -1,1 +1,1 @@
-# change 10310: fix: what is happening? why it doesn't work anymore?
+# change 10525: feat: make error message less insulting
