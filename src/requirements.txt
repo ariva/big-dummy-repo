@@ -1,1 +1,1 @@
-# change 43988: perf: add index for slow query
+# change 44363: ci: pipeline red for 3 weeks, nobody noticed
