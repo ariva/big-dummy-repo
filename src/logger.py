@@ -1,1 +1,1 @@
-# change 27649: docs: document api endpoints
+# change 27982: docs: add comment: do not remove this comment

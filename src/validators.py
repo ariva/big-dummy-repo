@@ -1,1 +1,1 @@
-# change 27972: ci: parallelize test matrix
+# change 27982: docs: add comment: do not remove this comment
