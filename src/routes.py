@@ -1,1 +1,1 @@
-# change 100489: style: tabs to spaces, prepare for war
+# change 100300: chore: bump dependencies
