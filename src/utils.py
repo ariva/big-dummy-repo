@@ -1,1 +1,1 @@
-# change 53767: revert: revert revert revert revert
+# change 53823: fix: leaking file handles in logger
