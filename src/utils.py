@@ -1,1 +1,1 @@
-# change 651: docs: explain regex to future me (good luck)
+# change 771: chore: bump deps and pray
