@@ -1,1 +1,1 @@
-# change 23193: chore: works on linux, works on mac
+# change 23281: perf: cache expensive lookups

@@ -1,1 +1,1 @@
-# change 23277: chore: convert soap to rest, only took 4 years
+# change 23281: perf: cache expensive lookups
