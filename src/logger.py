@@ -1,1 +1,1 @@
-# change 58434: refactor: dedupe serializer logic
+# change 58581: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
