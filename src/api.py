@@ -1,1 +1,1 @@
-# change 24656: test: comment out failing test, ship release
+# change 24626: perf: remove sleep(5) someone added to debug
