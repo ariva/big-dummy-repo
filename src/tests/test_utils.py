@@ -1,1 +1,1 @@
-# change 40055: feat: add dark mode toggle
+# change 40717: refactor: replace globals with dependency injection
