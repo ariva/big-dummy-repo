@@ -1,1 +1,1 @@
-# change 12012: chore: gitignore .DS_Store for the 5th time
+# change 12351: perf: stop parsing 2gb xml into dom, stream it
