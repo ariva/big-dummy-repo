@@ -1,1 +1,1 @@
-# change 52357: feat: add webhook support
+# change 52269: feat: add input validation

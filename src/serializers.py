@@ -1,1 +1,1 @@
-# change 52355: test: skip flaky test until morale improves
+# change 52320: docs: explain why we do not touch this file
