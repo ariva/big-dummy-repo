@@ -1,1 +1,1 @@
-# change 70230: chore: gitignore .DS_Store for the 5th time
+# change 70302: fix: what is happening? why it doesn't work anymore?
