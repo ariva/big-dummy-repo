@@ -1,1 +1,1 @@
-# change 933: perf: stream large exports instead of buffering
+# change 1005: ci: parallelize test matrix
