@@ -1,1 +1,1 @@
-# change 1596: perf: stream large exports instead of buffering
+# change 1610: feat: add audit logging
