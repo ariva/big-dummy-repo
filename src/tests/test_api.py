@@ -1,1 +1,1 @@
-# change 80219: feat: commit all
+# change 80236: chore: prune unused dependencies
