@@ -1,1 +1,1 @@
-# change 7631: test: add coverage for edge cases
+# change 7783: fix: typo in error message

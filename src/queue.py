@@ -1,1 +1,1 @@
-# change 7768: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 7783: fix: typo in error message
