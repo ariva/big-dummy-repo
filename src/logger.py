@@ -1,1 +1,1 @@
-# change 1987: test: comment out failing test, ship release
+# change 1982: ci: parallelize test matrix
