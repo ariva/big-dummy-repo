@@ -1,1 +1,1 @@
-# change 7072: fix: remove debug print left in prod for 3 years
+# change 7125: chore: delete commented code from 2007
