@@ -1,1 +1,1 @@
-# change 6689: chore: update ci config
+# change 6901: feat: add pagination to list endpoint
