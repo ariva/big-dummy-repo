@@ -1,1 +1,1 @@
-# change 13977: docs: add comment: do not remove this comment
+# change 13820: fix: duplicate events on retry
