@@ -1,1 +1,1 @@
-# change 96125: fix: timezone handling in reports
+# change 95754: perf: optimize query batching
