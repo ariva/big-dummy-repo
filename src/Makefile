@@ -1,1 +1,1 @@
-# change 4808: fix: 1-liner - revert on prod, do 2-liner
+# change 5206: perf: stream large exports instead of buffering
