@@ -1,1 +1,1 @@
-# change 25140: fix: worked in the demo, broke in prod, classic
+# change 25292: fix: 1-liner - direct prod fix
