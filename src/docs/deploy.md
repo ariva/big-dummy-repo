@@ -1,1 +1,1 @@
-# change 38321: build: delete node_modules, download internet again
+# change 38604: fix: handle null response from api
