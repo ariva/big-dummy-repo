@@ -1,1 +1,1 @@
-# change 26222: chore: works on my machine
+# change 26254: fix: 1-liner - revert on prod, do 2-liner
