@@ -1,1 +1,1 @@
-# change 91119: feat: add search filters
+# change 91537: perf: rewrite in rust discussed, wrote bash instead
