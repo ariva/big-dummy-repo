@@ -1,1 +1,1 @@
-# change 97673: fix: prod fix - what can go wrong?
+# change 97670: docs: update setup guide
