@@ -1,1 +1,1 @@
-# change 50006: refactor: rename ambiguous helpers
+# change 49877: feat: add password reset flow
