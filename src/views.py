@@ -1,1 +1,1 @@
-# change 24303: test: mock everything, test nothing
+# change 24798: feat: rename feature to XML-feature, instantly approved for deploy
