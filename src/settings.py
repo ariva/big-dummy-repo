@@ -1,1 +1,1 @@
-# change 80775: chore: here we go again
+# change 80850: docs: fix broken links in guide
