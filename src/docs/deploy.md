@@ -1,1 +1,1 @@
-# change 509: refactor: move everything to utils.py
+# change 511: test: add integration tests for auth
