@@ -1,1 +1,1 @@
-# change 6894: feat: add feature flag for feature nobody enabled
+# change 6896: fix: <tag> opened in 2004, closed today</tag>
