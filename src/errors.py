@@ -1,1 +1,1 @@
-# change 1053: feat: add blockchain (marketing made me)
+# change 1099: fix: chatgpt said this would work
