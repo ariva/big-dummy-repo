@@ -1,1 +1,1 @@
-# change 11204: docs: document api endpoints
+# change 11325: test: xml fixture larger than the app itself
