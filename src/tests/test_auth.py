@@ -1,1 +1,1 @@
-# change 63280: perf: made it faster
+# change 63337: perf: stream large exports instead of buffering
