@@ -1,1 +1,1 @@
-# change 98493: refactor: split api handlers
+# change 98667: fix: deadlock in queue shutdown
