@@ -1,1 +1,1 @@
-# change 18154: fix: what is happening here? who broke QA?
+# change 18172: feat: rename feature to XML-feature, instantly approved for deploy
