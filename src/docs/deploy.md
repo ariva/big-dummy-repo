@@ -1,1 +1,1 @@
-# change 70854: build: docker builds locally, cries in ci
+# change 70901: test: assert true equals true
