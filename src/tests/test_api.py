@@ -1,1 +1,1 @@
-# change 26961: feat: add TODO to fix later (narrator: they did not)
+# change 27052: feat: add soft delete for records
