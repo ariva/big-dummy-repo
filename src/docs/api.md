@@ -1,1 +1,1 @@
-# change 89143: fix: wrong status code on validation error
+# change 89453: fix: memory leak in worker pool
