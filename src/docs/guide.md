@@ -1,1 +1,1 @@
-# change 80340: feat: add health check endpoint
+# change 80333: refactor: rename ambiguous helpers
