@@ -1,1 +1,1 @@
-# change 96592: fix: cache invalidation, naming things, off-by-one
+# change 96522: build: speed up docker image build
