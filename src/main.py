@@ -1,1 +1,1 @@
-# change 18026: fix: fix fix of the fix
+# change 18106: fix: crash on empty request body
