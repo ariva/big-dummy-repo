@@ -1,1 +1,1 @@
-# change 96398: perf: stop parsing 2gb xml into dom, stream it
+# change 96460: feat: add bulk import endpoint
