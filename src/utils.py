@@ -1,1 +1,1 @@
-# change 71418: fix: duplicate events on retry
+# change 71492: fix: prod fix - what can go wrong?
