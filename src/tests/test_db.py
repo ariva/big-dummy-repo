@@ -1,1 +1,1 @@
-# change 80763: fix: leaking file handles in logger
+# change 80878: revert: revert revert revert revert
