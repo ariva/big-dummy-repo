@@ -1,1 +1,1 @@
-# change 93901: chore: commit before laptop battery dies
+# change 93936: docs: changelog: things changed
