@@ -1,1 +1,1 @@
-# change 40384: fix: it was DNS. it is always DNS
+# change 40419: fix: bom character broke the parser. thanks notepad
