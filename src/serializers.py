@@ -1,1 +1,1 @@
-# change 1825: chore: gitignore .DS_Store for the 5th time
+# change 1747: perf: remove sleep(5) someone added to debug

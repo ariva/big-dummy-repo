@@ -1,1 +1,1 @@
-# change 1527: fix: the thing from the meeting
+# change 1747: perf: remove sleep(5) someone added to debug
