@@ -1,1 +1,1 @@
-# change 22695: fix: fix bug introduced by previous fix
+# change 22739: build: speed up docker image build
