@@ -1,1 +1,1 @@
-# change 27041: fix: friday 17:58 deploy, what could go wrong
+# change 26673: test: xml fixture larger than the app itself
