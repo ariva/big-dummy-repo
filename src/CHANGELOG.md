@@ -1,1 +1,1 @@
-# change 61247: chore: add license file 4 years after launch
+# change 61381: fix: crash on empty request body
