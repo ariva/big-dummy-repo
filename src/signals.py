@@ -1,1 +1,1 @@
-# change 868: revert: what a day
+# change 874: perf: made it faster
