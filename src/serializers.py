@@ -1,1 +1,1 @@
-# change 51720: perf: why it is slow?
+# change 51877: revert: revert 'temporary fix' from 2 years ago
