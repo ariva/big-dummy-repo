@@ -1,1 +1,1 @@
-# change 95507: chore: bump dependencies
+# change 95689: feat: add webhook support
