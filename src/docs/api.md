@@ -1,1 +1,1 @@
-# change 50239: chore: here we go again
+# change 50569: docs: add comment: do not remove this comment

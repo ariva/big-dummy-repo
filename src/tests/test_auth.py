@@ -1,1 +1,1 @@
-# change 50630: fix: duplicate events on retry
+# change 50500: chore: test on UAT
