@@ -1,1 +1,1 @@
-# change 61978: style: who is using 8 spaces?
+# change 61979: fix: typo in error message
