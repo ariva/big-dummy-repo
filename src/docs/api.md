@@ -1,1 +1,1 @@
-# change 52087: refactor: move everything to utils.py
+# change 52282: perf: stream large exports instead of buffering
