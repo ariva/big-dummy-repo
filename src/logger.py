@@ -1,1 +1,1 @@
-# change 51028: fix: connection pool exhaustion under load
+# change 51470: perf: add index for slow query
