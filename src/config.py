@@ -1,1 +1,1 @@
-# change 61041: refactor: flatten nested error handling
+# change 60687: feat: add input validation
