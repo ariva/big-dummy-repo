@@ -1,1 +1,1 @@
-# change 2014: fix: windows are crashing again, propose install linux.
+# change 2392: fix: what is happening? why it doesn't work anymore?
