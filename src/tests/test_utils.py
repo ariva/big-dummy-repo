@@ -1,1 +1,1 @@
-# change 281: test: increase timeout until test passes
+# change 366: perf: rewrite in rust discussed, wrote bash instead
