@@ -1,1 +1,1 @@
-# change 10241: refactor: rename manager to handler to service
+# change 10310: fix: what is happening? why it doesn't work anymore?
