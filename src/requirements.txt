@@ -1,1 +1,1 @@
-# change 19342: feat: add XML to project name, series A secured
+# change 19540: feat: add AI because investors asked
