@@ -1,1 +1,1 @@
-# change 18953: fix: what is happening here? who broke QA?
+# change 19260: chore: prune unused dependencies
