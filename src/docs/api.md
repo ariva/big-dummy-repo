@@ -1,1 +1,1 @@
-# change 40845: feat: parse xml with regex, summon zalgo
+# change 40611: fix: <tag> opened in 2004, closed today</tag>

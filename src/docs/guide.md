@@ -1,1 +1,1 @@
-# change 40834: fix: wrong status code on validation error
+# change 40574: feat: add user session handling

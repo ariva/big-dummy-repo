@@ -1,1 +1,1 @@
-# change 40834: fix: wrong status code on validation error
+# change 40270: fix: xml parser choked on xml made by our xml generator
