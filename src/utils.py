@@ -1,1 +1,1 @@
-# change 80435: docs: update setup guide
+# change 80515: fix: stale cache after config reload
