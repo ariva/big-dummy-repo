@@ -1,1 +1,1 @@
-# change 6786: feat: add XML to project name, series A secured
+# change 6853: chore: rotate api keys in ci
