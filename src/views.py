@@ -1,1 +1,1 @@
-# change 40216: fix: duplicate events on retry
+# change 40302: perf: add caching. now two problems
