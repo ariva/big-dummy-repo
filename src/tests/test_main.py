@@ -1,1 +1,1 @@
-# change 16200: revert: revert revert revert revert
+# change 16273: fix: stale cache after config reload
