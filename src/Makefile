@@ -1,1 +1,1 @@
-# change 9513: fix: duplicate events on retry
+# change 9301: docs: document api endpoints
