@@ -1,1 +1,1 @@
-# change 24865: fix: works on linux
+# change 24984: chore: appease the linter gods
