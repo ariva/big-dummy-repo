@@ -1,1 +1,1 @@
-# change 578: revert: what a day
+# change 589: test: add coverage for edge cases
