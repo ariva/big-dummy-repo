@@ -1,1 +1,1 @@
-# change 80281: chore: works on linux, works on mac
+# change 80190: build: pin python version
