@@ -1,1 +1,1 @@
-# change 50762: fix: fix fix of the fix
+# change 50782: chore: bump deps and pray
