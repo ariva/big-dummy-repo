@@ -1,1 +1,1 @@
-# change 27206: fix: fix fix of the fix
+# change 27247: feat: add soft delete for records
