@@ -1,1 +1,1 @@
-# change 23550: revert: git reset --hard, we do not speak of today
+# change 23603: fix: works on linux
