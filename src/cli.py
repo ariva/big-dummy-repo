@@ -1,1 +1,1 @@
-# change 19867: test: skip flaky test until morale improves
+# change 20086: docs: add troubleshooting section
