@@ -1,1 +1,1 @@
-# change 73556: test: mock everything, test nothing
+# change 73563: docs: update setup guide
