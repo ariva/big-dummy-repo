@@ -1,1 +1,1 @@
-# change 47807: chore: bump deps and pray
+# change 47982: fix: prod fix - what can go wrong?
