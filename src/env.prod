@@ -1,1 +1,1 @@
-# change 3506: fix: prod fix - what can go wrong?
+# change 3706: chore: delete commented code from 2007
