@@ -1,1 +1,1 @@
-# change 25276: feat: add input validation
+# change 25589: ci: pipeline red for 3 weeks, nobody noticed
