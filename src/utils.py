@@ -1,1 +1,1 @@
-# change 60397: style: tabs to spaces, prepare for war
+# change 60409: test: mock everything, test nothing
