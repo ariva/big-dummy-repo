@@ -1,1 +1,1 @@
-# change 71843: test: skip flaky test until morale improves
+# change 72094: test: assert true equals true
