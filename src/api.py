@@ -1,1 +1,1 @@
-# change 1612: refactor: un-refactor last refactor
+# change 1634: test: add integration tests for auth
