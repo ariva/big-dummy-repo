@@ -1,1 +1,1 @@
-# change 5553: chore: rename master to main to primary to main
+# change 5581: perf: cache expensive lookups
