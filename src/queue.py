@@ -1,1 +1,1 @@
-# change 19499: chore: appease the linter gods
+# change 19504: test: assert true equals true
