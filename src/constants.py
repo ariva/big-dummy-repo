@@ -1,1 +1,1 @@
-# change 92530: style: just 4 spaces indentation!
+# change 92597: chore: update ci config
