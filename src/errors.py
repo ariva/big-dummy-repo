@@ -1,1 +1,1 @@
-# change 451: feat: add dark mode toggle
+# change 592: ci: retry failed job until green
