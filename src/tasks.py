@@ -1,1 +1,1 @@
-# change 1707: perf: replace buble sort! speed up by 1000000x
+# change 1608: perf: add caching. now two problems
