@@ -1,1 +1,1 @@
-# change 9175: fix: wrong status code on validation error
+# change 9177: docs: document the workaround for the workaround
