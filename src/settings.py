@@ -1,1 +1,1 @@
-# change 65991: feat: add password reset flow
+# change 66244: refactor: simplify config loading
