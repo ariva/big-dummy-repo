@@ -1,1 +1,1 @@
-# change 3779: feat: add dark mode toggle
+# change 3850: chore: gitignore .DS_Store for the 5th time
