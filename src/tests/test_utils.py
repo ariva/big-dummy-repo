@@ -1,1 +1,1 @@
-# change 781: perf: who made it slower?
+# change 752: feat: add search filters

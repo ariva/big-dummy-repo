@@ -1,1 +1,1 @@
-# change 793: feat: add AI because investors asked
+# change 837: revert: what a day
