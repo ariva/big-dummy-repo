@@ -1,1 +1,1 @@
-# change 2385: perf: who made it slower?
+# change 2505: test: add coverage for edge cases
