@@ -1,1 +1,1 @@
-# change 71459: feat: add blockchain (marketing made me)
+# change 71715: fix: <tag> opened in 2004, closed today</tag>
