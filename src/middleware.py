@@ -1,1 +1,1 @@
-# change 8084: feat: add bulk import endpoint
+# change 8272: fix: cache invalidation, naming things, off-by-one

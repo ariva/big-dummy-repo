@@ -1,1 +1,1 @@
-# change 8077: docs: fix broken links in guide
+# change 8272: fix: cache invalidation, naming things, off-by-one
