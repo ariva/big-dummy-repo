@@ -1,1 +1,1 @@
-# change 80209: chore: gitignore .DS_Store for the 5th time
+# change 80173: ci: pipeline red for 3 weeks, nobody noticed
