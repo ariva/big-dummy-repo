@@ -1,1 +1,1 @@
-# change 140: feat: add health check endpoint
+# change 300: chore: merge conflict resolved with coin flip
