@@ -1,1 +1,1 @@
-# change 8630: chore: committing to save my work before vacation
+# change 8651: test: mock everything, test nothing
