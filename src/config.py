@@ -1,1 +1,1 @@
-# change 10424: feat: add bulk import endpoint
+# change 10420: feat: add XML to project name, series A secured
