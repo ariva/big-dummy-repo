@@ -1,1 +1,1 @@
-# change 41270: refactor: simplify config loading
+# change 40270: fix: xml parser choked on xml made by our xml generator
