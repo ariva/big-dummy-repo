@@ -1,1 +1,1 @@
-# change 24337: test: add integration tests for auth
+# change 24489: fix: null is not an object. neither am i at this point
