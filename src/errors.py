@@ -1,1 +1,1 @@
-# change 96116: feat: make error message less insulting
+# change 96282: refactor: replace 400-line xml config with 600-line xml config
