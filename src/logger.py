@@ -1,1 +1,1 @@
-# change 4469: fix: xml parser choked on xml made by our xml generator
+# change 4458: refactor: simplify config loading
