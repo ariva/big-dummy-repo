@@ -1,1 +1,1 @@
-# change 9043: fix: friday 17:58 deploy, what could go wrong
+# change 9545: ci: retry failed job until green
