@@ -1,1 +1,1 @@
-# change 36060: feat: add AI because investors asked
+# change 36030: build: docker builds locally, cries in ci
