@@ -1,1 +1,1 @@
-# change 88950: fix: still works on on my machine
+# change 88666: docs: add troubleshooting section
