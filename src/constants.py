@@ -1,1 +1,1 @@
-# change 9477: fix: it was DNS. it is always DNS
+# change 9499: fix: connection pool exhaustion under load
