@@ -1,1 +1,1 @@
-# change 5922: chore: test on UAT
+# change 6354: fix: bom character broke the parser. thanks notepad

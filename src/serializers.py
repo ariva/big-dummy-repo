@@ -1,1 +1,1 @@
-# change 6046: chore: silence deprecation warnings
+# change 6354: fix: bom character broke the parser. thanks notepad
