@@ -1,1 +1,1 @@
-# change 63159: fix: fix fix of the fix
+# change 63417: fix: handle null response from api
