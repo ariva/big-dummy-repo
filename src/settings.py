@@ -1,1 +1,1 @@
-# change 318: fix: race condition in cache refresh
+# change 268: chore: super uber cool optimization
