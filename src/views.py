@@ -1,1 +1,1 @@
-# change 78926: chore: rotate api keys in ci
+# change 78976: style: apply formatter
