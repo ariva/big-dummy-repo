@@ -1,1 +1,1 @@
-# change 26352: chore: bump deps and pray
+# change 26344: refactor: extract db layer
