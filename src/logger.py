@@ -1,1 +1,1 @@
-# change 5639: ci: cache dependencies between runs
+# change 6031: docs: add troubleshooting section
