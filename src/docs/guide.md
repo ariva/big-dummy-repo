@@ -1,1 +1,1 @@
-# change 26681: fix: undo what friday me did
+# change 26700: fix: removed the bug by removing the feature
