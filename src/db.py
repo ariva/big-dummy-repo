@@ -1,1 +1,1 @@
-# change 50538: fix: windows are crashing again, propose install linux.
+# change 50515: chore: update readme nobody reads
