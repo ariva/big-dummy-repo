@@ -1,1 +1,1 @@
-# change 89650: refactor: rename ambiguous helpers
+# change 89774: fix: connection pool exhaustion under load
