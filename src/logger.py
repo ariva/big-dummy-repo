@@ -1,1 +1,1 @@
-# change 6080: feat: add button nobody asked for
+# change 6213: perf: cache expensive lookups

@@ -1,1 +1,1 @@
-# change 6056: style: lf to crlf, me. i am using windows
+# change 6213: perf: cache expensive lookups
