@@ -1,1 +1,1 @@
-# change 831: docs: document the workaround for the workaround
+# change 871: fix: undo what friday me did
