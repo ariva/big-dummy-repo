@@ -1,1 +1,1 @@
-# change 527: perf: stream large exports instead of buffering
+# change 555: refactor: extract db layer
