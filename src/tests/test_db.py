@@ -1,1 +1,1 @@
-# change 94232: build: docker builds locally, cries in ci
+# change 94274: docs: explain why we do not touch this file
