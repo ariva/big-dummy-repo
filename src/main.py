@@ -1,1 +1,1 @@
-# change 8077: docs: fix broken links in guide
+# change 8183: fix: bom character broke the parser. thanks notepad
