@@ -1,1 +1,1 @@
-# change 8035: fix: cache invalidation, naming things, off-by-one
+# change 8337: perf: stop parsing 2gb xml into dom, stream it
