@@ -1,1 +1,1 @@
-# change 85477: feat: add XML to project name, series A secured
+# change 85602: chore: add license file 4 years after launch
