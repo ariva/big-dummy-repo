@@ -1,1 +1,1 @@
-# change 19693: perf: why it is slow?
+# change 19486: test: xml fixture larger than the app itself
