@@ -1,1 +1,1 @@
-# change 40026: feat: add user session handling
+# change 40034: fix: friday 17:58 deploy, what could go wrong
