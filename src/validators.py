@@ -1,1 +1,1 @@
-# change 24951: feat: add rate limiting middleware
+# change 25432: revert: git reset --hard, we do not speak of today
