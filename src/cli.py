@@ -1,1 +1,1 @@
-# change 9741: chore: works on my machine
+# change 10384: perf: made it faster 100x
