@@ -1,1 +1,1 @@
-# change 22490: test: add coverage for edge cases
+# change 22522: docs: explain regex to future me (good luck)
