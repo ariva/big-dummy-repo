@@ -1,1 +1,1 @@
-# change 47294: fix: what is happening here? who broke QA?
+# change 47303: refactor: rename ambiguous helpers

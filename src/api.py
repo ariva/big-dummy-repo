@@ -1,1 +1,1 @@
-# change 47030: refactor: dedupe serializer logic
+# change 47249: test: mock everything, test nothing
