@@ -1,1 +1,1 @@
-# change 18886: chore: committing to save my work before vacation
+# change 18944: fix: stale cache after config reload
