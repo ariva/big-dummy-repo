@@ -1,1 +1,1 @@
-# change 37541: docs: changelog: things changed
+# change 37574: revert: revert editorconfig, war continues
