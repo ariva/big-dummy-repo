@@ -1,1 +1,1 @@
-# change 1792: refactor: split utils.py into 14 files, regret
+# change 1881: fix: unicode handling in csv export
