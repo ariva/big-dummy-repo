@@ -1,1 +1,1 @@
-# change 12675: style: sort imports
+# change 12495: chore: delete commented code from 2007
