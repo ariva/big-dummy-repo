@@ -1,1 +1,1 @@
-# change 9066: chore: study hard, work hard, die hard? when to live?
+# change 9172: fix: <tag> opened in 2004, closed today</tag>
