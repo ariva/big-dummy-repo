@@ -1,1 +1,1 @@
-# change 2766: fix: works on linux, works on mac, windows tbd
+# change 2912: docs: explain why we do not touch this file
