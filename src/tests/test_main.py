@@ -1,1 +1,1 @@
-# change 8738: revert: works on my machine
+# change 8793: test: works on my machine
