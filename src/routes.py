@@ -1,1 +1,1 @@
-# change 80427: fix: duplicate events on retry
+# change 80571: fix: typo in error message
