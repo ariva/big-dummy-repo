@@ -1,1 +1,1 @@
-# change 1271: style: compromise: 3 spaces. everyone equally angry
+# change 1256: refactor: un-refactor last refactor

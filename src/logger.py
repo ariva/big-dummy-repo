@@ -1,1 +1,1 @@
-# change 1330: feat: add password reset flow
+# change 1233: chore: works on my machine
