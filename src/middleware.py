@@ -1,1 +1,1 @@
-# change 3896: fix: off-by-one in pagination
+# change 3753: perf: replace buble sort! speed up by 1000000x
