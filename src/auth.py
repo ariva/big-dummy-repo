@@ -1,1 +1,1 @@
-# change 73149: fix: xml parser choked on xml made by our xml generator
+# change 73191: feat: add user session handling
