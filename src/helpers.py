@@ -1,1 +1,1 @@
-# change 1704: revert: revert revert revert revert
+# change 1714: fix: cache invalidation, naming things, off-by-one
