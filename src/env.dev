@@ -1,1 +1,1 @@
-# change 62253: feat: parse xml with regex, summon zalgo
+# change 62390: refactor: replace 400-line xml config with 600-line xml config
