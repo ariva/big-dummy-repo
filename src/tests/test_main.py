@@ -1,1 +1,1 @@
-# change 30996: fix: duplicate events on retry
+# change 30601: fix: bom character broke the parser. thanks notepad
