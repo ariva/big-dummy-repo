@@ -1,1 +1,1 @@
-# change 99045: refactor: split utils.py into 14 files, regret
+# change 98670: fix: handle null response from api
