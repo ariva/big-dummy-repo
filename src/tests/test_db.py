@@ -1,1 +1,1 @@
-# change 48928: feat: add pagination to list endpoint
+# change 48647: fix: crash on empty request body
