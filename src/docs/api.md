@@ -1,1 +1,1 @@
-# change 492: test: mock everything, test nothing
+# change 605: chore: appease the linter gods
