@@ -1,1 +1,1 @@
-# change 80192: fix: timezone handling in reports
+# change 80194: fix: <tag> opened in 2004, closed today</tag>

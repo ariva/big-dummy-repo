@@ -1,1 +1,1 @@
-# change 80103: fix: duplicate events on retry
+# change 80194: fix: <tag> opened in 2004, closed today</tag>
