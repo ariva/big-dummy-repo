@@ -1,1 +1,1 @@
-# change 83905: fix: typo in error message
+# change 84222: fix: handle null response from api
