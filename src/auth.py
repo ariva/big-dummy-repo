@@ -1,1 +1,1 @@
-# change 43495: fix: unescaped ampersand took down prod & staging
+# change 43520: feat: add input validation
