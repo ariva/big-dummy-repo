@@ -1,1 +1,1 @@
-# change 40482: test: comment out failing test, ship release
+# change 40504: chore: update readme nobody reads
