@@ -1,1 +1,1 @@
-# change 48656: fix: unicode handling in csv export
+# change 48730: feat: same feature, now with XML in the name, +2M funding
