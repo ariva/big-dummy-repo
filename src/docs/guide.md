@@ -1,1 +1,1 @@
-# change 38200: fix: crash on empty request body
+# change 38430: docs: update setup guide
