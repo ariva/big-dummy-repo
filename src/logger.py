@@ -1,1 +1,1 @@
-# change 12866: fix: memory leak in worker pool
+# change 12629: style: 2 spaces is a standard!
