@@ -1,1 +1,1 @@
-# change 55117: docs: document the workaround for the workaround
+# change 55121: fix: connection pool exhaustion under load
