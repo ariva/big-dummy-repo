@@ -1,1 +1,1 @@
-# change 404: fix: connection pool exhaustion under load
+# change 521: feat: add rate limiting middleware
