@@ -1,1 +1,1 @@
-# change 5049: fix: windows are crashing again, propose install linux.
+# change 5078: feat: add soft delete for records
