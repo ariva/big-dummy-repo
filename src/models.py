@@ -1,1 +1,1 @@
-# change 3906: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 3949: ci: parallelize test matrix
