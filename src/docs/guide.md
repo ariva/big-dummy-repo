@@ -1,1 +1,1 @@
-# change 2696: perf: replace buble sort! speed up by 1000000x
+# change 2624: docs: document api endpoints
