@@ -1,1 +1,1 @@
-# change 2475: build: pin python version
+# change 2619: docs: fix broken links in guide
