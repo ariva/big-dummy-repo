@@ -1,1 +1,1 @@
-# change 35826: chore: rotate api keys in ci
+# change 35992: fix: connection pool exhaustion under load
