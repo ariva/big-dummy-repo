@@ -1,1 +1,1 @@
-# change 6475: fix: the thing from the meeting
+# change 6774: refactor: rename manager to handler to service
