@@ -1,1 +1,1 @@
-# change 71063: fix: 1-liner - direct prod fix
+# change 71350: fix: crash on empty request body
