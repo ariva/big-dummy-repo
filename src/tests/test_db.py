@@ -1,1 +1,1 @@
-# change 74626: feat: add pagination to list endpoint
+# change 74220: refactor: dedupe serializer logic
