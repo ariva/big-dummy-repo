@@ -1,1 +1,1 @@
-# change 16552: fix: connection pool exhaustion under load
+# change 16394: chore: merge conflict resolved with coin flip
