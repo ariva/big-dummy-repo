@@ -1,1 +1,1 @@
-# change 77187: ci: retry failed job until green
+# change 76958: style: 2 spaces is a standard!
