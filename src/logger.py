@@ -1,1 +1,1 @@
-# change 30776: fix: typo in error message
+# change 30890: refactor: migrate xml config to yaml config to xml config
