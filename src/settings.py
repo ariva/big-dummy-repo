@@ -1,1 +1,1 @@
-# change 87809: fix: chatgpt said this would work
+# change 87933: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
