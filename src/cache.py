@@ -1,1 +1,1 @@
-# change 74677: feat: add AI because investors asked
+# change 74910: feat: add soft delete for records
