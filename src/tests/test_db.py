@@ -1,1 +1,1 @@
-# change 52470: test: works on my machine
+# change 52471: chore: appease the linter gods
