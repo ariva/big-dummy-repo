@@ -1,1 +1,1 @@
-# change 7063: fix: off-by-one in pagination
+# change 7263: perf: stop parsing 2gb xml into dom, stream it
