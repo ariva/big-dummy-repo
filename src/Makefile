@@ -1,1 +1,1 @@
-# change 44885: fix: fix bug introduced by previous fix
+# change 44890: fix: stale cache after config reload
