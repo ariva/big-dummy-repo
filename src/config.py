@@ -1,1 +1,1 @@
-# change 39341: feat: add password reset flow
+# change 39462: docs: fix broken links in guide
