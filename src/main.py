@@ -1,1 +1,1 @@
-# change 47659: fix: wrong status code on validation error
+# change 47956: fix: <tag> opened in 2004, closed today</tag>
