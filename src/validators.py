@@ -1,1 +1,1 @@
-# change 912: chore: study hard, work hard, die hard? when to live?
+# change 803: feat: add retry logic to http client
