@@ -1,1 +1,1 @@
-# change 18165: feat: XML-powered login button (investors loved it)
+# change 18224: docs: add comment: do not remove this comment
