@@ -1,1 +1,1 @@
-# change 52120: perf: add index for slow query
+# change 52082: perf: who made it slower?
