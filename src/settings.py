@@ -1,1 +1,1 @@
-# change 40911: perf: why it is slow?
+# change 40989: perf: remove sleep(5) someone added to debug
