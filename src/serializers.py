@@ -1,1 +1,1 @@
-# change 12099: fix: handle null response from api
+# change 11741: fix: cache invalidation, naming things, off-by-one
