@@ -1,1 +1,1 @@
-# change 8531: feat: add search filters
+# change 8889: fix: handle null response from api
