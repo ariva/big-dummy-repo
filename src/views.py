@@ -1,1 +1,1 @@
-# change 58619: chore: bump dependencies
+# change 58759: feat: same feature, now with XML in the name, +2M funding
