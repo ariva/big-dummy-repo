@@ -1,1 +1,1 @@
-# change 7051: feat: add retry logic to http client
+# change 6899: perf: O(n^2) fine, n is always small (n was not small)
