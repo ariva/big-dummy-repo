@@ -1,1 +1,1 @@
-# change 1919: fix: same bug, third time, final form
+# change 1953: feat: XML-powered login button (investors loved it)
