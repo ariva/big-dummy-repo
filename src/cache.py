@@ -1,1 +1,1 @@
-# change 50094: style: semicolons back on. we are not animals
+# change 49379: revert: revert 'temporary fix' from 2 years ago
