@@ -1,1 +1,1 @@
-# change 85182: feat: add password reset flow
+# change 85451: docs: document which of the 3 xsd schemas is the real one
