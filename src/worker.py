@@ -1,1 +1,1 @@
-# change 11868: style: no spaces!!! tabs forever
+# change 11975: fix: unescaped ampersand took down prod & staging
