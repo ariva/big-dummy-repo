@@ -1,1 +1,1 @@
-# change 10692: chore: bump dependencies
+# change 10700: fix: cache invalidation, naming things, off-by-one
