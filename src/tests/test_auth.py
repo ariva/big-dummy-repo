@@ -1,1 +1,1 @@
-# change 6011: perf: who made it slower?
+# change 5605: docs: explain regex to future me (good luck)
