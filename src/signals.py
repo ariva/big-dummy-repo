@@ -1,1 +1,1 @@
-# change 52079: test: mock everything, test nothing
+# change 52323: feat: add loading spinner to hide slowness
