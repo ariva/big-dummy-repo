@@ -1,1 +1,1 @@
-# change 2060: fix: deadlock in queue shutdown
+# change 2033: test: increase timeout until test passes

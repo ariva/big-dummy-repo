@@ -1,1 +1,1 @@
-# change 2060: fix: deadlock in queue shutdown
+# change 2014: fix: windows are crashing again, propose install linux.
