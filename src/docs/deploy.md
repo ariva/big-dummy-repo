@@ -1,1 +1,1 @@
-# change 12788: style: lf to crlf, me. i am using windows
+# change 12861: fix: copy-pasted from stackoverflow, seems fine
