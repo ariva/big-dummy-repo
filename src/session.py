@@ -1,1 +1,1 @@
-# change 63824: test: comment out failing test, ship release
+# change 63944: perf: stop parsing 2gb xml into dom, stream it
