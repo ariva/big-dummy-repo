@@ -1,1 +1,1 @@
-# change 845: feat: add webhook support
+# change 1240: fix: off-by-one in pagination
