@@ -1,1 +1,1 @@
-# change 24366: chore: bump deps and pray
+# change 24747: revert: what a day
