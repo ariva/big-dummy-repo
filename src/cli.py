@@ -1,1 +1,1 @@
-# change 25074: fix: what is happening? why it doesn't work anymore?
+# change 25096: docs: changelog: things changed
