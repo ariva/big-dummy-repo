@@ -1,1 +1,1 @@
-# change 23838: fix: 1-liner - direct prod fix
+# change 23946: chore: works on linux, works on mac
