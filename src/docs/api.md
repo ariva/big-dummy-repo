@@ -1,1 +1,1 @@
-# change 10097: chore: merge conflict resolved with coin flip
+# change 10315: feat: add pagination to list endpoint
