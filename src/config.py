@@ -1,1 +1,1 @@
-# change 52300: feat: add feature flag for feature nobody enabled
+# change 52760: fix: prod fix - add missing parenthesis
