@@ -1,1 +1,1 @@
-# change 4271: fix: chatgpt said this would work
+# change 3930: refactor: replace 400-line xml config with 600-line xml config
