@@ -1,1 +1,1 @@
-# change 1583: chore: update readme nobody reads
+# change 1527: fix: the thing from the meeting
