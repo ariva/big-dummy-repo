@@ -1,1 +1,1 @@
-# change 25726: perf: cache expensive lookups
+# change 25942: refactor: un-refactor last refactor
