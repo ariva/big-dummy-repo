@@ -1,1 +1,1 @@
-# change 99374: test: comment out failing test, ship release
+# change 99404: test: add integration tests for auth
