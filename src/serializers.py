@@ -1,1 +1,1 @@
-# change 14668: test: skip flaky test until morale improves
+# change 14770: fix: handle null response from api
