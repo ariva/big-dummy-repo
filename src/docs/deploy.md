@@ -1,1 +1,1 @@
-# change 89665: test: comment out failing test, ship release
+# change 89979: test: stabilize flaky worker tests
