@@ -1,1 +1,1 @@
-# change 83283: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 82704: feat: add health check endpoint
