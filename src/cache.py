@@ -1,1 +1,1 @@
-# change 71917: revert: git reset --hard, we do not speak of today
+# change 71900: docs: document the workaround for the workaround
