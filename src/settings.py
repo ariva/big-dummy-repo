@@ -1,1 +1,1 @@
-# change 6590: test: stabilize flaky worker tests
+# change 6650: chore: works on linux, works on mac
