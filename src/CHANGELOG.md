@@ -1,1 +1,1 @@
-# change 80720: fix: wrong status code on validation error
+# change 80650: fix: friday 17:58 deploy, what could go wrong

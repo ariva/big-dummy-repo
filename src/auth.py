@@ -1,1 +1,1 @@
-# change 80720: fix: wrong status code on validation error
+# change 80792: ci: pipeline red for 3 weeks, nobody noticed

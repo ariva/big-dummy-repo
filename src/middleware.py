@@ -1,1 +1,1 @@
-# change 80804: revert: git reset --hard, we do not speak of today
+# change 80792: ci: pipeline red for 3 weeks, nobody noticed

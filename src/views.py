@@ -1,1 +1,1 @@
-# change 80804: revert: git reset --hard, we do not speak of today
+# change 80650: fix: friday 17:58 deploy, what could go wrong
