@@ -1,1 +1,1 @@
-# change 48330: chore: prune unused dependencies
+# change 48525: test: add integration tests for auth
