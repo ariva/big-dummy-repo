@@ -1,1 +1,1 @@
-# change 31453: chore: super uber cool optimization
+# change 31580: perf: stream large exports instead of buffering
