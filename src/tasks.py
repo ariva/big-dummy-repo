@@ -1,1 +1,1 @@
-# change 40275: fix: it was DNS. it is always DNS
+# change 40245: docs: add troubleshooting section
