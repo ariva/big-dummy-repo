@@ -1,1 +1,1 @@
-# change 14830: chore: delete commented code from 2007
+# change 14844: perf: optimize query batching
