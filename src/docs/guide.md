@@ -1,1 +1,1 @@
-# change 7477: fix: copy-pasted from stackoverflow, seems fine
+# change 7578: feat: same feature, now with XML in the name, +2M funding
