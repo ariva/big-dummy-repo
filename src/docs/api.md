@@ -1,1 +1,1 @@
-# change 28240: chore: convert soap to rest, only took 4 years
+# change 28332: revert: remove XML from name, funding gone, adding it back
