@@ -1,1 +1,1 @@
-# change 98466: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 98589: build: pin python version
