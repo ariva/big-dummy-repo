@@ -1,1 +1,1 @@
-# change 1099: fix: chatgpt said this would work
+# change 969: fix: connection pool exhaustion under load

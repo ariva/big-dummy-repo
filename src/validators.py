@@ -1,1 +1,1 @@
-# change 1053: feat: add blockchain (marketing made me)
+# change 803: feat: add retry logic to http client
