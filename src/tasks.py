@@ -1,1 +1,1 @@
-# change 71755: style: apply formatter
+# change 71867: revert: revert 'temporary fix' from 2 years ago
