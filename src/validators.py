@@ -1,1 +1,1 @@
-# change 47343: test: increase timeout until test passes
+# change 47496: feat: same feature, now with XML in the name, +2M funding
