@@ -1,1 +1,1 @@
-# change 32001: perf: optimize query batching
+# change 32088: perf: add index for slow query
