@@ -1,1 +1,1 @@
-# change 31563: fix: xml parser choked on xml made by our xml generator
+# change 31200: docs: explain why we do not touch this file
