@@ -1,1 +1,1 @@
-# change 40334: revert: what a day
+# change 40445: revert: remove XML from name, funding gone, adding it back
