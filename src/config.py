@@ -1,1 +1,1 @@
-# change 23371: feat: add feature flag for feature nobody enabled
+# change 23503: refactor: dedupe serializer logic
