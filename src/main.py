@@ -1,1 +1,1 @@
-# change 78637: refactor: replace globals with dependency injection
+# change 78783: refactor: migrate xml config to yaml config to xml config
