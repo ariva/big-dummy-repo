@@ -1,1 +1,1 @@
-# change 5854: perf: O(n^2) fine, n is always small (n was not small)
+# change 5639: ci: cache dependencies between runs
