@@ -1,1 +1,1 @@
-# change 54289: build: speed up docker image build
+# change 54494: fix: remove debug print left in prod for 3 years
