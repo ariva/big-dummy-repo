@@ -1,1 +1,1 @@
-# change 230: chore: rotate api keys in ci
+# change 167: revert: remove XML from name, funding gone, adding it back
