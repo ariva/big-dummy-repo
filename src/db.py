@@ -1,1 +1,1 @@
-# change 19337: feat: add blockchain (marketing made me)
+# change 19379: feat: add pagination to list endpoint
