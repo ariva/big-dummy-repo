@@ -1,1 +1,1 @@
-# change 74400: chore: bump deps and pray
+# change 74619: fix: prod fix - add missing parenthesis
