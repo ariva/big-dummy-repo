@@ -1,1 +1,1 @@
-# change 100287: feat: add rate limiting middleware
+# change 100776: style: apply formatter
