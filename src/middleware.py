@@ -1,1 +1,1 @@
-# change 52252: chore: committing to save my work before vacation
+# change 52147: refactor: simplify config loading
