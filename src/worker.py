@@ -1,1 +1,1 @@
-# change 16065: fix: memory leak in worker pool
+# change 16546: fix: <tag> opened in 2004, closed today</tag>
