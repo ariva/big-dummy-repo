@@ -1,1 +1,1 @@
-# change 6888: chore: wip wip wip do not look
+# change 7048: refactor: extract db layer
