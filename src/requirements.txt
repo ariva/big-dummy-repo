@@ -1,1 +1,1 @@
-# change 6170: feat: add webhook support
+# change 6225: fix: race condition in cache refresh
