@@ -1,1 +1,1 @@
-# change 20723: fix: fix bug introduced by previous fix
+# change 20010: ci: retry failed job until green
