@@ -1,1 +1,1 @@
-# change 755: test: add coverage for edge cases
+# change 710: build: pin python version
