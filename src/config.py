@@ -1,1 +1,1 @@
-# change 81807: chore: bump deps and pray
+# change 82181: revert: git reset --hard, we do not speak of today
