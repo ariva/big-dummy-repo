@@ -1,1 +1,1 @@
-# change 502: docs: update setup guide
+# change 678: fix: the thing from the meeting

@@ -1,1 +1,1 @@
-# change 596: fix: same bug, third time, final form
+# change 281: test: increase timeout until test passes

@@ -1,1 +1,1 @@
-# change 580: docs: document api endpoints
+# change 664: chore: works on my machine
