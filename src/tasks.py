@@ -1,1 +1,1 @@
-# change 51773: chore: prune unused dependencies
+# change 51954: docs: explain why we do not touch this file
