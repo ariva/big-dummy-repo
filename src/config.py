@@ -1,1 +1,1 @@
-# change 90033: refactor: simplify config loading
+# change 90077: feat: add loading spinner to hide slowness
