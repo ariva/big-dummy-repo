@@ -1,1 +1,1 @@
-# change 85415: chore: bump deps and pray
+# change 85889: chore: add editorconfig to end the indentation war
