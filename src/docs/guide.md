@@ -1,1 +1,1 @@
-# change 70487: feat: commit all
+# change 70493: refactor: migrate xml config to yaml config to xml config
