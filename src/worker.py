@@ -1,1 +1,1 @@
-# change 46870: fix: works on linux, works on mac, windows tbd
+# change 46911: feat: add loading spinner to hide slowness
