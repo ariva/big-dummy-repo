@@ -1,1 +1,1 @@
-# change 23347: style: who is using 8 spaces?
+# change 23359: fix: fix bug introduced by previous fix
