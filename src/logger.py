@@ -1,1 +1,1 @@
-# change 6483: fix: timezone handling in reports
+# change 6622: chore: works on linux, works on mac
