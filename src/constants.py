@@ -1,1 +1,1 @@
-# change 11960: fix: chatgpt said this would work
+# change 12247: refactor: extract db layer
