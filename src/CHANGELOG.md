@@ -1,1 +1,1 @@
-# change 61574: perf: add caching. now two problems
+# change 61843: feat: add soft delete for records
