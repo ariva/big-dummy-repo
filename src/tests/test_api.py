@@ -1,1 +1,1 @@
-# change 50716: revert: works on my machine
+# change 50841: feat: rename feature to XML-feature, instantly approved for deploy
