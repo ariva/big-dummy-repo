@@ -1,1 +1,1 @@
-# change 10444: test: comment out failing test, ship release
+# change 10670: fix: worked in the demo, broke in prod, classic
