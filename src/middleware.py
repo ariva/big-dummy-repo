@@ -1,1 +1,1 @@
-# change 40888: fix: handle null response from api
+# change 40997: test: add coverage for edge cases
