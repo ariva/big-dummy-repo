@@ -1,1 +1,1 @@
-# change 11335: perf: stream large exports instead of buffering
+# change 11372: fix: crash on empty request body
