@@ -1,1 +1,1 @@
-# change 96606: test: stabilize flaky worker tests
+# change 96442: feat: add soft delete for records
