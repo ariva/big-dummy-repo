@@ -1,1 +1,1 @@
-# change 18906: chore: rotate api keys in ci
+# change 19042: fix: friday 17:58 deploy, what could go wrong
