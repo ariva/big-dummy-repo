@@ -1,1 +1,1 @@
-# change 96466: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 96669: refactor: migrate xml config to yaml config to xml config
