@@ -1,1 +1,1 @@
-# change 72094: test: assert true equals true
+# change 72100: fix: null is not an object. neither am i at this point
