@@ -1,1 +1,1 @@
-# change 6600: perf: made it faster 100x
+# change 6507: fix: friday 17:58 deploy, what could go wrong
