@@ -1,1 +1,1 @@
-# change 95902: revert: revert editorconfig, war continues
+# change 95755: test: increase timeout until test passes
