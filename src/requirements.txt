@@ -1,1 +1,1 @@
-# change 47282: fix: unicode handling in csv export
+# change 47289: revert: revert 'temporary fix' from 2 years ago
