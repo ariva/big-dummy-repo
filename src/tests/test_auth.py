@@ -1,1 +1,1 @@
-# change 24953: fix: off-by-one in pagination
+# change 24656: test: comment out failing test, ship release
