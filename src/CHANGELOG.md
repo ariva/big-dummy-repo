@@ -1,1 +1,1 @@
-# change 66421: perf: made it faster 100x
+# change 66455: refactor: dedupe serializer logic
