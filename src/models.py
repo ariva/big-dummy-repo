@@ -1,1 +1,1 @@
-# change 26052: fix: undo what friday me did
+# change 26174: feat: parse xml with regex, summon zalgo
