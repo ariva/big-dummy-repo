@@ -1,1 +1,1 @@
-# change 7365: docs: update setup guide
+# change 7288: style: just 4 spaces indentation!
