@@ -1,1 +1,1 @@
-# change 14352: revert: git reset --hard, we do not speak of today
+# change 14375: revert: revert editorconfig, war continues
