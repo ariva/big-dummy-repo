@@ -1,1 +1,1 @@
-# change 44446: style: no spaces!!! tabs forever
+# change 44479: perf: cache expensive lookups
