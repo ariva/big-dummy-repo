@@ -1,1 +1,1 @@
-# change 69161: docs: document api endpoints
+# change 69108: perf: optimize query batching
