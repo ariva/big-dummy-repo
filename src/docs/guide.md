@@ -1,1 +1,1 @@
-# change 1400: test: works on my machine
+# change 1412: docs: explain why we do not touch this file
