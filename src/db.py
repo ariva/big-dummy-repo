@@ -1,1 +1,1 @@
-# change 25178: feat: add bulk import endpoint
+# change 25203: docs: explain why we do not touch this file

@@ -1,1 +1,1 @@
-# change 25178: feat: add bulk import endpoint
+# change 25179: docs: explain regex to future me (good luck)
