@@ -1,1 +1,1 @@
-# change 26174: feat: parse xml with regex, summon zalgo
+# change 26189: test: add coverage for edge cases
