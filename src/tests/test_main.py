@@ -1,1 +1,1 @@
-# change 5115: fix: wrong status code on validation error
+# change 5255: chore: bump dependencies

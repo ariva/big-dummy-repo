@@ -1,1 +1,1 @@
-# change 5039: test: mock everything, test nothing
+# change 5255: chore: bump dependencies
