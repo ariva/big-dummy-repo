@@ -1,1 +1,1 @@
-# change 88301: feat: make error message less insulting
+# change 88388: fix: deadlock in queue shutdown
