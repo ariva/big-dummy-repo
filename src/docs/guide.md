@@ -1,1 +1,1 @@
-# change 63014: perf: optimize query batching
+# change 63059: perf: rewrite in rust discussed, wrote bash instead
