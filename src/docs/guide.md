@@ -1,1 +1,1 @@
-# change 80427: fix: duplicate events on retry
+# change 80469: fix: it was DNS. it is always DNS
