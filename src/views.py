@@ -1,1 +1,1 @@
-# change 51086: fix: wrong status code on validation error
+# change 51032: feat: add retry logic to http client
