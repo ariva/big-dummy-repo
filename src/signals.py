@@ -1,1 +1,1 @@
-# change 54754: feat: make error message less insulting
+# change 54565: fix: race condition in cache refresh
