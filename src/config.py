@@ -1,1 +1,1 @@
-# change 26804: test: assert true equals true
+# change 26746: chore: gitignore .DS_Store for the 5th time

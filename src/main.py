@@ -1,1 +1,1 @@
-# change 26680: refactor: replace 400-line xml config with 600-line xml config
+# change 26744: docs: explain why we do not touch this file
