@@ -1,1 +1,1 @@
-# change 50809: fix: wrong status code on validation error
+# change 50777: chore: update ci config
