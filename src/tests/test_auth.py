@@ -1,1 +1,1 @@
-# change 92040: fix: same bug, third time, final form
+# change 92440: test: xml fixture larger than the app itself
