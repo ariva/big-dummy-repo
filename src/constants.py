@@ -1,1 +1,1 @@
-# change 70386: fix: fix bug introduced by previous fix
+# change 70494: build: speed up docker image build
