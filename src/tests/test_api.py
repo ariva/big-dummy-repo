@@ -1,1 +1,1 @@
-# change 10782: perf: add caching. now two problems
+# change 11242: chore: silence deprecation warnings
