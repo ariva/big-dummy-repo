@@ -1,1 +1,1 @@
-# change 67626: fix: race condition in cache refresh
+# change 67662: fix: removed the bug by removing the feature
