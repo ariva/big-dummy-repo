@@ -1,1 +1,1 @@
-# change 8361: style: apply formatter
+# change 8151: revert: remove XML from name, funding gone, adding it back

@@ -1,1 +1,1 @@
-# change 8310: build: speed up docker image build
+# change 8519: feat: add blockchain (marketing made me)
