@@ -1,1 +1,1 @@
-# change 15017: refactor: split utils.py into 14 files, regret
+# change 14757: fix: typo in error message
