@@ -1,1 +1,1 @@
-# change 1236: docs: add comment: do not remove this comment
+# change 1253: feat: add XML to project name, series A secured
