@@ -1,1 +1,1 @@
-# change 80673: fix: deadlock in queue shutdown
+# change 80895: revert: what a day
