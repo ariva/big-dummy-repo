@@ -1,1 +1,1 @@
-# change 9324: style: who is using 8 spaces?
+# change 9514: chore: add editorconfig to end the indentation war
