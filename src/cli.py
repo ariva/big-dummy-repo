@@ -1,1 +1,1 @@
-# change 12750: docs: add troubleshooting section
+# change 12900: chore: update ci config
