@@ -1,1 +1,1 @@
-# change 31877: chore: study hard, work hard, die hard? when to live?
+# change 31970: test: increase timeout until test passes
