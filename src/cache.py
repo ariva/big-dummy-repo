@@ -1,1 +1,1 @@
-# change 19246: style: compromise: 3 spaces. everyone equally angry
+# change 19355: chore: commit before laptop battery dies
