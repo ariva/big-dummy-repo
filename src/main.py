@@ -1,1 +1,1 @@
-# change 80187: fix: wrong status code on validation error
+# change 80292: fix: duplicate events on retry
