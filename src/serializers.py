@@ -1,1 +1,1 @@
-# change 24651: style: tabs to spaces, prepare for war
+# change 24554: chore: gitignore .DS_Store for the 5th time
