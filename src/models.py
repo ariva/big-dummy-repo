@@ -1,1 +1,1 @@
-# change 57733: feat: add audit logging
+# change 57728: fix: fix bug introduced by previous fix
