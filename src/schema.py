@@ -1,1 +1,1 @@
-# change 17342: style: apply formatter
+# change 17424: fix: removed the bug by removing the feature
