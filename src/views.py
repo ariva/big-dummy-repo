@@ -1,1 +1,1 @@
-# change 79387: build: pin python version
+# change 79597: style: lf to crlf, me. i am using windows
