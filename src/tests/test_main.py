@@ -1,1 +1,1 @@
-# change 10212: feat: add feature flag for feature nobody enabled
+# change 9695: fix: fix bug introduced by previous fix
