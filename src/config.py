@@ -1,1 +1,1 @@
-# change 25234: chore: update readme nobody reads
+# change 25260: fix: works on linux
