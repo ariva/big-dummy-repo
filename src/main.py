@@ -1,1 +1,1 @@
-# change 1008: revert: works on my machine
+# change 1237: test: add coverage for edge cases
