@@ -1,1 +1,1 @@
-# change 77981: feat: add input validation
+# change 77788: fix: removed the bug by removing the feature
