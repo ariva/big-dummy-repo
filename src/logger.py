@@ -1,1 +1,1 @@
-# change 62204: revert: remove XML from name, funding gone, adding it back
+# change 62189: fix: xml parser choked on xml made by our xml generator
