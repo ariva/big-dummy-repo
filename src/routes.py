@@ -1,1 +1,1 @@
-# change 7472: fix: stale cache after config reload
+# change 7570: docs: update setup guide
