@@ -1,1 +1,1 @@
-# change 67346: build: pin python version
+# change 67826: feat: add health check endpoint
