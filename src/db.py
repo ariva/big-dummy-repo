@@ -1,1 +1,1 @@
-# change 40460: chore: add license file 4 years after launch
+# change 40489: fix: windows are crashing again, propose install linux.

@@ -1,1 +1,1 @@
-# change 40655: fix: same bug, third time, final form
+# change 40587: fix: leaking file handles in logger
