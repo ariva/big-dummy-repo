@@ -1,1 +1,1 @@
-# change 30306: revert: revert revert revert revert
+# change 31477: fix: prod fix - add missing parenthesis
