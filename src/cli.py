@@ -1,1 +1,1 @@
-# change 2625: test: add integration tests for auth
+# change 1819: revert: revert editorconfig, war continues
