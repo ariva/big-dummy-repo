@@ -1,1 +1,1 @@
-# change 92389: chore: bump deps and pray
+# change 92627: chore: works on linux, works on mac
