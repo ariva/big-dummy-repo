@@ -1,1 +1,1 @@
-# change 98486: fix: fix fix of the fix
+# change 98498: perf: cache expensive lookups
