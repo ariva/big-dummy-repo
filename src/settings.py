@@ -1,1 +1,1 @@
-# change 10362: refactor: rename ambiguous helpers
+# change 10327: feat: add bulk import endpoint
