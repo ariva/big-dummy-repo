@@ -1,1 +1,1 @@
-# change 55980: fix: it was DNS. it is always DNS
+# change 56145: docs: update setup guide
