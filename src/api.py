@@ -1,1 +1,1 @@
-# change 23780: feat: add XML to project name, series A secured
+# change 23836: test: mock everything, test nothing
