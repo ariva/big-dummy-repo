@@ -1,1 +1,1 @@
-# change 1833: feat: add button nobody asked for
+# change 1936: chore: commit before laptop battery dies
