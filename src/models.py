@@ -1,1 +1,1 @@
-# change 39242: feat: parse xml with regex, summon zalgo
+# change 39318: feat: add webhook support
