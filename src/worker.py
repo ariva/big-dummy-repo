@@ -1,1 +1,1 @@
-# change 8770: test: stabilize flaky worker tests
+# change 8878: fix: the thing from the meeting
