@@ -1,1 +1,1 @@
-# change 80465: feat: make error message less insulting
+# change 80498: fix: handle null response from api
