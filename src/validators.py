@@ -1,1 +1,1 @@
-# change 24290: chore: commit before laptop battery dies
+# change 24146: style: apply formatter
