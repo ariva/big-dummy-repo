@@ -1,1 +1,1 @@
-# change 58192: chore: works on my machine
+# change 58218: perf: add index for slow query
