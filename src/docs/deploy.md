@@ -1,1 +1,1 @@
-# change 28511: feat: add button nobody asked for
+# change 28619: feat: rename feature to XML-feature, instantly approved for deploy
