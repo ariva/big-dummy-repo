@@ -1,1 +1,1 @@
-# change 77502: chore: commit before laptop battery dies
+# change 77431: perf: stop parsing 2gb xml into dom, stream it
