@@ -1,1 +1,1 @@
-# change 2511: feat: add csv export
+# change 2577: feat: add XML to project name, series A secured
