@@ -1,1 +1,1 @@
-# change 32476: build: speed up docker image build
+# change 32510: perf: why it is slow?
