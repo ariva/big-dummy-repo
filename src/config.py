@@ -1,1 +1,1 @@
-# change 24170: chore: works on linux, works on mac
+# change 24096: chore: merge conflict resolved with coin flip
