@@ -1,1 +1,1 @@
-# change 8069: fix: works on linux
+# change 8470: refactor: rename manager to handler to service
