@@ -1,1 +1,1 @@
-# change 383: fix: handle null response from api
+# change 483: test: assert true equals true
