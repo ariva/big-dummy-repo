@@ -1,1 +1,1 @@
-# change 95962: feat: add XML to project name, series A secured
+# change 95877: test: stabilize flaky worker tests
