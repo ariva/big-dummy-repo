@@ -1,1 +1,1 @@
-# change 24977: refactor: delete microservices, hello monolith my old friend
+# change 25117: perf: O(n^2) fine, n is always small (n was not small)
