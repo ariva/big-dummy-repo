@@ -1,1 +1,1 @@
-# change 25016: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 25265: style: just 4 spaces indentation!
