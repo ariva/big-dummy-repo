@@ -1,1 +1,1 @@
-# change 8900: perf: why it is slow?
+# change 8770: test: stabilize flaky worker tests
