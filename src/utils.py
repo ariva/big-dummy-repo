@@ -1,1 +1,1 @@
-# change 9532: revert: revert broken cache refactor
+# change 9946: docs: add comment: do not remove this comment
