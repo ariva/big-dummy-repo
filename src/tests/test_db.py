@@ -1,1 +1,1 @@
-# change 1250: test: add coverage for edge cases
+# change 1443: feat: add health check endpoint
