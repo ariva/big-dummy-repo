@@ -1,1 +1,1 @@
-# change 2537: feat: add blockchain (marketing made me)
+# change 2792: fix: undo what friday me did
