@@ -1,1 +1,1 @@
-# change 40579: fix: worked in the demo, broke in prod, classic
+# change 40422: docs: add architecture diagram
