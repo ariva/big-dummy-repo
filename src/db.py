@@ -1,1 +1,1 @@
-# change 100491: feat: commit all
+# change 100566: docs: add troubleshooting section
