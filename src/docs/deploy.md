@@ -1,1 +1,1 @@
-# change 17438: chore: update ci config
+# change 17621: refactor: flatten nested error handling
