@@ -1,1 +1,1 @@
-# change 8324: fix: memory leak in worker pool
+# change 8310: build: speed up docker image build
