@@ -1,1 +1,1 @@
-# change 7965: refactor: extract db layer
+# change 8089: fix: handle null response from api
