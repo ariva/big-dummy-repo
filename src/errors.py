@@ -1,1 +1,1 @@
-# change 531: test: assert true equals true
+# change 708: chore: test on UAT
