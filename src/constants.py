@@ -1,1 +1,1 @@
-# change 54526: chore: rotate api keys in ci
+# change 54594: fix: crash on empty request body
