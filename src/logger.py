@@ -1,1 +1,1 @@
-# change 17187: fix: connection pool exhaustion under load
+# change 17268: fix: bom character broke the parser. thanks notepad
