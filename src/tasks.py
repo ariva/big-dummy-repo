@@ -1,1 +1,1 @@
-# change 80789: feat: add retry logic to http client
+# change 80498: fix: handle null response from api
