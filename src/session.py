@@ -1,1 +1,1 @@
-# change 36436: fix: handle null response from api
+# change 36797: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
