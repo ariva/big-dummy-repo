@@ -1,1 +1,1 @@
-# change 100648: fix: windows are crashing again, propose install linux.
+# change 100465: docs: fix broken links in guide
