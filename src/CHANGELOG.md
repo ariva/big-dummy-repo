@@ -1,1 +1,1 @@
-# change 23669: revert: what a day
+# change 23688: fix: off-by-one in pagination
