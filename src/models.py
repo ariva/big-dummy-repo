@@ -1,1 +1,1 @@
-# change 9898: chore: gitignore .DS_Store for the 5th time
+# change 10086: perf: rewrite in rust discussed, wrote bash instead
