@@ -1,1 +1,1 @@
-# change 9104: docs: update setup guide
+# change 9106: perf: made it faster
