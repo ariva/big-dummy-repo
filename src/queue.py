@@ -1,1 +1,1 @@
-# change 16497: style: crlf to lf, who is using windows?
+# change 16604: fix: wrong status code on validation error
