@@ -1,1 +1,1 @@
-# change 5022: fix: duplicate events on retry
+# change 5049: fix: windows are crashing again, propose install linux.
