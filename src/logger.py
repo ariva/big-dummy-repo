@@ -1,1 +1,1 @@
-# change 9576: fix: wrong status code on validation error
+# change 9066: chore: study hard, work hard, die hard? when to live?
