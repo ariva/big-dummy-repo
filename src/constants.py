@@ -1,1 +1,1 @@
-# change 8040: feat: make error message less insulting
+# change 8025: build: pin python version
