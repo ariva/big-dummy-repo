@@ -1,1 +1,1 @@
-# change 38592: chore: merge conflict resolved with coin flip
+# change 38737: style: apply formatter
