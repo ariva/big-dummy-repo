@@ -1,1 +1,1 @@
-# change 30872: fix: <tag> opened in 2004, closed today</tag>
+# change 30458: test: increase timeout until test passes
