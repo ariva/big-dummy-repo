@@ -1,1 +1,1 @@
-# change 40400: revert: revert revert revert revert
+# change 40840: docs: document the workaround for the workaround
