@@ -1,1 +1,1 @@
-# change 1885: refactor: flatten nested error handling
+# change 1893: chore: bump deps and pray
