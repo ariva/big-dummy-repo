@@ -1,1 +1,1 @@
-# change 80109: feat: add AI because investors asked
+# change 80279: feat: add user session handling
