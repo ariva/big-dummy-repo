@@ -1,1 +1,1 @@
-# change 77360: chore: update readme nobody reads
+# change 77305: fix: wrong status code on validation error
