@@ -1,1 +1,1 @@
-# change 6584: chore: update ci config
+# change 7228: fix: ups! undo, undo, undo, remove prod api secrets!
