@@ -1,1 +1,1 @@
-# change 14820: chore: update ci config
+# change 14830: chore: delete commented code from 2007
