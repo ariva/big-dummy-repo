@@ -1,1 +1,1 @@
-# change 19666: fix: leaking file handles in logger
+# change 19475: fix: race condition in cache refresh
