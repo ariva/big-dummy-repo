@@ -1,1 +1,1 @@
-# change 14984: chore: silence deprecation warnings
+# change 14942: feat: same feature, now with XML in the name, +2M funding
