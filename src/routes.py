@@ -1,1 +1,1 @@
-# change 7582: revert: works on my machine
+# change 7570: docs: update setup guide
