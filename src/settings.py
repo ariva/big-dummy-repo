@@ -1,1 +1,1 @@
-# change 80713: fix: duplicate events on retry
+# change 80851: chore: commit before laptop battery dies
