@@ -1,1 +1,1 @@
-# change 17855: style: single quotes to double quotes to single quotes
+# change 17803: fix: 1-liner - revert on prod, do 2-liner
