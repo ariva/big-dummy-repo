@@ -1,1 +1,1 @@
-# change 3902: feat: add XML to project name, series A secured
+# change 3879: refactor: un-refactor last refactor
