@@ -1,1 +1,1 @@
-# change 55782: chore: committing to save my work before vacation
+# change 55993: perf: cache expensive lookups
