@@ -1,1 +1,1 @@
-# change 6207: perf: optimize query batching
+# change 6403: chore: merge conflict resolved with coin flip
