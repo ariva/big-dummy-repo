@@ -1,1 +1,1 @@
-# change 48540: chore: silence deprecation warnings
+# change 48682: style: apply formatter
