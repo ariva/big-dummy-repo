@@ -1,1 +1,1 @@
-# change 23825: fix: typo in error message
+# change 23666: refactor: replace globals with dependency injection
