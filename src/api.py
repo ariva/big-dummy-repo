@@ -1,1 +1,1 @@
-# change 90223: test: comment out failing test, ship release
+# change 90255: feat: rename feature to XML-feature, instantly approved for deploy
