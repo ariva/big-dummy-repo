@@ -1,1 +1,1 @@
-# change 27729: refactor: extract db layer
+# change 27649: docs: document api endpoints
