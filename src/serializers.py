@@ -1,1 +1,1 @@
-# change 27843: chore: silence deprecation warnings
+# change 27683: test: stabilize flaky worker tests
