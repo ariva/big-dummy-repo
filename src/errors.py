@@ -1,1 +1,1 @@
-# change 6590: test: stabilize flaky worker tests
+# change 6693: feat: add pagination to list endpoint
