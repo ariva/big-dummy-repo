@@ -1,1 +1,1 @@
-# change 7813: feat: parse xml with regex, summon zalgo
+# change 7836: chore: add license file 4 years after launch
