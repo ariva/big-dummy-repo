@@ -1,1 +1,1 @@
-# change 86481: docs: add comment: do not remove this comment
+# change 86476: perf: stop parsing 2gb xml into dom, stream it
