@@ -1,1 +1,1 @@
-# change 96065: feat: add csv export
+# change 96086: feat: add soft delete for records
