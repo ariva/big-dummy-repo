@@ -1,1 +1,1 @@
-# change 3991: refactor: rename ambiguous helpers
+# change 3930: refactor: replace 400-line xml config with 600-line xml config
