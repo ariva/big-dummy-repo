@@ -1,1 +1,1 @@
-# change 80347: refactor: simplify config loading
+# change 80386: refactor: delete microservices, hello monolith my old friend
