@@ -1,1 +1,1 @@
-# change 38063: fix: timezone handling in reports
+# change 37650: feat: add XML to project name, series A secured
