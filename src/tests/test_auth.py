@@ -1,1 +1,1 @@
-# change 8024: perf: add caching. now two problems
+# change 8059: docs: add troubleshooting section

@@ -1,1 +1,1 @@
-# change 8032: perf: replace buble sort! speed up by 1000000x
+# change 8059: docs: add troubleshooting section

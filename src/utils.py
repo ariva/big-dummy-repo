@@ -1,1 +1,1 @@
-# change 8031: refactor: un-refactor last refactor
+# change 8059: docs: add troubleshooting section
