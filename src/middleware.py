@@ -1,1 +1,1 @@
-# change 7094: style: 2 spaces is a standard!
+# change 7287: feat: make error message less insulting
