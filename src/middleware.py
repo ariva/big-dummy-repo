@@ -1,1 +1,1 @@
-# change 6940: refactor: extract db layer
+# change 7053: feat: add retry logic to http client
