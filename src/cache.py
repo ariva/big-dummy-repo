@@ -1,1 +1,1 @@
-# change 90200: fix: typo in error message
+# change 90235: docs: explain why we do not touch this file
