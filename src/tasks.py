@@ -1,1 +1,1 @@
-# change 47525: feat: commit all
+# change 47526: fix: windows are crashing again, propose install linux.
