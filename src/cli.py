@@ -1,1 +1,1 @@
-# change 30084: fix: fix bug introduced by previous fix
+# change 30034: docs: document the workaround for the workaround
