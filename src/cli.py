@@ -1,1 +1,1 @@
-# change 80870: test: stabilize flaky worker tests
+# change 80899: refactor: replace globals with dependency injection
