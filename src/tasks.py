@@ -1,1 +1,1 @@
-# change 90401: fix: the thing from the meeting
+# change 90182: fix: deadlock in queue shutdown
