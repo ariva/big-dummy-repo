@@ -1,1 +1,1 @@
-# change 60947: build: pin python version
+# change 61071: fix: deadlock in queue shutdown
