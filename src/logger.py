@@ -1,1 +1,1 @@
-# change 3231: chore: silence deprecation warnings
+# change 3266: chore: update readme nobody reads
