@@ -1,1 +1,1 @@
-# change 87511: refactor: rename ambiguous helpers
+# change 87022: docs: fix broken links in guide
