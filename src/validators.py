@@ -1,1 +1,1 @@
-# change 6678: perf: why it is slow?
+# change 6596: docs: add troubleshooting section
