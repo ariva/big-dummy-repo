@@ -1,1 +1,1 @@
-# change 30953: docs: add architecture diagram
+# change 30547: test: comment out failing test, ship release
