@@ -1,1 +1,1 @@
-# change 56381: ci: retry failed job until green
+# change 56625: perf: O(n^2) fine, n is always small (n was not small)
