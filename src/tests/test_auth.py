@@ -1,1 +1,1 @@
-# change 80713: fix: duplicate events on retry
+# change 80723: chore: works on my machine
