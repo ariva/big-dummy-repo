@@ -1,1 +1,1 @@
-# change 6246: ci: pipeline red for 3 weeks, nobody noticed
+# change 6256: fix: leaking file handles in logger
