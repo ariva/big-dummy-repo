@@ -1,1 +1,1 @@
-# change 18078: style: no spaces!!! tabs forever
+# change 18278: chore: add license file 4 years after launch
