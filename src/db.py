@@ -1,1 +1,1 @@
-# change 2880: perf: why it is slow?
+# change 2667: fix: removed the bug by removing the feature
