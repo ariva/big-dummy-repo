@@ -1,1 +1,1 @@
-# change 27812: perf: stream large exports instead of buffering
+# change 27856: docs: document which of the 3 xsd schemas is the real one

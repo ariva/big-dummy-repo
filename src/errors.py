@@ -1,1 +1,1 @@
-# change 27558: fix: <tag> opened in 2004, closed today</tag>
+# change 27711: chore: update ci config
