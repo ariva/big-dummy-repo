@@ -1,1 +1,1 @@
-# change 66080: fix: works on linux, works on mac, windows tbd
+# change 66114: refactor: rename manager to handler to service
