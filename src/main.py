@@ -1,1 +1,1 @@
-# change 63422: fix: duplicate events on retry
+# change 63215: revert: remove XML from name, funding gone, adding it back
