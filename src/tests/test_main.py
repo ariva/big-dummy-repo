@@ -1,1 +1,1 @@
-# change 7570: docs: update setup guide
+# change 8020: fix: race condition in cache refresh
