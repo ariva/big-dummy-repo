@@ -1,1 +1,1 @@
-# change 95498: perf: add caching. now two problems
+# change 95569: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
