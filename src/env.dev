@@ -1,1 +1,1 @@
-# change 80196: fix: windows are crashing again, propose install linux.
+# change 79931: fix: duplicate events on retry

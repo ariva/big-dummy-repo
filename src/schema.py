@@ -1,1 +1,1 @@
-# change 80196: fix: windows are crashing again, propose install linux.
+# change 80102: refactor: replace 400-line xml config with 600-line xml config
