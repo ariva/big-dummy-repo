@@ -1,1 +1,1 @@
-# change 45401: refactor: replace 400-line xml config with 600-line xml config
+# change 45421: test: comment out failing test, ship release
