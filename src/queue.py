@@ -1,1 +1,1 @@
-# change 97437: feat: make error message less insulting
+# change 97521: feat: make error message less insulting
