@@ -1,1 +1,1 @@
-# change 589: test: add coverage for edge cases
+# change 803: feat: add retry logic to http client

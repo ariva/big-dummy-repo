@@ -1,1 +1,1 @@
-# change 994: feat: add feature flag for feature nobody enabled
+# change 710: build: pin python version
