@@ -1,1 +1,1 @@
-# change 80868: revert: revert editorconfig, war continues
+# change 80887: fix: wrong status code on validation error

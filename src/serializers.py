@@ -1,1 +1,1 @@
-# change 80942: test: add regression test for pagination
+# change 80887: fix: wrong status code on validation error
