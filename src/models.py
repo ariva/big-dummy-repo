@@ -1,1 +1,1 @@
-# change 88159: feat: add retry logic to http client
+# change 88267: style: compromise: 3 spaces. everyone equally angry
