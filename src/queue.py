@@ -1,1 +1,1 @@
-# change 8553: test: comment out failing test, ship release
+# change 8564: perf: optimize query batching
