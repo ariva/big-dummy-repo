@@ -1,1 +1,1 @@
-# change 101673: chore: test on UAT
+# change 101707: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
