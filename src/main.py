@@ -1,1 +1,1 @@
-# change 16596: refactor: dedupe serializer logic
+# change 16743: fix: windows are crashing again, propose install linux.
