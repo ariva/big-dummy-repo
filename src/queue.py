@@ -1,1 +1,1 @@
-# change 38989: refactor: split api handlers
+# change 39257: revert: remove XML from name, funding gone, adding it back
