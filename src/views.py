@@ -1,1 +1,1 @@
-# change 23509: chore: committing to save my work before vacation
+# change 23824: test: mock everything, test nothing
