@@ -1,1 +1,1 @@
-# change 20457: refactor: rename ambiguous helpers
+# change 20704: test: skip flaky test until morale improves
