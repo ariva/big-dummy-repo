@@ -1,1 +1,1 @@
-# change 7305: revert: git reset --hard, we do not speak of today
+# change 7388: fix: fix bug introduced by previous fix

@@ -1,1 +1,1 @@
-# change 7413: docs: fix broken links in guide
+# change 7388: fix: fix bug introduced by previous fix

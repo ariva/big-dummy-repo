@@ -1,1 +1,1 @@
-# change 7410: fix: unicode handling in csv export
+# change 7365: docs: update setup guide
