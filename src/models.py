@@ -1,1 +1,1 @@
-# change 20271: feat: commit all
+# change 20310: docs: fix broken links in guide
