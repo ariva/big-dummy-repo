@@ -1,1 +1,1 @@
-# change 65873: test: comment out failing test, ship release
+# change 65997: test: mock everything, test nothing
