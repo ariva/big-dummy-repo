@@ -1,1 +1,1 @@
-# change 93678: feat: commit all
+# change 93929: chore: add editorconfig to end the indentation war
