@@ -1,1 +1,1 @@
-# change 84897: perf: cache expensive lookups
+# change 85028: revert: revert revert revert revert
