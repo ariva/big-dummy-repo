@@ -1,1 +1,1 @@
-# change 26141: revert: revert broken cache refactor
+# change 26118: fix: memory leak in worker pool
