@@ -1,1 +1,1 @@
-# change 6262: fix: prod fix - what can go wrong?
+# change 6588: fix: leaking file handles in logger
