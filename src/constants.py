@@ -1,1 +1,1 @@
-# change 50517: test: stabilize flaky worker tests
+# change 50575: feat: add loading spinner to hide slowness
