@@ -1,1 +1,1 @@
-# change 11671: style: apply formatter
+# change 11576: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
