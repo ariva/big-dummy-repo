@@ -1,1 +1,1 @@
-# change 3301: fix: leaking file handles in logger
+# change 3525: perf: who made it slower?
