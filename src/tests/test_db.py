@@ -1,1 +1,1 @@
-# change 51390: feat: add loading spinner to hide slowness
+# change 51639: fix: windows are crashing again, propose install linux.
