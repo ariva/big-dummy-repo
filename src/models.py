@@ -1,1 +1,1 @@
-# change 98003: fix: copy-pasted from stackoverflow, seems fine
+# change 98108: docs: document api endpoints
