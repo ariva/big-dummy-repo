@@ -1,1 +1,1 @@
-# change 24436: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 24561: build: speed up docker image build
