@@ -1,1 +1,1 @@
-# change 1294: docs: changelog: things changed
+# change 1400: test: works on my machine
