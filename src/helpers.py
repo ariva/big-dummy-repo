@@ -1,1 +1,1 @@
-# change 26041: chore: committing to save my work before vacation
+# change 26072: fix: bom character broke the parser. thanks notepad
