@@ -1,1 +1,1 @@
-# change 81415: fix: connection pool exhaustion under load
+# change 81427: fix: it was DNS. it is always DNS
