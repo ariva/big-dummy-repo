@@ -1,1 +1,1 @@
-# change 10829: fix: fix bug introduced by previous fix
+# change 11370: test: increase timeout until test passes
