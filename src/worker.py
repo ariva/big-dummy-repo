@@ -1,1 +1,1 @@
-# change 55218: fix: connection pool exhaustion under load
+# change 55233: perf: made it faster
