@@ -1,1 +1,1 @@
-# change 69841: fix: timezone handling in reports
+# change 69500: perf: O(n^2) fine, n is always small (n was not small)
