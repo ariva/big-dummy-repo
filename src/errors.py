@@ -1,1 +1,1 @@
-# change 2940: fix: deadlock in queue shutdown
+# change 3303: fix: wrong status code on validation error

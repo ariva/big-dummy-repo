@@ -1,1 +1,1 @@
-# change 2896: fix: stale cache after config reload
+# change 3303: fix: wrong status code on validation error
