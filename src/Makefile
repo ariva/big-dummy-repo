@@ -1,1 +1,1 @@
-# change 59970: feat: add dark mode toggle
+# change 60137: docs: document the workaround for the workaround
