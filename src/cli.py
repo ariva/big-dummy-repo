@@ -1,1 +1,1 @@
-# change 42496: refactor: simplify config loading
+# change 42601: fix: duplicate events on retry
