@@ -1,1 +1,1 @@
-# change 48673: fix: chatgpt said this would work
+# change 48468: docs: fix broken links in guide
