@@ -1,1 +1,1 @@
-# change 50917: fix: what is happening here? who broke QA?
+# change 50967: docs: document api endpoints
