@@ -1,1 +1,1 @@
-# change 8070: chore: rotate api keys in ci
+# change 8207: feat: commit all

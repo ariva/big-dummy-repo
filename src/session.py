@@ -1,1 +1,1 @@
-# change 8082: refactor: migrate xml config to yaml config to xml config
+# change 8295: chore: silence deprecation warnings
