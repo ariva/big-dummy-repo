@@ -1,1 +1,1 @@
-# change 48647: fix: crash on empty request body
+# change 49038: test: assert true equals true
