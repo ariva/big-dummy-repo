@@ -1,1 +1,1 @@
-# change 10440: perf: add index for slow query
+# change 10466: style: just 4 spaces indentation!
