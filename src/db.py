@@ -1,1 +1,1 @@
-# change 26610: feat: add pagination to list endpoint
+# change 26658: feat: rename feature to XML-feature, instantly approved for deploy
