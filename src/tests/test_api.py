@@ -1,1 +1,1 @@
-# change 475: fix: fix bug introduced by previous fix
+# change 488: fix: deadlock in queue shutdown
