@@ -1,1 +1,1 @@
-# change 5671: feat: add webhook support
+# change 5763: perf: cache expensive lookups
