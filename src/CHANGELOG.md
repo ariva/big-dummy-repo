@@ -1,1 +1,1 @@
-# change 1517: refactor: dedupe serializer logic
+# change 1739: chore: merge conflict resolved with coin flip
