@@ -1,1 +1,1 @@
-# change 69915: feat: add loading spinner to hide slowness
+# change 69918: docs: explain regex to future me (good luck)
