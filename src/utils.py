@@ -1,1 +1,1 @@
-# change 11536: style: who is using 8 spaces?
+# change 11583: perf: O(n^2) fine, n is always small (n was not small)
