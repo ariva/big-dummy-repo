@@ -1,1 +1,1 @@
-# change 80747: docs: document the workaround for the workaround
+# change 80791: chore: update ci config
