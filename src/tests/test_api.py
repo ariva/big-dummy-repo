@@ -1,1 +1,1 @@
-# change 100478: refactor: split utils.py into 14 files, regret
+# change 100391: fix: bom character broke the parser. thanks notepad
