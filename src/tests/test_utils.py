@@ -1,1 +1,1 @@
-# change 59894: revert: revert editorconfig, war continues
+# change 59996: feat: add blockchain (marketing made me)
