@@ -1,1 +1,1 @@
-# change 8638: fix: works on linux
+# change 8770: test: stabilize flaky worker tests

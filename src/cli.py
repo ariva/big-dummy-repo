@@ -1,1 +1,1 @@
-# change 8757: revert: what a day
+# change 8787: refactor: delete microservices, hello monolith my old friend
