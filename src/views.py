@@ -1,1 +1,1 @@
-# change 7573: test: mock everything, test nothing
+# change 7579: docs: document the workaround for the workaround
