@@ -1,1 +1,1 @@
-# change 41818: fix: handle null response from api
+# change 41822: fix: windows are crashing again, propose install linux.
