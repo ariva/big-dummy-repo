@@ -1,1 +1,1 @@
-# change 80298: refactor: simplify config loading
+# change 79725: style: compromise: 3 spaces. everyone equally angry
