@@ -1,1 +1,1 @@
-# change 24913: feat: add blockchain (marketing made me)
+# change 24788: fix: cache invalidation, naming things, off-by-one
