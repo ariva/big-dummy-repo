@@ -1,1 +1,1 @@
-# change 33357: perf: cache expensive lookups
+# change 33396: docs: fix broken links in guide
