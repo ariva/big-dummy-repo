@@ -1,1 +1,1 @@
-# change 63705: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 63775: docs: fix broken links in guide
