@@ -1,1 +1,1 @@
-# change 605: chore: appease the linter gods
+# change 878: refactor: dedupe serializer logic
