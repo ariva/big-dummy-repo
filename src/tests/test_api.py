@@ -1,1 +1,1 @@
-# change 88: feat: add csv export
+# change 205: fix: duplicate events on retry
