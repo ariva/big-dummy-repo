@@ -1,1 +1,1 @@
-# change 1865: revert: works on my machine
+# change 1840: chore: appease the linter gods
