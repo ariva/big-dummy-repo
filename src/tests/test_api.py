@@ -1,1 +1,1 @@
-# change 50009: docs: update setup guide
+# change 50040: perf: made it faster
