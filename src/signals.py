@@ -1,1 +1,1 @@
-# change 97710: feat: parse xml with regex, summon zalgo
+# change 97604: perf: stop parsing 2gb xml into dom, stream it
