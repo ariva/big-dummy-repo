@@ -1,1 +1,1 @@
-# change 53877: fix: deadlock in queue shutdown
+# change 54024: fix: windows are crashing again, propose install linux.

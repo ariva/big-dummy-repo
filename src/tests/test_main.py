@@ -1,1 +1,1 @@
-# change 54007: fix: what is happening here? who broke QA?
+# change 54024: fix: windows are crashing again, propose install linux.
