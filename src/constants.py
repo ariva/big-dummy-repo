@@ -1,1 +1,1 @@
-# change 80501: fix: crash on empty request body
+# change 80668: test: xml fixture larger than the app itself
