@@ -1,1 +1,1 @@
-# change 100993: fix: deadlock in queue shutdown
+# change 101260: revert: revert editorconfig, war continues
