@@ -1,1 +1,1 @@
-# change 47817: style: just 4 spaces indentation!
+# change 48046: docs: explain why we do not touch this file
