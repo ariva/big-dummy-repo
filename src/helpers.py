@@ -1,1 +1,1 @@
-# change 35409: chore: update ci config
+# change 35468: refactor: dedupe serializer logic
