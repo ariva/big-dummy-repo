@@ -1,1 +1,1 @@
-# change 90222: fix: works on linux
+# change 90240: feat: make error message less insulting
