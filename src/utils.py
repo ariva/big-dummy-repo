@@ -1,1 +1,1 @@
-# change 5113: fix: deadlock in queue shutdown
+# change 5016: fix: crash on empty request body
