@@ -1,1 +1,1 @@
-# change 49512: docs: document which of the 3 xsd schemas is the real one
+# change 49542: docs: add troubleshooting section
