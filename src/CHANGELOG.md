@@ -1,1 +1,1 @@
-# change 35440: perf: O(n^2) fine, n is always small (n was not small)
+# change 35250: refactor: flatten nested error handling

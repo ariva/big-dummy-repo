@@ -1,1 +1,1 @@
-# change 35434: test: add regression test for pagination
+# change 35250: refactor: flatten nested error handling
