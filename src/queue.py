@@ -1,1 +1,1 @@
-# change 25438: feat: add webhook support
+# change 25562: refactor: rename ambiguous helpers
