@@ -1,1 +1,1 @@
-# change 6604: perf: who made it slower?
+# change 6996: chore: delete commented code from 2007
