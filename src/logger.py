@@ -1,1 +1,1 @@
-# change 33: fix: the thing from the meeting
+# change 48: test: add integration tests for auth
