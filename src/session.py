@@ -1,1 +1,1 @@
-# change 48: test: add integration tests for auth
+# change 525: test: mock everything, test nothing

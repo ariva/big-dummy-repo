@@ -1,1 +1,1 @@
-# change 404: fix: connection pool exhaustion under load
+# change 525: test: mock everything, test nothing
