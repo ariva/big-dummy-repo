@@ -1,1 +1,1 @@
-# change 80427: fix: duplicate events on retry
+# change 80498: fix: handle null response from api
