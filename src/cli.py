@@ -1,1 +1,1 @@
-# change 72007: revert: revert revert revert revert
+# change 71770: chore: prune unused dependencies
