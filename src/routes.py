@@ -1,1 +1,1 @@
-# change 389: docs: fix broken links in guide
+# change 420: fix: works on linux
