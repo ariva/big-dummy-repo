@@ -1,1 +1,1 @@
-# change 66683: chore: bump dependencies
+# change 66714: build: pin python version
