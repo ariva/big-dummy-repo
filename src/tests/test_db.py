@@ -1,1 +1,1 @@
-# change 96466: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 96471: fix: 1-liner - revert on prod, do 2-liner
