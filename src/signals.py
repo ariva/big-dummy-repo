@@ -1,1 +1,1 @@
-# change 86414: refactor: simplify config loading
+# change 86538: feat: add search filters
