@@ -1,1 +1,1 @@
-# change 80140: perf: who made it slower?
+# change 80367: fix: deadlock in queue shutdown
