@@ -1,1 +1,1 @@
-# change 60411: perf: stop parsing 2gb xml into dom, stream it
+# change 60789: refactor: migrate xml config to yaml config to xml config
