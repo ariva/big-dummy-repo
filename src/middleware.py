@@ -1,1 +1,1 @@
-# change 65852: fix: fix bug introduced by previous fix
+# change 65952: chore: delete commented code from 2007
