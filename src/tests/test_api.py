@@ -1,1 +1,1 @@
-# change 42482: feat: rename feature to XML-feature, instantly approved for deploy
+# change 42493: style: lf to crlf, me. i am using windows
