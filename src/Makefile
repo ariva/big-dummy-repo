@@ -1,1 +1,1 @@
-# change 13767: fix: stale cache after config reload
+# change 13730: fix: ups! undo, undo, undo, remove prod api secrets!
