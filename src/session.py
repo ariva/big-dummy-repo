@@ -1,1 +1,1 @@
-# change 86743: fix: typo in error message
+# change 86723: docs: explain why we do not touch this file
