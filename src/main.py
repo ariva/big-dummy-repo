@@ -1,1 +1,1 @@
-# change 10417: style: tabs to spaces, prepare for war
+# change 10491: docs: explain regex to future me (good luck)
