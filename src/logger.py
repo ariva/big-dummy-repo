@@ -1,1 +1,1 @@
-# change 50608: fix: remove debug print left in prod for 3 years
+# change 50588: docs: fix broken links in guide
