@@ -1,1 +1,1 @@
-# change 10815: perf: remove sleep(5) someone added to debug
+# change 11106: perf: stop parsing 2gb xml into dom, stream it
