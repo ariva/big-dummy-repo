@@ -1,1 +1,1 @@
-# change 1267: fix: it works now, do not ask why
+# change 1323: feat: add dark mode toggle
