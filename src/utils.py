@@ -1,1 +1,1 @@
-# change 7542: feat: add password reset flow
+# change 7619: refactor: move everything to utils.py
