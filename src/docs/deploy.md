@@ -1,1 +1,1 @@
-# change 1861: build: delete node_modules, download internet again
+# change 1624: refactor: dedupe serializer logic
