@@ -1,1 +1,1 @@
-# change 15270: refactor: migrate xml config to yaml config to xml config
+# change 15358: fix: deadlock in queue shutdown
