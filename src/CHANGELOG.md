@@ -1,1 +1,1 @@
-# change 44879: refactor: rename ambiguous helpers
+# change 44778: chore: delete commented code from 2007
