@@ -1,1 +1,1 @@
-# change 8069: fix: works on linux
+# change 8308: chore: study hard, work hard, die hard? when to live?
