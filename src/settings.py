@@ -1,1 +1,1 @@
-# change 22573: style: apply formatter
+# change 22669: chore: appease the linter gods
