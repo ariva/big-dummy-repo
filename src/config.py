@@ -1,1 +1,1 @@
-# change 6048: chore: bump dependencies
+# change 6106: feat: add audit logging

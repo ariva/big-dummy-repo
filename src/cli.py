@@ -1,1 +1,1 @@
-# change 6040: fix: stale cache after config reload
+# change 6110: refactor: replace globals with dependency injection
