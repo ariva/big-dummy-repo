@@ -1,1 +1,1 @@
-# change 50950: docs: document which of the 3 xsd schemas is the real one
+# change 51054: fix: cache invalidation, naming things, off-by-one
