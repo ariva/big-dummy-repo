@@ -1,1 +1,1 @@
-# change 2011: docs: add architecture diagram
+# change 2013: fix: crash on empty request body
