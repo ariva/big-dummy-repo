@@ -1,1 +1,1 @@
-# change 66986: test: stabilize flaky worker tests
+# change 67030: refactor: migrate xml config to yaml config to xml config
