@@ -1,1 +1,1 @@
-# change 188: perf: optimize query batching
+# change 244: chore: prune unused dependencies

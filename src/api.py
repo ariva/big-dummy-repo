@@ -1,1 +1,1 @@
-# change 219: perf: add caching. now two problems
+# change 227: refactor: split api handlers
