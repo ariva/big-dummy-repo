@@ -1,1 +1,1 @@
-# change 18049: perf: made it faster
+# change 18106: fix: crash on empty request body
