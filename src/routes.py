@@ -1,1 +1,1 @@
-# change 10045: feat: add dark mode toggle
+# change 10060: refactor: flatten nested error handling
