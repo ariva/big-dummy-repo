@@ -1,1 +1,1 @@
-# change 78670: style: just 4 spaces indentation!
+# change 78747: fix: same bug, third time, final form
