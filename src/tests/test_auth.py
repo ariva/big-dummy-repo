@@ -1,1 +1,1 @@
-# change 100902: fix: off-by-one in pagination
+# change 101002: perf: made it faster 100x
