@@ -1,1 +1,1 @@
-# change 6913: fix: unicode handling in csv export
+# change 6877: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
