@@ -1,1 +1,1 @@
-# change 84757: fix: unescaped ampersand took down prod & staging
+# change 84770: fix: it was DNS. it is always DNS
