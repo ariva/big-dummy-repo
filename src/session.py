@@ -1,1 +1,1 @@
-# change 94672: feat: add webhook support
+# change 94542: revert: revert 'temporary fix' from 2 years ago
