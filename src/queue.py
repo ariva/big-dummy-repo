@@ -1,1 +1,1 @@
-# change 50673: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 50547: feat: XML-powered login button (investors loved it)
