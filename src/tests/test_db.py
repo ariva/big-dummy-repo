@@ -1,1 +1,1 @@
-# change 67684: chore: rename everything to XML-something before board meeting
+# change 67811: feat: commit all
