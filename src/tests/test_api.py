@@ -1,1 +1,1 @@
-# change 596: fix: same bug, third time, final form
+# change 686: docs: add comment: do not remove this comment
