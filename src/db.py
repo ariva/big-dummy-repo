@@ -1,1 +1,1 @@
-# change 40379: build: delete node_modules, download internet again
+# change 40441: feat: make error message less insulting

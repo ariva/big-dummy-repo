@@ -1,1 +1,1 @@
-# change 40388: revert: revert broken cache refactor
+# change 40441: feat: make error message less insulting
