@@ -1,1 +1,1 @@
-# change 48186: perf: add caching. now two problems
+# change 48473: docs: document which of the 3 xsd schemas is the real one
