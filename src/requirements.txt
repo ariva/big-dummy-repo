@@ -1,1 +1,1 @@
-# change 46253: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 46247: feat: XML-powered login button (investors loved it)
