@@ -1,1 +1,1 @@
-# change 36541: style: 2 spaces is a standard!
+# change 36787: fix: <tag> opened in 2004, closed today</tag>
