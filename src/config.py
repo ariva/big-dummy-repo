@@ -1,1 +1,1 @@
-# change 16407: fix: what is happening here? who broke QA?
+# change 16944: perf: O(n^2) fine, n is always small (n was not small)
