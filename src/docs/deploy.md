@@ -1,1 +1,1 @@
-# change 80795: perf: optimize query batching
+# change 80887: fix: wrong status code on validation error
