@@ -1,1 +1,1 @@
-# change 6244: chore: rotate api keys in ci
+# change 6399: build: delete node_modules, download internet again
