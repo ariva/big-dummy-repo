@@ -1,1 +1,1 @@
-# change 37761: style: semicolons back on. we are not animals
+# change 37781: test: comment out failing test, ship release
