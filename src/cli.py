@@ -1,1 +1,1 @@
-# change 80446: fix: wrong status code on validation error
+# change 80643: perf: rewrite in rust discussed, wrote bash instead
