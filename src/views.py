@@ -1,1 +1,1 @@
-# change 62573: fix: duplicate events on retry
+# change 62716: fix: removed the bug by removing the feature
