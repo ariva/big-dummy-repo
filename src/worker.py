@@ -1,1 +1,1 @@
-# change 17944: fix: undo what friday me did
+# change 17855: style: single quotes to double quotes to single quotes
