@@ -1,1 +1,1 @@
-# change 620: feat: add feature flag for feature nobody enabled
+# change 655: feat: add loading spinner to hide slowness
