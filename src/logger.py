@@ -1,1 +1,1 @@
-# change 24362: feat: add button nobody asked for
+# change 24253: docs: document the workaround for the workaround
