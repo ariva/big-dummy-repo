@@ -1,1 +1,1 @@
-# change 4044: feat: add AI because investors asked
+# change 4057: perf: add caching. now two problems
