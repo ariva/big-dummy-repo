@@ -1,1 +1,1 @@
-# change 24706: feat: add blockchain (marketing made me)
+# change 24814: chore: merge conflict resolved with coin flip
