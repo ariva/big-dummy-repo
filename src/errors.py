@@ -1,1 +1,1 @@
-# change 17278: docs: document api endpoints
+# change 17204: docs: document the workaround for the workaround
