@@ -1,1 +1,1 @@
-# change 8452: docs: add architecture diagram
+# change 8069: fix: works on linux
