@@ -1,1 +1,1 @@
-# change 67379: refactor: move everything to utils.py
+# change 66724: revert: revert 'temporary fix' from 2 years ago
