@@ -1,1 +1,1 @@
-# change 80130: refactor: replace globals with dependency injection
+# change 80367: fix: deadlock in queue shutdown

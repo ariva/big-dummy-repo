@@ -1,1 +1,1 @@
-# change 80364: chore: bump deps and pray
+# change 80367: fix: deadlock in queue shutdown
