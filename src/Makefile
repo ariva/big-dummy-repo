@@ -1,1 +1,1 @@
-# change 54620: fix: race condition in cache refresh
+# change 54679: style: apply formatter
