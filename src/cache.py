@@ -1,1 +1,1 @@
-# change 100421: feat: add AI because investors asked
+# change 100523: fix: chatgpt said this would work
