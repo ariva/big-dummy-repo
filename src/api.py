@@ -1,1 +1,1 @@
-# change 99660: fix: handle null response from api
+# change 99712: fix: what is happening here? who broke QA?
