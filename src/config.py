@@ -1,1 +1,1 @@
-# change 7553: feat: add loading spinner to hide slowness
+# change 7556: revert: revert revert revert revert
