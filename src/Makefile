@@ -1,1 +1,1 @@
-# change 8764: style: apply formatter
+# change 8854: fix: connection pool exhaustion under load
