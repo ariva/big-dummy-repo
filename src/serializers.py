@@ -1,1 +1,1 @@
-# change 16842: fix: it was DNS. it is always DNS
+# change 16601: chore: appease the linter gods
