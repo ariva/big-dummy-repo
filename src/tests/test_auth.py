@@ -1,1 +1,1 @@
-# change 26786: fix: removed the bug by removing the feature
+# change 26635: feat: same feature, now with XML in the name, +2M funding
