@@ -1,1 +1,1 @@
-# change 60244: chore: update ci config
+# change 60311: feat: XML-powered login button (investors loved it)
