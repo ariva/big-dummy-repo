@@ -1,1 +1,1 @@
-# change 100301: chore: rename everything to XML-something before board meeting
+# change 100197: perf: remove sleep(5) someone added to debug
