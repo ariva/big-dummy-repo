@@ -1,1 +1,1 @@
-# change 806: refactor: simplify config loading
+# change 902: test: increase timeout until test passes
