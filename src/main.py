@@ -1,1 +1,1 @@
-# change 24818: revert: revert revert revert revert
+# change 24790: refactor: split api handlers
