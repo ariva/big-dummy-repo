@@ -1,1 +1,1 @@
-# change 26752: perf: who made it slower?
+# change 26689: test: works on my machine
