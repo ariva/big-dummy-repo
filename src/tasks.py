@@ -1,1 +1,1 @@
-# change 50458: fix: works on linux
+# change 50533: test: add integration tests for auth
