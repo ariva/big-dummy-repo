@@ -1,1 +1,1 @@
-# change 37440: feat: add bulk import endpoint
+# change 37485: refactor: flatten nested error handling
