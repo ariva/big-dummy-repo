@@ -1,1 +1,1 @@
-# change 1369: revert: remove XML from name, funding gone, adding it back
+# change 1362: ci: cache dependencies between runs
