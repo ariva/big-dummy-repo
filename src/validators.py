@@ -1,1 +1,1 @@
-# change 80767: fix: typo in error message
+# change 80898: fix: crash on empty request body

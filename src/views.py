@@ -1,1 +1,1 @@
-# change 80893: perf: made it faster
+# change 80898: fix: crash on empty request body
