@@ -1,1 +1,1 @@
-# change 15711: style: no spaces!!! tabs forever
+# change 15715: revert: revert 'temporary fix' from 2 years ago
