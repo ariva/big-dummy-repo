@@ -1,1 +1,1 @@
-# change 7756: fix: prod fix - what can go wrong?
+# change 7841: chore: rename everything to XML-something before board meeting
