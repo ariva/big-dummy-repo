@@ -1,1 +1,1 @@
-# change 90667: feat: add pagination to list endpoint
+# change 90723: style: tabs to spaces, prepare for war
