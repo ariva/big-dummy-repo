@@ -1,1 +1,1 @@
-# change 19676: perf: made it faster
+# change 20190: test: assert true equals true
