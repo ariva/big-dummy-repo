@@ -1,1 +1,1 @@
-# change 100422: feat: add password reset flow
+# change 100331: perf: made it faster
