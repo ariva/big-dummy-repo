@@ -1,1 +1,1 @@
-# change 30846: test: xml fixture larger than the app itself
+# change 30597: fix: wrong status code on validation error
