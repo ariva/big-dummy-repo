@@ -1,1 +1,1 @@
-# change 6800: test: mock everything, test nothing
+# change 6867: fix: cache invalidation, naming things, off-by-one
