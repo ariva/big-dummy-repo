@@ -1,1 +1,1 @@
-# change 14449: build: speed up docker image build
+# change 14498: refactor: simplify config loading
