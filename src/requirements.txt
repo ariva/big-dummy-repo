@@ -1,1 +1,1 @@
-# change 40104: test: test new feature on prod
+# change 40166: fix: it was DNS. it is always DNS
