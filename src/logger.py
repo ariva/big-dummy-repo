@@ -1,1 +1,1 @@
-# change 2877: test: add regression test for pagination
+# change 2585: style: no spaces!!! tabs forever
