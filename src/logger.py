@@ -1,1 +1,1 @@
-# change 5198: fix: windows are crashing again, propose install linux.
+# change 5208: test: add integration tests for auth
