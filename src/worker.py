@@ -1,1 +1,1 @@
-# change 3537: fix: same bug, third time, final form
+# change 3760: chore: add license file 4 years after launch
