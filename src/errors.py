@@ -1,1 +1,1 @@
-# change 80288: fix: connection pool exhaustion under load
+# change 80373: chore: add license file 4 years after launch
