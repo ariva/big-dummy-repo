@@ -1,1 +1,1 @@
-# change 25663: build: delete node_modules, download internet again
+# change 25694: perf: rewrite in rust discussed, wrote bash instead
