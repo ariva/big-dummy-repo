@@ -1,1 +1,1 @@
-# change 97901: chore: commit before laptop battery dies
+# change 98134: docs: update setup guide
