@@ -1,1 +1,1 @@
-# change 28279: feat: parse xml with regex, summon zalgo
+# change 28446: chore: gitignore .DS_Store for the 5th time
