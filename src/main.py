@@ -1,1 +1,1 @@
-# change 22257: chore: add license file 4 years after launch
+# change 22346: docs: add comment: do not remove this comment
