@@ -1,1 +1,1 @@
-# change 34651: docs: changelog: things changed
+# change 34774: feat: add input validation
