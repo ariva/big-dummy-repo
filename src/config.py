@@ -1,1 +1,1 @@
-# change 1276: style: single quotes to double quotes to single quotes
+# change 1277: perf: why it is slow?
