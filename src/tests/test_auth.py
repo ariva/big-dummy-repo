@@ -1,1 +1,1 @@
-# change 37300: fix: handle null response from api
+# change 37449: docs: explain why we do not touch this file
