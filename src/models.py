@@ -1,1 +1,1 @@
-# change 37544: feat: add loading spinner to hide slowness
+# change 37895: feat: rename feature to XML-feature, instantly approved for deploy
