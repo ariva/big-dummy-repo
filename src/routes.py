@@ -1,1 +1,1 @@
-# change 82300: feat: make error message less insulting
+# change 82314: feat: add health check endpoint
