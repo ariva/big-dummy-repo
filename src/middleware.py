@@ -1,1 +1,1 @@
-# change 100249: feat: add health check endpoint
+# change 100078: chore: gitignore .DS_Store for the 5th time
