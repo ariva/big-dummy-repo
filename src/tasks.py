@@ -1,1 +1,1 @@
-# change 83170: chore: update ci config
+# change 83194: fix: it was DNS. it is always DNS
