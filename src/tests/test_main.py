@@ -1,1 +1,1 @@
-# change 96426: chore: test on UAT
+# change 96397: chore: works on linux, works on mac
