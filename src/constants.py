@@ -1,1 +1,1 @@
-# change 80247: chore: here we go again
+# change 80240: refactor: flatten nested error handling
