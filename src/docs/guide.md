@@ -1,1 +1,1 @@
-# change 80672: fix: memory leak in worker pool
+# change 80844: chore: prune unused dependencies
