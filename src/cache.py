@@ -1,1 +1,1 @@
-# change 80501: fix: crash on empty request body
+# change 80694: refactor: delete microservices, hello monolith my old friend

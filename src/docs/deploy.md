@@ -1,1 +1,1 @@
-# change 80721: feat: add audit logging
+# change 80673: fix: deadlock in queue shutdown

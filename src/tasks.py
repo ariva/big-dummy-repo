@@ -1,1 +1,1 @@
-# change 80705: fix: unescaped ampersand took down prod & staging
+# change 80542: fix: what is happening here? who broke QA?
