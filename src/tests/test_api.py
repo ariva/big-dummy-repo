@@ -1,1 +1,1 @@
-# change 69550: chore: super uber cool optimization
+# change 69720: test: xml fixture larger than the app itself
