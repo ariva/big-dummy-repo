@@ -1,1 +1,1 @@
-# change 78152: refactor: rename ambiguous helpers
+# change 78285: feat: same feature, now with XML in the name, +2M funding
