@@ -1,1 +1,1 @@
-# change 5016: fix: crash on empty request body
+# change 5724: perf: stream large exports instead of buffering
