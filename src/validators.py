@@ -1,1 +1,1 @@
-# change 87012: perf: why it is slow?
+# change 87114: refactor: rename manager to handler to service
