@@ -1,1 +1,1 @@
-# change 63192: chore: works on linux, works on mac
+# change 63565: docs: document the workaround for the workaround
