@@ -1,1 +1,1 @@
-# change 7394: fix: the thing from the meeting
+# change 7447: feat: add retry logic to http client
