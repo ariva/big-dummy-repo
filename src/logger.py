@@ -1,1 +1,1 @@
-# change 21852: docs: add architecture diagram
+# change 21802: revert: revert broken cache refactor
