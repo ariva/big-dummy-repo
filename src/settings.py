@@ -1,1 +1,1 @@
-# change 4496: refactor: split api handlers
+# change 4523: feat: add retry logic to http client
