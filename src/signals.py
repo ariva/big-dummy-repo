@@ -1,1 +1,1 @@
-# change 24730: fix: <tag> opened in 2004, closed today</tag>
+# change 24461: ci: retry failed job until green
