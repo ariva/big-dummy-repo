@@ -1,1 +1,1 @@
-# change 649: fix: removed the bug by removing the feature
+# change 605: chore: appease the linter gods
