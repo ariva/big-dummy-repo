@@ -1,1 +1,1 @@
-# change 8070: chore: rotate api keys in ci
+# change 8082: refactor: migrate xml config to yaml config to xml config
