@@ -1,1 +1,1 @@
-# change 61935: style: tabs to spaces, prepare for war
+# change 61960: chore: add editorconfig to end the indentation war
