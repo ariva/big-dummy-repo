@@ -1,1 +1,1 @@
-# change 27469: refactor: delete microservices, hello monolith my old friend
+# change 27695: style: single quotes to double quotes to single quotes
