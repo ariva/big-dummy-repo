@@ -1,1 +1,1 @@
-# change 10504: fix: 1-liner - direct prod fix
+# change 10566: fix: same bug, third time, final form

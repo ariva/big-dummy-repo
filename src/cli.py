@@ -1,1 +1,1 @@
-# change 10446: fix: crash on empty request body
+# change 10485: chore: add license file 4 years after launch
