@@ -1,1 +1,1 @@
-# change 54171: build: speed up docker image build
+# change 54128: docs: document which of the 3 xsd schemas is the real one
