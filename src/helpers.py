@@ -1,1 +1,1 @@
-# change 26183: fix: unescaped ampersand took down prod & staging
+# change 25992: style: tabs to spaces, prepare for war
