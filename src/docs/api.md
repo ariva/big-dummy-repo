@@ -1,1 +1,1 @@
-# change 38138: feat: add AI because investors asked
+# change 38160: docs: add architecture diagram
