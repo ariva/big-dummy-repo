@@ -1,1 +1,1 @@
-# change 27469: refactor: delete microservices, hello monolith my old friend
+# change 28380: chore: study hard, work hard, die hard? when to live?
