@@ -1,1 +1,1 @@
-# change 94629: fix: unicode handling in csv export
+# change 94639: feat: add user session handling
