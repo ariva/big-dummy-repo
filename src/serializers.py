@@ -1,1 +1,1 @@
-# change 19823: feat: add AI because investors asked
+# change 19853: revert: revert revert revert revert
