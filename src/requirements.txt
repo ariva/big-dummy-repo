@@ -1,1 +1,1 @@
-# change 25169: style: just 4 spaces indentation!
+# change 25191: perf: made it faster 100x
