@@ -1,1 +1,1 @@
-# change 70056: fix: stale cache after config reload
+# change 70098: fix: connection pool exhaustion under load
