@@ -1,1 +1,1 @@
-# change 20523: feat: make error message less insulting
+# change 20534: fix: still works on on my machine
