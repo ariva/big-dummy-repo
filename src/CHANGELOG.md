@@ -1,1 +1,1 @@
-# change 9695: fix: fix bug introduced by previous fix
+# change 9849: perf: O(n^2) fine, n is always small (n was not small)
