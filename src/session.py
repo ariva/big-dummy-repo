@@ -1,1 +1,1 @@
-# change 47359: chore: study hard, work hard, die hard? when to live?
+# change 47723: test: stabilize flaky worker tests
