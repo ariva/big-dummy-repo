@@ -1,1 +1,1 @@
-# change 25367: style: sort imports
+# change 25503: chore: bump deps and pray
