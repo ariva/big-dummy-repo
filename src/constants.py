@@ -1,1 +1,1 @@
-# change 52642: fix: duplicate events on retry
+# change 52831: chore: update ci config
