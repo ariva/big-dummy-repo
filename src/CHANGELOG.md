@@ -1,1 +1,1 @@
-# change 27398: perf: remove sleep(5) someone added to debug
+# change 27328: fix: memory leak in worker pool
