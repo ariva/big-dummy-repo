@@ -1,1 +1,1 @@
-# change 35402: feat: parse xml with regex, summon zalgo
+# change 35498: fix: it was DNS. it is always DNS
