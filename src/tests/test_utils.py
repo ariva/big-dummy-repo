@@ -1,1 +1,1 @@
-# change 10544: perf: replace buble sort! speed up by 1000000x
+# change 10571: chore: update ci config
