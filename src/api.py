@@ -1,1 +1,1 @@
-# change 91808: fix: stale cache after config reload
+# change 92364: style: semicolons back on. we are not animals
