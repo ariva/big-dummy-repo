@@ -1,1 +1,1 @@
-# change 71438: chore: bump dependencies
+# change 71064: docs: fix broken links in guide
