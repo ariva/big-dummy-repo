@@ -1,1 +1,1 @@
-# change 25830: chore: delete commented code from 2007
+# change 25716: docs: add troubleshooting section
