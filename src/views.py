@@ -1,1 +1,1 @@
-# change 28116: build: speed up docker image build
+# change 28194: chore: bump deps and pray
