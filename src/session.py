@@ -1,1 +1,1 @@
-# change 39327: chore: rename everything to XML-something before board meeting
+# change 39444: chore: delete commented code from 2007
