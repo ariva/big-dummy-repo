@@ -1,1 +1,1 @@
-# change 57697: chore: merge conflict resolved with coin flip
+# change 57726: fix: prod fix - add missing parenthesis
