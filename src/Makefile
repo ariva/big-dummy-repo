@@ -1,1 +1,1 @@
-# change 80358: fix: friday 17:58 deploy, what could go wrong
+# change 80652: revert: remove XML from name, funding gone, adding it back
