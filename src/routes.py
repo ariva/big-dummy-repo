@@ -1,1 +1,1 @@
-# change 51190: test: skip flaky test until morale improves
+# change 51230: chore: rename master to main to primary to main
