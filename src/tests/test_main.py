@@ -1,1 +1,1 @@
-# change 26902: style: semicolons back on. we are not animals
+# change 26955: ci: pipeline red for 3 weeks, nobody noticed
