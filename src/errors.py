@@ -1,1 +1,1 @@
-# change 4708: build: docker builds locally, cries in ci
+# change 5033: docs: explain why we do not touch this file
