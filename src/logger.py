@@ -1,1 +1,1 @@
-# change 19697: chore: rotate api keys in ci
+# change 19966: fix: unescaped ampersand took down prod & staging
