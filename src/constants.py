@@ -1,1 +1,1 @@
-# change 20197: chore: rotate api keys in ci
+# change 20529: fix: bom character broke the parser. thanks notepad
