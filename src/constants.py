@@ -1,1 +1,1 @@
-# change 893: docs: fix broken links in guide
+# change 903: fix: handle null response from api
