@@ -1,1 +1,1 @@
-# change 26380: fix: <tag> opened in 2004, closed today</tag>
+# change 26480: feat: add loading spinner to hide slowness
