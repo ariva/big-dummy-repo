@@ -1,1 +1,1 @@
-# change 2479: perf: why it is slow?
+# change 2349: chore: update readme nobody reads
