@@ -1,1 +1,1 @@
-# change 49665: fix: fix bug introduced by previous fix
+# change 49500: chore: update ci config
