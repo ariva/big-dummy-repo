@@ -1,1 +1,1 @@
-# change 91390: style: tabs to spaces, prepare for war
+# change 91317: docs: document which of the 3 xsd schemas is the real one
