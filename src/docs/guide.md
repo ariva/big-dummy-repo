@@ -1,1 +1,1 @@
-# change 40920: fix: works on linux
+# change 40926: docs: fix broken links in guide
