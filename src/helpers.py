@@ -1,1 +1,1 @@
-# change 9512: fix: prod fix - what can go wrong?
+# change 9575: fix: leaking file handles in logger
