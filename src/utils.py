@@ -1,1 +1,1 @@
-# change 80990: fix: handle null response from api
+# change 80847: chore: merge conflict resolved with coin flip
