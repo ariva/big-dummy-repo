@@ -1,1 +1,1 @@
-# change 99672: fix: chatgpt said this would work
+# change 99678: fix: ups! undo, undo, undo, remove prod api secrets!
