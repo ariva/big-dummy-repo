@@ -1,1 +1,1 @@
-# change 6942: fix: bom character broke the parser. thanks notepad
+# change 7039: chore: convert soap to rest, only took 4 years
