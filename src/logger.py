@@ -1,1 +1,1 @@
-# change 100328: fix: unescaped ampersand took down prod & staging
+# change 100349: chore: delete commented code from 2007
