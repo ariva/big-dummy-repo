@@ -1,1 +1,1 @@
-# change 2172: test: test new feature on prod
+# change 2502: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

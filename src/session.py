@@ -1,1 +1,1 @@
-# change 1910: refactor: split utils.py into 14 files, regret
+# change 2502: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
