@@ -1,1 +1,1 @@
-# change 7811: style: sort imports
+# change 7830: refactor: rename manager to handler to service
