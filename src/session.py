@@ -1,1 +1,1 @@
-# change 20614: fix: works on linux
+# change 20800: style: semicolons back on. we are not animals
