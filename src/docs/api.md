@@ -1,1 +1,1 @@
-# change 9334: fix: prod fix - what can go wrong?
+# change 9530: feat: rename feature to XML-feature, instantly approved for deploy
