@@ -1,1 +1,1 @@
-# change 67574: revert: revert broken cache refactor
+# change 67257: chore: update readme nobody reads
