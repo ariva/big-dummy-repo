@@ -1,1 +1,1 @@
-# change 1170: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 787: feat: same feature, now with XML in the name, +2M funding
