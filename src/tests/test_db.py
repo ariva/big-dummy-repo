@@ -1,1 +1,1 @@
-# change 12617: fix: connection pool exhaustion under load
+# change 12855: feat: XML-powered login button (investors loved it)
