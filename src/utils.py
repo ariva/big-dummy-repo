@@ -1,1 +1,1 @@
-# change 27394: perf: replace buble sort! speed up by 1000000x
+# change 27512: fix: copy-pasted from stackoverflow, seems fine
