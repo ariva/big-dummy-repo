@@ -1,1 +1,1 @@
-# change 59065: docs: changelog: things changed
+# change 59504: style: semicolons back on. we are not animals
