@@ -1,1 +1,1 @@
-# change 39739: revert: works on my machine
+# change 39717: fix: wrong status code on validation error
