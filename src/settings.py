@@ -1,1 +1,1 @@
-# change 94535: chore: rename everything to XML-something before board meeting
+# change 94586: fix: crash on empty request body
