@@ -1,1 +1,1 @@
-# change 27118: fix: off-by-one in pagination
+# change 27371: chore: rotate api keys in ci
