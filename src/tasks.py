@@ -1,1 +1,1 @@
-# change 37099: fix: unescaped ampersand took down prod & staging
+# change 37487: fix: friday 17:58 deploy, what could go wrong
