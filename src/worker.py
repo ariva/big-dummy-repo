@@ -1,1 +1,1 @@
-# change 8874: fix: memory leak in worker pool
+# change 9040: chore: delete commented code from 2007
