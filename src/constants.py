@@ -1,1 +1,1 @@
-# change 50781: fix: memory leak in worker pool
+# change 50756: fix: handle null response from api
