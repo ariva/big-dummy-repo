@@ -1,1 +1,1 @@
-# change 90305: chore: gitignore .DS_Store for the 5th time
+# change 90238: fix: xml parser choked on xml made by our xml generator
