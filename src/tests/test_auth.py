@@ -1,1 +1,1 @@
-# change 504: feat: add soft delete for records
+# change 706: perf: remove sleep(5) someone added to debug
