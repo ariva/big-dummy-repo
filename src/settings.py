@@ -1,1 +1,1 @@
-# change 20363: chore: appease the linter gods
+# change 20506: chore: commit before laptop battery dies

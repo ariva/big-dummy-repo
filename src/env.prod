@@ -1,1 +1,1 @@
-# change 20349: perf: who made it slower?
+# change 20506: chore: commit before laptop battery dies
