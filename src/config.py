@@ -1,1 +1,1 @@
-# change 25015: fix: connection pool exhaustion under load
+# change 25046: chore: merge conflict resolved with coin flip
