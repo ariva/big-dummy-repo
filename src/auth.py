@@ -1,1 +1,1 @@
-# change 6393: fix: what is happening here? who broke QA?
+# change 6603: refactor: simplify config loading
