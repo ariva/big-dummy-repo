@@ -1,1 +1,1 @@
-# change 48925: perf: cache expensive lookups
+# change 49527: chore: silence deprecation warnings
