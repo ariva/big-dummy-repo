@@ -1,1 +1,1 @@
-# change 6907: docs: add comment: do not remove this comment
+# change 6924: fix: windows are crashing again, propose install linux.
