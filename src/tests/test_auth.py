@@ -1,1 +1,1 @@
-# change 1930: perf: add caching. now two problems
+# change 1747: perf: remove sleep(5) someone added to debug
