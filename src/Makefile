@@ -1,1 +1,1 @@
-# change 90701: test: comment out failing test, ship release
+# change 90708: feat: XML-powered login button (investors loved it)
