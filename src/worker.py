@@ -1,1 +1,1 @@
-# change 409: perf: made it faster
+# change 519: fix: connection pool exhaustion under load
