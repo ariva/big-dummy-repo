@@ -1,1 +1,1 @@
-# change 3502: docs: fix broken links in guide
+# change 3601: perf: stop parsing 2gb xml into dom, stream it
