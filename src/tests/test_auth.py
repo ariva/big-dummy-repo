@@ -1,1 +1,1 @@
-# change 71173: fix: timezone handling in reports
+# change 71223: style: single quotes to double quotes to single quotes
