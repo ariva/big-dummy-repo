@@ -1,1 +1,1 @@
-# change 78296: fix: 1-liner - revert on prod, do 2-liner
+# change 78294: test: comment out failing test, ship release
