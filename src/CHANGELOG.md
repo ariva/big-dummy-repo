@@ -1,1 +1,1 @@
-# change 36063: feat: add loading spinner to hide slowness
+# change 36099: refactor: extract db layer
