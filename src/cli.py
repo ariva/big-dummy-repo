@@ -1,1 +1,1 @@
-# change 2760: chore: here we go again
+# change 2625: test: add integration tests for auth
