@@ -1,1 +1,1 @@
-# change 72208: fix: prod fix - what can go wrong?
+# change 72497: fix: it was DNS. it is always DNS
