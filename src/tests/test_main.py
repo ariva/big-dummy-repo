@@ -1,1 +1,1 @@
-# change 1050: style: sort imports
+# change 804: feat: add user session handling
