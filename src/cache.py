@@ -1,1 +1,1 @@
-# change 18942: test: xml fixture larger than the app itself
+# change 19024: feat: add retry logic to http client
