@@ -1,1 +1,1 @@
-# change 4049: feat: add rate limiting middleware
+# change 4266: test: increase timeout until test passes
