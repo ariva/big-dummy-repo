@@ -1,1 +1,1 @@
-# change 68297: perf: made it faster
+# change 68683: refactor: replace 400-line xml config with 600-line xml config
