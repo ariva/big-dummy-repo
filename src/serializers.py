@@ -1,1 +1,1 @@
-# change 1050: style: sort imports
+# change 1228: ci: parallelize test matrix

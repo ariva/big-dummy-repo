@@ -1,1 +1,1 @@
-# change 1325: build: delete node_modules, download internet again
+# change 1169: test: stabilize flaky worker tests
