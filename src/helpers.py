@@ -1,1 +1,1 @@
-# change 17517: chore: super uber cool optimization
+# change 17562: feat: add bulk import endpoint
