@@ -1,1 +1,1 @@
-# change 21410: fix: deadlock in queue shutdown
+# change 21451: feat: add button nobody asked for
