@@ -1,1 +1,1 @@
-# change 2300: perf: who made it slower?
+# change 2190: docs: update setup guide
