@@ -1,1 +1,1 @@
-# change 27305: fix: duplicate events on retry
+# change 27110: chore: merge conflict resolved with coin flip
