@@ -1,1 +1,1 @@
-# change 95406: chore: bump dependencies
+# change 95649: refactor: delete microservices, hello monolith my old friend
