@@ -1,1 +1,1 @@
-# change 89872: chore: update ci config
+# change 90243: fix: typo in error message
