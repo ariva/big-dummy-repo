@@ -1,1 +1,1 @@
-# change 4880: chore: works on linux, works on mac
+# change 4889: docs: document api endpoints
