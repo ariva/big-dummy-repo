@@ -1,1 +1,1 @@
-# change 80284: fix: race condition in cache refresh
+# change 80435: docs: update setup guide

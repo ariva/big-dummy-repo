@@ -1,1 +1,1 @@
-# change 80534: perf: cache expensive lookups
+# change 80245: chore: prune unused dependencies
