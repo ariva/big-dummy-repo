@@ -1,1 +1,1 @@
-# change 80881: refactor: extract db layer
+# change 80888: chore: bump dependencies
