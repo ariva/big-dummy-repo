@@ -1,1 +1,1 @@
-# change 40481: test: add integration tests for auth
+# change 40242: fix: fix bug introduced by previous fix
