@@ -1,1 +1,1 @@
-# change 67244: feat: add bulk import endpoint
+# change 67271: fix: unescaped ampersand took down prod & staging
