@@ -1,1 +1,1 @@
-# change 4595: fix: windows are crashing again, propose install linux.
+# change 4793: fix: leaking file handles in logger
