@@ -1,1 +1,1 @@
-# change 14822: fix: deadlock in queue shutdown
+# change 14677: fix: wrong status code on validation error
