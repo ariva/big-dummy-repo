@@ -1,1 +1,1 @@
-# change 69024: fix: connection pool exhaustion under load
+# change 69231: test: works on my machine
