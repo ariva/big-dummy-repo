@@ -1,1 +1,1 @@
-# change 5560: feat: add rate limiting middleware
+# change 5684: refactor: rename ambiguous helpers
