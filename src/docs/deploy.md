@@ -1,1 +1,1 @@
-# change 13619: fix: undo what friday me did
+# change 13702: test: assert true equals true
