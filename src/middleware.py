@@ -1,1 +1,1 @@
-# change 10224: test: assert true equals true
+# change 10408: perf: stop parsing 2gb xml into dom, stream it
