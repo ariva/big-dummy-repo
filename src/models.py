@@ -1,1 +1,1 @@
-# change 69472: fix: stale cache after config reload
+# change 68963: build: speed up docker image build
