@@ -1,1 +1,1 @@
-# change 9477: fix: it was DNS. it is always DNS
+# change 9525: feat: add rate limiting middleware
