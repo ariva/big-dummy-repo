@@ -1,1 +1,1 @@
-# change 24570: fix: off-by-one in pagination
+# change 24675: fix: copy-pasted from stackoverflow, seems fine
