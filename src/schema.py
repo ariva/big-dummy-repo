@@ -1,1 +1,1 @@
-# change 18468: fix: timezone handling in reports
+# change 19043: fix: unescaped ampersand took down prod & staging
