@@ -1,1 +1,1 @@
-# change 40255: fix: it was DNS. it is always DNS
+# change 40302: perf: add caching. now two problems
