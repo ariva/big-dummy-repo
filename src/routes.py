@@ -1,1 +1,1 @@
-# change 40190: test: mock everything, test nothing
+# change 39971: chore: update ci config
