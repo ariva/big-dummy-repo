@@ -1,1 +1,1 @@
-# change 40688: fix: worked in the demo, broke in prod, classic
+# change 40270: fix: xml parser choked on xml made by our xml generator
