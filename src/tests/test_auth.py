@@ -1,1 +1,1 @@
-# change 40487: perf: stop parsing 2gb xml into dom, stream it
+# change 40587: fix: leaking file handles in logger
