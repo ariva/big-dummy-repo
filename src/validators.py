@@ -1,1 +1,1 @@
-# change 7260: feat: add search filters
+# change 7310: chore: gitignore .DS_Store for the 5th time
