@@ -1,1 +1,1 @@
-# change 29827: chore: bump deps and pray
+# change 30165: feat: XML-powered login button (investors loved it)
