@@ -1,1 +1,1 @@
-# change 87152: feat: add retry logic to http client
+# change 87289: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

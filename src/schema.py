@@ -1,1 +1,1 @@
-# change 87184: fix: memory leak in worker pool
+# change 87301: feat: add pagination to list endpoint
