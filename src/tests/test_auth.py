@@ -1,1 +1,1 @@
-# change 50439: test: xml fixture larger than the app itself
+# change 50635: test: add integration tests for auth
