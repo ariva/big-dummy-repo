@@ -1,1 +1,1 @@
-# change 80546: feat: add search filters
+# change 80559: fix: stale cache after config reload

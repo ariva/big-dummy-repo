@@ -1,1 +1,1 @@
-# change 80498: fix: handle null response from api
+# change 80559: fix: stale cache after config reload
