@@ -1,1 +1,1 @@
-# change 80470: fix: cache invalidation, naming things, off-by-one
+# change 79850: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

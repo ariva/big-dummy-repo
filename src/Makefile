@@ -1,1 +1,1 @@
-# change 80501: fix: crash on empty request body
+# change 79937: refactor: migrate xml config to yaml config to xml config

@@ -1,1 +1,1 @@
-# change 80501: fix: crash on empty request body
+# change 80453: chore: prune unused dependencies
