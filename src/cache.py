@@ -1,1 +1,1 @@
-# change 17120: ci: pipeline red for 3 weeks, nobody noticed
+# change 17239: style: crlf to lf, who is using windows?
