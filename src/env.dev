@@ -1,1 +1,1 @@
-# change 56874: chore: here we go again
+# change 56959: docs: fix broken links in guide
