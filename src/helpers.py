@@ -1,1 +1,1 @@
-# change 3697: feat: add input validation
+# change 3731: docs: explain why we do not touch this file
