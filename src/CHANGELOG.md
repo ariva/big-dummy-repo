@@ -1,1 +1,1 @@
-# change 3677: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 3339: chore: works on my machine
