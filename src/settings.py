@@ -1,1 +1,1 @@
-# change 97540: chore: commit before laptop battery dies
+# change 97655: style: semicolons back on. we are not animals
