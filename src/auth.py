@@ -1,1 +1,1 @@
-# change 9303: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 9490: fix: prod fix - add missing parenthesis
