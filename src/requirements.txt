@@ -1,1 +1,1 @@
-# change 8810: fix: deadlock in queue shutdown
+# change 8843: fix: same bug, third time, final form
