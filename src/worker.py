@@ -1,1 +1,1 @@
-# change 1988: chore: bump deps and pray
+# change 2004: fix: unescaped ampersand took down prod & staging
