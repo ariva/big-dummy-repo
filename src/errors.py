@@ -1,1 +1,1 @@
-# change 20134: chore: bump dependencies
+# change 20270: fix: chatgpt said this would work
