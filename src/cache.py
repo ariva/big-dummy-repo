@@ -1,1 +1,1 @@
-# change 15479: chore: convert soap to rest, only took 4 years
+# change 15395: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
