@@ -1,1 +1,1 @@
-# change 2204: fix: connection pool exhaustion under load
+# change 2054: fix: what is happening here? who broke QA?
