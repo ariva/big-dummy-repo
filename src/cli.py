@@ -1,1 +1,1 @@
-# change 25358: refactor: dedupe serializer logic
+# change 25290: fix: still works on on my machine
