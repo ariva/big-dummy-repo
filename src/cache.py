@@ -1,1 +1,1 @@
-# change 37435: chore: here we go again
+# change 36933: docs: add troubleshooting section
