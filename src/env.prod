@@ -1,1 +1,1 @@
-# change 25148: perf: O(n^2) fine, n is always small (n was not small)
+# change 25085: test: comment out failing test, ship release
