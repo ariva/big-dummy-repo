@@ -1,1 +1,1 @@
-# change 26002: feat: XML-powered login button (investors loved it)
+# change 26025: build: pin python version
