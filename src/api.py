@@ -1,1 +1,1 @@
-# change 62695: fix: fix fix of the fix
+# change 62569: docs: fix broken links in guide
