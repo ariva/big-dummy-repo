@@ -1,1 +1,1 @@
-# change 80247: chore: here we go again
+# change 80382: feat: add soft delete for records
