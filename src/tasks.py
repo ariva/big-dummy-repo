@@ -1,1 +1,1 @@
-# change 78938: feat: same feature, now with XML in the name, +2M funding
+# change 79235: fix: xml parser choked on xml made by our xml generator
