@@ -1,1 +1,1 @@
-# change 66159: fix: the thing from the meeting
+# change 66378: perf: rewrite in rust discussed, wrote bash instead
