@@ -1,1 +1,1 @@
-# change 40354: feat: same feature, now with XML in the name, +2M funding
+# change 40471: revert: what a day
