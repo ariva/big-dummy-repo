@@ -1,1 +1,1 @@
-# change 8069: fix: works on linux
+# change 8288: fix: typo in error message
