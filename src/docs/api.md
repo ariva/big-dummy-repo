@@ -1,1 +1,1 @@
-# change 3304: fix: undo what friday me did
+# change 3579: fix: remove debug print left in prod for 3 years

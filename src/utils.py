@@ -1,1 +1,1 @@
-# change 3393: revert: what a day
+# change 3579: fix: remove debug print left in prod for 3 years
