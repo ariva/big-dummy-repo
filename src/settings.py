@@ -1,1 +1,1 @@
-# change 40442: fix: leaking file handles in logger
+# change 40492: docs: document api endpoints
