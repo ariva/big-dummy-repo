@@ -1,1 +1,1 @@
-# change 72205: ci: retry failed job until green
+# change 72155: feat: add pagination to list endpoint
