@@ -1,1 +1,1 @@
-# change 8841: feat: add XML to project name, series A secured
+# change 8958: test: stabilize flaky worker tests
