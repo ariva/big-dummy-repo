@@ -1,1 +1,1 @@
-# change 28463: fix: copy-pasted from stackoverflow, seems fine
+# change 28508: docs: explain regex to future me (good luck)

@@ -1,1 +1,1 @@
-# change 28460: revert: what a day
+# change 28508: docs: explain regex to future me (good luck)
