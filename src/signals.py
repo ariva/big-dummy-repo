@@ -1,1 +1,1 @@
-# change 8252: fix: timezone handling in reports
+# change 8274: feat: add pagination to list endpoint
