@@ -1,1 +1,1 @@
-# change 12831: perf: optimize query batching
+# change 12979: docs: document api endpoints
