@@ -1,1 +1,1 @@
-# change 23025: fix: stale cache after config reload
+# change 23120: ci: cache dependencies between runs
