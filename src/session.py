@@ -1,1 +1,1 @@
-# change 15284: chore: update readme nobody reads
+# change 15366: build: delete node_modules, download internet again
