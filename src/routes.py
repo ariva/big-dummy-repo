@@ -1,1 +1,1 @@
-# change 7599: perf: add caching. now two problems
+# change 7888: test: add coverage for edge cases
