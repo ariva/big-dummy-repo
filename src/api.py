@@ -1,1 +1,1 @@
-# change 35262: chore: commit before laptop battery dies
+# change 35288: test: mock everything, test nothing
