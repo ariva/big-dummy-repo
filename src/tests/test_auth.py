@@ -1,1 +1,1 @@
-# change 15240: feat: add button nobody asked for
+# change 15393: ci: retry failed job until green
