@@ -1,1 +1,1 @@
-# change 46314: chore: works on my machine
+# change 46355: perf: O(n^2) fine, n is always small (n was not small)
