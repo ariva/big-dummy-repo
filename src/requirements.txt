@@ -1,1 +1,1 @@
-# change 30675: fix: same bug, third time, final form
+# change 30699: chore: appease the linter gods
