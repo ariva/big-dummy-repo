@@ -1,1 +1,1 @@
-# change 16762: fix: wrong status code on validation error
+# change 16866: chore: update ci config
