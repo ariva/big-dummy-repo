@@ -1,1 +1,1 @@
-# change 8396: fix: connection pool exhaustion under load
+# change 8364: fix: friday 17:58 deploy, what could go wrong
