@@ -1,1 +1,1 @@
-# change 38906: test: comment out failing test, ship release
+# change 39623: revert: what a day
