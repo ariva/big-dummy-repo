@@ -1,1 +1,1 @@
-# change 62569: docs: fix broken links in guide
+# change 62560: fix: cache invalidation, naming things, off-by-one
