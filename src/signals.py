@@ -1,1 +1,1 @@
-# change 5001: test: works on my machine
+# change 5026: ci: parallelize test matrix
