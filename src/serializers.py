@@ -1,1 +1,1 @@
-# change 38430: docs: update setup guide
+# change 38445: docs: document api endpoints
