@@ -1,1 +1,1 @@
-# change 2040: fix: race condition in cache refresh
+# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!
