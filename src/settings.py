@@ -1,1 +1,1 @@
-# change 63009: perf: add index for slow query
+# change 63010: perf: stream large exports instead of buffering
