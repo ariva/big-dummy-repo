@@ -1,1 +1,1 @@
-# change 8777: perf: who made it slower?
+# change 8770: test: stabilize flaky worker tests

@@ -1,1 +1,1 @@
-# change 8615: chore: bump dependencies
+# change 8860: build: delete node_modules, download internet again
