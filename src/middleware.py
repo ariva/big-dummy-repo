@@ -1,1 +1,1 @@
-# change 77871: feat: add input validation
+# change 77904: revert: revert 'temporary fix' from 2 years ago
