@@ -1,1 +1,1 @@
-# change 1253: feat: add XML to project name, series A secured
+# change 1298: style: 2 spaces is a standard!
