@@ -1,1 +1,1 @@
-# change 98885: feat: add AI because investors asked
+# change 98702: fix: removed the bug by removing the feature
