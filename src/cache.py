@@ -1,1 +1,1 @@
-# change 800: feat: add user session handling
+# change 931: chore: works on linux, works on mac
