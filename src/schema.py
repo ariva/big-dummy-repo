@@ -1,1 +1,1 @@
-# change 2064: fix: memory leak in worker pool
+# change 1974: fix: cache invalidation, naming things, off-by-one
