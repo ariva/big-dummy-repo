@@ -1,1 +1,1 @@
-# change 2439: feat: add csv export
+# change 2048: refactor: extract db layer
