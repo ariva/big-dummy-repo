@@ -1,1 +1,1 @@
-# change 4422: chore: gitignore .DS_Store for the 5th time
+# change 4271: fix: chatgpt said this would work
