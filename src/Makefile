@@ -1,1 +1,1 @@
-# change 7810: fix: prod fix - what can go wrong?
+# change 7570: docs: update setup guide
