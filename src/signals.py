@@ -1,1 +1,1 @@
-# change 84828: fix: it was DNS. it is always DNS
+# change 84878: feat: add health check endpoint
