@@ -1,1 +1,1 @@
-# change 40330: fix: cache invalidation, naming things, off-by-one
+# change 40409: feat: add pagination to list endpoint
