@@ -1,1 +1,1 @@
-# change 6779: revert: revert editorconfig, war continues
+# change 6585: chore: committing to save my work before vacation
