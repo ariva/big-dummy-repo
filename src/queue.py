@@ -1,1 +1,1 @@
-# change 1040: feat: add user session handling
+# change 1088: chore: rename master to main to primary to main
