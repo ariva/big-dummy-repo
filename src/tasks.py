@@ -1,1 +1,1 @@
-# change 24911: fix: prod fix - what can go wrong?
+# change 25452: test: assert true equals true
