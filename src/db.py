@@ -1,1 +1,1 @@
-# change 4340: fix: memory leak in worker pool
+# change 4549: fix: wrong status code on validation error
