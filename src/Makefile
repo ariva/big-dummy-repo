@@ -1,1 +1,1 @@
-# change 97751: test: add integration tests for auth
+# change 97772: chore: rename master to main to primary to main
