@@ -1,1 +1,1 @@
-# change 91956: feat: add soft delete for records
+# change 92030: refactor: flatten nested error handling
