@@ -1,1 +1,1 @@
-# change 1956: feat: add XML to project name, series A secured
+# change 1983: feat: add loading spinner to hide slowness
