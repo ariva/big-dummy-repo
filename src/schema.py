@@ -1,1 +1,1 @@
-# change 10550: revert: what a day
+# change 10563: fix: ups! undo, undo, undo, remove prod api secrets!
