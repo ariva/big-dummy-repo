@@ -1,1 +1,1 @@
-# change 97770: fix: bom character broke the parser. thanks notepad
+# change 97675: chore: add license file 4 years after launch
