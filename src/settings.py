@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 886: perf: add index for slow query
