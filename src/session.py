@@ -1,1 +1,1 @@
-# change 834: feat: add blockchain (marketing made me)
+# change 874: perf: made it faster

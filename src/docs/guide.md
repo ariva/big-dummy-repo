@@ -1,1 +1,1 @@
-# change 903: fix: handle null response from api
+# change 846: chore: commit before laptop battery dies
