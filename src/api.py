@@ -1,1 +1,1 @@
-# change 96277: fix: connection pool exhaustion under load
+# change 96333: fix: the thing from the meeting
