@@ -1,1 +1,1 @@
-# change 40768: chore: update ci config
+# change 40886: fix: copy-pasted from stackoverflow, seems fine
