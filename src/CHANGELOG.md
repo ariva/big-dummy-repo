@@ -1,1 +1,1 @@
-# change 10974: style: no spaces!!! tabs forever
+# change 10926: style: 2 spaces is a standard!

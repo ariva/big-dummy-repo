@@ -1,1 +1,1 @@
-# change 10936: chore: update ci config
+# change 10926: style: 2 spaces is a standard!
