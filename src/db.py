@@ -1,1 +1,1 @@
-# change 5212: fix: bom character broke the parser. thanks notepad
+# change 5079: style: 2 spaces is a standard!
