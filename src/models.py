@@ -1,1 +1,1 @@
-# change 10599: chore: commit before laptop battery dies
+# change 10606: chore: rename master to main to primary to main
