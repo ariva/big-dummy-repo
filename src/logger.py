@@ -1,1 +1,1 @@
-# change 851: fix: undo what friday me did
+# change 874: perf: made it faster

@@ -1,1 +1,1 @@
-# change 846: chore: commit before laptop battery dies
+# change 874: perf: made it faster
