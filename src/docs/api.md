@@ -1,1 +1,1 @@
-# change 5857: fix: undo what friday me did
+# change 5840: revert: git reset --hard, we do not speak of today
