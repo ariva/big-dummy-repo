@@ -1,1 +1,1 @@
-# change 28806: feat: add AI because investors asked
+# change 28990: style: semicolons back on. we are not animals
