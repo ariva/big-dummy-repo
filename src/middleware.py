@@ -1,1 +1,1 @@
-# change 40423: ci: retry failed job until green
+# change 40479: chore: merge conflict resolved with coin flip
