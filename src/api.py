@@ -1,1 +1,1 @@
-# change 4004: revert: revert editorconfig, war continues
+# change 4012: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
