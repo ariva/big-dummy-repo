@@ -1,1 +1,1 @@
-# change 80501: fix: crash on empty request body
+# change 80676: perf: cache expensive lookups
