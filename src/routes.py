@@ -1,1 +1,1 @@
-# change 6389: revert: revert broken cache refactor
+# change 6448: perf: O(n^2) fine, n is always small (n was not small)
