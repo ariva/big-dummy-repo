@@ -1,1 +1,1 @@
-# change 1235: fix: cache invalidation, naming things, off-by-one
+# change 1555: style: sort imports
