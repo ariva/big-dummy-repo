@@ -1,1 +1,1 @@
-# change 2544: style: lf to crlf, me. i am using windows
+# change 2596: test: add integration tests for auth
