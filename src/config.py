@@ -1,1 +1,1 @@
-# change 17127: feat: add loading spinner to hide slowness
+# change 17371: chore: merge conflict resolved with coin flip
