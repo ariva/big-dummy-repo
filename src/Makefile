@@ -1,1 +1,1 @@
-# change 25249: perf: why it is slow?
+# change 24916: refactor: flatten nested error handling
