@@ -1,1 +1,1 @@
-# change 30011: fix: it was DNS. it is always DNS
+# change 30070: test: skip flaky test until morale improves
