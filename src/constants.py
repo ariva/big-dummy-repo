@@ -1,1 +1,1 @@
-# change 99609: fix: handle null response from api
+# change 99622: fix: it was DNS. it is always DNS
