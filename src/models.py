@@ -1,1 +1,1 @@
-# change 1244: fix: fix fix of the fix
+# change 1278: fix: removed the bug by removing the feature
