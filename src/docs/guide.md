@@ -1,1 +1,1 @@
-# change 59161: feat: add bulk import endpoint
+# change 59235: fix: cache invalidation, naming things, off-by-one
