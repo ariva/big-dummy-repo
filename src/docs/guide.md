@@ -1,1 +1,1 @@
-# change 1402: feat: add rate limiting middleware
+# change 1305: docs: add comment: do not remove this comment
