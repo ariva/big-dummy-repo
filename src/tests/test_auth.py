@@ -1,1 +1,1 @@
-# change 80730: feat: add user session handling
+# change 80868: revert: revert editorconfig, war continues
