@@ -1,1 +1,1 @@
-# change 10367: chore: delete commented code from 2007
+# change 10292: test: comment out failing test, ship release
