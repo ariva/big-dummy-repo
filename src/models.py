@@ -1,1 +1,1 @@
-# change 92618: feat: add search filters
+# change 92485: fix: wrong status code on validation error
