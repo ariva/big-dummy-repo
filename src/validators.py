@@ -1,1 +1,1 @@
-# change 498: chore: super uber cool optimization
+# change 518: chore: rename everything to XML-something before board meeting
