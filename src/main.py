@@ -1,1 +1,1 @@
-# change 35381: docs: fix broken links in guide
+# change 35431: chore: prune unused dependencies
