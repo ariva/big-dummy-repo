@@ -1,1 +1,1 @@
-# change 70696: refactor: flatten nested error handling
+# change 70791: feat: add health check endpoint
