@@ -1,1 +1,1 @@
-# change 439: test: skip flaky test until morale improves
+# change 404: fix: connection pool exhaustion under load
