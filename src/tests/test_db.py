@@ -1,1 +1,1 @@
-# change 2738: refactor: extract db layer
+# change 2769: feat: add AI because investors asked
