@@ -1,1 +1,1 @@
-# change 7365: docs: update setup guide
+# change 7111: style: lf to crlf, me. i am using windows
