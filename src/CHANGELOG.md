@@ -1,1 +1,1 @@
-# change 8087: test: mock everything, test nothing
+# change 8077: docs: fix broken links in guide

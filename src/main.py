@@ -1,1 +1,1 @@
-# change 8111: docs: add comment: do not remove this comment
+# change 8077: docs: fix broken links in guide

@@ -1,1 +1,1 @@
-# change 8052: refactor: extract db layer
+# change 8084: feat: add bulk import endpoint

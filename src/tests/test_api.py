@@ -1,1 +1,1 @@
-# change 8052: refactor: extract db layer
+# change 7888: test: add coverage for edge cases
