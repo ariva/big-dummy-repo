@@ -1,1 +1,1 @@
-# change 44300: feat: same feature, now with XML in the name, +2M funding
+# change 44190: perf: add index for slow query
