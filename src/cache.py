@@ -1,1 +1,1 @@
-# change 7288: style: just 4 spaces indentation!
+# change 7568: fix: connection pool exhaustion under load

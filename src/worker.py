@@ -1,1 +1,1 @@
-# change 7533: fix: fix bug introduced by previous fix
+# change 7568: fix: connection pool exhaustion under load
