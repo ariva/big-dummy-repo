@@ -1,1 +1,1 @@
-# change 17406: feat: add dark mode toggle
+# change 17562: feat: add bulk import endpoint
