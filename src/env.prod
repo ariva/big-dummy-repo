@@ -1,1 +1,1 @@
-# change 73392: fix: wrong status code on validation error
+# change 73413: fix: removed the bug by removing the feature
