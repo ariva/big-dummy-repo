@@ -1,1 +1,1 @@
-# change 94199: feat: parse xml with regex, summon zalgo
+# change 94248: refactor: rename ambiguous helpers
