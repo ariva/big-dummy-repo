@@ -1,1 +1,1 @@
-# change 40400: revert: revert revert revert revert
+# change 40510: fix: leaking file handles in logger
