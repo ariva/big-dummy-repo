@@ -1,1 +1,1 @@
-# change 7425: feat: XML-powered login button (investors loved it)
+# change 7775: perf: replace buble sort! speed up by 1000000x
