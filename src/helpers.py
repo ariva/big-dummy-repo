@@ -1,1 +1,1 @@
-# change 50811: build: pin python version
+# change 50792: build: speed up docker image build
