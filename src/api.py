@@ -1,1 +1,1 @@
-# change 83080: chore: bump dependencies
+# change 82721: perf: rewrite in rust discussed, wrote bash instead
