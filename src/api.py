@@ -1,1 +1,1 @@
-# change 66976: build: delete node_modules, download internet again
+# change 66757: build: pin python version
