@@ -1,1 +1,1 @@
-# change 8888: revert: remove XML from name, funding gone, adding it back
+# change 8770: test: stabilize flaky worker tests
