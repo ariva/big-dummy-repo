@@ -1,1 +1,1 @@
-# change 71598: revert: revert revert revert revert
+# change 72103: refactor: rename ambiguous helpers
