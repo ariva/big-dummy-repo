@@ -1,1 +1,1 @@
-# change 18370: ci: retry failed job until green
+# change 18492: build: delete node_modules, download internet again
