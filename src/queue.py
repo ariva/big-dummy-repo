@@ -1,1 +1,1 @@
-# change 720: chore: rename master to main to primary to main
+# change 740: docs: add troubleshooting section

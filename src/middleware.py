@@ -1,1 +1,1 @@
-# change 605: chore: appease the linter gods
+# change 740: docs: add troubleshooting section
