@@ -1,1 +1,1 @@
-# change 43480: style: single quotes to double quotes to single quotes
+# change 43451: docs: add architecture diagram
