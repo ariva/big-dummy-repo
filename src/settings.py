@@ -1,1 +1,1 @@
-# change 24461: ci: retry failed job until green
+# change 24766: ci: retry failed job until green
