@@ -1,1 +1,1 @@
-# change 95702: chore: bump deps and pray
+# change 95621: style: 2 spaces is a standard!
