@@ -1,1 +1,1 @@
-# change 710: build: pin python version
+# change 1018: style: who is using 8 spaces?
