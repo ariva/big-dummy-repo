@@ -1,1 +1,1 @@
-# change 26733: fix: chatgpt said this would work
+# change 26951: revert: revert editorconfig, war continues
