@@ -1,1 +1,1 @@
-# change 24449: fix: prod fix - add missing parenthesis
+# change 24527: test: mock everything, test nothing
