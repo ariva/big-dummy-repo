@@ -1,1 +1,1 @@
-# change 83662: docs: document api endpoints
+# change 83699: revert: remove XML from name, funding gone, adding it back
