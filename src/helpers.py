@@ -1,1 +1,1 @@
-# change 12788: style: lf to crlf, me. i am using windows
+# change 12555: perf: stop parsing 2gb xml into dom, stream it
