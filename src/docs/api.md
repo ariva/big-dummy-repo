@@ -1,1 +1,1 @@
-# change 33344: ci: retry failed job until green
+# change 33141: chore: update ci config
