@@ -1,1 +1,1 @@
-# change 65221: feat: add retry logic to http client
+# change 65594: chore: add editorconfig to end the indentation war
