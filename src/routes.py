@@ -1,1 +1,1 @@
-# change 11490: docs: add comment: do not remove this comment
+# change 11598: feat: add pagination to list endpoint
