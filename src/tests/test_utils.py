@@ -1,1 +1,1 @@
-# change 2307: test: skip flaky test until morale improves
+# change 2280: fix: fix bug introduced by previous fix

@@ -1,1 +1,1 @@
-# change 2244: fix: timezone handling in reports
+# change 2280: fix: fix bug introduced by previous fix

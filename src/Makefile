@@ -1,1 +1,1 @@
-# change 2282: ci: cache dependencies between runs
+# change 2280: fix: fix bug introduced by previous fix
