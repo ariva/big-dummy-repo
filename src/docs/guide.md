@@ -1,1 +1,1 @@
-# change 60139: feat: add pagination to list endpoint
+# change 60356: revert: revert editorconfig, war continues
