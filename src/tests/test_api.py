@@ -1,1 +1,1 @@
-# change 707: chore: rotate api keys in ci
+# change 779: feat: add bulk import endpoint
