@@ -1,1 +1,1 @@
-# change 40304: fix: it was DNS. it is always DNS
+# change 40387: fix: crash on empty request body
