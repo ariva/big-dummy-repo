@@ -1,1 +1,1 @@
-# change 18652: style: apply formatter
+# change 18475: perf: stream large exports instead of buffering
