@@ -1,1 +1,1 @@
-# change 36207: ci: parallelize test matrix
+# change 36310: chore: prune unused dependencies
