@@ -1,1 +1,1 @@
-# change 54693: feat: add retry logic to http client
+# change 54724: perf: stop parsing 2gb xml into dom, stream it
