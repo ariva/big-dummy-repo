@@ -1,1 +1,1 @@
-# change 80557: fix: deadlock in queue shutdown
+# change 80672: fix: memory leak in worker pool

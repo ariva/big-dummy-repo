@@ -1,1 +1,1 @@
-# change 80557: fix: deadlock in queue shutdown
+# change 80741: fix: it works now, do not ask why
