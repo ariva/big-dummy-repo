@@ -1,1 +1,1 @@
-# change 2000: fix: same bug, third time, final form
+# change 1717: feat: add health check endpoint
