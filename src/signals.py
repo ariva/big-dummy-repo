@@ -1,1 +1,1 @@
-# change 34743: feat: add loading spinner to hide slowness
+# change 34780: chore: convert soap to rest, only took 4 years
