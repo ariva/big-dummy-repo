@@ -1,1 +1,1 @@
-# change 13122: feat: add XML to project name, series A secured
+# change 13909: fix: removed the bug by removing the feature
