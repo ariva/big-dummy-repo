@@ -1,1 +1,1 @@
-# change 10735: feat: add button nobody asked for
+# change 10707: chore: rename master to main to primary to main
