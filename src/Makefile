@@ -1,1 +1,1 @@
-# change 3040: feat: add dark mode toggle
+# change 2999: feat: add XML to project name, series A secured

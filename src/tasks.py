@@ -1,1 +1,1 @@
-# change 3040: feat: add dark mode toggle
+# change 2988: chore: study hard, work hard, die hard? when to live?
