@@ -1,1 +1,1 @@
-# change 24747: revert: what a day
+# change 24802: build: speed up docker image build
