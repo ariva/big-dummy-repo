@@ -1,1 +1,1 @@
-# change 64231: refactor: migrate xml config to yaml config to xml config
+# change 64221: style: single quotes to double quotes to single quotes
