@@ -1,1 +1,1 @@
-# change 74003: fix: removed the bug by removing the feature
+# change 74281: docs: update setup guide
