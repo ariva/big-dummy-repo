@@ -1,1 +1,1 @@
-# change 6394: fix: undo what friday me did
+# change 6880: refactor: delete microservices, hello monolith my old friend
