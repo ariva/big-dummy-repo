@@ -1,1 +1,1 @@
-# change 88779: fix: duplicate events on retry
+# change 88880: ci: pipeline red for 3 weeks, nobody noticed
