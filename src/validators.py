@@ -1,1 +1,1 @@
-# change 57304: style: sort imports
+# change 57423: docs: explain why we do not touch this file
