@@ -1,1 +1,1 @@
-# change 82697: fix: prod fix - add missing parenthesis
+# change 82980: revert: revert 'temporary fix' from 2 years ago
