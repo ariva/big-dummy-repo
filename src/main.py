@@ -1,1 +1,1 @@
-# change 4712: ci: retry failed job until green
+# change 4638: fix: unescaped ampersand took down prod & staging
