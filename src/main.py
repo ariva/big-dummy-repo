@@ -1,1 +1,1 @@
-# change 25752: test: mock everything, test nothing
+# change 25830: chore: delete commented code from 2007
