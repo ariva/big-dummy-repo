@@ -1,1 +1,1 @@
-# change 56596: fix: same bug, third time, final form
+# change 56477: feat: add soft delete for records
