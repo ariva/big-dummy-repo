@@ -1,1 +1,1 @@
-# change 48239: fix: timezone handling in reports
+# change 48255: fix: typo in error message
