@@ -1,1 +1,1 @@
-# change 81929: refactor: migrate xml config to yaml config to xml config
+# change 82382: refactor: rename manager to handler to service
