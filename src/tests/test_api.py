@@ -1,1 +1,1 @@
-# change 1465: perf: made it faster
+# change 886: perf: add index for slow query
