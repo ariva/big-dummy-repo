@@ -1,1 +1,1 @@
-# change 88681: docs: changelog: things changed
+# change 88751: chore: bump deps and pray
