@@ -1,1 +1,1 @@
-# change 2241: ci: cache dependencies between runs
+# change 2327: feat: add XML to project name, series A secured

@@ -1,1 +1,1 @@
-# change 2288: style: tabs to spaces, prepare for war
+# change 2327: feat: add XML to project name, series A secured
