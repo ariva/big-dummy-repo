@@ -1,1 +1,1 @@
-# change 73116: ci: parallelize test matrix
+# change 73243: refactor: replace globals with dependency injection
