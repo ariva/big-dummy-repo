@@ -1,1 +1,1 @@
-# change 86485: fix: works on linux, works on mac, windows tbd
+# change 86586: docs: update setup guide
