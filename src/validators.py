@@ -1,1 +1,1 @@
-# change 54583: feat: add bulk import endpoint
+# change 54530: test: works on my machine
