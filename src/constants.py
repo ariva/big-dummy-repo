@@ -1,1 +1,1 @@
-# change 32309: chore: rename master to main to primary to main
+# change 32454: feat: make error message less insulting
