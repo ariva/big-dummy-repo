@@ -1,1 +1,1 @@
-# change 7500: fix: windows are crashing again, propose install linux.
+# change 7451: fix: the thing from the meeting
