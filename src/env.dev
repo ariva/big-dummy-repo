@@ -1,1 +1,1 @@
-# change 8532: chore: commit before laptop battery dies
+# change 8695: docs: add comment: do not remove this comment
