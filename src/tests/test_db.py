@@ -1,1 +1,1 @@
-# change 8846: style: tabs to spaces, prepare for war
+# change 8770: test: stabilize flaky worker tests
