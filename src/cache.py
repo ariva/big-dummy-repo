@@ -1,1 +1,1 @@
-# change 71548: feat: add bulk import endpoint
+# change 71595: chore: test on UAT
