@@ -1,1 +1,1 @@
-# change 35182: feat: add XML to project name, series A secured
+# change 35183: docs: add architecture diagram
