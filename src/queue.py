@@ -1,1 +1,1 @@
-# change 5248: fix: timezone handling in reports
+# change 5502: ci: parallelize test matrix
