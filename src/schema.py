@@ -1,1 +1,1 @@
-# change 79670: fix: race condition in cache refresh
+# change 79694: style: single quotes to double quotes to single quotes
