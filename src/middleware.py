@@ -1,1 +1,1 @@
-# change 6621: chore: add license file 4 years after launch
+# change 6766: style: compromise: 3 spaces. everyone equally angry
