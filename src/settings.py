@@ -1,1 +1,1 @@
-# change 2250: fix: chatgpt said this would work
+# change 2267: chore: update ci config
