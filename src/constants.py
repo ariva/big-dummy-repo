@@ -1,1 +1,1 @@
-# change 34104: revert: revert broken cache refactor
+# change 34264: fix: handle null response from api
