@@ -1,1 +1,1 @@
-# change 7288: style: just 4 spaces indentation!
+# change 7630: chore: rename everything to XML-something before board meeting
