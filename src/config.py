@@ -1,1 +1,1 @@
-# change 4365: perf: O(n^2) fine, n is always small (n was not small)
+# change 4663: refactor: migrate xml config to yaml config to xml config
