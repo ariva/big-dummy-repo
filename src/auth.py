@@ -1,1 +1,1 @@
-# change 8035: fix: cache invalidation, naming things, off-by-one
+# change 8443: perf: rewrite in rust discussed, wrote bash instead
