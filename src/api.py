@@ -1,1 +1,1 @@
-# change 46571: refactor: move everything to utils.py
+# change 46432: refactor: replace 400-line xml config with 600-line xml config
