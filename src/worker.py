@@ -1,1 +1,1 @@
-# change 9356: chore: committing to save my work before vacation
+# change 9376: test: add integration tests for auth
