@@ -1,1 +1,1 @@
-# change 100212: chore: commit before laptop battery dies
+# change 100248: chore: bump deps and pray
