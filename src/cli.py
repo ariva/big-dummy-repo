@@ -1,1 +1,1 @@
-# change 564: test: comment out failing test, ship release
+# change 678: fix: the thing from the meeting

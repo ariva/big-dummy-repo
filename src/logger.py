@@ -1,1 +1,1 @@
-# change 715: fix: prod fix - add missing parenthesis
+# change 678: fix: the thing from the meeting
