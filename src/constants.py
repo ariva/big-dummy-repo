@@ -1,1 +1,1 @@
-# change 98490: docs: update setup guide
+# change 98527: fix: worked in the demo, broke in prod, classic
