@@ -1,1 +1,1 @@
-# change 95532: fix: connection pool exhaustion under load
+# change 95681: fix: it was DNS. it is always DNS
