@@ -1,1 +1,1 @@
-# change 2596: test: add integration tests for auth
+# change 2672: feat: add audit logging
