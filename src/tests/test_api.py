@@ -1,1 +1,1 @@
-# change 24680: style: sort imports
+# change 24743: chore: update ci config
