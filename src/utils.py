@@ -1,1 +1,1 @@
-# change 72384: fix: cache invalidation, naming things, off-by-one
+# change 72408: fix: friday 17:58 deploy, what could go wrong
