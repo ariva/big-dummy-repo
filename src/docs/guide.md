@@ -1,1 +1,1 @@
-# change 53633: docs: changelog: things changed
+# change 53674: fix: xml parser choked on xml made by our xml generator
