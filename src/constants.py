@@ -1,1 +1,1 @@
-# change 28444: perf: why it is slow?
+# change 28504: docs: fix broken links in guide
