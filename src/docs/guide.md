@@ -1,1 +1,1 @@
-# change 27498: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 27642: style: just 4 spaces indentation!
