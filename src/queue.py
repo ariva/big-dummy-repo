@@ -1,1 +1,1 @@
-# change 3339: chore: works on my machine
+# change 3571: fix: wrong status code on validation error
