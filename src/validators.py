@@ -1,1 +1,1 @@
-# change 36061: revert: what a day
+# change 36075: perf: optimize query batching
