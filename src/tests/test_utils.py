@@ -1,1 +1,1 @@
-# change 97567: fix: it was DNS. it is always DNS
+# change 97529: revert: git reset --hard, we do not speak of today
