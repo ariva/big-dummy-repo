@@ -1,1 +1,1 @@
-# change 26371: refactor: move everything to utils.py
+# change 26290: build: pin python version

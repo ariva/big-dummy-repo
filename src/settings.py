@@ -1,1 +1,1 @@
-# change 25562: refactor: rename ambiguous helpers
+# change 26290: build: pin python version
