@@ -1,1 +1,1 @@
-# change 2141: fix: windows are crashing again, propose install linux.
+# change 1826: feat: add TODO to fix later (narrator: they did not)
