@@ -1,1 +1,1 @@
-# change 21469: build: delete node_modules, download internet again
+# change 21426: test: xml fixture larger than the app itself
