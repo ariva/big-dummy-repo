@@ -1,1 +1,1 @@
-# change 2249: fix: fix bug introduced by previous fix
+# change 2339: fix: removed the bug by removing the feature
