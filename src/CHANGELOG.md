@@ -1,1 +1,1 @@
-# change 24939: fix: prod fix - what can go wrong?
+# change 24960: test: mock everything, test nothing
