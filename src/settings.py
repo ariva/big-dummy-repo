@@ -1,1 +1,1 @@
-# change 98677: fix: duplicate events on retry
+# change 98712: fix: fix bug introduced by previous fix
