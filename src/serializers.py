@@ -1,1 +1,1 @@
-# change 47241: perf: add index for slow query
+# change 47266: chore: rotate api keys in ci
