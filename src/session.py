@@ -1,1 +1,1 @@
-# change 6598: fix: fix bug introduced by previous fix
+# change 6651: chore: add license file 4 years after launch
