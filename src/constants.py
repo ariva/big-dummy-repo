@@ -1,1 +1,1 @@
-# change 92666: perf: stream large exports instead of buffering
+# change 92699: feat: XML-powered login button (investors loved it)
