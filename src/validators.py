@@ -1,1 +1,1 @@
-# change 14100: feat: add user session handling
+# change 14013: revert: git reset --hard, we do not speak of today
