@@ -1,1 +1,1 @@
-# change 1894: fix: undo what friday me did
+# change 1929: test: stabilize flaky worker tests

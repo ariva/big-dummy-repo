@@ -1,1 +1,1 @@
-# change 1855: feat: add button nobody asked for
+# change 1929: test: stabilize flaky worker tests
