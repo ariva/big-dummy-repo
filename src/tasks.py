@@ -1,1 +1,1 @@
-# change 31218: chore: rename everything to XML-something before board meeting
+# change 30916: docs: explain why we do not touch this file
