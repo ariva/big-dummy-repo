@@ -1,1 +1,1 @@
-# change 56960: feat: make error message less insulting
+# change 56847: fix: unicode handling in csv export
