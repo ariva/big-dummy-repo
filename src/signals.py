@@ -1,1 +1,1 @@
-# change 8034: refactor: extract db layer
+# change 8048: fix: duplicate events on retry
