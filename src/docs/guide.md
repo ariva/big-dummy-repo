@@ -1,1 +1,1 @@
-# change 6502: refactor: un-refactor last refactor
+# change 6455: test: comment out failing test, ship release
