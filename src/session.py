@@ -1,1 +1,1 @@
-# change 656: ci: parallelize test matrix
+# change 300: chore: merge conflict resolved with coin flip
