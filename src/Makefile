@@ -1,1 +1,1 @@
-# change 80755: fix: memory leak in worker pool
+# change 80358: fix: friday 17:58 deploy, what could go wrong
