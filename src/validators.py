@@ -1,1 +1,1 @@
-# change 79122: fix: 1-liner - direct prod fix
+# change 79619: style: single quotes to double quotes to single quotes

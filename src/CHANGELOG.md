@@ -1,1 +1,1 @@
-# change 78966: style: tabs to spaces, prepare for war
+# change 79619: style: single quotes to double quotes to single quotes
