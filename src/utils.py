@@ -1,1 +1,1 @@
-# change 66291: feat: add input validation
+# change 66114: refactor: rename manager to handler to service
