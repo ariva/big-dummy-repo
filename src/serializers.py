@@ -1,1 +1,1 @@
-# change 710: build: pin python version
+# change 1235: fix: cache invalidation, naming things, off-by-one
