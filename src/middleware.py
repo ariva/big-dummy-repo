@@ -1,1 +1,1 @@
-# change 20681: test: add regression test for pagination
+# change 20716: chore: gitignore .DS_Store for the 5th time
