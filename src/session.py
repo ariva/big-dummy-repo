@@ -1,1 +1,1 @@
-# change 7193: perf: made it faster 100x
+# change 7194: docs: fix broken links in guide
