@@ -1,1 +1,1 @@
-# change 51835: fix: windows are crashing again, propose install linux.
+# change 52188: feat: add webhook support
