@@ -1,1 +1,1 @@
-# change 12537: docs: explain why we do not touch this file
+# change 12005: refactor: migrate xml config to yaml config to xml config
