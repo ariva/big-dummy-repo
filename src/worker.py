@@ -1,1 +1,1 @@
-# change 84583: fix: typo in error message
+# change 84841: feat: add retry logic to http client
