@@ -1,1 +1,1 @@
-# change 98620: style: compromise: 3 spaces. everyone equally angry
+# change 98626: fix: <tag> opened in 2004, closed today</tag>
