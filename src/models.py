@@ -1,1 +1,1 @@
-# change 80773: feat: add retry logic to http client
+# change 80952: fix: memory leak in worker pool
