@@ -1,1 +1,1 @@
-# change 62963: perf: replace buble sort! speed up by 1000000x
+# change 63014: perf: optimize query batching
