@@ -1,1 +1,1 @@
-# change 8060: chore: bump deps and pray
+# change 8115: fix: removed the bug by removing the feature

@@ -1,1 +1,1 @@
-# change 8066: perf: stream large exports instead of buffering
+# change 8077: docs: fix broken links in guide
