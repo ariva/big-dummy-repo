@@ -1,1 +1,1 @@
-# change 83100: feat: XML-powered login button (investors loved it)
+# change 82979: fix: ups! undo, undo, undo, remove prod api secrets!
