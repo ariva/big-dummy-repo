@@ -1,1 +1,1 @@
-# change 16639: perf: O(n^2) fine, n is always small (n was not small)
+# change 16670: test: add regression test for pagination
