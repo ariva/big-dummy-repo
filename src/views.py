@@ -1,1 +1,1 @@
-# change 18906: chore: rotate api keys in ci
+# change 19250: style: lf to crlf, me. i am using windows
