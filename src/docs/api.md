@@ -1,1 +1,1 @@
-# change 8772: fix: still works on on my machine
+# change 8780: chore: add license file 4 years after launch
