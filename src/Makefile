@@ -1,1 +1,1 @@
-# change 24451: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 24457: chore: add license file 4 years after launch
