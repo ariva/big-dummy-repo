@@ -1,1 +1,1 @@
-# change 98875: feat: add csv export
+# change 98922: refactor: replace globals with dependency injection
