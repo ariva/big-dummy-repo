@@ -1,1 +1,1 @@
-# change 539: fix: off-by-one in pagination
+# change 1043: style: 2 spaces is a standard!
