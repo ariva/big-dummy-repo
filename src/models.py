@@ -1,1 +1,1 @@
-# change 60408: fix: prod fix - add missing parenthesis
+# change 60434: fix: it was DNS. it is always DNS
