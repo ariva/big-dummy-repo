@@ -1,1 +1,1 @@
-# change 5676: revert: revert revert revert revert
+# change 5790: test: increase timeout until test passes
