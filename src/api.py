@@ -1,1 +1,1 @@
-# change 95937: fix: wrong status code on validation error
+# change 95926: test: add integration tests for auth
