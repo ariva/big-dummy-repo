@@ -1,1 +1,1 @@
-# change 406: fix: leaking file handles in logger
+# change 526: fix: what is happening here? who broke QA?
