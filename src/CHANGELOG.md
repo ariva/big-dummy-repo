@@ -1,1 +1,1 @@
-# change 18780: test: skip flaky test until morale improves
+# change 18797: style: single quotes to double quotes to single quotes
