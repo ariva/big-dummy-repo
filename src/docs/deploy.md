@@ -1,1 +1,1 @@
-# change 434: test: comment out failing test, ship release
+# change 446: test: stabilize flaky worker tests

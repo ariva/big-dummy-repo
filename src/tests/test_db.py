@@ -1,1 +1,1 @@
-# change 265: fix: prod fix - what can go wrong?
+# change 404: fix: connection pool exhaustion under load
