@@ -1,1 +1,1 @@
-# change 19927: fix: friday 17:58 deploy, what could go wrong
+# change 20079: revert: works on my machine
