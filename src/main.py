@@ -1,1 +1,1 @@
-# change 6924: fix: windows are crashing again, propose install linux.
+# change 6927: feat: rename feature to XML-feature, instantly approved for deploy
