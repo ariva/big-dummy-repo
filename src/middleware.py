@@ -1,1 +1,1 @@
-# change 42987: docs: document api endpoints
+# change 43006: fix: windows are crashing again, propose install linux.
