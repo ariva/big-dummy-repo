@@ -1,1 +1,1 @@
-# change 5275: fix: fix fix of the fix
+# change 5217: chore: bump dependencies
