@@ -1,1 +1,1 @@
-# change 8299: feat: add user session handling
+# change 8333: fix: worked in the demo, broke in prod, classic
