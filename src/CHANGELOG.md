@@ -1,1 +1,1 @@
-# change 7913: chore: silence deprecation warnings
+# change 8065: fix: leaking file handles in logger

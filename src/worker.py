@@ -1,1 +1,1 @@
-# change 7725: perf: who made it slower?
+# change 8065: fix: leaking file handles in logger
