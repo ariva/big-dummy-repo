@@ -1,1 +1,1 @@
-# change 8006: feat: add soft delete for records
+# change 8022: revert: revert 'temporary fix' from 2 years ago
