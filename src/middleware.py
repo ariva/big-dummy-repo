@@ -1,1 +1,1 @@
-# change 28883: docs: update setup guide
+# change 28912: chore: rename master to main to primary to main
