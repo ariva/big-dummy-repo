@@ -1,1 +1,1 @@
-# change 17691: fix: stale cache after config reload
+# change 17738: fix: same bug, third time, final form
