@@ -1,1 +1,1 @@
-# change 17605: test: comment out failing test, ship release
+# change 17568: docs: document the workaround for the workaround
