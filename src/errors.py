@@ -1,1 +1,1 @@
-# change 45708: fix: duplicate events on retry
+# change 46048: feat: rename feature to XML-feature, instantly approved for deploy
