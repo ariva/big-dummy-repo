@@ -1,1 +1,1 @@
-# change 92071: chore: convert soap to rest, only took 4 years
+# change 91877: docs: explain why we do not touch this file
