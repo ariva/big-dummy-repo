@@ -1,1 +1,1 @@
-# change 71595: chore: test on UAT
+# change 71569: fix: <tag> opened in 2004, closed today</tag>
