@@ -1,1 +1,1 @@
-# change 64746: fix: xml parser choked on xml made by our xml generator
+# change 64987: ci: pipeline red for 3 weeks, nobody noticed
