@@ -1,1 +1,1 @@
-# change 34867: fix: unicode handling in csv export
+# change 34934: chore: bump deps and pray
