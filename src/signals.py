@@ -1,1 +1,1 @@
-# change 27017: test: stabilize flaky worker tests
+# change 27094: chore: study hard, work hard, die hard? when to live?
