@@ -1,1 +1,1 @@
-# change 32990: revert: remove XML from name, funding gone, adding it back
+# change 32992: refactor: rename ambiguous helpers
