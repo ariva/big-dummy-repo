@@ -1,1 +1,1 @@
-# change 23906: feat: add rate limiting middleware
+# change 24217: chore: rotate api keys in ci
