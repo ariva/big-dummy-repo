@@ -1,1 +1,1 @@
-# change 49430: ci: parallelize test matrix
+# change 49422: build: pin python version
