@@ -1,1 +1,1 @@
-# change 10866: refactor: rename ambiguous helpers
+# change 10782: perf: add caching. now two problems
