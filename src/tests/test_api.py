@@ -1,1 +1,1 @@
-# change 49899: feat: add button nobody asked for
+# change 50244: docs: update setup guide
