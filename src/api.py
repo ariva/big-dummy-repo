@@ -1,1 +1,1 @@
-# change 1349: style: sort imports
+# change 1305: docs: add comment: do not remove this comment
