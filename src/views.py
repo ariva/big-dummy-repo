@@ -1,1 +1,1 @@
-# change 6965: fix: what is happening? why it doesn't work anymore?
+# change 6900: feat: add XML to project name, series A secured
