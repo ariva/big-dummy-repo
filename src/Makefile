@@ -1,1 +1,1 @@
-# change 5745: test: add coverage for edge cases
+# change 5792: perf: made it faster
