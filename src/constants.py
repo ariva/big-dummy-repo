@@ -1,1 +1,1 @@
-# change 45685: feat: add rate limiting middleware
+# change 45322: feat: add retry logic to http client
