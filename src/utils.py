@@ -1,1 +1,1 @@
-# change 62188: fix: unescaped ampersand took down prod & staging
+# change 62300: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
