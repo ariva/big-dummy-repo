@@ -1,1 +1,1 @@
-# change 97132: revert: revert editorconfig, war continues
+# change 97624: fix: cache invalidation, naming things, off-by-one
