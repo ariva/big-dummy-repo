@@ -1,1 +1,1 @@
-# change 1543: feat: add webhook support
+# change 1516: fix: worked in the demo, broke in prod, classic
