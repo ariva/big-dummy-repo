@@ -1,1 +1,1 @@
-# change 899: fix: deadlock in queue shutdown
+# change 916: chore: test on UAT
