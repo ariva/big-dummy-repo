@@ -1,1 +1,1 @@
-# change 61007: feat: add pagination to list endpoint
+# change 60834: revert: works on my machine
