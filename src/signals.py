@@ -1,1 +1,1 @@
-# change 27543: style: tabs to spaces, prepare for war
+# change 27580: style: semicolons back on. we are not animals
