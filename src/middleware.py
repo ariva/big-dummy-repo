@@ -1,1 +1,1 @@
-# change 100078: chore: gitignore .DS_Store for the 5th time
+# change 100313: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
