@@ -1,1 +1,1 @@
-# change 34629: chore: committing to save my work before vacation
+# change 34649: fix: crash on empty request body
