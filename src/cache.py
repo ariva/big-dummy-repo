@@ -1,1 +1,1 @@
-# change 41198: feat: add XML to project name, series A secured
+# change 41168: style: apply formatter
