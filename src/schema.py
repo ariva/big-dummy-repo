@@ -1,1 +1,1 @@
-# change 65485: fix: handle null response from api
+# change 65443: chore: appease the linter gods
