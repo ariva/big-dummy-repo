@@ -1,1 +1,1 @@
-# change 42525: fix: cache invalidation, naming things, off-by-one
+# change 42691: refactor: replace 400-line xml config with 600-line xml config
