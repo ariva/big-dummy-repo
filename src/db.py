@@ -1,1 +1,1 @@
-# change 280: chore: bump dependencies
+# change 680: chore: delete commented code from 2007
