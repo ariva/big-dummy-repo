@@ -1,1 +1,1 @@
-# change 1040: feat: add user session handling
+# change 1094: feat: add bulk import endpoint
