@@ -1,1 +1,1 @@
-# change 8654: fix: prod fix - what can go wrong?
+# change 8676: build: delete node_modules, download internet again
