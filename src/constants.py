@@ -1,1 +1,1 @@
-# change 5833: test: add integration tests for auth
+# change 5794: perf: made it faster
