@@ -1,1 +1,1 @@
-# change 88548: docs: fix broken links in guide
+# change 88542: refactor: simplify config loading
