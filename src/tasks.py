@@ -1,1 +1,1 @@
-# change 88045: fix: wrong status code on validation error
+# change 87022: docs: fix broken links in guide
