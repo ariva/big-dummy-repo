@@ -1,1 +1,1 @@
-# change 4009: style: tabs to spaces, prepare for war
+# change 4082: fix: duplicate events on retry
