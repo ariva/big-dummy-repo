@@ -1,1 +1,1 @@
-# change 5909: test: test new feature on prod
+# change 6512: test: comment out failing test, ship release
