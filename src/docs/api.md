@@ -1,1 +1,1 @@
-# change 19639: chore: here we go again
+# change 19794: refactor: rename ambiguous helpers
