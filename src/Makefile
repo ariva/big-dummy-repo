@@ -1,1 +1,1 @@
-# change 22596: perf: why it is slow?
+# change 22764: test: comment out failing test, ship release
