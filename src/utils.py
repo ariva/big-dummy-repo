@@ -1,1 +1,1 @@
-# change 90192: fix: connection pool exhaustion under load
+# change 90554: docs: add troubleshooting section
