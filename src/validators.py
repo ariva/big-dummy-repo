@@ -1,1 +1,1 @@
-# change 67784: fix: still works on on my machine
+# change 67877: test: stabilize flaky worker tests

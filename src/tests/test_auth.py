@@ -1,1 +1,1 @@
-# change 67824: revert: remove XML from name, funding gone, adding it back
+# change 67877: test: stabilize flaky worker tests
