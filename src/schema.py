@@ -1,1 +1,1 @@
-# change 925: test: add coverage for edge cases
+# change 804: feat: add user session handling

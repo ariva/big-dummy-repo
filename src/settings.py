@@ -1,1 +1,1 @@
-# change 874: perf: made it faster
+# change 804: feat: add user session handling
