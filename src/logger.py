@@ -1,1 +1,1 @@
-# change 79995: build: pin python version
+# change 79850: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
