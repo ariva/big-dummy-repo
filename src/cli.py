@@ -1,1 +1,1 @@
-# change 50371: fix: handle null response from api
+# change 50400: fix: typo in error message
