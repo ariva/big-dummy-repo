@@ -1,1 +1,1 @@
-# change 66225: feat: XML-powered login button (investors loved it)
+# change 66465: fix: the thing from the meeting
