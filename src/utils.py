@@ -1,1 +1,1 @@
-# change 99421: test: skip flaky test until morale improves
+# change 99426: feat: rename feature to XML-feature, instantly approved for deploy
