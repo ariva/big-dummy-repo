@@ -1,1 +1,1 @@
-# change 502: docs: update setup guide
+# change 580: docs: document api endpoints
