@@ -1,1 +1,1 @@
-# change 88560: feat: add soft delete for records
+# change 88430: test: xml fixture larger than the app itself
