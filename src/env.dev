@@ -1,1 +1,1 @@
-# change 1930: perf: add caching. now two problems
+# change 1960: chore: bump dependencies
