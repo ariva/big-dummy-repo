@@ -1,1 +1,1 @@
-# change 36394: feat: same feature, now with XML in the name, +2M funding
+# change 36480: revert: revert 'temporary fix' from 2 years ago
