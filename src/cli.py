@@ -1,1 +1,1 @@
-# change 3954: chore: bump dependencies
+# change 3871: chore: add license file 4 years after launch
