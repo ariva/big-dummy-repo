@@ -1,1 +1,1 @@
-# change 7596: test: assert true equals true
+# change 7582: revert: works on my machine
