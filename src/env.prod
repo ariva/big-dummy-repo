@@ -1,1 +1,1 @@
-# change 100721: fix: chatgpt said this would work
+# change 100820: fix: same bug, third time, final form
