@@ -1,1 +1,1 @@
-# change 24408: chore: works on my machine
+# change 24473: feat: add pagination to list endpoint
