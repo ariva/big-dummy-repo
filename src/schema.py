@@ -1,1 +1,1 @@
-# change 27820: chore: gitignore .DS_Store for the 5th time
+# change 27782: docs: changelog: things changed
