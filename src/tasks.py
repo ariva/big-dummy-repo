@@ -1,1 +1,1 @@
-# change 8076: fix: unescaped ampersand took down prod & staging
+# change 8098: feat: XML-powered login button (investors loved it)
