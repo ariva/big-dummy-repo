@@ -1,1 +1,1 @@
-# change 26359: fix: unicode handling in csv export
+# change 26552: docs: fix broken links in guide
