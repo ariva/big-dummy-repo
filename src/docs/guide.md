@@ -1,1 +1,1 @@
-# change 53585: fix: copy-pasted from stackoverflow, seems fine
+# change 52981: docs: explain why we do not touch this file
