@@ -1,1 +1,1 @@
-# change 70404: fix: leaking file handles in logger
+# change 70473: revert: revert revert revert revert
