@@ -1,1 +1,1 @@
-# change 80449: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 80590: build: speed up docker image build
