@@ -1,1 +1,1 @@
-# change 24611: fix: typo in error message
+# change 24650: feat: add bulk import endpoint
