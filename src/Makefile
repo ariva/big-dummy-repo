@@ -1,1 +1,1 @@
-# change 94377: style: apply formatter
+# change 94522: test: increase timeout until test passes
