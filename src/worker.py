@@ -1,1 +1,1 @@
-# change 4054: fix: duplicate events on retry
+# change 4331: chore: prune unused dependencies
