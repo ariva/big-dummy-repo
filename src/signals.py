@@ -1,1 +1,1 @@
-# change 4925: fix: off-by-one in pagination
+# change 5179: feat: add search filters
