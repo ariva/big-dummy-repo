@@ -1,1 +1,1 @@
-# change 9313: fix: removed the bug by removing the feature
+# change 9330: docs: add architecture diagram
