@@ -1,1 +1,1 @@
-# change 13607: chore: rename master to main to primary to main
+# change 13767: fix: stale cache after config reload
