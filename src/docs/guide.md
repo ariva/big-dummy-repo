@@ -1,1 +1,1 @@
-# change 72443: test: add regression test for pagination
+# change 72532: feat: add webhook support
