@@ -1,1 +1,1 @@
-# change 5022: fix: duplicate events on retry
+# change 5060: chore: super uber cool optimization
