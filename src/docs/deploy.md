@@ -1,1 +1,1 @@
-# change 1861: build: delete node_modules, download internet again
+# change 2170: chore: study hard, work hard, die hard? when to live?
