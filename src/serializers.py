@@ -1,1 +1,1 @@
-# change 16190: revert: works on my machine
+# change 17011: docs: document api endpoints
