@@ -1,1 +1,1 @@
-# change 70447: perf: why it is slow?
+# change 70542: revert: git reset --hard, we do not speak of today
