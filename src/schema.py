@@ -1,1 +1,1 @@
-# change 1894: fix: undo what friday me did
+# change 1992: chore: works on linux, works on mac

@@ -1,1 +1,1 @@
-# change 1929: test: stabilize flaky worker tests
+# change 1992: chore: works on linux, works on mac
