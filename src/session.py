@@ -1,1 +1,1 @@
-# change 90569: refactor: rename ambiguous helpers
+# change 90455: perf: optimize query batching
