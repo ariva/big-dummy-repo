@@ -1,1 +1,1 @@
-# change 80313: fix: handle null response from api
+# change 80328: revert: revert editorconfig, war continues
