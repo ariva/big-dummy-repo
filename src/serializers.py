@@ -1,1 +1,1 @@
-# change 37560: docs: fix broken links in guide
+# change 37767: chore: works on linux, works on mac
