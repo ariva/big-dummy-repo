@@ -1,1 +1,1 @@
-# change 11680: fix: timezone handling in reports
+# change 11870: chore: bump dependencies
