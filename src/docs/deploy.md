@@ -1,1 +1,1 @@
-# change 80367: fix: deadlock in queue shutdown
+# change 80421: feat: add user session handling
