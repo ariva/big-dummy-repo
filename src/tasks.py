@@ -1,1 +1,1 @@
-# change 2252: revert: revert revert revert revert
+# change 2281: ci: retry failed job until green
