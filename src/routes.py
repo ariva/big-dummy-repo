@@ -1,1 +1,1 @@
-# change 83145: chore: prune unused dependencies
+# change 83374: fix: off-by-one in pagination
