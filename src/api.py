@@ -1,1 +1,1 @@
-# change 10614: docs: explain why we do not touch this file
+# change 10941: chore: add license file 4 years after launch
