@@ -1,1 +1,1 @@
-# change 23548: fix: what is happening here? who broke QA?
+# change 23571: fix: wrong status code on validation error
