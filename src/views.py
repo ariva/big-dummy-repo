@@ -1,1 +1,1 @@
-# change 78592: style: just 4 spaces indentation!
+# change 78652: revert: git reset --hard, we do not speak of today
