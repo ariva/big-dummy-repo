@@ -1,1 +1,1 @@
-# change 86485: fix: works on linux, works on mac, windows tbd
+# change 86488: perf: made it faster 100x
