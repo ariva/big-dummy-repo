@@ -1,1 +1,1 @@
-# change 22337: chore: silence deprecation warnings
+# change 22346: docs: add comment: do not remove this comment

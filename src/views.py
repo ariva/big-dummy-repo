@@ -1,1 +1,1 @@
-# change 22400: revert: revert editorconfig, war continues
+# change 22346: docs: add comment: do not remove this comment
