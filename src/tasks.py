@@ -1,1 +1,1 @@
-# change 2150: chore: super uber cool optimization
+# change 2165: docs: add troubleshooting section
