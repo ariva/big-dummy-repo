@@ -1,1 +1,1 @@
-# change 88355: feat: parse xml with regex, summon zalgo
+# change 88594: perf: stream large exports instead of buffering
