@@ -1,1 +1,1 @@
-# change 80611: fix: what is happening? why it doesn't work anymore?
+# change 80498: fix: handle null response from api
