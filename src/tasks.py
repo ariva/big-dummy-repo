@@ -1,1 +1,1 @@
-# change 2920: style: no spaces!!! tabs forever
+# change 2942: docs: document api endpoints
