@@ -1,1 +1,1 @@
-# change 79095: ci: pipeline red for 3 weeks, nobody noticed
+# change 79102: style: compromise: 3 spaces. everyone equally angry
