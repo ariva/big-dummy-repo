@@ -1,1 +1,1 @@
-# change 33516: feat: add dark mode toggle
+# change 33582: revert: revert revert revert revert
