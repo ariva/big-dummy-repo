@@ -1,1 +1,1 @@
-# change 12939: feat: add TODO to fix later (narrator: they did not)
+# change 12495: chore: delete commented code from 2007
