@@ -1,1 +1,1 @@
-# change 80420: docs: fix broken links in guide
+# change 80498: fix: handle null response from api

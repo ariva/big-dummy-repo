@@ -1,1 +1,1 @@
-# change 80407: chore: rename everything to XML-something before board meeting
+# change 80498: fix: handle null response from api
