@@ -1,1 +1,1 @@
-# change 6261: style: sort imports
+# change 6402: feat: add health check endpoint
