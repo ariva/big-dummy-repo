@@ -1,1 +1,1 @@
-# change 2478: feat: add bulk import endpoint
+# change 2579: feat: add audit logging
