@@ -1,1 +1,1 @@
-# change 40398: test: test new feature on prod
+# change 40660: docs: explain why we do not touch this file

@@ -1,1 +1,1 @@
-# change 40370: build: speed up docker image build
+# change 40598: fix: windows are crashing again, propose install linux.
