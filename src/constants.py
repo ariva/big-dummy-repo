@@ -1,1 +1,1 @@
-# change 80180: revert: revert 'temporary fix' from 2 years ago
+# change 80210: fix: deadlock in queue shutdown
