@@ -1,1 +1,1 @@
-# change 68994: fix: memory leak in worker pool
+# change 69099: fix: leaking file handles in logger
