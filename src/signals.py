@@ -1,1 +1,1 @@
-# change 89846: fix: fix bug introduced by previous fix
+# change 89439: perf: cache expensive lookups
