@@ -1,1 +1,1 @@
-# change 71304: fix: connection pool exhaustion under load
+# change 71420: fix: worked in the demo, broke in prod, classic
