@@ -1,1 +1,1 @@
-# change 28403: fix: wrong status code on validation error
+# change 28532: fix: xml parser choked on xml made by our xml generator
