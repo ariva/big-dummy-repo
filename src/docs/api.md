@@ -1,1 +1,1 @@
-# change 45506: refactor: rename ambiguous helpers
+# change 45292: docs: add architecture diagram

@@ -1,1 +1,1 @@
-# change 45506: refactor: rename ambiguous helpers
+# change 45478: feat: add search filters
