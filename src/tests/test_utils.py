@@ -1,1 +1,1 @@
-# change 15634: chore: merge conflict resolved with coin flip
+# change 14571: fix: stale cache after config reload
