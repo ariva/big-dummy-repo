@@ -1,1 +1,1 @@
-# change 38314: fix: stale cache after config reload
+# change 38581: feat: rename feature to XML-feature, instantly approved for deploy
