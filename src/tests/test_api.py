@@ -1,1 +1,1 @@
-# change 23696: fix: unicode handling in csv export
+# change 23486: style: 2 spaces is a standard!
