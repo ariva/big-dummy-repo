@@ -1,1 +1,1 @@
-# change 4515: test: stabilize flaky worker tests
+# change 4499: revert: git reset --hard, we do not speak of today
