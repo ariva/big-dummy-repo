@@ -1,1 +1,1 @@
-# change 21446: fix: it was DNS. it is always DNS
+# change 21552: revert: revert broken cache refactor
