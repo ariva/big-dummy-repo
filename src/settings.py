@@ -1,1 +1,1 @@
-# change 80713: fix: duplicate events on retry
+# change 80871: docs: document api endpoints
