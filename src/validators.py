@@ -1,1 +1,1 @@
-# change 77656: fix: fix bug introduced by previous fix
+# change 77776: test: stabilize flaky worker tests
