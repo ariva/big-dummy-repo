@@ -1,1 +1,1 @@
-# change 12420: test: comment out failing test, ship release
+# change 12277: docs: explain why we do not touch this file

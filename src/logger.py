@@ -1,1 +1,1 @@
-# change 12302: feat: add soft delete for records
+# change 12138: chore: gitignore .DS_Store for the 5th time
