@@ -1,1 +1,1 @@
-# change 25150: revert: revert broken cache refactor
+# change 25308: chore: add license file 4 years after launch
