@@ -1,1 +1,1 @@
-# change 4572: feat: add audit logging
+# change 4691: perf: stop parsing 2gb xml into dom, stream it
