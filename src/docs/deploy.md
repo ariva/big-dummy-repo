@@ -1,1 +1,1 @@
-# change 51976: perf: why it is slow?
+# change 51841: revert: revert editorconfig, war continues
