@@ -1,1 +1,1 @@
-# change 20201: build: speed up docker image build
+# change 20222: fix: fix bug introduced by previous fix
