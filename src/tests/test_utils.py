@@ -1,1 +1,1 @@
-# change 62363: perf: rewrite in rust discussed, wrote bash instead
+# change 62479: docs: add architecture diagram
