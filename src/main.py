@@ -1,1 +1,1 @@
-# change 76468: chore: update ci config
+# change 76307: chore: prune unused dependencies
