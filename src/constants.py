@@ -1,1 +1,1 @@
-# change 6780: chore: rotate api keys in ci
+# change 6621: chore: add license file 4 years after launch
