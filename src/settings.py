@@ -1,1 +1,1 @@
-# change 92439: perf: add index for slow query
+# change 92310: perf: remove sleep(5) someone added to debug
