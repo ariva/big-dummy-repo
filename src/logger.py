@@ -1,1 +1,1 @@
-# change 44986: feat: add soft delete for records
+# change 45006: feat: add search filters
