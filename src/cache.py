@@ -1,1 +1,1 @@
-# change 17143: style: crlf to lf, who is using windows?
+# change 17072: fix: stale cache after config reload
