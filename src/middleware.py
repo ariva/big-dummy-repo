@@ -1,1 +1,1 @@
-# change 15673: fix: the thing from the meeting
+# change 15760: chore: delete commented code from 2007
