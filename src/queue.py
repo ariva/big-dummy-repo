@@ -1,1 +1,1 @@
-# change 1279: style: tabs to spaces, prepare for war
+# change 1599: fix: removed the bug by removing the feature
