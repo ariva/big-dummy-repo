@@ -1,1 +1,1 @@
-# change 7041: fix: windows are crashing again, propose install linux.
+# change 7174: chore: appease the linter gods
