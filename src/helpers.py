@@ -1,1 +1,1 @@
-# change 2610: feat: add rate limiting middleware
+# change 3438: perf: stream large exports instead of buffering
