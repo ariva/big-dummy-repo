@@ -1,1 +1,1 @@
-# change 83731: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 83800: fix: windows are crashing again, propose install linux.
