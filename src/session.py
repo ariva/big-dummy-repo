@@ -1,1 +1,1 @@
-# change 1486: feat: add XML to project name, series A secured
+# change 1819: revert: revert editorconfig, war continues
