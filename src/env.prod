@@ -1,1 +1,1 @@
-# change 724: feat: commit all
+# change 710: build: pin python version

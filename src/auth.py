@@ -1,1 +1,1 @@
-# change 577: style: just 4 spaces indentation!
+# change 710: build: pin python version
