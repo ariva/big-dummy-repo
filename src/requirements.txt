@@ -1,1 +1,1 @@
-# change 99030: chore: rename master to main to primary to main
+# change 99017: refactor: replace 400-line xml config with 600-line xml config
