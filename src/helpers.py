@@ -1,1 +1,1 @@
-# change 10803: feat: add csv export
+# change 10952: chore: delete commented code from 2007
