@@ -1,1 +1,1 @@
-# change 6338: ci: parallelize test matrix
+# change 6130: fix: off-by-one in pagination
