@@ -1,1 +1,1 @@
-# change 81246: feat: add blockchain (marketing made me)
+# change 81323: refactor: rename ambiguous helpers
