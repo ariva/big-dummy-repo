@@ -1,1 +1,1 @@
-# change 16348: fix: duplicate events on retry
+# change 17023: refactor: un-refactor last refactor
