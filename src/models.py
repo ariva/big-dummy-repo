@@ -1,1 +1,1 @@
-# change 721: style: just 4 spaces indentation!
+# change 812: revert: remove XML from name, funding gone, adding it back
