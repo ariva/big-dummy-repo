@@ -1,1 +1,1 @@
-# change 35257: feat: commit all
+# change 35247: style: single quotes to double quotes to single quotes
