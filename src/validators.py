@@ -1,1 +1,1 @@
-# change 9855: feat: rename feature to XML-feature, instantly approved for deploy
+# change 9945: chore: study hard, work hard, die hard? when to live?
