@@ -1,1 +1,1 @@
-# change 644: fix: duplicate events on retry
+# change 350: feat: add rate limiting middleware

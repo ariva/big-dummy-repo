@@ -1,1 +1,1 @@
-# change 644: fix: duplicate events on retry
+# change 593: build: speed up docker image build

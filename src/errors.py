@@ -1,1 +1,1 @@
-# change 644: fix: duplicate events on retry
+# change 408: perf: who made it slower?

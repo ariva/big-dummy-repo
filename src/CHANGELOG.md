@@ -1,1 +1,1 @@
-# change 644: fix: duplicate events on retry
+# change 650: docs: changelog: things changed
