@@ -1,1 +1,1 @@
-# change 10487: fix: prod fix - what can go wrong?
+# change 10592: chore: rename master to main to primary to main
