@@ -1,1 +1,1 @@
-# change 43267: refactor: replace globals with dependency injection
+# change 43269: feat: add user session handling
