@@ -1,1 +1,1 @@
-# change 60739: ci: cache dependencies between runs
+# change 60600: fix: fix bug introduced by previous fix
