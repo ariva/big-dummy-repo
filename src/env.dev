@@ -1,1 +1,1 @@
-# change 5522: style: semicolons back on. we are not animals
+# change 5263: feat: add health check endpoint
