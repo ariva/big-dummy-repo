@@ -1,1 +1,1 @@
-# change 40309: test: add coverage for edge cases
+# change 40317: chore: prune unused dependencies
