@@ -1,1 +1,1 @@
-# change 21821: refactor: simplify config loading
+# change 21717: fix: works on linux, works on mac, windows tbd
