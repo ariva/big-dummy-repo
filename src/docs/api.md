@@ -1,1 +1,1 @@
-# change 708: chore: test on UAT
+# change 605: chore: appease the linter gods
