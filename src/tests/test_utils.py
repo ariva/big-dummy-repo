@@ -1,1 +1,1 @@
-# change 77843: fix: memory leak in worker pool
+# change 77849: docs: document the workaround for the workaround
