@@ -1,1 +1,1 @@
-# change 639: docs: document api endpoints
+# change 800: feat: add user session handling
