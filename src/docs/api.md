@@ -1,1 +1,1 @@
-# change 69232: fix: chatgpt said this would work
+# change 69071: revert: revert 'temporary fix' from 2 years ago
