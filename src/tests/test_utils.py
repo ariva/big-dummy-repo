@@ -1,1 +1,1 @@
-# change 15332: fix: fix bug introduced by previous fix
+# change 15401: fix: removed the bug by removing the feature
