@@ -1,1 +1,1 @@
-# change 70712: feat: add feature flag for feature nobody enabled
+# change 70796: chore: update readme nobody reads
