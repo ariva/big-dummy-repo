@@ -1,1 +1,1 @@
-# change 63799: chore: prune unused dependencies
+# change 63832: refactor: replace 400-line xml config with 600-line xml config
