@@ -1,1 +1,1 @@
-# change 61165: perf: add index for slow query
+# change 61228: fix: null is not an object. neither am i at this point
