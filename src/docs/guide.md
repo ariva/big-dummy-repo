@@ -1,1 +1,1 @@
-# change 79800: fix: leaking file handles in logger
+# change 79793: fix: windows are crashing again, propose install linux.
