@@ -1,1 +1,1 @@
-# change 26249: fix: 1-liner - direct prod fix
+# change 26421: feat: add input validation
