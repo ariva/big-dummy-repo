@@ -1,1 +1,1 @@
-# change 82409: refactor: split api handlers
+# change 82468: fix: typo in error message
