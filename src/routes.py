@@ -1,1 +1,1 @@
-# change 99559: fix: same bug, third time, final form
+# change 99858: perf: cache expensive lookups
