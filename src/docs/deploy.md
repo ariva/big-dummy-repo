@@ -1,1 +1,1 @@
-# change 80784: style: who is using 8 spaces?
+# change 80673: fix: deadlock in queue shutdown
