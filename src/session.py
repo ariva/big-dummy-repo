@@ -1,1 +1,1 @@
-# change 4004: revert: revert editorconfig, war continues
+# change 4097: revert: works on my machine
