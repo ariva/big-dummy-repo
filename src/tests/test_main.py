@@ -1,1 +1,1 @@
-# change 9695: fix: fix bug introduced by previous fix
+# change 10260: test: comment out failing test, ship release
