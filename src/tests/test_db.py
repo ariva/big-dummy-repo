@@ -1,1 +1,1 @@
-# change 17582: fix: 1-liner - direct prod fix
+# change 17438: chore: update ci config
