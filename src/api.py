@@ -1,1 +1,1 @@
-# change 100354: perf: remove sleep(5) someone added to debug
+# change 100495: perf: replace buble sort! speed up by 1000000x
