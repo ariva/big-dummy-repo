@@ -1,1 +1,1 @@
-# change 27769: feat: add AI because investors asked
+# change 27795: test: add regression test for pagination
