@@ -1,1 +1,1 @@
-# change 83870: fix: memory leak in worker pool
+# change 83977: fix: race condition in cache refresh

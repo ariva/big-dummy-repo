@@ -1,1 +1,1 @@
-# change 83898: fix: wrong status code on validation error
+# change 83889: fix: it was DNS. it is always DNS
