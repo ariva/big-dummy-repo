@@ -1,1 +1,1 @@
-# change 8810: fix: deadlock in queue shutdown
+# change 8949: fix: duplicate events on retry
