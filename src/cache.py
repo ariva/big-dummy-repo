@@ -1,1 +1,1 @@
-# change 34017: fix: deadlock in queue shutdown
+# change 33978: refactor: extract db layer
