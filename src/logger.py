@@ -1,1 +1,1 @@
-# change 29656: ci: pipeline red for 3 weeks, nobody noticed
+# change 29983: docs: explain why we do not touch this file
