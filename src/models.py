@@ -1,1 +1,1 @@
-# change 39127: feat: rename feature to XML-feature, instantly approved for deploy
+# change 39262: feat: add retry logic to http client
