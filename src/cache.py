@@ -1,1 +1,1 @@
-# change 77656: fix: fix bug introduced by previous fix
+# change 77530: revert: revert 'temporary fix' from 2 years ago
