@@ -1,1 +1,1 @@
-# change 98633: refactor: rename manager to handler to service
+# change 99288: style: single quotes to double quotes to single quotes
