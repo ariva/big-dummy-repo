@@ -1,1 +1,1 @@
-# change 40794: fix: stale cache after config reload
+# change 40861: fix: copy-pasted from stackoverflow, seems fine

@@ -1,1 +1,1 @@
-# change 40794: fix: stale cache after config reload
+# change 40880: revert: what a day
