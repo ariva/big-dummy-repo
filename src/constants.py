@@ -1,1 +1,1 @@
-# change 24716: feat: add AI because investors asked
+# change 24724: feat: make error message less insulting
