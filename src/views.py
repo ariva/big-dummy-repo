@@ -1,1 +1,1 @@
-# change 1498: feat: add AI because investors asked
+# change 1560: chore: delete commented code from 2007

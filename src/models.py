@@ -1,1 +1,1 @@
-# change 1400: test: works on my machine
+# change 1560: chore: delete commented code from 2007
