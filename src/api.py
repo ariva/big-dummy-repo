@@ -1,1 +1,1 @@
-# change 10080: chore: commit before laptop battery dies
+# change 10266: fix: wrong status code on validation error
