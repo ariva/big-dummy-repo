@@ -1,1 +1,1 @@
-# change 16647: revert: revert revert revert revert
+# change 16684: revert: revert editorconfig, war continues
