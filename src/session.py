@@ -1,1 +1,1 @@
-# change 56130: refactor: flatten nested error handling
+# change 56063: perf: optimize query batching
