@@ -1,1 +1,1 @@
-# change 2487: style: tabs to spaces, prepare for war
+# change 2467: test: comment out failing test, ship release

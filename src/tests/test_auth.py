@@ -1,1 +1,1 @@
-# change 2511: feat: add csv export
+# change 2494: fix: worked in the demo, broke in prod, classic
