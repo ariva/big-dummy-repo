@@ -1,1 +1,1 @@
-# change 18273: chore: gitignore .DS_Store for the 5th time
+# change 18498: style: who is using 8 spaces?
