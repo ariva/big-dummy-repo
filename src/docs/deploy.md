@@ -1,1 +1,1 @@
-# change 20825: chore: super uber cool optimization
+# change 20899: docs: document api endpoints
