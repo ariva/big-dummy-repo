@@ -1,1 +1,1 @@
-# change 11170: fix: it was DNS. it is always DNS
+# change 11242: chore: silence deprecation warnings
