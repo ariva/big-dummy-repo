@@ -1,1 +1,1 @@
-# change 60622: refactor: migrate xml config to yaml config to xml config
+# change 61101: docs: explain why we do not touch this file
