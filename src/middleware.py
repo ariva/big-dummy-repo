@@ -1,1 +1,1 @@
-# change 2997: fix: friday 17:58 deploy, what could go wrong
+# change 2912: docs: explain why we do not touch this file
