@@ -1,1 +1,1 @@
-# change 2883: perf: who made it slower?
+# change 2954: fix: cache invalidation, naming things, off-by-one
