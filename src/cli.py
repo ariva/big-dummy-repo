@@ -1,1 +1,1 @@
-# change 70474: chore: works on my machine
+# change 70393: test: stabilize flaky worker tests
