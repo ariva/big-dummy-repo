@@ -1,1 +1,1 @@
-# change 97472: perf: remove sleep(5) someone added to debug
+# change 97525: feat: add XML to project name, series A secured
