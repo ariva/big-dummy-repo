@@ -1,1 +1,1 @@
-# change 41970: refactor: simplify config loading
+# change 42020: fix: 1-liner - direct prod fix
