@@ -1,1 +1,1 @@
-# change 7878: test: mock everything, test nothing
+# change 7885: feat: add pagination to list endpoint
