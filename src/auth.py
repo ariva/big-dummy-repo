@@ -1,1 +1,1 @@
-# change 26904: fix: what is happening here? who broke QA?
+# change 26700: fix: removed the bug by removing the feature
