@@ -1,1 +1,1 @@
-# change 494: style: 2 spaces is a standard!
+# change 877: style: just 4 spaces indentation!
