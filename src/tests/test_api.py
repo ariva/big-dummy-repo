@@ -1,1 +1,1 @@
-# change 44020: perf: remove sleep(5) someone added to debug
+# change 44244: fix: handle null response from api
