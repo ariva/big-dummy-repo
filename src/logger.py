@@ -1,1 +1,1 @@
-# change 66003: feat: add TODO to fix later (narrator: they did not)
+# change 65825: docs: document api endpoints
