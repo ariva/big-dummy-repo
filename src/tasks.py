@@ -1,1 +1,1 @@
-# change 11718: fix: what is happening here? who broke QA?
+# change 11835: docs: changelog: things changed
