@@ -1,1 +1,1 @@
-# change 8787: refactor: delete microservices, hello monolith my old friend
+# change 8978: test: add coverage for edge cases
