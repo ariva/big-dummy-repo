@@ -1,1 +1,1 @@
-# change 58259: refactor: replace 400-line xml config with 600-line xml config
+# change 58234: feat: add health check endpoint
