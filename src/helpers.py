@@ -1,1 +1,1 @@
-# change 880: fix: cache invalidation, naming things, off-by-one
+# change 941: chore: works on linux, works on mac
