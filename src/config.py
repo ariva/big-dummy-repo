@@ -1,1 +1,1 @@
-# change 1982: ci: parallelize test matrix
+# change 2300: perf: who made it slower?
