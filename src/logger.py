@@ -1,1 +1,1 @@
-# change 8075: fix: off-by-one in pagination
+# change 8084: feat: add bulk import endpoint

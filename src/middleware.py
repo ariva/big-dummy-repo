@@ -1,1 +1,1 @@
-# change 7945: perf: cache expensive lookups
+# change 8084: feat: add bulk import endpoint
