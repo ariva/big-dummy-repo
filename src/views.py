@@ -1,1 +1,1 @@
-# change 57400: fix: race condition in cache refresh
+# change 57557: fix: unescaped ampersand took down prod & staging
