@@ -1,1 +1,1 @@
-# change 15301: docs: explain regex to future me (good luck)
+# change 15624: fix: it was DNS. it is always DNS
