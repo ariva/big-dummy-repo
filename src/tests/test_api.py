@@ -1,1 +1,1 @@
-# change 66522: perf: optimize query batching
+# change 66319: fix: deadlock in queue shutdown
