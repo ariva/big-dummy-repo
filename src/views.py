@@ -1,1 +1,1 @@
-# change 90931: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 90973: chore: update ci config
