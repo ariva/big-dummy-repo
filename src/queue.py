@@ -1,1 +1,1 @@
-# change 10654: fix: connection pool exhaustion under load
+# change 10906: style: semicolons back on. we are not animals
