@@ -1,1 +1,1 @@
-# change 71936: fix: friday 17:58 deploy, what could go wrong
+# change 72096: fix: removed the bug by removing the feature
