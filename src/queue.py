@@ -1,1 +1,1 @@
-# change 4033: perf: cache expensive lookups
+# change 4061: fix: handle null response from api
