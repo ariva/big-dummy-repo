@@ -1,1 +1,1 @@
-# change 802: revert: works on my machine
+# change 614: feat: add health check endpoint
