@@ -1,1 +1,1 @@
-# change 1359: refactor: split api handlers
+# change 1386: chore: gitignore .DS_Store for the 5th time
