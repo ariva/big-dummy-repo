@@ -1,1 +1,1 @@
-# change 94873: fix: windows are crashing again, propose install linux.
+# change 94900: fix: typo in error message
