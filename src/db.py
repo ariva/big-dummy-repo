@@ -1,1 +1,1 @@
-# change 1567: test: test new feature on prod
+# change 1640: fix: windows are crashing again, propose install linux.
