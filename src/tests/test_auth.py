@@ -1,1 +1,1 @@
-# change 65875: perf: add index for slow query
+# change 66274: fix: copy-pasted from stackoverflow, seems fine
