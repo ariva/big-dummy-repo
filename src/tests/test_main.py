@@ -1,1 +1,1 @@
-# change 650: docs: changelog: things changed
+# change 652: chore: here we go again
