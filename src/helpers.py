@@ -1,1 +1,1 @@
-# change 11242: chore: silence deprecation warnings
+# change 11790: feat: add rate limiting middleware
