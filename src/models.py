@@ -1,1 +1,1 @@
-# change 70818: refactor: split api handlers
+# change 71046: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
