@@ -1,1 +1,1 @@
-# change 26714: revert: revert broken cache refactor
+# change 26895: refactor: rename ambiguous helpers
