@@ -1,1 +1,1 @@
-# change 5518: fix: undo what friday me did
+# change 5529: chore: update ci config
