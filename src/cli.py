@@ -1,1 +1,1 @@
-# change 100604: style: tabs to spaces, prepare for war
+# change 100401: test: skip flaky test until morale improves
