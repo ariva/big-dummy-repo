@@ -1,1 +1,1 @@
-# change 98706: feat: add user session handling
+# change 98702: fix: removed the bug by removing the feature
