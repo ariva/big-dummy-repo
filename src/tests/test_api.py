@@ -1,1 +1,1 @@
-# change 74062: refactor: dedupe serializer logic
+# change 74361: fix: stale cache after config reload
