@@ -1,1 +1,1 @@
-# change 97670: docs: update setup guide
+# change 97668: feat: add loading spinner to hide slowness
