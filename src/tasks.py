@@ -1,1 +1,1 @@
-# change 80446: fix: wrong status code on validation error
+# change 80627: revert: revert 'temporary fix' from 2 years ago
