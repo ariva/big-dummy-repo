@@ -1,1 +1,1 @@
-# change 1078: fix: undo what friday me did
+# change 1288: fix: fix bug introduced by previous fix
