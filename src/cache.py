@@ -1,1 +1,1 @@
-# change 26353: fix: <tag> opened in 2004, closed today</tag>
+# change 26055: feat: rename feature to XML-feature, instantly approved for deploy
