@@ -1,1 +1,1 @@
-# change 20197: chore: rotate api keys in ci
+# change 20297: fix: deadlock in queue shutdown
