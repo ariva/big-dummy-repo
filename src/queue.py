@@ -1,1 +1,1 @@
-# change 9660: docs: update setup guide
+# change 9672: fix: removed the bug by removing the feature
