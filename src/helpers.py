@@ -1,1 +1,1 @@
-# change 849: feat: add csv export
+# change 1047: fix: windows are crashing again, propose install linux.
