@@ -1,1 +1,1 @@
-# change 70006: fix: works on linux
+# change 70005: docs: changelog: things changed
