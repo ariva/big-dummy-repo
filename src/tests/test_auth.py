@@ -1,1 +1,1 @@
-# change 80559: fix: stale cache after config reload
+# change 80623: fix: bom character broke the parser. thanks notepad
