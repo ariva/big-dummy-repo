@@ -1,1 +1,1 @@
-# change 95337: chore: add editorconfig to end the indentation war
+# change 95553: perf: O(n^2) fine, n is always small (n was not small)
