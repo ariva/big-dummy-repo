@@ -1,1 +1,1 @@
-# change 26893: feat: add feature flag for feature nobody enabled
+# change 26916: revert: git reset --hard, we do not speak of today
