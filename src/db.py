@@ -1,1 +1,1 @@
-# change 28599: chore: super uber cool optimization
+# change 28238: perf: O(n^2) fine, n is always small (n was not small)
