@@ -1,1 +1,1 @@
-# change 12340: test: add coverage for edge cases
+# change 11710: refactor: rename ambiguous helpers
