@@ -1,1 +1,1 @@
-# change 3854: feat: add bulk import endpoint
+# change 3980: fix: duplicate events on retry
