@@ -1,1 +1,1 @@
-# change 34510: fix: unescaped ampersand took down prod & staging
+# change 34683: fix: typo in error message
