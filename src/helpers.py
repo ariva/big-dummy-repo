@@ -1,1 +1,1 @@
-# change 15295: revert: revert revert revert revert
+# change 15569: refactor: extract db layer
