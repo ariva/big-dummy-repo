@@ -1,1 +1,1 @@
-# change 40721: chore: bump deps and pray
+# change 40734: feat: add health check endpoint
