@@ -1,1 +1,1 @@
-# change 18912: docs: fix broken links in guide
+# change 18925: fix: deadlock in queue shutdown
