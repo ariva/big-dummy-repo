@@ -1,1 +1,1 @@
-# change 93145: ci: parallelize test matrix
+# change 93147: fix: it was DNS. it is always DNS
