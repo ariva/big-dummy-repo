@@ -1,1 +1,1 @@
-# change 80688: perf: add caching. now two problems
+# change 80773: feat: add retry logic to http client
