@@ -1,1 +1,1 @@
-# change 80321: fix: cache invalidation, naming things, off-by-one
+# change 80236: chore: prune unused dependencies
