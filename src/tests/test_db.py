@@ -1,1 +1,1 @@
-# change 259: revert: works on my machine
+# change 279: feat: add input validation
