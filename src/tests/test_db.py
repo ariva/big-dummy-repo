@@ -1,1 +1,1 @@
-# change 486: test: add integration tests for auth
+# change 404: fix: connection pool exhaustion under load
