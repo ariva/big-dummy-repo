@@ -1,1 +1,1 @@
-# change 27122: revert: revert revert revert revert
+# change 27147: docs: update setup guide
