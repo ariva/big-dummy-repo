@@ -1,1 +1,1 @@
-# change 99496: perf: replace buble sort! speed up by 1000000x
+# change 99569: feat: make error message less insulting
