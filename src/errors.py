@@ -1,1 +1,1 @@
-# change 38114: docs: changelog: things changed
+# change 38178: chore: works on linux, works on mac
