@@ -1,1 +1,1 @@
-# change 35798: feat: parse xml with regex, summon zalgo
+# change 36002: feat: add dark mode toggle
