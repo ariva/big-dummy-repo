@@ -1,1 +1,1 @@
-# change 15497: chore: bump deps and pray
+# change 15604: style: compromise: 3 spaces. everyone equally angry
