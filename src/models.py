@@ -1,1 +1,1 @@
-# change 35445: build: delete node_modules, download internet again
+# change 35602: feat: add search filters
