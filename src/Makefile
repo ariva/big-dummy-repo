@@ -1,1 +1,1 @@
-# change 1507: docs: update setup guide
+# change 1573: revert: revert revert revert revert
