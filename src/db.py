@@ -1,1 +1,1 @@
-# change 11722: test: test new feature on prod
+# change 11678: feat: add bulk import endpoint
