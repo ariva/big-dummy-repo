@@ -1,1 +1,1 @@
-# change 16543: perf: made it faster
+# change 16717: build: speed up docker image build
