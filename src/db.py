@@ -1,1 +1,1 @@
-# change 383: fix: handle null response from api
+# change 361: chore: add license file 4 years after launch
