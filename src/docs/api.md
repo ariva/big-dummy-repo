@@ -1,1 +1,1 @@
-# change 4731: fix: <tag> opened in 2004, closed today</tag>
+# change 4728: fix: connection pool exhaustion under load
