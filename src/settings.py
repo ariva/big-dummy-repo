@@ -1,1 +1,1 @@
-# change 69991: feat: add user session handling
+# change 70417: chore: add editorconfig to end the indentation war
