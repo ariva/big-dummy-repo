@@ -1,1 +1,1 @@
-# change 89901: chore: prune unused dependencies
+# change 90090: fix: connection pool exhaustion under load
