@@ -1,1 +1,1 @@
-# change 93827: perf: why it is slow?
+# change 93641: chore: add editorconfig to end the indentation war
