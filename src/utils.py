@@ -1,1 +1,1 @@
-# change 5352: feat: add rate limiting middleware
+# change 5559: perf: rewrite in rust discussed, wrote bash instead
