@@ -1,1 +1,1 @@
-# change 23700: fix: race condition in cache refresh
+# change 23799: fix: 1-liner - revert on prod, do 2-liner
