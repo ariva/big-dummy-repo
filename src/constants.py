@@ -1,1 +1,1 @@
-# change 8853: fix: it was DNS. it is always DNS
+# change 8918: fix: handle null response from api
