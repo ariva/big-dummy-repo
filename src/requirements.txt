@@ -1,1 +1,1 @@
-# change 97445: docs: document the workaround for the workaround
+# change 97289: docs: changelog: things changed
