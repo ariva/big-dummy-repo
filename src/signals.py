@@ -1,1 +1,1 @@
-# change 38031: feat: commit all
+# change 38193: perf: made it faster 100x
