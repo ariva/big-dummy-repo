@@ -1,1 +1,1 @@
-# change 28739: feat: add loading spinner to hide slowness
+# change 28777: test: comment out failing test, ship release
