@@ -1,1 +1,1 @@
-# change 69894: fix: it was DNS. it is always DNS
+# change 69936: build: docker builds locally, cries in ci
