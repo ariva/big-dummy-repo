@@ -1,1 +1,1 @@
-# change 99823: test: assert true equals true
+# change 99923: chore: update ci config
