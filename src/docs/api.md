@@ -1,1 +1,1 @@
-# change 24240: fix: undo what friday me did
+# change 24430: chore: rotate api keys in ci
