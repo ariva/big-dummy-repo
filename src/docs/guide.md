@@ -1,1 +1,1 @@
-# change 554: revert: revert broken cache refactor
+# change 530: perf: add caching. now two problems
