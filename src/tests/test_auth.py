@@ -1,1 +1,1 @@
-# change 20174: feat: add retry logic to http client
+# change 20137: build: pin python version

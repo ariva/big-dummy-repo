@@ -1,1 +1,1 @@
-# change 20188: fix: connection pool exhaustion under load
+# change 20132: fix: memory leak in worker pool
