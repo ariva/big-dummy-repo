@@ -1,1 +1,1 @@
-# change 78219: fix: 1-liner - revert on prod, do 2-liner
+# change 78224: fix: deadlock in queue shutdown
