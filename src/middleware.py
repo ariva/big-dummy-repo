@@ -1,1 +1,1 @@
-# change 74111: build: speed up docker image build
+# change 73982: fix: typo in error message
