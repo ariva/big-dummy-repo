@@ -1,1 +1,1 @@
-# change 26403: perf: remove sleep(5) someone added to debug
+# change 26227: chore: update ci config
