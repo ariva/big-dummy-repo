@@ -1,1 +1,1 @@
-# change 40074: feat: add loading spinner to hide slowness
+# change 40216: fix: duplicate events on retry
