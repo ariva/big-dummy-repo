@@ -1,1 +1,1 @@
-# change 67681: feat: add button nobody asked for
+# change 66757: build: pin python version
