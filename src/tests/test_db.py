@@ -1,1 +1,1 @@
-# change 97250: chore: commit before laptop battery dies
+# change 97090: chore: add editorconfig to end the indentation war
