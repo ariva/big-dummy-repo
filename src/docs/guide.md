@@ -1,1 +1,1 @@
-# change 70152: feat: add pagination to list endpoint
+# change 70283: chore: rotate api keys in ci
