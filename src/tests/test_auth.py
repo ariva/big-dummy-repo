@@ -1,1 +1,1 @@
-# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 2550: fix: off-by-one in pagination
