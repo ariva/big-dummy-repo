@@ -1,1 +1,1 @@
-# change 42403: chore: add editorconfig to end the indentation war
+# change 42468: ci: pipeline red for 3 weeks, nobody noticed
