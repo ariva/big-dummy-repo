@@ -1,1 +1,1 @@
-# change 26455: fix: duplicate events on retry
+# change 26512: chore: super uber cool optimization
