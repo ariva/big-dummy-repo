@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 884: docs: add architecture diagram
