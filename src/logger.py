@@ -1,1 +1,1 @@
-# change 6604: perf: who made it slower?
+# change 6799: style: single quotes to double quotes to single quotes
