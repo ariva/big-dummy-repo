@@ -1,1 +1,1 @@
-# change 67769: perf: optimize query batching
+# change 67781: perf: O(n^2) fine, n is always small (n was not small)
