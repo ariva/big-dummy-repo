@@ -1,1 +1,1 @@
-# change 22071: fix: <tag> opened in 2004, closed today</tag>
+# change 21967: docs: update setup guide
