@@ -1,1 +1,1 @@
-# change 15245: chore: update ci config
+# change 15254: fix: same bug, third time, final form

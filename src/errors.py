@@ -1,1 +1,1 @@
-# change 15130: feat: add health check endpoint
+# change 15254: fix: same bug, third time, final form
