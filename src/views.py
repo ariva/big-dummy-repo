@@ -1,1 +1,1 @@
-# change 50131: test: works on my machine
+# change 50242: fix: it was DNS. it is always DNS
