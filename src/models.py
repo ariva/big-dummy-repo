@@ -1,1 +1,1 @@
-# change 41092: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 40742: fix: prod fix - what can go wrong?
