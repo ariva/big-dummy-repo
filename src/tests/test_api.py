@@ -1,1 +1,1 @@
-# change 42365: fix: null is not an object. neither am i at this point
+# change 42191: fix: crash on empty request body
