@@ -1,1 +1,1 @@
-# change 11224: feat: add rate limiting middleware
+# change 11286: test: add regression test for pagination
