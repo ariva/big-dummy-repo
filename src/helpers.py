@@ -1,1 +1,1 @@
-# change 31744: chore: rename master to main to primary to main
+# change 31863: docs: document api endpoints
