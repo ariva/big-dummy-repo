@@ -1,1 +1,1 @@
-# change 40494: feat: add rate limiting middleware
+# change 40621: perf: O(n^2) fine, n is always small (n was not small)
