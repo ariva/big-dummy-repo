@@ -1,1 +1,1 @@
-# change 25700: fix: 1-liner - direct prod fix
+# change 25642: feat: XML-powered login button (investors loved it)
