@@ -1,1 +1,1 @@
-# change 28173: refactor: extract db layer
+# change 28200: fix: race condition in cache refresh
