@@ -1,1 +1,1 @@
-# change 16898: perf: optimize query batching
+# change 16769: docs: add comment: do not remove this comment
