@@ -1,1 +1,1 @@
-# change 61086: fix: memory leak in worker pool
+# change 61245: test: add regression test for pagination
