@@ -1,1 +1,1 @@
-# change 69766: refactor: delete microservices, hello monolith my old friend
+# change 69708: fix: fix bug introduced by previous fix
