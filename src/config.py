@@ -1,1 +1,1 @@
-# change 75607: fix: connection pool exhaustion under load
+# change 75515: fix: typo in error message
