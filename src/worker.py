@@ -1,1 +1,1 @@
-# change 35012: refactor: replace 400-line xml config with 600-line xml config
+# change 35245: chore: delete commented code from 2007
