@@ -1,1 +1,1 @@
-# change 52710: fix: off-by-one in pagination
+# change 52719: test: add integration tests for auth
