@@ -1,1 +1,1 @@
-# change 35240: fix: friday 17:58 deploy, what could go wrong
+# change 35411: refactor: replace 400-line xml config with 600-line xml config
