@@ -1,1 +1,1 @@
-# change 80498: fix: handle null response from api
+# change 80740: chore: works on linux, works on mac
