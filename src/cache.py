@@ -1,1 +1,1 @@
-# change 71381: chore: update ci config
+# change 71410: refactor: extract db layer
