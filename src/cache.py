@@ -1,1 +1,1 @@
-# change 14507: feat: add search filters
+# change 15089: feat: commit all
