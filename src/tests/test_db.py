@@ -1,1 +1,1 @@
-# change 79365: style: no spaces!!! tabs forever
+# change 79390: fix: it was DNS. it is always DNS
