@@ -1,1 +1,1 @@
-# change 2436: chore: here we go again
+# change 2468: fix: memory leak in worker pool
