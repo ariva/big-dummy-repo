@@ -1,1 +1,1 @@
-# change 40442: fix: leaking file handles in logger
+# change 40528: fix: prod fix - what can go wrong?
