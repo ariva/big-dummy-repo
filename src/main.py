@@ -1,1 +1,1 @@
-# change 90335: fix: same bug, third time, final form
+# change 90213: perf: stop parsing 2gb xml into dom, stream it
