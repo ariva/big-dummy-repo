@@ -1,1 +1,1 @@
-# change 17461: perf: cache expensive lookups
+# change 17646: feat: add search filters
