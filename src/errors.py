@@ -1,1 +1,1 @@
-# change 40803: style: no spaces!!! tabs forever
+# change 40943: style: single quotes to double quotes to single quotes
