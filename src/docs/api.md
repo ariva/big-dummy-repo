@@ -1,1 +1,1 @@
-# change 9350: fix: cache invalidation, naming things, off-by-one
+# change 9372: perf: cache expensive lookups
