@@ -1,1 +1,1 @@
-# change 6394: fix: undo what friday me did
+# change 6900: feat: add XML to project name, series A secured
