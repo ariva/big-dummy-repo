@@ -1,1 +1,1 @@
-# change 17274: chore: bump dependencies
+# change 17168: perf: O(n^2) fine, n is always small (n was not small)
