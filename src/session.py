@@ -1,1 +1,1 @@
-# change 306: fix: leaking file handles in logger
+# change 755: test: add coverage for edge cases
