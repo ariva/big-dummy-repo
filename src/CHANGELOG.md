@@ -1,1 +1,1 @@
-# change 10621: test: skip flaky test until morale improves
+# change 10640: fix: copy-pasted from stackoverflow, seems fine
