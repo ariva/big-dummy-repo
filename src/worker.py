@@ -1,1 +1,1 @@
-# change 15477: feat: add blockchain (marketing made me)
+# change 15491: fix: null is not an object. neither am i at this point
