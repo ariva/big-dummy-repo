@@ -1,1 +1,1 @@
-# change 83804: perf: made it faster
+# change 82799: feat: add loading spinner to hide slowness
