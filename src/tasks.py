@@ -1,1 +1,1 @@
-# change 967: test: skip flaky test until morale improves
+# change 1026: chore: commit before laptop battery dies
