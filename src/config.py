@@ -1,1 +1,1 @@
-# change 205: fix: duplicate events on retry
+# change 431: refactor: un-refactor last refactor
