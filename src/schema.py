@@ -1,1 +1,1 @@
-# change 11720: revert: revert 'temporary fix' from 2 years ago
+# change 11749: test: comment out failing test, ship release
