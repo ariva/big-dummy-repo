@@ -1,1 +1,1 @@
-# change 43835: feat: add health check endpoint
+# change 44101: fix: null is not an object. neither am i at this point
