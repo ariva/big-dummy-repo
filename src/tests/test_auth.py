@@ -1,1 +1,1 @@
-# change 80290: fix: off-by-one in pagination
+# change 80380: refactor: dedupe serializer logic
