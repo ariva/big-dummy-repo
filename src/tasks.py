@@ -1,1 +1,1 @@
-# change 37485: refactor: flatten nested error handling
+# change 37570: perf: stop parsing 2gb xml into dom, stream it
