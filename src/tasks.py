@@ -1,1 +1,1 @@
-# change 26495: fix: timezone handling in reports
+# change 26679: fix: prod fix - add missing parenthesis
