@@ -1,1 +1,1 @@
-# change 51010: revert: revert editorconfig, war continues
+# change 50924: ci: cache dependencies between runs
