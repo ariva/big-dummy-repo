@@ -1,1 +1,1 @@
-# change 58252: feat: make error message less insulting
+# change 58423: fix: off-by-one in pagination
