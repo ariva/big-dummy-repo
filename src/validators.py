@@ -1,1 +1,1 @@
-# change 73636: revert: revert broken cache refactor
+# change 73672: feat: add audit logging
