@@ -1,1 +1,1 @@
-# change 60076: feat: parse xml with regex, summon zalgo
+# change 60339: chore: works on linux, works on mac
