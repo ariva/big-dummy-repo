@@ -1,1 +1,1 @@
-# change 153: feat: add dark mode toggle
+# change 140: feat: add health check endpoint
