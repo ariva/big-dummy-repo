@@ -1,1 +1,1 @@
-# change 8120: fix: off-by-one in pagination
+# change 8255: chore: update readme nobody reads
