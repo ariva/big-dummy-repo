@@ -1,1 +1,1 @@
-# change 24939: fix: prod fix - what can go wrong?
+# change 25023: feat: XML-powered login button (investors loved it)
