@@ -1,1 +1,1 @@
-# change 40966: feat: add pagination to list endpoint
+# change 41057: perf: who made it slower?
