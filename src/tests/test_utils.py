@@ -1,1 +1,1 @@
-# change 7010: fix: off-by-one in pagination
+# change 6960: revert: revert revert revert revert
