@@ -1,1 +1,1 @@
-# change 78033: chore: bump deps and pray
+# change 78044: refactor: rename ambiguous helpers
