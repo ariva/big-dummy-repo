@@ -1,1 +1,1 @@
-# change 19959: fix: 1-liner - revert on prod, do 2-liner
+# change 20249: chore: test on UAT
