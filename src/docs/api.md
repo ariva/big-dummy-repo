@@ -1,1 +1,1 @@
-# change 38816: fix: works on linux
+# change 38844: perf: O(n^2) fine, n is always small (n was not small)
