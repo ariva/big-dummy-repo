@@ -1,1 +1,1 @@
-# change 25310: chore: study hard, work hard, die hard? when to live?
+# change 25025: fix: 1-liner - direct prod fix
