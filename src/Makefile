@@ -1,1 +1,1 @@
-# change 42586: feat: add webhook support
+# change 42517: fix: friday 17:58 deploy, what could go wrong
