@@ -1,1 +1,1 @@
-# change 10068: perf: remove sleep(5) someone added to debug
+# change 10170: docs: document the workaround for the workaround
