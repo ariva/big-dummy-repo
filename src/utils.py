@@ -1,1 +1,1 @@
-# change 28778: ci: pipeline red for 3 weeks, nobody noticed
+# change 28813: docs: add comment: do not remove this comment
