@@ -1,1 +1,1 @@
-# change 25728: style: tabs to spaces, prepare for war
+# change 25578: revert: revert 'temporary fix' from 2 years ago
