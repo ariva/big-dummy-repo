@@ -1,1 +1,1 @@
-# change 123: refactor: extract db layer
+# change 296: feat: commit all
