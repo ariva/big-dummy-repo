@@ -1,1 +1,1 @@
-# change 8240: feat: add search filters
+# change 8310: build: speed up docker image build

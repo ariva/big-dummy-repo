@@ -1,1 +1,1 @@
-# change 8240: feat: add search filters
+# change 8474: chore: bump deps and pray
