@@ -1,1 +1,1 @@
-# change 90520: fix: fix fix of the fix
+# change 90771: test: add integration tests for auth
