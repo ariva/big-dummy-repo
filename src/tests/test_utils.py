@@ -1,1 +1,1 @@
-# change 23485: test: stabilize flaky worker tests
+# change 23543: feat: add rate limiting middleware
