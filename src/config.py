@@ -1,1 +1,1 @@
-# change 100477: fix: friday 17:58 deploy, what could go wrong
+# change 100743: docs: add comment: do not remove this comment
