@@ -1,1 +1,1 @@
-# change 82641: chore: study hard, work hard, die hard? when to live?
+# change 82518: docs: explain why we do not touch this file
