@@ -1,1 +1,1 @@
-# change 6210: fix: duplicate events on retry
+# change 6170: feat: add webhook support
