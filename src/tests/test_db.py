@@ -1,1 +1,1 @@
-# change 589: test: add coverage for edge cases
+# change 639: docs: document api endpoints
