@@ -1,1 +1,1 @@
-# change 69992: chore: bump deps and pray
+# change 69733: fix: it was DNS. it is always DNS
