@@ -1,1 +1,1 @@
-# change 48559: fix: wrong status code on validation error
+# change 48647: fix: crash on empty request body
