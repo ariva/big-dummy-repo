@@ -1,1 +1,1 @@
-# change 34397: ci: cache dependencies between runs
+# change 33569: feat: XML-powered login button (investors loved it)
