@@ -1,1 +1,1 @@
-# change 10152: revert: what a day
+# change 10547: fix: wrong status code on validation error
