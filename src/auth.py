@@ -1,1 +1,1 @@
-# change 4451: feat: add AI because investors asked
+# change 4444: perf: cache expensive lookups
