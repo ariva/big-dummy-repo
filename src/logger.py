@@ -1,1 +1,1 @@
-# change 43524: fix: remove debug print left in prod for 3 years
+# change 43813: perf: rewrite in rust discussed, wrote bash instead
