@@ -1,1 +1,1 @@
-# change 5980: chore: rename everything to XML-something before board meeting
+# change 5724: perf: stream large exports instead of buffering

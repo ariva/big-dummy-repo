@@ -1,1 +1,1 @@
-# change 6162: fix: friday 17:58 deploy, what could go wrong
+# change 6120: test: add regression test for pagination
