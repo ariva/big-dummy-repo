@@ -1,1 +1,1 @@
-# change 88270: fix: windows are crashing again, propose install linux.
+# change 87022: docs: fix broken links in guide
