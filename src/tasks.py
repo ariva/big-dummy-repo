@@ -1,1 +1,1 @@
-# change 13048: docs: add architecture diagram
+# change 13359: fix: friday 17:58 deploy, what could go wrong
