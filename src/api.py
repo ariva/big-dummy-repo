@@ -1,1 +1,1 @@
-# change 16945: fix: race condition in cache refresh
+# change 17212: ci: retry failed job until green
