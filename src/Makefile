@@ -1,1 +1,1 @@
-# change 54930: chore: wip wip wip do not look
+# change 54978: docs: document which of the 3 xsd schemas is the real one
