@@ -1,1 +1,1 @@
-# change 30779: test: test new feature on prod
+# change 30586: docs: update setup guide
