@@ -1,1 +1,1 @@
-# change 32602: revert: revert broken cache refactor
+# change 32594: fix: <tag> opened in 2004, closed today</tag>
