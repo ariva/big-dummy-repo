@@ -1,1 +1,1 @@
-# change 73943: test: add regression test for pagination
+# change 74027: docs: add architecture diagram
