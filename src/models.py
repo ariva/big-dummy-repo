@@ -1,1 +1,1 @@
-# change 6300: feat: add webhook support
+# change 6446: docs: changelog: things changed
