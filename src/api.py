@@ -1,1 +1,1 @@
-# change 33819: revert: works on my machine
+# change 33571: docs: add troubleshooting section
