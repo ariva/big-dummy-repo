@@ -1,1 +1,1 @@
-# change 9432: fix: wrong status code on validation error
+# change 9461: fix: deadlock in queue shutdown
