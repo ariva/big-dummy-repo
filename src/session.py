@@ -1,1 +1,1 @@
-# change 23528: fix: unescaped ampersand took down prod & staging
+# change 23752: test: skip flaky test until morale improves
