@@ -1,1 +1,1 @@
-# change 58826: chore: prune unused dependencies
+# change 58528: style: crlf to lf, who is using windows?
