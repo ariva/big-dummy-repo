@@ -1,1 +1,1 @@
-# change 1567: test: test new feature on prod
+# change 1508: ci: retry failed job until green
