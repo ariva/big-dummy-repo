@@ -1,1 +1,1 @@
-# change 18045: fix: windows are crashing again, propose install linux.
+# change 18073: chore: update readme nobody reads
