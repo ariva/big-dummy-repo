@@ -1,1 +1,1 @@
-# change 23068: fix: bom character broke the parser. thanks notepad
+# change 23073: refactor: migrate xml config to yaml config to xml config
