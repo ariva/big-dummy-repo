@@ -1,1 +1,1 @@
-# change 8069: fix: works on linux
+# change 8335: revert: remove XML from name, funding gone, adding it back
