@@ -1,1 +1,1 @@
-# change 12171: ci: pipeline red for 3 weeks, nobody noticed
+# change 12228: fix: connection pool exhaustion under load
