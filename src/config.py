@@ -1,1 +1,1 @@
-# change 6737: feat: add feature flag for feature nobody enabled
+# change 6835: fix: cache invalidation, naming things, off-by-one
