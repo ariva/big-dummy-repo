@@ -1,1 +1,1 @@
-# change 78380: fix: unicode handling in csv export
+# change 78573: revert: revert broken cache refactor
