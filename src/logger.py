@@ -1,1 +1,1 @@
-# change 14649: fix: prod fix - add missing parenthesis
+# change 14726: docs: document api endpoints
