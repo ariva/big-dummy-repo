@@ -1,1 +1,1 @@
-# change 40216: fix: duplicate events on retry
+# change 40381: feat: add soft delete for records
