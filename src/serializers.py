@@ -1,1 +1,1 @@
-# change 23459: fix: 1-liner - direct prod fix
+# change 23428: ci: pipeline red for 3 weeks, nobody noticed
