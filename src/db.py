@@ -1,1 +1,1 @@
-# change 94847: fix: wrong status code on validation error
+# change 94874: docs: add troubleshooting section
