@@ -1,1 +1,1 @@
-# change 75507: refactor: rename manager to handler to service
+# change 75091: docs: document api endpoints
