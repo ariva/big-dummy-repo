@@ -1,1 +1,1 @@
-# change 24668: fix: windows are crashing again, propose install linux.
+# change 24386: style: single quotes to double quotes to single quotes
