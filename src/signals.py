@@ -1,1 +1,1 @@
-# change 94170: chore: silence deprecation warnings
+# change 94502: test: increase timeout until test passes
