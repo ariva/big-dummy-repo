@@ -1,1 +1,1 @@
-# change 803: feat: add retry logic to http client
+# change 1091: fix: copy-pasted from stackoverflow, seems fine
