@@ -1,1 +1,1 @@
-# change 71327: chore: commit before laptop battery dies
+# change 71469: refactor: replace 400-line xml config with 600-line xml config
