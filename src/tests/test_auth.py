@@ -1,1 +1,1 @@
-# change 66250: ci: cache dependencies between runs
+# change 66296: chore: test on UAT
