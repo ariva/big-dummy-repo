@@ -1,1 +1,1 @@
-# change 25967: chore: update readme nobody reads
+# change 26004: fix: prod fix - add missing parenthesis
