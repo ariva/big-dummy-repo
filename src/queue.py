@@ -1,1 +1,1 @@
-# change 36575: fix: prod fix - what can go wrong?
+# change 36590: revert: revert 'temporary fix' from 2 years ago
