@@ -1,1 +1,1 @@
-# change 54236: chore: super uber cool optimization
+# change 54245: fix: deadlock in queue shutdown
