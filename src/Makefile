@@ -1,1 +1,1 @@
-# change 59467: docs: add architecture diagram
+# change 59317: docs: add architecture diagram
