@@ -1,1 +1,1 @@
-# change 62634: feat: add soft delete for records
+# change 62744: feat: add user session handling
