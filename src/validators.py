@@ -1,1 +1,1 @@
-# change 6972: feat: commit all
+# change 6979: fix: typo in error message
