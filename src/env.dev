@@ -1,1 +1,1 @@
-# change 7013: fix: fix bug introduced by previous fix
+# change 7116: docs: add comment: do not remove this comment
