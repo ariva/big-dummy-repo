@@ -1,1 +1,1 @@
-# change 8055: fix: cache invalidation, naming things, off-by-one
+# change 8292: revert: revert 'temporary fix' from 2 years ago
