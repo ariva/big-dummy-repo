@@ -1,1 +1,1 @@
-# change 1695: style: sort imports
+# change 1774: fix: off-by-one in pagination
