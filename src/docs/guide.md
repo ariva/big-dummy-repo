@@ -1,1 +1,1 @@
-# change 10148: refactor: migrate xml config to yaml config to xml config
+# change 10154: test: add regression test for pagination
