@@ -1,1 +1,1 @@
-# change 40766: refactor: extract db layer
+# change 40851: fix: fix bug introduced by previous fix
