@@ -1,1 +1,1 @@
-# change 10584: chore: study hard, work hard, die hard? when to live?
+# change 10716: style: 2 spaces is a standard!
