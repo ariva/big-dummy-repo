@@ -1,1 +1,1 @@
-# change 70240: fix: windows are crashing again, propose install linux.
+# change 70605: perf: made it faster
