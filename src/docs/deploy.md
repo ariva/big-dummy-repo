@@ -1,1 +1,1 @@
-# change 40588: perf: why it is slow?
+# change 40788: fix: works on linux
