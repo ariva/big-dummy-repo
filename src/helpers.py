@@ -1,1 +1,1 @@
-# change 409: perf: made it faster
+# change 758: fix: null is not an object. neither am i at this point
