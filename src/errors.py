@@ -1,1 +1,1 @@
-# change 47117: feat: add pagination to list endpoint
+# change 47258: revert: remove XML from name, funding gone, adding it back
