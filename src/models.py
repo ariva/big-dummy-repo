@@ -1,1 +1,1 @@
-# change 1521: fix: 1-liner - revert on prod, do 2-liner
+# change 1538: fix: fix bug introduced by previous fix
