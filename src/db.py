@@ -1,1 +1,1 @@
-# change 24856: chore: gitignore .DS_Store for the 5th time
+# change 24927: revert: git reset --hard, we do not speak of today

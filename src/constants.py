@@ -1,1 +1,1 @@
-# change 24626: perf: remove sleep(5) someone added to debug
+# change 24927: revert: git reset --hard, we do not speak of today
