@@ -1,1 +1,1 @@
-# change 40598: fix: windows are crashing again, propose install linux.
+# change 40636: fix: unescaped ampersand took down prod & staging

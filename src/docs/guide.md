@@ -1,1 +1,1 @@
-# change 40598: fix: windows are crashing again, propose install linux.
+# change 39980: fix: the thing from the meeting
