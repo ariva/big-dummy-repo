@@ -1,1 +1,1 @@
-# change 50632: chore: bump deps and pray
+# change 50399: refactor: migrate xml config to yaml config to xml config
