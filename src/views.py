@@ -1,1 +1,1 @@
-# change 2100: fix: stale cache after config reload
+# change 2190: docs: update setup guide
