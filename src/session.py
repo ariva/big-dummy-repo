@@ -1,1 +1,1 @@
-# change 80238: feat: make error message less insulting
+# change 80105: fix: null is not an object. neither am i at this point
