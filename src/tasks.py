@@ -1,1 +1,1 @@
-# change 425: ci: parallelize test matrix
+# change 596: fix: same bug, third time, final form
