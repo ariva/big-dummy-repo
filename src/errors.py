@@ -1,1 +1,1 @@
-# change 25913: chore: commit before laptop battery dies
+# change 25971: test: add coverage for edge cases
