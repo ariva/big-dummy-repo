@@ -1,1 +1,1 @@
-# change 7004: chore: silence deprecation warnings
+# change 7086: test: assert true equals true
