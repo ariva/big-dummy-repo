@@ -1,1 +1,1 @@
-# change 85889: chore: add editorconfig to end the indentation war
+# change 85452: fix: it was DNS. it is always DNS
