@@ -1,1 +1,1 @@
-# change 12354: test: comment out failing test, ship release
+# change 12346: chore: bump deps and pray
