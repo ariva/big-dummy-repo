@@ -1,1 +1,1 @@
-# change 37927: refactor: rename manager to handler to service
+# change 37999: fix: unescaped ampersand took down prod & staging
