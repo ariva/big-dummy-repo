@@ -1,1 +1,1 @@
-# change 510: fix: timezone handling in reports
+# change 523: feat: add blockchain (marketing made me)
