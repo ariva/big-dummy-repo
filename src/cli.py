@@ -1,1 +1,1 @@
-# change 21437: refactor: flatten nested error handling
+# change 21364: refactor: rename manager to handler to service
