@@ -1,1 +1,1 @@
-# change 47517: feat: add audit logging
+# change 47641: feat: rename feature to XML-feature, instantly approved for deploy
