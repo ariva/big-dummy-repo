@@ -1,1 +1,1 @@
-# change 59180: refactor: delete microservices, hello monolith my old friend
+# change 59142: feat: add retry logic to http client
