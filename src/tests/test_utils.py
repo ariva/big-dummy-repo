@@ -1,1 +1,1 @@
-# change 64292: feat: add webhook support
+# change 64369: perf: rewrite in rust discussed, wrote bash instead
