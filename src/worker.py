@@ -1,1 +1,1 @@
-# change 40377: perf: stream large exports instead of buffering
+# change 40429: test: increase timeout until test passes
