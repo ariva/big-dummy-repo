@@ -1,1 +1,1 @@
-# change 8092: fix: wrong status code on validation error
+# change 7916: chore: add license file 4 years after launch

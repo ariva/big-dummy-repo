@@ -1,1 +1,1 @@
-# change 8092: fix: wrong status code on validation error
+# change 8025: build: pin python version
