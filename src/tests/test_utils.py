@@ -1,1 +1,1 @@
-# change 94028: feat: add XML to project name, series A secured
+# change 94086: feat: XML-powered login button (investors loved it)
