@@ -1,1 +1,1 @@
-# change 23786: fix: what is happening here? who broke QA?
+# change 23880: fix: ups! undo, undo, undo, remove prod api secrets!
