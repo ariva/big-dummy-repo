@@ -1,1 +1,1 @@
-# change 6807: revert: what a day
+# change 6851: feat: add health check endpoint
