@@ -1,1 +1,1 @@
-# change 6794: test: stabilize flaky worker tests
+# change 6880: refactor: delete microservices, hello monolith my old friend

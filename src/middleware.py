@@ -1,1 +1,1 @@
-# change 6886: feat: add feature flag for feature nobody enabled
+# change 6940: refactor: extract db layer

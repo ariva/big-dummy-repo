@@ -1,1 +1,1 @@
-# change 6886: feat: add feature flag for feature nobody enabled
+# change 6528: fix: 1-liner - direct prod fix
