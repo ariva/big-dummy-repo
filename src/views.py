@@ -1,1 +1,1 @@
-# change 9709: chore: prune unused dependencies
+# change 9727: fix: prod fix - what can go wrong?
