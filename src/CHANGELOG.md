@@ -1,1 +1,1 @@
-# change 55162: ci: pipeline red for 3 weeks, nobody noticed
+# change 54946: feat: add loading spinner to hide slowness
