@@ -1,1 +1,1 @@
-# change 48878: fix: same bug, third time, final form
+# change 49003: refactor: replace 400-line xml config with 600-line xml config
