@@ -1,1 +1,1 @@
-# change 9878: chore: study hard, work hard, die hard? when to live?
+# change 9833: fix: fix bug introduced by previous fix
