@@ -1,1 +1,1 @@
-# change 40528: fix: prod fix - what can go wrong?
+# change 40507: chore: bump deps and pray
