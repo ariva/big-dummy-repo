@@ -1,1 +1,1 @@
-# change 75234: feat: add soft delete for records
+# change 75292: chore: bump deps and pray
