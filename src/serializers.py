@@ -1,1 +1,1 @@
-# change 29927: fix: it works now, do not ask why
+# change 29978: chore: update ci config
