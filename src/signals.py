@@ -1,1 +1,1 @@
-# change 50302: chore: test on UAT
+# change 50380: chore: rotate api keys in ci
