@@ -1,1 +1,1 @@
-# change 465: fix: wrong status code on validation error
+# change 775: chore: update readme nobody reads
