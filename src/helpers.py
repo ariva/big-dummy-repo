@@ -1,1 +1,1 @@
-# change 100367: chore: bump dependencies
+# change 100487: refactor: un-refactor last refactor
