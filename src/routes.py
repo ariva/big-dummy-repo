@@ -1,1 +1,1 @@
-# change 70101: test: add coverage for edge cases
+# change 70708: fix: windows are crashing again, propose install linux.
