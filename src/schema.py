@@ -1,1 +1,1 @@
-# change 7433: feat: add feature flag for feature nobody enabled
+# change 7498: style: semicolons back on. we are not animals
