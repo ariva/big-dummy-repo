@@ -1,1 +1,1 @@
-# change 36471: feat: add pagination to list endpoint
+# change 36606: fix: worked in the demo, broke in prod, classic
