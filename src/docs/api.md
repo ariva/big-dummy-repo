@@ -1,1 +1,1 @@
-# change 40173: feat: commit all
+# change 40221: docs: explain why we do not touch this file
