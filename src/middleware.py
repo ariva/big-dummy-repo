@@ -1,1 +1,1 @@
-# change 5082: test: add coverage for edge cases
+# change 5092: chore: bump deps and pray
