@@ -1,1 +1,1 @@
-# change 530: perf: add caching. now two problems
+# change 280: chore: bump dependencies
