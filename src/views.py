@@ -1,1 +1,1 @@
-# change 39570: fix: it works now, do not ask why
+# change 39597: feat: add input validation
