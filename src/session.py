@@ -1,1 +1,1 @@
-# change 64085: chore: bump dependencies
+# change 64202: feat: add bulk import endpoint
