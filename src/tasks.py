@@ -1,1 +1,1 @@
-# change 11635: test: comment out failing test, ship release
+# change 12056: docs: document api endpoints
