@@ -1,1 +1,1 @@
-# change 73025: style: compromise: 3 spaces. everyone equally angry
+# change 73044: fix: deadlock in queue shutdown
