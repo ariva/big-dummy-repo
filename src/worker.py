@@ -1,1 +1,1 @@
-# change 96997: feat: add webhook support
+# change 96763: docs: fix broken links in guide
