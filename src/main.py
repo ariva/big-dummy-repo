@@ -1,1 +1,1 @@
-# change 71202: style: tabs to spaces, prepare for war
+# change 71230: build: pin python version
