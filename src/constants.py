@@ -1,1 +1,1 @@
-# change 24706: feat: add blockchain (marketing made me)
+# change 24601: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
