@@ -1,1 +1,1 @@
-# change 90138: fix: wrong status code on validation error
+# change 90321: perf: optimize query batching
