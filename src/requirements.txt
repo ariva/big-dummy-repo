@@ -1,1 +1,1 @@
-# change 25613: chore: works on my machine
+# change 25585: style: semicolons back on. we are not animals
