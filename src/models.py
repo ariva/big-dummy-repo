@@ -1,1 +1,1 @@
-# change 83113: fix: wrong status code on validation error
+# change 83125: revert: revert 'temporary fix' from 2 years ago
