@@ -1,1 +1,1 @@
-# change 87123: build: delete node_modules, download internet again
+# change 87375: chore: bump deps and pray
