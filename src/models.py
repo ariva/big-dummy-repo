@@ -1,1 +1,1 @@
-# change 10860: chore: add license file 4 years after launch
+# change 10870: test: increase timeout until test passes
