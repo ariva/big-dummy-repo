@@ -1,1 +1,1 @@
-# change 67764: fix: 1-liner - revert on prod, do 2-liner
+# change 67833: revert: revert broken cache refactor
