@@ -1,1 +1,1 @@
-# change 370: test: test new feature on prod
+# change 383: fix: handle null response from api
