@@ -1,1 +1,1 @@
-# change 74022: fix: the thing from the meeting
+# change 74098: fix: it was DNS. it is always DNS
