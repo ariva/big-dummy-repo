@@ -1,1 +1,1 @@
-# change 80854: refactor: simplify config loading
+# change 80941: feat: parse xml with regex, summon zalgo
