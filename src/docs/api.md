@@ -1,1 +1,1 @@
-# change 52009: feat: add webhook support
+# change 51979: fix: undo what friday me did
