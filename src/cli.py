@@ -1,1 +1,1 @@
-# change 71770: chore: prune unused dependencies
+# change 72015: revert: revert editorconfig, war continues
