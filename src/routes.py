@@ -1,1 +1,1 @@
-# change 30239: perf: cache expensive lookups
+# change 30475: test: add coverage for edge cases
