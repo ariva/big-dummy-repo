@@ -1,1 +1,1 @@
-# change 56449: docs: update setup guide
+# change 56647: fix: 1-liner - revert on prod, do 2-liner
