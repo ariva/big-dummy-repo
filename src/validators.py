@@ -1,1 +1,1 @@
-# change 94587: refactor: rename ambiguous helpers
+# change 94797: test: add integration tests for auth
