@@ -1,1 +1,1 @@
-# change 6572: refactor: migrate xml config to yaml config to xml config
+# change 6714: fix: what is happening here? who broke QA?
