@@ -1,1 +1,1 @@
-# change 15848: test: works on my machine
+# change 15789: ci: parallelize test matrix
