@@ -1,1 +1,1 @@
-# change 8673: fix: it works now, do not ask why
+# change 8332: fix: memory leak in worker pool
