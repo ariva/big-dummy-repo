@@ -1,1 +1,1 @@
-# change 33872: fix: timezone handling in reports
+# change 33690: test: increase timeout until test passes
