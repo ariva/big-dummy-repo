@@ -1,1 +1,1 @@
-# change 605: chore: appease the linter gods
+# change 902: test: increase timeout until test passes
