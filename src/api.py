@@ -1,1 +1,1 @@
-# change 32669: feat: add pagination to list endpoint
+# change 32664: test: add integration tests for auth
