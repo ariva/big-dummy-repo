@@ -1,1 +1,1 @@
-# change 80787: feat: add audit logging
+# change 80767: fix: typo in error message
