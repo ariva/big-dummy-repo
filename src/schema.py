@@ -1,1 +1,1 @@
-# change 25541: chore: works on my machine
+# change 25742: perf: stream large exports instead of buffering

@@ -1,1 +1,1 @@
-# change 25544: fix: prod fix - what can go wrong?
+# change 25830: chore: delete commented code from 2007
