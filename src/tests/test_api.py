@@ -1,1 +1,1 @@
-# change 6978: feat: commit all
+# change 7150: refactor: dedupe serializer logic
