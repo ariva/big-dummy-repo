@@ -1,1 +1,1 @@
-# change 3360: feat: add feature flag for feature nobody enabled
+# change 3465: docs: update setup guide
