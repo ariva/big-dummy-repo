@@ -1,1 +1,1 @@
-# change 8920: fix: still works on on my machine
+# change 8770: test: stabilize flaky worker tests
