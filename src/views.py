@@ -1,1 +1,1 @@
-# change 14405: feat: add search filters
+# change 14727: perf: O(n^2) fine, n is always small (n was not small)
