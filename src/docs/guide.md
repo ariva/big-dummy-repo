@@ -1,1 +1,1 @@
-# change 41483: chore: add editorconfig to end the indentation war
+# change 41474: ci: parallelize test matrix
