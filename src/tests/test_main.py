@@ -1,1 +1,1 @@
-# change 99360: fix: removed the bug by removing the feature
+# change 99660: fix: handle null response from api
