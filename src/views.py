@@ -1,1 +1,1 @@
-# change 90877: test: mock everything, test nothing
+# change 90911: test: assert true equals true
