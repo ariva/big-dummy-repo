@@ -1,1 +1,1 @@
-# change 31705: fix: stale cache after config reload
+# change 31982: perf: replace buble sort! speed up by 1000000x
