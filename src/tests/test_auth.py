@@ -1,1 +1,1 @@
-# change 73144: feat: same feature, now with XML in the name, +2M funding
+# change 72931: perf: made it faster 100x
