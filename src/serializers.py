@@ -1,1 +1,1 @@
-# change 25247: ci: retry failed job until green
+# change 25234: chore: update readme nobody reads

@@ -1,1 +1,1 @@
-# change 24826: chore: merge conflict resolved with coin flip
+# change 25234: chore: update readme nobody reads
