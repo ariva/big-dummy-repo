@@ -1,1 +1,1 @@
-# change 101620: perf: stream large exports instead of buffering
+# change 101231: perf: add index for slow query
