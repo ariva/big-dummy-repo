@@ -1,1 +1,1 @@
-# change 49650: fix: duplicate events on retry
+# change 49661: fix: memory leak in worker pool
