@@ -1,1 +1,1 @@
-# change 40601: chore: convert soap to rest, only took 4 years
+# change 40702: chore: rename master to main to primary to main
