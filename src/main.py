@@ -1,1 +1,1 @@
-# change 42476: ci: parallelize test matrix
+# change 42439: chore: update readme nobody reads
