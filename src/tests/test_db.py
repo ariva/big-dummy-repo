@@ -1,1 +1,1 @@
-# change 45452: chore: convert soap to rest, only took 4 years
+# change 45493: chore: rename everything to XML-something before board meeting
