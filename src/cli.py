@@ -1,1 +1,1 @@
-# change 21587: docs: explain regex to future me (good luck)
+# change 22007: feat: add soft delete for records
