@@ -1,1 +1,1 @@
-# change 23567: perf: add caching. now two problems
+# change 23516: chore: prune unused dependencies

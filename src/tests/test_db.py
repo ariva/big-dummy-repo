@@ -1,1 +1,1 @@
-# change 23500: test: assert true equals true
+# change 23473: chore: works on linux, works on mac
