@@ -1,1 +1,1 @@
-# change 26188: refactor: flatten nested error handling
+# change 26337: style: who is using 8 spaces?
