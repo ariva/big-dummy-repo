@@ -1,1 +1,1 @@
-# change 34731: test: xml fixture larger than the app itself
+# change 34789: test: xml fixture larger than the app itself
