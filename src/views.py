@@ -1,1 +1,1 @@
-# change 100300: chore: bump dependencies
+# change 100529: refactor: rename manager to handler to service
