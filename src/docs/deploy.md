@@ -1,1 +1,1 @@
-# change 79795: fix: windows are crashing again, propose install linux.
+# change 79923: fix: bom character broke the parser. thanks notepad
