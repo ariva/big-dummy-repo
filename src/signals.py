@@ -1,1 +1,1 @@
-# change 80498: fix: handle null response from api
+# change 80692: feat: add user session handling

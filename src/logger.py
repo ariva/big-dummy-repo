@@ -1,1 +1,1 @@
-# change 80602: chore: rotate api keys in ci
+# change 80692: feat: add user session handling

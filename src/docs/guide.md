@@ -1,1 +1,1 @@
-# change 80661: revert: git reset --hard, we do not speak of today
+# change 80692: feat: add user session handling
