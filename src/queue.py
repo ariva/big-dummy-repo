@@ -1,1 +1,1 @@
-# change 70573: feat: add blockchain (marketing made me)
+# change 70660: chore: works on linux, works on mac

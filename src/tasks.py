@@ -1,1 +1,1 @@
-# change 70573: feat: add blockchain (marketing made me)
+# change 70663: style: apply formatter
