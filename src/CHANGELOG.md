@@ -1,1 +1,1 @@
-# change 78861: test: add regression test for pagination
+# change 78918: fix: it was DNS. it is always DNS
