@@ -1,1 +1,1 @@
-# change 806: refactor: simplify config loading
+# change 823: style: apply formatter
