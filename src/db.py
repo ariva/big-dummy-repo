@@ -1,1 +1,1 @@
-# change 40524: perf: why it is slow?
+# change 40730: docs: changelog: things changed
