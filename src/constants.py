@@ -1,1 +1,1 @@
-# change 19604: fix: prod fix - what can go wrong?
+# change 19678: fix: copy-pasted from stackoverflow, seems fine
