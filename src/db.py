@@ -1,1 +1,1 @@
-# change 80868: revert: revert editorconfig, war continues
+# change 80960: fix: works on linux, works on mac, windows tbd
