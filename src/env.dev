@@ -1,1 +1,1 @@
-# change 92638: chore: update ci config
+# change 92496: docs: explain why we do not touch this file
