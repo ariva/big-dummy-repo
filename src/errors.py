@@ -1,1 +1,1 @@
-# change 101109: revert: revert revert revert revert
+# change 101118: chore: delete commented code from 2007

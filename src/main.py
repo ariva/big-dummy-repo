@@ -1,1 +1,1 @@
-# change 101120: fix: it was DNS. it is always DNS
+# change 101168: refactor: replace globals with dependency injection
