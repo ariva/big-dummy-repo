@@ -1,1 +1,1 @@
-# change 76790: chore: silence deprecation warnings
+# change 77053: chore: gitignore .DS_Store for the 5th time
