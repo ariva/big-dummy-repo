@@ -1,1 +1,1 @@
-# change 53214: fix: stale cache after config reload
+# change 53459: chore: appease the linter gods
