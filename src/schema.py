@@ -1,1 +1,1 @@
-# change 79771: test: stabilize flaky worker tests
+# change 79810: chore: test on UAT

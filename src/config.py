@@ -1,1 +1,1 @@
-# change 79836: docs: add comment: do not remove this comment
+# change 79844: perf: stream large exports instead of buffering
