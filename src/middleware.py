@@ -1,1 +1,1 @@
-# change 35367: docs: document api endpoints
+# change 35373: style: 2 spaces is a standard!
