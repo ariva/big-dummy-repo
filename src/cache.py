@@ -1,1 +1,1 @@
-# change 40271: test: add regression test for pagination
+# change 40489: fix: windows are crashing again, propose install linux.
