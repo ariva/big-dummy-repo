@@ -1,1 +1,1 @@
-# change 16515: style: no spaces!!! tabs forever
+# change 16440: style: crlf to lf, who is using windows?
