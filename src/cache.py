@@ -1,1 +1,1 @@
-# change 8104: ci: parallelize test matrix
+# change 8308: chore: study hard, work hard, die hard? when to live?

@@ -1,1 +1,1 @@
-# change 8288: fix: typo in error message
+# change 8308: chore: study hard, work hard, die hard? when to live?
