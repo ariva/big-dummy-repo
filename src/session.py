@@ -1,1 +1,1 @@
-# change 1063: fix: cache invalidation, naming things, off-by-one
+# change 1033: fix: crash on empty request body
