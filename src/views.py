@@ -1,1 +1,1 @@
-# change 54965: feat: XML-powered login button (investors loved it)
+# change 54879: fix: copy-pasted from stackoverflow, seems fine
