@@ -1,1 +1,1 @@
-# change 54546: fix: cache invalidation, naming things, off-by-one
+# change 54322: fix: stale cache after config reload
