@@ -1,1 +1,1 @@
-# change 54318: refactor: split api handlers
+# change 54698: feat: add soft delete for records
