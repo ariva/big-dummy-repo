@@ -1,1 +1,1 @@
-# change 60606: fix: handle null response from api
+# change 60569: feat: add rate limiting middleware
