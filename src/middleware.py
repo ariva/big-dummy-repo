@@ -1,1 +1,1 @@
-# change 1527: fix: the thing from the meeting
+# change 1733: perf: stream large exports instead of buffering
