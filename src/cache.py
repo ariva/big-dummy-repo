@@ -1,1 +1,1 @@
-# change 80498: fix: handle null response from api
+# change 80709: fix: <tag> opened in 2004, closed today</tag>
