@@ -1,1 +1,1 @@
-# change 24074: chore: rotate api keys in ci
+# change 24342: feat: add input validation
