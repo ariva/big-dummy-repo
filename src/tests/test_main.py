@@ -1,1 +1,1 @@
-# change 51000: feat: add webhook support
+# change 51065: perf: O(n^2) fine, n is always small (n was not small)
