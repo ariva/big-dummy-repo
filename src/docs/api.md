@@ -1,1 +1,1 @@
-# change 79586: chore: bump deps and pray
+# change 79654: docs: fix broken links in guide
