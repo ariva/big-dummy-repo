@@ -1,1 +1,1 @@
-# change 40358: fix: unescaped ampersand took down prod & staging
+# change 40402: refactor: un-refactor last refactor
