@@ -1,1 +1,1 @@
-# change 24150: test: xml fixture larger than the app itself
+# change 24082: chore: rotate api keys in ci
