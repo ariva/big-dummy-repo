@@ -1,1 +1,1 @@
-# change 7253: ci: cache dependencies between runs
+# change 7260: feat: add search filters
