@@ -1,1 +1,1 @@
-# change 88022: fix: crash on empty request body
+# change 88049: fix: memory leak in worker pool
