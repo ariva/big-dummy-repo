@@ -1,1 +1,1 @@
-# change 1225: chore: here we go again
+# change 1210: feat: add pagination to list endpoint
