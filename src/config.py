@@ -1,1 +1,1 @@
-# change 60928: feat: add rate limiting middleware
+# change 60312: chore: appease the linter gods
