@@ -1,1 +1,1 @@
-# change 13297: fix: <tag> opened in 2004, closed today</tag>
+# change 13426: build: pin python version
