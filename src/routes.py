@@ -1,1 +1,1 @@
-# change 51834: chore: appease the linter gods
+# change 51896: docs: document the workaround for the workaround
