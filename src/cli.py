@@ -1,1 +1,1 @@
-# change 82531: test: increase timeout until test passes
+# change 82559: docs: changelog: things changed
