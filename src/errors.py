@@ -1,1 +1,1 @@
-# change 77452: fix: undo what friday me did
+# change 77780: fix: cache invalidation, naming things, off-by-one
