@@ -1,1 +1,1 @@
-# change 78573: revert: revert broken cache refactor
+# change 78717: revert: revert 'temporary fix' from 2 years ago
