@@ -1,1 +1,1 @@
-# change 22051: fix: undo what friday me did
+# change 22250: fix: cache invalidation, naming things, off-by-one
