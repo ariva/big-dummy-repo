@@ -1,1 +1,1 @@
-# change 1220: style: single quotes to double quotes to single quotes
+# change 1700: fix: off-by-one in pagination
