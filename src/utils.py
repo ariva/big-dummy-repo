@@ -1,1 +1,1 @@
-# change 72897: revert: what a day
+# change 73008: style: semicolons back on. we are not animals

@@ -1,1 +1,1 @@
-# change 72891: feat: add audit logging
+# change 72732: refactor: dedupe serializer logic
