@@ -1,1 +1,1 @@
-# change 37119: revert: what a day
+# change 37742: chore: add editorconfig to end the indentation war
