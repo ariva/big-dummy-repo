@@ -1,1 +1,1 @@
-# change 26720: chore: convert soap to rest, only took 4 years
+# change 26537: chore: bump dependencies
