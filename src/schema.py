@@ -1,1 +1,1 @@
-# change 80951: feat: add dark mode toggle
+# change 80995: fix: removed the bug by removing the feature
