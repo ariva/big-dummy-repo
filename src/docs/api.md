@@ -1,1 +1,1 @@
-# change 58457: refactor: migrate xml config to yaml config to xml config
+# change 58574: perf: optimize query batching
