@@ -1,1 +1,1 @@
-# change 101319: chore: update readme nobody reads
+# change 101302: chore: update ci config
