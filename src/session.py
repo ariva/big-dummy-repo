@@ -1,1 +1,1 @@
-# change 17048: fix: fix bug introduced by previous fix
+# change 17178: fix: cache invalidation, naming things, off-by-one
