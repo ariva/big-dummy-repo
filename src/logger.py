@@ -1,1 +1,1 @@
-# change 51476: refactor: simplify config loading
+# change 51896: docs: document the workaround for the workaround
