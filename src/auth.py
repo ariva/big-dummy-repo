@@ -1,1 +1,1 @@
-# change 18279: feat: add pagination to list endpoint
+# change 18193: fix: ups! undo, undo, undo, remove prod api secrets!
