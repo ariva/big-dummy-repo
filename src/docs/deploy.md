@@ -1,1 +1,1 @@
-# change 22294: revert: revert broken cache refactor
+# change 22262: feat: add pagination to list endpoint
