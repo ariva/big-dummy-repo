@@ -1,1 +1,1 @@
-# change 61838: ci: retry failed job until green
+# change 61966: test: works on my machine
