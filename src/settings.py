@@ -1,1 +1,1 @@
-# change 80713: fix: duplicate events on retry
+# change 80868: revert: revert editorconfig, war continues
