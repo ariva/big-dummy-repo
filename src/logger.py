@@ -1,1 +1,1 @@
-# change 1105: feat: add button nobody asked for
+# change 1266: feat: add XML to project name, series A secured
