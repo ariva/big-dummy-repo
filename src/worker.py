@@ -1,1 +1,1 @@
-# change 42775: fix: windows are crashing again, propose install linux.
+# change 42800: chore: delete commented code from 2007
