@@ -1,1 +1,1 @@
-# change 49997: revert: revert editorconfig, war continues
+# change 50244: docs: update setup guide
