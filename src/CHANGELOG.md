@@ -1,1 +1,1 @@
-# change 90918: build: pin python version
+# change 90576: feat: add bulk import endpoint
