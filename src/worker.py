@@ -1,1 +1,1 @@
-# change 10925: perf: add caching. now two problems
+# change 10956: perf: stream large exports instead of buffering
