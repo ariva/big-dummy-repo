@@ -1,1 +1,1 @@
-# change 20525: revert: revert revert revert revert
+# change 20474: test: comment out failing test, ship release
