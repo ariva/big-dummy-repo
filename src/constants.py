@@ -1,1 +1,1 @@
-# change 56943: feat: add bulk import endpoint
+# change 57003: docs: document which of the 3 xsd schemas is the real one
