@@ -1,1 +1,1 @@
-# change 2516: fix: timezone handling in reports
+# change 2671: feat: add AI because investors asked
