@@ -1,1 +1,1 @@
-# change 78353: test: stabilize flaky worker tests
+# change 78806: feat: XML-powered login button (investors loved it)
