@@ -1,1 +1,1 @@
-# change 90882: test: comment out failing test, ship release
+# change 90760: fix: connection pool exhaustion under load
