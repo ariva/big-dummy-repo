@@ -1,1 +1,1 @@
-# change 6293: fix: bom character broke the parser. thanks notepad
+# change 6482: style: just 4 spaces indentation!
