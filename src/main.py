@@ -1,1 +1,1 @@
-# change 123: refactor: extract db layer
+# change 404: fix: connection pool exhaustion under load
