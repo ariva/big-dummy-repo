@@ -1,1 +1,1 @@
-# change 6965: fix: what is happening? why it doesn't work anymore?
+# change 7088: feat: parse xml with regex, summon zalgo
