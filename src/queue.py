@@ -1,1 +1,1 @@
-# change 52692: fix: prod fix - add missing parenthesis
+# change 52369: test: add integration tests for auth
