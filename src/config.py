@@ -1,1 +1,1 @@
-# change 683: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 967: test: skip flaky test until morale improves
