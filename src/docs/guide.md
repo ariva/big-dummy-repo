@@ -1,1 +1,1 @@
-# change 47662: perf: stop parsing 2gb xml into dom, stream it
+# change 47646: refactor: simplify config loading
