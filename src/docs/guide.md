@@ -1,1 +1,1 @@
-# change 83323: fix: wrong status code on validation error
+# change 83548: chore: bump dependencies
