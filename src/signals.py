@@ -1,1 +1,1 @@
-# change 38906: test: comment out failing test, ship release
+# change 39909: chore: delete commented code from 2007
