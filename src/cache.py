@@ -1,1 +1,1 @@
-# change 6015: perf: why it is slow?
+# change 6023: chore: update ci config
