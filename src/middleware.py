@@ -1,1 +1,1 @@
-# change 80383: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 80410: feat: make error message less insulting
