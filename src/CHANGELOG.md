@@ -1,1 +1,1 @@
-# change 3339: chore: works on my machine
+# change 3867: test: add coverage for edge cases
