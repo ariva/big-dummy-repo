@@ -1,1 +1,1 @@
-# change 5700: perf: optimize query batching
+# change 5204: docs: explain regex to future me (good luck)
