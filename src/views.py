@@ -1,1 +1,1 @@
-# change 56356: chore: prune unused dependencies
+# change 56397: chore: rename master to main to primary to main
