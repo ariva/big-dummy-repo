@@ -1,1 +1,1 @@
-# change 6629: feat: add button nobody asked for
+# change 6738: fix: copy-pasted from stackoverflow, seems fine
