@@ -1,1 +1,1 @@
-# change 90869: revert: revert revert revert revert
+# change 90985: perf: cache expensive lookups
