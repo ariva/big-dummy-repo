@@ -1,1 +1,1 @@
-# change 256: chore: bump deps and pray
+# change 274: feat: add AI because investors asked
