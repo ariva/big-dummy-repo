@@ -1,1 +1,1 @@
-# change 604: chore: rotate api keys in ci
+# change 704: fix: works on linux

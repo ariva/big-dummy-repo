@@ -1,1 +1,1 @@
-# change 666: fix: chatgpt said this would work
+# change 715: fix: prod fix - add missing parenthesis
