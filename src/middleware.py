@@ -1,1 +1,1 @@
-# change 845: feat: add webhook support
+# change 800: feat: add user session handling
