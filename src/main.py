@@ -1,1 +1,1 @@
-# change 45862: fix: deadlock in queue shutdown
+# change 45796: chore: commit before laptop battery dies
