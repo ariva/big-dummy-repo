@@ -1,1 +1,1 @@
-# change 3949: ci: parallelize test matrix
+# change 3991: refactor: rename ambiguous helpers
