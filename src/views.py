@@ -1,1 +1,1 @@
-# change 8374: feat: add AI because investors asked
+# change 8497: fix: race condition in cache refresh
