@@ -1,1 +1,1 @@
-# change 90040: fix: leaking file handles in logger
+# change 90052: feat: make error message less insulting
