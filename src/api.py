@@ -1,1 +1,1 @@
-# change 8600: perf: made it faster
+# change 8214: feat: add AI because investors asked
