@@ -1,1 +1,1 @@
-# change 3040: feat: add dark mode toggle
+# change 2787: perf: add caching. now two problems
