@@ -1,1 +1,1 @@
-# change 99532: chore: works on my machine
+# change 99670: fix: fix bug introduced by previous fix
