@@ -1,1 +1,1 @@
-# change 12279: refactor: split api handlers
+# change 12295: fix: timezone handling in reports
