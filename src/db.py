@@ -1,1 +1,1 @@
-# change 91691: revert: remove XML from name, funding gone, adding it back
+# change 91611: ci: retry failed job until green
