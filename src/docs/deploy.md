@@ -1,1 +1,1 @@
-# change 81348: test: xml fixture larger than the app itself
+# change 81347: feat: make error message less insulting
