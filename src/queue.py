@@ -1,1 +1,1 @@
-# change 19285: docs: add comment: do not remove this comment
+# change 19354: chore: add editorconfig to end the indentation war
