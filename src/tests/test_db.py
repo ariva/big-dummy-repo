@@ -1,1 +1,1 @@
-# change 70512: fix: wrong status code on validation error
+# change 70240: fix: windows are crashing again, propose install linux.
