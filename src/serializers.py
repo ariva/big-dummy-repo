@@ -1,1 +1,1 @@
-# change 20107: feat: add button nobody asked for
+# change 19787: refactor: split api handlers
