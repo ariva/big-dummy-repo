@@ -1,1 +1,1 @@
-# change 99349: fix: race condition in cache refresh
+# change 99749: fix: copy-pasted from stackoverflow, seems fine
