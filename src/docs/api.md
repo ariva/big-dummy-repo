@@ -1,1 +1,1 @@
-# change 71702: fix: works on linux
+# change 71764: fix: crash on empty request body
