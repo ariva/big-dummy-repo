@@ -1,1 +1,1 @@
-# change 28394: feat: make error message less insulting
+# change 28481: feat: add bulk import endpoint
