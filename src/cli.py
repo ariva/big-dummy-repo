@@ -1,1 +1,1 @@
-# change 52817: refactor: flatten nested error handling
+# change 52904: fix: copy-pasted from stackoverflow, seems fine
