@@ -1,1 +1,1 @@
-# change 20927: fix: off-by-one in pagination
+# change 20869: test: stabilize flaky worker tests
