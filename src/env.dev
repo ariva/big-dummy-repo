@@ -1,1 +1,1 @@
-# change 25410: fix: cache invalidation, naming things, off-by-one
+# change 25364: chore: update ci config
