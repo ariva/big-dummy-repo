@@ -1,1 +1,1 @@
-# change 80502: fix: prod fix - add missing parenthesis
+# change 80469: fix: it was DNS. it is always DNS

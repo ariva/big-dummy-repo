@@ -1,1 +1,1 @@
-# change 80520: fix: xml parser choked on xml made by our xml generator
+# change 80254: chore: update readme nobody reads
