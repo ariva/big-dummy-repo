@@ -1,1 +1,1 @@
-# change 26606: test: assert true equals true
+# change 26558: test: comment out failing test, ship release
