@@ -1,1 +1,1 @@
-# change 49847: ci: cache dependencies between runs
+# change 49871: chore: commit before laptop battery dies
