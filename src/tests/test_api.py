@@ -1,1 +1,1 @@
-# change 80427: fix: duplicate events on retry
+# change 80453: chore: prune unused dependencies

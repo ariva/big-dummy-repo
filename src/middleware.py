@@ -1,1 +1,1 @@
-# change 80377: docs: add troubleshooting section
+# change 80453: chore: prune unused dependencies
