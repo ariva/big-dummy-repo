@@ -1,1 +1,1 @@
-# change 7309: test: add regression test for pagination
+# change 7322: fix: same bug, third time, final form
