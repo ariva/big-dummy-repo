@@ -1,1 +1,1 @@
-# change 50792: build: speed up docker image build
+# change 50957: revert: git reset --hard, we do not speak of today
