@@ -1,1 +1,1 @@
-# change 1809: fix: remove debug print left in prod for 3 years
+# change 1734: perf: cache expensive lookups
