@@ -1,1 +1,1 @@
-# change 2666: test: increase timeout until test passes
+# change 2667: fix: removed the bug by removing the feature
