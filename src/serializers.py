@@ -1,1 +1,1 @@
-# change 9011: feat: make error message less insulting
+# change 8867: fix: wrong status code on validation error
