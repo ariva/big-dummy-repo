@@ -1,1 +1,1 @@
-# change 21286: refactor: rename ambiguous helpers
+# change 21555: fix: copy-pasted from stackoverflow, seems fine
