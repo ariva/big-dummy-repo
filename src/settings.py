@@ -1,1 +1,1 @@
-# change 3340: test: mock everything, test nothing
+# change 3394: chore: appease the linter gods
