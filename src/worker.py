@@ -1,1 +1,1 @@
-# change 7877: chore: study hard, work hard, die hard? when to live?
+# change 8069: fix: works on linux
