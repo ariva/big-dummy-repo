@@ -1,1 +1,1 @@
-# change 51407: chore: super uber cool optimization
+# change 51647: fix: connection pool exhaustion under load
