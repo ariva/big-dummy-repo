@@ -1,1 +1,1 @@
-# change 2054: fix: what is happening here? who broke QA?
+# change 2190: docs: update setup guide
