@@ -1,1 +1,1 @@
-# change 15787: feat: add feature flag for feature nobody enabled
+# change 15450: fix: fix bug introduced by previous fix
