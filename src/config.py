@@ -1,1 +1,1 @@
-# change 8327: fix: windows are crashing again, propose install linux.
+# change 8242: test: add integration tests for auth

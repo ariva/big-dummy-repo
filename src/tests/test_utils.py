@@ -1,1 +1,1 @@
-# change 8327: fix: windows are crashing again, propose install linux.
+# change 8364: fix: friday 17:58 deploy, what could go wrong

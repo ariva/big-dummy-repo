@@ -1,1 +1,1 @@
-# change 8239: chore: bump deps and pray
+# change 8364: fix: friday 17:58 deploy, what could go wrong
