@@ -1,1 +1,1 @@
-# change 27999: revert: revert revert revert revert
+# change 28141: build: speed up docker image build
