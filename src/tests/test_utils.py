@@ -1,1 +1,1 @@
-# change 33627: fix: removed the bug by removing the feature
+# change 33651: chore: prune unused dependencies
