@@ -1,1 +1,1 @@
-# change 80115: chore: appease the linter gods
+# change 80330: perf: stream large exports instead of buffering

@@ -1,1 +1,1 @@
-# change 80148: feat: commit all
+# change 80330: perf: stream large exports instead of buffering
