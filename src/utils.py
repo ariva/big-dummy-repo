@@ -1,1 +1,1 @@
-# change 66238: fix: crash on empty request body
+# change 66420: refactor: replace 400-line xml config with 600-line xml config
