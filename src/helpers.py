@@ -1,1 +1,1 @@
-# change 39611: feat: add loading spinner to hide slowness
+# change 40100: revert: revert broken cache refactor
