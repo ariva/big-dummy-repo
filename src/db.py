@@ -1,1 +1,1 @@
-# change 5652: docs: fix broken links in guide
+# change 5807: perf: stream large exports instead of buffering
