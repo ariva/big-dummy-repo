@@ -1,1 +1,1 @@
-# change 7958: chore: add license file 4 years after launch
+# change 7969: test: stabilize flaky worker tests
