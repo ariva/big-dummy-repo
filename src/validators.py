@@ -1,1 +1,1 @@
-# change 27081: chore: wip wip wip do not look
+# change 27076: perf: rewrite in rust discussed, wrote bash instead
