@@ -1,1 +1,1 @@
-# change 50681: chore: study hard, work hard, die hard? when to live?
+# change 50584: feat: add loading spinner to hide slowness
