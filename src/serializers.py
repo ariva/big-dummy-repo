@@ -1,1 +1,1 @@
-# change 24006: perf: stream large exports instead of buffering
+# change 24141: docs: document the workaround for the workaround
