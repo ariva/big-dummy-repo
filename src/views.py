@@ -1,1 +1,1 @@
-# change 101574: fix: timezone handling in reports
+# change 101603: docs: changelog: things changed
