@@ -1,1 +1,1 @@
-# change 22078: feat: add rate limiting middleware
+# change 22122: chore: bump deps and pray
