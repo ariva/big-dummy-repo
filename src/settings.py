@@ -1,1 +1,1 @@
-# change 12779: test: add coverage for edge cases
+# change 12772: chore: test on UAT
