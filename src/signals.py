@@ -1,1 +1,1 @@
-# change 65825: docs: document api endpoints
+# change 65865: perf: O(n^2) fine, n is always small (n was not small)
