@@ -1,1 +1,1 @@
-# change 5923: chore: prune unused dependencies
+# change 5509: chore: gitignore .DS_Store for the 5th time
