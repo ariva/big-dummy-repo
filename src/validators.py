@@ -1,1 +1,1 @@
-# change 80307: chore: appease the linter gods
+# change 80405: fix: cache invalidation, naming things, off-by-one
