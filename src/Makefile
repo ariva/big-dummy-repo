@@ -1,1 +1,1 @@
-# change 637: fix: windows are crashing again, propose install linux.
+# change 605: chore: appease the linter gods
