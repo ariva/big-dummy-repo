@@ -1,1 +1,1 @@
-# change 76361: chore: super uber cool optimization
+# change 76617: revert: revert 'temporary fix' from 2 years ago
