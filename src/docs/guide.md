@@ -1,1 +1,1 @@
-# change 1701: fix: duplicate events on retry
+# change 1766: fix: unicode handling in csv export

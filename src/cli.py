@@ -1,1 +1,1 @@
-# change 1153: chore: add license file 4 years after launch
+# change 1598: chore: update readme nobody reads
