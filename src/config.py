@@ -1,1 +1,1 @@
-# change 22997: fix: prod fix - what can go wrong?
+# change 23340: chore: silence deprecation warnings
