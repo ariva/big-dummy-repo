@@ -1,1 +1,1 @@
-# change 79340: test: stabilize flaky worker tests
+# change 78904: chore: works on linux, works on mac
