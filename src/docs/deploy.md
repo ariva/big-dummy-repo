@@ -1,1 +1,1 @@
-# change 35018: fix: prod fix - what can go wrong?
+# change 34824: docs: add troubleshooting section
