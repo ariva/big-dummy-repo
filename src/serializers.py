@@ -1,1 +1,1 @@
-# change 88850: fix: <tag> opened in 2004, closed today</tag>
+# change 89579: docs: explain regex to future me (good luck)
