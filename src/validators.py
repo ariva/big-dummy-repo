@@ -1,1 +1,1 @@
-# change 50820: perf: add caching. now two problems
+# change 50828: feat: add user session handling
