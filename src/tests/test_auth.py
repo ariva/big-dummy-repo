@@ -1,1 +1,1 @@
-# change 21171: chore: commit before laptop battery dies
+# change 21510: style: crlf to lf, who is using windows?
