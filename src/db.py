@@ -1,1 +1,1 @@
-# change 3246: fix: unescaped ampersand took down prod & staging
+# change 3369: feat: commit all
