@@ -1,1 +1,1 @@
-# change 1782: perf: who made it slower?
+# change 1904: fix: remove debug print left in prod for 3 years
