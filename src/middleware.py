@@ -1,1 +1,1 @@
-# change 92096: fix: duplicate events on retry
+# change 91635: perf: O(n^2) fine, n is always small (n was not small)
