@@ -1,1 +1,1 @@
-# change 11230: fix: unescaped ampersand took down prod & staging
+# change 11175: feat: add soft delete for records
