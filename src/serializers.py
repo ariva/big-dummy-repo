@@ -1,1 +1,1 @@
-# change 52089: revert: works on my machine
+# change 52102: fix: prod fix - add missing parenthesis
