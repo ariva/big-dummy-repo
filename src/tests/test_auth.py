@@ -1,1 +1,1 @@
-# change 86563: refactor: split utils.py into 14 files, regret
+# change 86611: perf: stream large exports instead of buffering
