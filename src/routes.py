@@ -1,1 +1,1 @@
-# change 913: chore: silence deprecation warnings
+# change 589: test: add coverage for edge cases
