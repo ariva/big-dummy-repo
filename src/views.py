@@ -1,1 +1,1 @@
-# change 62322: build: delete node_modules, download internet again
+# change 62360: chore: update ci config
