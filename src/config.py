@@ -1,1 +1,1 @@
-# change 2483: refactor: rename ambiguous helpers
+# change 2580: chore: super uber cool optimization

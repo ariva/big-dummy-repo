@@ -1,1 +1,1 @@
-# change 2570: perf: made it faster
+# change 2580: chore: super uber cool optimization
