@@ -1,1 +1,1 @@
-# change 3002: refactor: delete microservices, hello monolith my old friend
+# change 3205: fix: connection pool exhaustion under load
