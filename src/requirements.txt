@@ -1,1 +1,1 @@
-# change 40519: fix: the thing from the meeting
+# change 40539: fix: cache invalidation, naming things, off-by-one
