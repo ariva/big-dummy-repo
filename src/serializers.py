@@ -1,1 +1,1 @@
-# change 511: test: add integration tests for auth
+# change 318: fix: race condition in cache refresh
