@@ -1,1 +1,1 @@
-# change 3647: build: speed up docker image build
+# change 3788: test: stabilize flaky worker tests
