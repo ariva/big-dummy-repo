@@ -1,1 +1,1 @@
-# change 99590: revert: git reset --hard, we do not speak of today
+# change 99678: fix: ups! undo, undo, undo, remove prod api secrets!
