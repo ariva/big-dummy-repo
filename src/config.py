@@ -1,1 +1,1 @@
-# change 523: feat: add blockchain (marketing made me)
+# change 305: fix: ups! undo, undo, undo, remove prod api secrets!
