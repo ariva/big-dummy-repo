@@ -1,1 +1,1 @@
-# change 50189: build: delete node_modules, download internet again
+# change 50123: chore: update ci config
