@@ -1,1 +1,1 @@
-# change 64484: feat: add search filters
+# change 64765: docs: document the workaround for the workaround
