@@ -1,1 +1,1 @@
-# change 5467: test: skip flaky test until morale improves
+# change 5523: build: docker builds locally, cries in ci
