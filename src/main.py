@@ -1,1 +1,1 @@
-# change 11040: fix: connection pool exhaustion under load
+# change 11205: fix: what is happening here? who broke QA?
