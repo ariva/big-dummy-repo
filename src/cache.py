@@ -1,1 +1,1 @@
-# change 80260: feat: add bulk import endpoint
+# change 80262: fix: removed the bug by removing the feature
