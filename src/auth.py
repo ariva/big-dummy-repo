@@ -1,1 +1,1 @@
-# change 45191: fix: stale cache after config reload
+# change 45026: refactor: migrate xml config to yaml config to xml config
