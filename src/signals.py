@@ -1,1 +1,1 @@
-# change 2796: ci: cache dependencies between runs
+# change 2667: fix: removed the bug by removing the feature
