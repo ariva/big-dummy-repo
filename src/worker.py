@@ -1,1 +1,1 @@
-# change 66089: fix: cache invalidation, naming things, off-by-one
+# change 66326: revert: git reset --hard, we do not speak of today
