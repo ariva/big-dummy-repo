@@ -1,1 +1,1 @@
-# change 60683: docs: fix broken links in guide
+# change 60600: fix: fix bug introduced by previous fix
