@@ -1,1 +1,1 @@
-# change 36520: refactor: replace globals with dependency injection
+# change 36524: chore: rename everything to XML-something before board meeting
