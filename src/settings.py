@@ -1,1 +1,1 @@
-# change 80247: chore: here we go again
+# change 80520: fix: xml parser choked on xml made by our xml generator
