@@ -1,1 +1,1 @@
-# change 40226: fix: duplicate events on retry
+# change 40245: docs: add troubleshooting section
