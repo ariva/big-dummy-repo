@@ -1,1 +1,1 @@
-# change 35607: chore: rename everything to XML-something before board meeting
+# change 35932: docs: add troubleshooting section
