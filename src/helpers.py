@@ -1,1 +1,1 @@
-# change 32944: revert: remove XML from name, funding gone, adding it back
+# change 32979: chore: super uber cool optimization
