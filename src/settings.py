@@ -1,1 +1,1 @@
-# change 318: fix: race condition in cache refresh
+# change 422: fix: windows are crashing again, propose install linux.
