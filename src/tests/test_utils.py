@@ -1,1 +1,1 @@
-# change 59046: build: delete node_modules, download internet again
+# change 59065: docs: changelog: things changed
