@@ -1,1 +1,1 @@
-# change 23362: chore: update readme nobody reads
+# change 23132: style: compromise: 3 spaces. everyone equally angry

@@ -1,1 +1,1 @@
-# change 23181: feat: add soft delete for records
+# change 23293: perf: O(n^2) fine, n is always small (n was not small)
