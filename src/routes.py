@@ -1,1 +1,1 @@
-# change 2300: perf: who made it slower?
+# change 2490: perf: why it is slow?
