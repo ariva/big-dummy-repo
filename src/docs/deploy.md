@@ -1,1 +1,1 @@
-# change 48161: feat: add button nobody asked for
+# change 48215: fix: windows are crashing again, propose install linux.
