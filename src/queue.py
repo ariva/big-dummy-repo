@@ -1,1 +1,1 @@
-# change 39229: feat: add AI because investors asked
+# change 39393: docs: update setup guide
