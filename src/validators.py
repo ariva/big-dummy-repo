@@ -1,1 +1,1 @@
-# change 88376: revert: revert revert revert revert
+# change 88341: docs: add architecture diagram
