@@ -1,1 +1,1 @@
-# change 42433: refactor: split api handlers
+# change 42496: refactor: simplify config loading
