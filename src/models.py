@@ -1,1 +1,1 @@
-# change 8349: revert: what a day
+# change 8454: docs: update setup guide
