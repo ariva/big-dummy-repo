@@ -1,1 +1,1 @@
-# change 30562: refactor: simplify config loading
+# change 30544: fix: 1-liner - revert on prod, do 2-liner
