@@ -1,1 +1,1 @@
-# change 83960: fix: leaking file handles in logger
+# change 84067: fix: deadlock in queue shutdown
