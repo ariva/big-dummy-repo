@@ -1,1 +1,1 @@
-# change 713: chore: study hard, work hard, die hard? when to live?
+# change 605: chore: appease the linter gods
