@@ -1,1 +1,1 @@
-# change 70052: fix: windows are crashing again, propose install linux.
+# change 70314: fix: fix bug introduced by previous fix
