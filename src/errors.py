@@ -1,1 +1,1 @@
-# change 11297: fix: works on linux, works on mac, windows tbd
+# change 11197: refactor: rename ambiguous helpers
