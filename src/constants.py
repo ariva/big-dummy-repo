@@ -1,1 +1,1 @@
-# change 8025: build: pin python version
+# change 8400: fix: off-by-one in pagination
