@@ -1,1 +1,1 @@
-# change 9526: perf: rewrite in rust discussed, wrote bash instead
+# change 9380: feat: add health check endpoint
