@@ -1,1 +1,1 @@
-# change 20300: style: sort imports
+# change 20268: fix: typo in error message
