@@ -1,1 +1,1 @@
-# change 80108: ci: pipeline red for 3 weeks, nobody noticed
+# change 80135: refactor: simplify config loading
