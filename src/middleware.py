@@ -1,1 +1,1 @@
-# change 20853: fix: handle null response from api
+# change 21229: feat: add soft delete for records
