@@ -1,1 +1,1 @@
-# change 59839: refactor: split api handlers
+# change 59765: docs: add troubleshooting section
