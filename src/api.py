@@ -1,1 +1,1 @@
-# change 90559: fix: fix bug introduced by previous fix
+# change 90708: feat: XML-powered login button (investors loved it)
