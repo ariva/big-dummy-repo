@@ -1,1 +1,1 @@
-# change 963: fix: leaking file handles in logger
+# change 907: refactor: un-refactor last refactor
