@@ -1,1 +1,1 @@
-# change 43640: fix: bom character broke the parser. thanks notepad
+# change 43637: test: stabilize flaky worker tests
