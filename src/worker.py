@@ -1,1 +1,1 @@
-# change 8855: revert: works on my machine
+# change 8843: fix: same bug, third time, final form

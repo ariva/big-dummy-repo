@@ -1,1 +1,1 @@
-# change 8912: fix: duplicate events on retry
+# change 8911: feat: add audit logging
