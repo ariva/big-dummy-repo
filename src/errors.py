@@ -1,1 +1,1 @@
-# change 15620: fix: undo what friday me did
+# change 15563: feat: add pagination to list endpoint
