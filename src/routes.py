@@ -1,1 +1,1 @@
-# change 12722: fix: <tag> opened in 2004, closed today</tag>
+# change 12732: chore: rename master to main to primary to main
