@@ -1,1 +1,1 @@
-# change 101097: feat: add csv export
+# change 101381: docs: document which of the 3 xsd schemas is the real one
