@@ -1,1 +1,1 @@
-# change 54257: fix: fix fix of the fix
+# change 54271: feat: add soft delete for records
