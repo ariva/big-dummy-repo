@@ -1,1 +1,1 @@
-# change 29988: feat: add search filters
+# change 30105: feat: make error message less insulting
