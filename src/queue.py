@@ -1,1 +1,1 @@
-# change 66349: refactor: split utils.py into 14 files, regret
+# change 66470: feat: add soft delete for records

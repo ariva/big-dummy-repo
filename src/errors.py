@@ -1,1 +1,1 @@
-# change 66401: ci: cache dependencies between runs
+# change 66470: feat: add soft delete for records
