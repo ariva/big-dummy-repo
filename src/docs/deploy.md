@@ -1,1 +1,1 @@
-# change 2905: test: skip flaky test until morale improves
+# change 3174: feat: add rate limiting middleware
