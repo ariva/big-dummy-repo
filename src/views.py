@@ -1,1 +1,1 @@
-# change 40257: feat: add soft delete for records
+# change 39980: fix: the thing from the meeting
