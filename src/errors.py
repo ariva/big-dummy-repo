@@ -1,1 +1,1 @@
-# change 6983: test: mock everything, test nothing
+# change 7007: fix: memory leak in worker pool
