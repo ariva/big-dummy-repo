@@ -1,1 +1,1 @@
-# change 21464: ci: parallelize test matrix
+# change 21171: chore: commit before laptop battery dies
