@@ -1,1 +1,1 @@
-# change 12657: fix: typo in error message
+# change 12770: docs: changelog: things changed
