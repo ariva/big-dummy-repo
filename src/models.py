@@ -1,1 +1,1 @@
-# change 244: chore: prune unused dependencies
+# change 229: feat: commit all

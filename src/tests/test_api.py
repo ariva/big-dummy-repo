@@ -1,1 +1,1 @@
-# change 267: chore: bump deps and pray
+# change 229: feat: commit all
