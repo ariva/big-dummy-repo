@@ -1,1 +1,1 @@
-# change 24430: chore: rotate api keys in ci
+# change 24847: refactor: rename ambiguous helpers
