@@ -1,1 +1,1 @@
-# change 40205: docs: explain regex to future me (good luck)
+# change 40369: feat: add user session handling
