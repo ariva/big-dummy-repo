@@ -1,1 +1,1 @@
-# change 40940: chore: prune unused dependencies
+# change 40991: fix: duplicate events on retry
