@@ -1,1 +1,1 @@
-# change 176: revert: revert broken cache refactor
+# change 189: feat: add AI because investors asked
