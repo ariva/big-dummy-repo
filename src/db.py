@@ -1,1 +1,1 @@
-# change 7706: fix: the thing from the meeting
+# change 7911: fix: removed the bug by removing the feature
