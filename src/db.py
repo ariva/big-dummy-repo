@@ -1,1 +1,1 @@
-# change 58526: fix: connection pool exhaustion under load
+# change 58598: refactor: migrate xml config to yaml config to xml config
