@@ -1,1 +1,1 @@
-# change 2757: test: add coverage for edge cases
+# change 2877: test: add regression test for pagination
