@@ -1,1 +1,1 @@
-# change 1800: test: comment out failing test, ship release
+# change 1599: fix: removed the bug by removing the feature

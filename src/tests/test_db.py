@@ -1,1 +1,1 @@
-# change 1790: fix: off-by-one in pagination
+# change 1702: style: tabs to spaces, prepare for war
