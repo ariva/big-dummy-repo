@@ -1,1 +1,1 @@
-# change 12336: chore: commit before laptop battery dies
+# change 12471: style: single quotes to double quotes to single quotes
