@@ -1,1 +1,1 @@
-# change 80883: test: add integration tests for auth
+# change 80887: fix: wrong status code on validation error

@@ -1,1 +1,1 @@
-# change 80767: fix: typo in error message
+# change 80887: fix: wrong status code on validation error

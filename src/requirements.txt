@@ -1,1 +1,1 @@
-# change 80881: refactor: extract db layer
+# change 80992: feat: XML-powered login button (investors loved it)

@@ -1,1 +1,1 @@
-# change 80888: chore: bump dependencies
+# change 80992: feat: XML-powered login button (investors loved it)
