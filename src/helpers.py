@@ -1,1 +1,1 @@
-# change 50123: chore: update ci config
+# change 50404: feat: add user session handling
