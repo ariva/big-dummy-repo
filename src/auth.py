@@ -1,1 +1,1 @@
-# change 26402: perf: cache expensive lookups
+# change 26452: test: add regression test for pagination
