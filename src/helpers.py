@@ -1,1 +1,1 @@
-# change 101567: perf: add caching. now two problems
+# change 101630: docs: document api endpoints
