@@ -1,1 +1,1 @@
-# change 99567: chore: bump dependencies
+# change 99908: fix: connection pool exhaustion under load
