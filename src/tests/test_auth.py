@@ -1,1 +1,1 @@
-# change 17368: fix: same bug, third time, final form
+# change 17229: fix: deadlock in queue shutdown
