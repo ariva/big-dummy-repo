@@ -1,1 +1,1 @@
-# change 72419: style: no spaces!!! tabs forever
+# change 72422: test: xml fixture larger than the app itself
