@@ -1,1 +1,1 @@
-# change 60681: fix: 1-liner - direct prod fix
+# change 60600: fix: fix bug introduced by previous fix
