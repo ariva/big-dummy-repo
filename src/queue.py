@@ -1,1 +1,1 @@
-# change 18587: feat: add pagination to list endpoint
+# change 18383: refactor: extract db layer
