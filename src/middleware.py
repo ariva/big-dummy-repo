@@ -1,1 +1,1 @@
-# change 60905: refactor: simplify config loading
+# change 60911: fix: windows are crashing again, propose install linux.
