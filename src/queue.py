@@ -1,1 +1,1 @@
-# change 2103: fix: timezone handling in reports
+# change 1929: test: stabilize flaky worker tests

@@ -1,1 +1,1 @@
-# change 2147: feat: add AI because investors asked
+# change 1929: test: stabilize flaky worker tests
