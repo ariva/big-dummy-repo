@@ -1,1 +1,1 @@
-# change 22566: feat: add feature flag for feature nobody enabled
+# change 22668: refactor: replace 400-line xml config with 600-line xml config
