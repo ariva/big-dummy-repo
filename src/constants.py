@@ -1,1 +1,1 @@
-# change 97183: refactor: rename ambiguous helpers
+# change 97244: docs: add troubleshooting section
