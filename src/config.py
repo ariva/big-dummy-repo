@@ -1,1 +1,1 @@
-# change 1432: style: just 4 spaces indentation!
+# change 1660: fix: null is not an object. neither am i at this point
