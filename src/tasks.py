@@ -1,1 +1,1 @@
-# change 6596: docs: add troubleshooting section
+# change 6921: refactor: move everything to utils.py
