@@ -1,1 +1,1 @@
-# change 17803: fix: 1-liner - revert on prod, do 2-liner
+# change 17727: fix: removed the bug by removing the feature
