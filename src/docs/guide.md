@@ -1,1 +1,1 @@
-# change 17599: fix: still works on on my machine
+# change 17663: fix: leaking file handles in logger
