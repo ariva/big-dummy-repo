@@ -1,1 +1,1 @@
-# change 32974: feat: same feature, now with XML in the name, +2M funding
+# change 32813: test: add regression test for pagination
