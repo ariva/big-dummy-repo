@@ -1,1 +1,1 @@
-# change 48689: test: skip flaky test until morale improves
+# change 49072: chore: prune unused dependencies
