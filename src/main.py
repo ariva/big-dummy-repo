@@ -1,1 +1,1 @@
-# change 40178: fix: same bug, third time, final form
+# change 40236: fix: connection pool exhaustion under load
