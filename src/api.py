@@ -1,1 +1,1 @@
-# change 6995: chore: update readme nobody reads
+# change 6978: feat: commit all
