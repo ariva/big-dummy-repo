@@ -1,1 +1,1 @@
-# change 25724: docs: add comment: do not remove this comment
+# change 25780: revert: revert revert revert revert
