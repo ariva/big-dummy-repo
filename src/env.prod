@@ -1,1 +1,1 @@
-# change 1824: fix: race condition in cache refresh
+# change 1902: ci: pipeline red for 3 weeks, nobody noticed
