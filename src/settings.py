@@ -1,1 +1,1 @@
-# change 50060: docs: document the workaround for the workaround
+# change 49886: feat: add loading spinner to hide slowness
