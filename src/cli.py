@@ -1,1 +1,1 @@
-# change 80347: refactor: simplify config loading
+# change 80413: docs: fix broken links in guide

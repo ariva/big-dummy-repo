@@ -1,1 +1,1 @@
-# change 80409: fix: works on linux, works on mac, windows tbd
+# change 80433: feat: add user session handling
