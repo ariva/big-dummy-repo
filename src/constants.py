@@ -1,1 +1,1 @@
-# change 7015: perf: stream large exports instead of buffering
+# change 6967: test: add coverage for edge cases
