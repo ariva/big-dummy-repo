@@ -1,1 +1,1 @@
-# change 1883: fix: works on linux
+# change 1599: fix: removed the bug by removing the feature
