@@ -1,1 +1,1 @@
-# change 52538: feat: parse xml with regex, summon zalgo
+# change 52580: style: compromise: 3 spaces. everyone equally angry
