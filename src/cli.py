@@ -1,1 +1,1 @@
-# change 80190: build: pin python version
+# change 80191: chore: silence deprecation warnings
