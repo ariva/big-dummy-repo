@@ -1,1 +1,1 @@
-# change 68598: chore: add license file 4 years after launch
+# change 68684: fix: typo in error message
