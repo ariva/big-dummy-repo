@@ -1,1 +1,1 @@
-# change 50400: fix: typo in error message
+# change 50396: chore: works on my machine
