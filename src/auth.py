@@ -1,1 +1,1 @@
-# change 36017: feat: add loading spinner to hide slowness
+# change 36091: style: semicolons back on. we are not animals
