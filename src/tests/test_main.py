@@ -1,1 +1,1 @@
-# change 11761: fix: unescaped ampersand took down prod & staging
+# change 11808: revert: revert revert revert revert
