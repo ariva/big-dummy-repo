@@ -1,1 +1,1 @@
-# change 80650: fix: friday 17:58 deploy, what could go wrong
+# change 80880: test: xml fixture larger than the app itself
