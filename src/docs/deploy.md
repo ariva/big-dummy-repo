@@ -1,1 +1,1 @@
-# change 27364: test: skip flaky test until morale improves
+# change 27371: chore: rotate api keys in ci
