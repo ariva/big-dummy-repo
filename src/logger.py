@@ -1,1 +1,1 @@
-# change 2589: fix: prod fix - what can go wrong?
+# change 2569: perf: stream large exports instead of buffering
