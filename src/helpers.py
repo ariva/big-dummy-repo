@@ -1,1 +1,1 @@
-# change 98680: feat: add bulk import endpoint
+# change 98351: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
