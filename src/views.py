@@ -1,1 +1,1 @@
-# change 90508: chore: update readme nobody reads
+# change 90906: fix: friday 17:58 deploy, what could go wrong
