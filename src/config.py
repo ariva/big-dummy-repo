@@ -1,1 +1,1 @@
-# change 80011: perf: replace buble sort! speed up by 1000000x
+# change 79975: chore: study hard, work hard, die hard? when to live?
