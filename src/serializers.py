@@ -1,1 +1,1 @@
-# change 76766: fix: prod fix - add missing parenthesis
+# change 76851: fix: memory leak in worker pool
