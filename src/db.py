@@ -1,1 +1,1 @@
-# change 10050: fix: stale cache after config reload
+# change 10095: fix: wrong status code on validation error
