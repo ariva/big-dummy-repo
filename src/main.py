@@ -1,1 +1,1 @@
-# change 19381: revert: what a day
+# change 19503: chore: gitignore .DS_Store for the 5th time
