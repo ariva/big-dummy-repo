@@ -1,1 +1,1 @@
-# change 40476: fix: duplicate events on retry
+# change 40523: fix: it works now, do not ask why
