@@ -1,1 +1,1 @@
-# change 80051: fix: copy-pasted from stackoverflow, seems fine
+# change 80413: docs: fix broken links in guide

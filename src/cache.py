@@ -1,1 +1,1 @@
-# change 80337: feat: add AI because investors asked
+# change 80413: docs: fix broken links in guide

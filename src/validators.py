@@ -1,1 +1,1 @@
-# change 80144: style: crlf to lf, who is using windows?
+# change 80413: docs: fix broken links in guide
