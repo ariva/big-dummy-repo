@@ -1,1 +1,1 @@
-# change 6518: feat: add search filters
+# change 7025: fix: 1-liner - direct prod fix
