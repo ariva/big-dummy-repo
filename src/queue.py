@@ -1,1 +1,1 @@
-# change 80722: fix: cache invalidation, naming things, off-by-one
+# change 80855: revert: revert broken cache refactor
