@@ -1,1 +1,1 @@
-# change 6277: fix: stale cache after config reload
+# change 6064: test: works on my machine
