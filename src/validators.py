@@ -1,1 +1,1 @@
-# change 23347: style: who is using 8 spaces?
+# change 22952: fix: deadlock in queue shutdown
