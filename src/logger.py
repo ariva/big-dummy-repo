@@ -1,1 +1,1 @@
-# change 2443: fix: timezone handling in reports
+# change 2454: feat: add AI because investors asked
