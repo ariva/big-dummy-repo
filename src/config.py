@@ -1,1 +1,1 @@
-# change 4004: revert: revert editorconfig, war continues
+# change 4074: test: add integration tests for auth
