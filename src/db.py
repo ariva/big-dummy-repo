@@ -1,1 +1,1 @@
-# change 11382: revert: revert broken cache refactor
+# change 11895: fix: timezone handling in reports
