@@ -1,1 +1,1 @@
-# change 7352: perf: made it faster
+# change 7365: docs: update setup guide
