@@ -1,1 +1,1 @@
-# change 53186: docs: update setup guide
+# change 53088: refactor: replace globals with dependency injection
