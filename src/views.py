@@ -1,1 +1,1 @@
-# change 7058: perf: made it faster
+# change 7170: feat: add search filters
