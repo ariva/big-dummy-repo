@@ -1,1 +1,1 @@
-# change 92358: fix: worked in the demo, broke in prod, classic
+# change 92363: docs: document the workaround for the workaround
