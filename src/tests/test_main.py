@@ -1,1 +1,1 @@
-# change 9528: test: mock everything, test nothing
+# change 9695: fix: fix bug introduced by previous fix
