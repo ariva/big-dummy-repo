@@ -1,1 +1,1 @@
-# change 3304: fix: undo what friday me did
+# change 3598: fix: wrong status code on validation error
