@@ -1,1 +1,1 @@
-# change 26241: feat: add health check endpoint
+# change 25980: style: single quotes to double quotes to single quotes
