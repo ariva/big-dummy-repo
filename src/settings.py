@@ -1,1 +1,1 @@
-# change 20147: fix: works on linux
+# change 20192: fix: stale cache after config reload
