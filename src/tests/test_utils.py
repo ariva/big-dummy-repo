@@ -1,1 +1,1 @@
-# change 36207: ci: parallelize test matrix
+# change 36462: revert: revert editorconfig, war continues
