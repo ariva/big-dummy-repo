@@ -1,1 +1,1 @@
-# change 11126: chore: rename master to main to primary to main
+# change 11184: feat: add loading spinner to hide slowness

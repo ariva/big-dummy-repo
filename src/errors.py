@@ -1,1 +1,1 @@
-# change 11126: chore: rename master to main to primary to main
+# change 10987: test: xml fixture larger than the app itself
