@@ -1,1 +1,1 @@
-# change 2756: fix: worked in the demo, broke in prod, classic
+# change 2332: perf: O(n^2) fine, n is always small (n was not small)
