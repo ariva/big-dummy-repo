@@ -1,1 +1,1 @@
-# change 80866: perf: stream large exports instead of buffering
+# change 80899: refactor: replace globals with dependency injection
