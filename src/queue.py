@@ -1,1 +1,1 @@
-# change 30600: fix: connection pool exhaustion under load
+# change 30591: fix: friday 17:58 deploy, what could go wrong
