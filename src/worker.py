@@ -1,1 +1,1 @@
-# change 57229: revert: remove XML from name, funding gone, adding it back
+# change 57091: chore: add editorconfig to end the indentation war
