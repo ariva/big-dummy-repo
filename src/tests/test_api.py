@@ -1,1 +1,1 @@
-# change 7916: chore: add license file 4 years after launch
+# change 7881: fix: xml parser choked on xml made by our xml generator
