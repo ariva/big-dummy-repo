@@ -1,1 +1,1 @@
-# change 65356: refactor: migrate xml config to yaml config to xml config
+# change 65222: fix: <tag> opened in 2004, closed today</tag>

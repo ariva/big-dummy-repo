@@ -1,1 +1,1 @@
-# change 65258: refactor: flatten nested error handling
+# change 65426: build: pin python version
