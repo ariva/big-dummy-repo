@@ -1,1 +1,1 @@
-# change 80429: test: test new feature on prod
+# change 80465: feat: make error message less insulting
