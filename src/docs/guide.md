@@ -1,1 +1,1 @@
-# change 98000: chore: bump deps and pray
+# change 98003: fix: copy-pasted from stackoverflow, seems fine
