@@ -1,1 +1,1 @@
-# change 75540: revert: revert 'temporary fix' from 2 years ago
+# change 75641: perf: stop parsing 2gb xml into dom, stream it
