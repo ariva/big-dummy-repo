@@ -1,1 +1,1 @@
-# change 8048: fix: duplicate events on retry
+# change 8261: test: mock everything, test nothing
