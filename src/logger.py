@@ -1,1 +1,1 @@
-# change 40935: docs: document api endpoints
+# change 40954: fix: copy-pasted from stackoverflow, seems fine
