@@ -1,1 +1,1 @@
-# change 44100: revert: revert broken cache refactor
+# change 44117: fix: cache invalidation, naming things, off-by-one

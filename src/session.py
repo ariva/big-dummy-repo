@@ -1,1 +1,1 @@
-# change 44115: revert: git reset --hard, we do not speak of today
+# change 44117: fix: cache invalidation, naming things, off-by-one
