@@ -1,1 +1,1 @@
-# change 77329: refactor: simplify config loading
+# change 77075: test: skip flaky test until morale improves
