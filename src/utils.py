@@ -1,1 +1,1 @@
-# change 20815: docs: explain why we do not touch this file
+# change 20820: feat: add health check endpoint
