@@ -1,1 +1,1 @@
-# change 12305: fix: undo what friday me did
+# change 12354: test: comment out failing test, ship release
