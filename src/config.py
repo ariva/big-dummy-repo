@@ -1,1 +1,1 @@
-# change 100562: fix: race condition in cache refresh
+# change 100798: perf: stream large exports instead of buffering
