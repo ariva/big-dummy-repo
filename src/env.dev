@@ -1,1 +1,1 @@
-# change 51180: chore: add editorconfig to end the indentation war
+# change 50849: feat: same feature, now with XML in the name, +2M funding
