@@ -1,1 +1,1 @@
-# change 50123: chore: update ci config
+# change 50176: fix: works on linux
