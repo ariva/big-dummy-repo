@@ -1,1 +1,1 @@
-# change 294: test: add regression test for pagination
+# change 317: fix: removed the bug by removing the feature
