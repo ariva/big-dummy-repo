@@ -1,1 +1,1 @@
-# change 31411: feat: add csv export
+# change 31233: chore: prune unused dependencies
