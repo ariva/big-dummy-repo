@@ -1,1 +1,1 @@
-# change 95295: fix: fix bug introduced by previous fix
+# change 95251: docs: update setup guide
