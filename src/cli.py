@@ -1,1 +1,1 @@
-# change 12811: feat: add blockchain (marketing made me)
+# change 12442: fix: bom character broke the parser. thanks notepad
