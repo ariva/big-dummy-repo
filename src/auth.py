@@ -1,1 +1,1 @@
-# change 57880: fix: chatgpt said this would work
+# change 58218: perf: add index for slow query
