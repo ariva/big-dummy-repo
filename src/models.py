@@ -1,1 +1,1 @@
-# change 24609: perf: add caching. now two problems
+# change 24857: refactor: replace 400-line xml config with 600-line xml config
