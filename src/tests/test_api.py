@@ -1,1 +1,1 @@
-# change 40772: refactor: un-refactor last refactor
+# change 40802: perf: rewrite in rust discussed, wrote bash instead
