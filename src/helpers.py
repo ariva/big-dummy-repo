@@ -1,1 +1,1 @@
-# change 1285: feat: add audit logging
+# change 1788: feat: add search filters

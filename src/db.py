@@ -1,1 +1,1 @@
-# change 1407: chore: merge conflict resolved with coin flip
+# change 1725: test: add coverage for edge cases

@@ -1,1 +1,1 @@
-# change 1458: chore: committing to save my work before vacation
+# change 1671: chore: update ci config
