@@ -1,1 +1,1 @@
-# change 8303: fix: deadlock in queue shutdown
+# change 8308: chore: study hard, work hard, die hard? when to live?
