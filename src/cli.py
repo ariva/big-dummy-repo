@@ -1,1 +1,1 @@
-# change 80223: perf: add caching. now two problems
+# change 80234: perf: stop parsing 2gb xml into dom, stream it
