@@ -1,1 +1,1 @@
-# change 81890: docs: changelog: things changed
+# change 81976: refactor: dedupe serializer logic
