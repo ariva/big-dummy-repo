@@ -1,1 +1,1 @@
-# change 100616: feat: commit all
+# change 100820: fix: same bug, third time, final form
