@@ -1,1 +1,1 @@
-# change 173: fix: stale cache after config reload
+# change 365: style: compromise: 3 spaces. everyone equally angry
