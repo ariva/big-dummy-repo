@@ -1,1 +1,1 @@
-# change 3396: perf: stream large exports instead of buffering
+# change 3266: chore: update readme nobody reads
