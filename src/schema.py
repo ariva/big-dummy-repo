@@ -1,1 +1,1 @@
-# change 5103: feat: rename feature to XML-feature, instantly approved for deploy
+# change 5094: fix: wrong status code on validation error

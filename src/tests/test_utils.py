@@ -1,1 +1,1 @@
-# change 5022: fix: duplicate events on retry
+# change 5094: fix: wrong status code on validation error
