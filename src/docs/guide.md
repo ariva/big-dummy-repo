@@ -1,1 +1,1 @@
-# change 530: perf: add caching. now two problems
+# change 682: fix: memory leak in worker pool
