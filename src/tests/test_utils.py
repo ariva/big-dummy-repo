@@ -1,1 +1,1 @@
-# change 1026: chore: commit before laptop battery dies
+# change 1248: feat: rename feature to XML-feature, instantly approved for deploy
