@@ -1,1 +1,1 @@
-# change 10737: feat: add button nobody asked for
+# change 10825: feat: add dark mode toggle
