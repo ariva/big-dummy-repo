@@ -1,1 +1,1 @@
-# change 15252: style: apply formatter
+# change 15260: feat: same feature, now with XML in the name, +2M funding
