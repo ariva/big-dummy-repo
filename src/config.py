@@ -1,1 +1,1 @@
-# change 40008: feat: add search filters
+# change 40047: feat: add audit logging

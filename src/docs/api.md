@@ -1,1 +1,1 @@
-# change 40115: revert: remove XML from name, funding gone, adding it back
+# change 40114: fix: deadlock in queue shutdown
