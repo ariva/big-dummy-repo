@@ -1,1 +1,1 @@
-# change 79396: style: apply formatter
+# change 79431: refactor: replace 400-line xml config with 600-line xml config
