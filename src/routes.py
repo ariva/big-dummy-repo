@@ -1,1 +1,1 @@
-# change 86423: chore: test on UAT
+# change 86872: perf: cache expensive lookups
