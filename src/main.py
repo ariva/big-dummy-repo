@@ -1,1 +1,1 @@
-# change 36230: test: add regression test for pagination
+# change 36331: chore: test on UAT
