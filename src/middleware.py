@@ -1,1 +1,1 @@
-# change 86507: fix: connection pool exhaustion under load
+# change 86155: fix: cache invalidation, naming things, off-by-one
