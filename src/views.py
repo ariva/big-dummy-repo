@@ -1,1 +1,1 @@
-# change 846: chore: commit before laptop battery dies
+# change 851: fix: undo what friday me did
