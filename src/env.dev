@@ -1,1 +1,1 @@
-# change 79352: style: tabs to spaces, prepare for war
+# change 79417: style: just 4 spaces indentation!
