@@ -1,1 +1,1 @@
-# change 50421: fix: off-by-one in pagination
+# change 50622: refactor: split api handlers
