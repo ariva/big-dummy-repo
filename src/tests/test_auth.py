@@ -1,1 +1,1 @@
-# change 57843: feat: add AI because investors asked
+# change 57930: feat: XML-powered login button (investors loved it)
