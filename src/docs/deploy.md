@@ -1,1 +1,1 @@
-# change 5818: fix: fix bug introduced by previous fix
+# change 5811: chore: prune unused dependencies
