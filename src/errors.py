@@ -1,1 +1,1 @@
-# change 80435: docs: update setup guide
+# change 80618: feat: add soft delete for records
