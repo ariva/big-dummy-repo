@@ -1,1 +1,1 @@
-# change 6818: chore: gitignore .DS_Store for the 5th time
+# change 6811: docs: add architecture diagram
