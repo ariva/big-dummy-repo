@@ -1,1 +1,1 @@
-# change 10455: chore: bump deps and pray
+# change 10566: fix: same bug, third time, final form
