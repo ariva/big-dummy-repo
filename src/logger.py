@@ -1,1 +1,1 @@
-# change 78466: ci: cache dependencies between runs
+# change 78542: fix: leaking file handles in logger
