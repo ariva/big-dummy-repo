@@ -1,1 +1,1 @@
-# change 31296: style: tabs to spaces, prepare for war
+# change 31222: style: apply formatter
