@@ -1,1 +1,1 @@
-# change 40026: feat: add user session handling
+# change 40047: feat: add audit logging
