@@ -1,1 +1,1 @@
-# change 14587: feat: add blockchain (marketing made me)
+# change 14869: fix: it was DNS. it is always DNS
