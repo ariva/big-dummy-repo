@@ -1,1 +1,1 @@
-# change 12579: fix: crash on empty request body
+# change 12629: style: 2 spaces is a standard!
