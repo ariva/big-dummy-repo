@@ -1,1 +1,1 @@
-# change 18487: chore: update readme nobody reads
+# change 18483: fix: ups! undo, undo, undo, remove prod api secrets!
