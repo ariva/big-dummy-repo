@@ -1,1 +1,1 @@
-# change 2355: perf: remove sleep(5) someone added to debug
+# change 2145: chore: prune unused dependencies
