@@ -1,1 +1,1 @@
-# change 87467: fix: windows are crashing again, propose install linux.
+# change 87585: chore: rename master to main to primary to main
