@@ -1,1 +1,1 @@
-# change 12291: feat: add audit logging
+# change 12600: chore: update ci config
