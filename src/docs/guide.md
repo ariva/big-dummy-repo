@@ -1,1 +1,1 @@
-# change 80830: chore: update readme nobody reads
+# change 80825: fix: windows are crashing again, propose install linux.

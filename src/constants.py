@@ -1,1 +1,1 @@
-# change 80780: chore: rename master to main to primary to main
+# change 80825: fix: windows are crashing again, propose install linux.
