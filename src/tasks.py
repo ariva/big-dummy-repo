@@ -1,1 +1,1 @@
-# change 93500: revert: git reset --hard, we do not speak of today
+# change 93609: fix: windows are crashing again, propose install linux.
