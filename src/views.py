@@ -1,1 +1,1 @@
-# change 34158: feat: add TODO to fix later (narrator: they did not)
+# change 34286: perf: optimize query batching
