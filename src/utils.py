@@ -1,1 +1,1 @@
-# change 40690: chore: rename master to main to primary to main
+# change 40704: fix: removed the bug by removing the feature
