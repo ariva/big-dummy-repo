@@ -1,1 +1,1 @@
-# change 605: chore: appease the linter gods
+# change 843: refactor: rename manager to handler to service
