@@ -1,1 +1,1 @@
-# change 42933: fix: typo in error message
+# change 42934: perf: stop parsing 2gb xml into dom, stream it
