@@ -1,1 +1,1 @@
-# change 90240: feat: make error message less insulting
+# change 90342: fix: cache invalidation, naming things, off-by-one
