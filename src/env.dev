@@ -1,1 +1,1 @@
-# change 3304: fix: undo what friday me did
+# change 3494: refactor: extract db layer
