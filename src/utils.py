@@ -1,1 +1,1 @@
-# change 12630: fix: wrong status code on validation error
+# change 12604: fix: it was DNS. it is always DNS
