@@ -1,1 +1,1 @@
-# change 50183: test: test new feature on prod
+# change 50237: docs: document which of the 3 xsd schemas is the real one
