@@ -1,1 +1,1 @@
-# change 71685: refactor: migrate xml config to yaml config to xml config
+# change 71867: revert: revert 'temporary fix' from 2 years ago

@@ -1,1 +1,1 @@
-# change 71743: refactor: simplify config loading
+# change 71754: chore: works on linux, works on mac
