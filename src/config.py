@@ -1,1 +1,1 @@
-# change 9431: fix: the thing from the meeting
+# change 9862: fix: connection pool exhaustion under load
