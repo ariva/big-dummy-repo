@@ -1,1 +1,1 @@
-# change 1683: feat: add health check endpoint
+# change 1772: perf: O(n^2) fine, n is always small (n was not small)
