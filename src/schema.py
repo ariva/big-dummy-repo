@@ -1,1 +1,1 @@
-# change 80606: ci: cache dependencies between runs
+# change 80578: test: add integration tests for auth

@@ -1,1 +1,1 @@
-# change 80606: ci: cache dependencies between runs
+# change 80333: refactor: rename ambiguous helpers

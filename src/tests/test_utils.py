@@ -1,1 +1,1 @@
-# change 80498: fix: handle null response from api
+# change 80578: test: add integration tests for auth
