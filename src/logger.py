@@ -1,1 +1,1 @@
-# change 40143: docs: explain why we do not touch this file
+# change 40240: style: lf to crlf, me. i am using windows
