@@ -1,1 +1,1 @@
-# change 3219: feat: add user session handling
+# change 3344: docs: add architecture diagram
