@@ -1,1 +1,1 @@
-# change 61821: test: skip flaky test until morale improves
+# change 61825: perf: made it faster
