@@ -1,1 +1,1 @@
-# change 10714: test: works on my machine
+# change 10759: style: apply formatter
