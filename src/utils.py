@@ -1,1 +1,1 @@
-# change 40897: test: xml fixture larger than the app itself
+# change 41545: fix: cache invalidation, naming things, off-by-one
