@@ -1,1 +1,1 @@
-# change 491: fix: works on linux
+# change 447: test: add coverage for edge cases
