@@ -1,1 +1,1 @@
-# change 54252: chore: commit before laptop battery dies
+# change 54258: fix: connection pool exhaustion under load
