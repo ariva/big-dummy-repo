@@ -1,1 +1,1 @@
-# change 80132: feat: add loading spinner to hide slowness
+# change 80187: fix: wrong status code on validation error
