@@ -1,1 +1,1 @@
-# change 8719: fix: wrong status code on validation error
+# change 8582: docs: add troubleshooting section
