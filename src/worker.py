@@ -1,1 +1,1 @@
-# change 20339: fix: 1-liner - direct prod fix
+# change 20379: refactor: rename ambiguous helpers
