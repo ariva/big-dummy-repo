@@ -1,1 +1,1 @@
-# change 80367: fix: deadlock in queue shutdown
+# change 80425: feat: add retry logic to http client
