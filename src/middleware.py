@@ -1,1 +1,1 @@
-# change 89430: fix: windows are crashing again, propose install linux.
+# change 90440: fix: deadlock in queue shutdown
