@@ -1,1 +1,1 @@
-# change 78420: perf: replace buble sort! speed up by 1000000x
+# change 78529: fix: the thing from the meeting
