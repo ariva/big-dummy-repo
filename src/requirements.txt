@@ -1,1 +1,1 @@
-# change 14799: refactor: replace 400-line xml config with 600-line xml config
+# change 14942: feat: same feature, now with XML in the name, +2M funding
