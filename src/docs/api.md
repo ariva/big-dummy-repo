@@ -1,1 +1,1 @@
-# change 12563: feat: add retry logic to http client
+# change 12579: fix: crash on empty request body
