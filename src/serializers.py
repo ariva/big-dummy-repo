@@ -1,1 +1,1 @@
-# change 1263: chore: here we go again
+# change 1278: fix: removed the bug by removing the feature
