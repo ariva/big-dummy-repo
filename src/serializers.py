@@ -1,1 +1,1 @@
-# change 25571: style: tabs to spaces, prepare for war
+# change 25369: chore: appease the linter gods

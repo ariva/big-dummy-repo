@@ -1,1 +1,1 @@
-# change 25432: revert: git reset --hard, we do not speak of today
+# change 25490: fix: chatgpt said this would work
