@@ -1,1 +1,1 @@
-# change 67891: chore: rename master to main to primary to main
+# change 67994: refactor: migrate xml config to yaml config to xml config
