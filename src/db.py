@@ -1,1 +1,1 @@
-# change 2757: test: add coverage for edge cases
+# change 2667: fix: removed the bug by removing the feature
