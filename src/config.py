@@ -1,1 +1,1 @@
-# change 71892: feat: add dark mode toggle
+# change 72070: fix: 1-liner - direct prod fix
