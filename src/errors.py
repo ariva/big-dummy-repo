@@ -1,1 +1,1 @@
-# change 51938: feat: add audit logging
+# change 51779: fix: connection pool exhaustion under load
