@@ -1,1 +1,1 @@
-# change 4755: fix: race condition in cache refresh
+# change 4794: refactor: split api handlers
