@@ -1,1 +1,1 @@
-# change 16692: feat: add webhook support
+# change 16786: feat: add soft delete for records
