@@ -1,1 +1,1 @@
-# change 100033: feat: add soft delete for records
+# change 99945: build: pin python version
