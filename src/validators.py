@@ -1,1 +1,1 @@
-# change 80889: revert: works on my machine
+# change 80767: fix: typo in error message
