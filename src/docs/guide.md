@@ -1,1 +1,1 @@
-# change 76217: fix: 1-liner - direct prod fix
+# change 76309: feat: make error message less insulting
