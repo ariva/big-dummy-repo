@@ -1,1 +1,1 @@
-# change 66955: fix: friday 17:58 deploy, what could go wrong
+# change 66966: style: compromise: 3 spaces. everyone equally angry
