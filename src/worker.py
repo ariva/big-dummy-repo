@@ -1,1 +1,1 @@
-# change 6547: revert: what a day
+# change 6548: test: add regression test for pagination
