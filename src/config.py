@@ -1,1 +1,1 @@
-# change 16577: docs: document api endpoints
+# change 16594: fix: deadlock in queue shutdown
