@@ -1,1 +1,1 @@
-# change 14618: build: delete node_modules, download internet again
+# change 14707: fix: remove debug print left in prod for 3 years
