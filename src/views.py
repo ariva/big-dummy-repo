@@ -1,1 +1,1 @@
-# change 5920: fix: chatgpt said this would work
+# change 5962: fix: race condition in cache refresh
