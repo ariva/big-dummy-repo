@@ -1,1 +1,1 @@
-# change 4077: fix: it was DNS. it is always DNS
+# change 4108: fix: wrong status code on validation error
