@@ -1,1 +1,1 @@
-# change 49396: chore: gitignore .DS_Store for the 5th time
+# change 49402: style: lf to crlf, me. i am using windows
