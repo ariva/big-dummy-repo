@@ -1,1 +1,1 @@
-# change 28665: refactor: split api handlers
+# change 28855: chore: bump dependencies
