@@ -1,1 +1,1 @@
-# change 25294: feat: add webhook support
+# change 25025: fix: 1-liner - direct prod fix
