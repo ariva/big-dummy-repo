@@ -1,1 +1,1 @@
-# change 9672: fix: removed the bug by removing the feature
+# change 9435: chore: delete commented code from 2007
