@@ -1,1 +1,1 @@
-# change 73361: feat: add password reset flow
+# change 73521: docs: add troubleshooting section
