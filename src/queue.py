@@ -1,1 +1,1 @@
-# change 3571: fix: wrong status code on validation error
+# change 3489: fix: it was DNS. it is always DNS
