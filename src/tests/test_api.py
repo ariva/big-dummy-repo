@@ -1,1 +1,1 @@
-# change 79639: perf: why it is slow?
+# change 79596: refactor: replace globals with dependency injection
