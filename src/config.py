@@ -1,1 +1,1 @@
-# change 94889: refactor: delete microservices, hello monolith my old friend
+# change 94900: fix: typo in error message
