@@ -1,1 +1,1 @@
-# change 53767: revert: revert revert revert revert
+# change 53768: fix: cache invalidation, naming things, off-by-one
