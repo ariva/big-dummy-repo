@@ -1,1 +1,1 @@
-# change 90613: docs: changelog: things changed
+# change 90716: chore: rename everything to XML-something before board meeting
