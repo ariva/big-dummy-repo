@@ -1,1 +1,1 @@
-# change 80080: chore: add license file 4 years after launch
+# change 80840: fix: bom character broke the parser. thanks notepad
