@@ -1,1 +1,1 @@
-# change 1374: fix: windows are crashing again, propose install linux.
+# change 1267: fix: it works now, do not ask why
