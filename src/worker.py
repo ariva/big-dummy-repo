@@ -1,1 +1,1 @@
-# change 6232: perf: why it is slow?
+# change 6200: fix: crash on empty request body
