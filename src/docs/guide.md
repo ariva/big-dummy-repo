@@ -1,1 +1,1 @@
-# change 57357: chore: wip wip wip do not look
+# change 57603: fix: deadlock in queue shutdown
