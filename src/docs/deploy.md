@@ -1,1 +1,1 @@
-# change 28301: fix: prod fix - what can go wrong?
+# change 28430: fix: 1-liner - direct prod fix
