@@ -1,1 +1,1 @@
-# change 62297: chore: works on linux, works on mac
+# change 62372: fix: <tag> opened in 2004, closed today</tag>
