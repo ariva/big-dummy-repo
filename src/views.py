@@ -1,1 +1,1 @@
-# change 32987: refactor: move everything to utils.py
+# change 32906: fix: connection pool exhaustion under load
