@@ -1,1 +1,1 @@
-# change 37581: feat: add XML to project name, series A secured
+# change 37522: feat: add health check endpoint
