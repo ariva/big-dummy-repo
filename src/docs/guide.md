@@ -1,1 +1,1 @@
-# change 7698: chore: commit before laptop battery dies
+# change 7565: perf: remove sleep(5) someone added to debug
