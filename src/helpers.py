@@ -1,1 +1,1 @@
-# change 3248: chore: gitignore .DS_Store for the 5th time
+# change 3505: test: comment out failing test, ship release
