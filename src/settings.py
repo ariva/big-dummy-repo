@@ -1,1 +1,1 @@
-# change 71337: feat: add loading spinner to hide slowness
+# change 71546: docs: changelog: things changed
