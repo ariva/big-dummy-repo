@@ -1,1 +1,1 @@
-# change 60016: docs: fix broken links in guide
+# change 60026: fix: memory leak in worker pool
