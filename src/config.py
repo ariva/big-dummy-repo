@@ -1,1 +1,1 @@
-# change 70464: chore: rename everything to XML-something before board meeting
+# change 70602: test: assert true equals true
