@@ -1,1 +1,1 @@
-# change 77676: refactor: un-refactor last refactor
+# change 78041: feat: add user session handling
