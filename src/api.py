@@ -1,1 +1,1 @@
-# change 78001: ci: retry failed job until green
+# change 77981: feat: add input validation
