@@ -1,1 +1,1 @@
-# change 57111: fix: windows are crashing again, propose install linux.
+# change 57139: feat: make error message less insulting
