@@ -1,1 +1,1 @@
-# change 1534: build: docker builds locally, cries in ci
+# change 1694: fix: windows are crashing again, propose install linux.
