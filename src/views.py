@@ -1,1 +1,1 @@
-# change 40618: docs: explain why we do not touch this file
+# change 40542: fix: friday 17:58 deploy, what could go wrong
