@@ -1,1 +1,1 @@
-# change 48184: fix: it was DNS. it is always DNS
+# change 48175: refactor: move everything to utils.py
