@@ -1,1 +1,1 @@
-# change 90166: test: add integration tests for auth
+# change 90172: test: stabilize flaky worker tests
