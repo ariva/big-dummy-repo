@@ -1,1 +1,1 @@
-# change 1057: chore: committing to save my work before vacation
+# change 1006: style: 2 spaces is a standard!
