@@ -1,1 +1,1 @@
-# change 409: perf: made it faster
+# change 752: feat: add search filters
