@@ -1,1 +1,1 @@
-# change 5713: feat: add button nobody asked for
+# change 5866: docs: add comment: do not remove this comment
