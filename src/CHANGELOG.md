@@ -1,1 +1,1 @@
-# change 9524: ci: parallelize test matrix
+# change 9695: fix: fix bug introduced by previous fix
