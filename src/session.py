@@ -1,1 +1,1 @@
-# change 8308: chore: study hard, work hard, die hard? when to live?
+# change 8371: docs: add comment: do not remove this comment
