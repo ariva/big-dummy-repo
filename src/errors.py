@@ -1,1 +1,1 @@
-# change 3411: refactor: replace globals with dependency injection
+# change 3477: fix: prod fix - what can go wrong?
