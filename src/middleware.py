@@ -1,1 +1,1 @@
-# change 23579: revert: revert editorconfig, war continues
+# change 23655: chore: super uber cool optimization
