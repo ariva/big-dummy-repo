@@ -1,1 +1,1 @@
-# change 1852: feat: add csv export
+# change 2245: feat: add health check endpoint
