@@ -1,1 +1,1 @@
-# change 1327: refactor: split api handlers
+# change 1305: docs: add comment: do not remove this comment
