@@ -1,1 +1,1 @@
-# change 24073: fix: stale cache after config reload
+# change 24088: chore: update ci config
