@@ -1,1 +1,1 @@
-# change 67616: fix: leaking file handles in logger
+# change 67327: test: skip flaky test until morale improves
