@@ -1,1 +1,1 @@
-# change 80115: chore: appease the linter gods
+# change 80354: refactor: flatten nested error handling
