@@ -1,1 +1,1 @@
-# change 81118: feat: add retry logic to http client
+# change 80887: fix: wrong status code on validation error
