@@ -1,1 +1,1 @@
-# change 25984: ci: parallelize test matrix
+# change 26183: fix: unescaped ampersand took down prod & staging
