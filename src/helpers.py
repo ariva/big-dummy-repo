@@ -1,1 +1,1 @@
-# change 78440: feat: add blockchain (marketing made me)
+# change 78223: style: semicolons back on. we are not animals
