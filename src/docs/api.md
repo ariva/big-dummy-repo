@@ -1,1 +1,1 @@
-# change 78850: test: add coverage for edge cases
+# change 78635: chore: bump deps and pray
