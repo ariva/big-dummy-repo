@@ -1,1 +1,1 @@
-# change 2293: perf: stop parsing 2gb xml into dom, stream it
+# change 2298: fix: friday 17:58 deploy, what could go wrong
