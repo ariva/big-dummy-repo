@@ -1,1 +1,1 @@
-# change 7365: docs: update setup guide
+# change 7608: feat: add audit logging
