@@ -1,1 +1,1 @@
-# change 8934: fix: it was DNS. it is always DNS
+# change 9009: fix: handle null response from api
