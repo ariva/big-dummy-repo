@@ -1,1 +1,1 @@
-# change 41925: refactor: move everything to utils.py
+# change 41978: fix: typo in error message
