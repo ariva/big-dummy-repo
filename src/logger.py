@@ -1,1 +1,1 @@
-# change 70579: fix: windows are crashing again, propose install linux.
+# change 70657: docs: explain regex to future me (good luck)
