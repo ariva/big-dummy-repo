@@ -1,1 +1,1 @@
-# change 982: docs: add troubleshooting section
+# change 1149: test: add regression test for pagination
