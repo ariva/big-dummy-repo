@@ -1,1 +1,1 @@
-# change 80538: fix: deadlock in queue shutdown
+# change 80619: refactor: split api handlers
