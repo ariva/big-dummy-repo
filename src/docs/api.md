@@ -1,1 +1,1 @@
-# change 80428: feat: XML-powered login button (investors loved it)
+# change 80705: fix: unescaped ampersand took down prod & staging

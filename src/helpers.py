@@ -1,1 +1,1 @@
-# change 80470: fix: cache invalidation, naming things, off-by-one
+# change 80705: fix: unescaped ampersand took down prod & staging
