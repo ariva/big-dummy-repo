@@ -1,1 +1,1 @@
-# change 36622: fix: removed the bug by removing the feature
+# change 36728: perf: made it faster
