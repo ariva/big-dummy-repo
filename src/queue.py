@@ -1,1 +1,1 @@
-# change 38874: fix: it works now, do not ask why
+# change 38995: feat: make error message less insulting
