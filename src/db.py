@@ -1,1 +1,1 @@
-# change 57990: chore: works on my machine
+# change 58034: feat: add user session handling
