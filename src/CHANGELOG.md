@@ -1,1 +1,1 @@
-# change 39039: style: tabs to spaces, prepare for war
+# change 39338: docs: document the workaround for the workaround
