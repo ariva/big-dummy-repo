@@ -1,1 +1,1 @@
-# change 10792: perf: why it is slow?
+# change 10857: style: lf to crlf, me. i am using windows
