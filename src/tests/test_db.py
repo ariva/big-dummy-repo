@@ -1,1 +1,1 @@
-# change 39383: fix: race condition in cache refresh
+# change 39472: fix: 1-liner - direct prod fix
