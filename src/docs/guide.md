@@ -1,1 +1,1 @@
-# change 740: docs: add troubleshooting section
+# change 803: feat: add retry logic to http client

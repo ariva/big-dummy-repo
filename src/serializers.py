@@ -1,1 +1,1 @@
-# change 740: docs: add troubleshooting section
+# change 710: build: pin python version
