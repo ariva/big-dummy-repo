@@ -1,1 +1,1 @@
-# change 100810: docs: document api endpoints
+# change 100868: fix: works on linux
