@@ -1,1 +1,1 @@
-# change 26767: fix: it was DNS. it is always DNS
+# change 26748: refactor: extract db layer
