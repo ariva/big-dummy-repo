@@ -1,1 +1,1 @@
-# change 38414: chore: prune unused dependencies
+# change 38493: docs: add troubleshooting section
