@@ -1,1 +1,1 @@
-# change 2007: fix: works on linux
+# change 1725: test: add coverage for edge cases

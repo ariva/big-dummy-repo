@@ -1,1 +1,1 @@
-# change 2007: fix: works on linux
+# change 2002: feat: add health check endpoint
