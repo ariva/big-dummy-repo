@@ -1,1 +1,1 @@
-# change 60374: fix: prod fix - add missing parenthesis
+# change 60363: fix: connection pool exhaustion under load
