@@ -1,1 +1,1 @@
-# change 26946: build: speed up docker image build
+# change 26950: fix: crash on empty request body
