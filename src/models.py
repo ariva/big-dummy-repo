@@ -1,1 +1,1 @@
-# change 50298: fix: xml parser choked on xml made by our xml generator
+# change 50330: feat: add loading spinner to hide slowness
