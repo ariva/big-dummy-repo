@@ -1,1 +1,1 @@
-# change 8657: test: works on my machine
+# change 8332: fix: memory leak in worker pool
