@@ -1,1 +1,1 @@
-# change 19664: chore: test on UAT
+# change 20162: fix: stale cache after config reload
