@@ -1,1 +1,1 @@
-# change 318: fix: race condition in cache refresh
+# change 766: refactor: move everything to utils.py
