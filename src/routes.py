@@ -1,1 +1,1 @@
-# change 18905: feat: rename feature to XML-feature, instantly approved for deploy
+# change 18747: ci: pipeline red for 3 weeks, nobody noticed
