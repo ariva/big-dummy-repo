@@ -1,1 +1,1 @@
-# change 33266: fix: duplicate events on retry
+# change 33565: chore: gitignore .DS_Store for the 5th time
