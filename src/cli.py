@@ -1,1 +1,1 @@
-# change 96524: revert: revert broken cache refactor
+# change 96615: revert: revert editorconfig, war continues
