@@ -1,1 +1,1 @@
-# change 81098: feat: add dark mode toggle
+# change 81104: chore: appease the linter gods
