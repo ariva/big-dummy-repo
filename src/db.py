@@ -1,1 +1,1 @@
-# change 80609: refactor: simplify config loading
+# change 80590: build: speed up docker image build
