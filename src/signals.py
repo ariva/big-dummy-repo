@@ -1,1 +1,1 @@
-# change 80672: fix: memory leak in worker pool
+# change 80498: fix: handle null response from api

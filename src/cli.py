@@ -1,1 +1,1 @@
-# change 80672: fix: memory leak in worker pool
+# change 80652: revert: remove XML from name, funding gone, adding it back
