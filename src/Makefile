@@ -1,1 +1,1 @@
-# change 20967: chore: committing to save my work before vacation
+# change 20986: revert: git reset --hard, we do not speak of today
