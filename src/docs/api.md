@@ -1,1 +1,1 @@
-# change 6782: fix: same bug, third time, final form
+# change 6910: test: stabilize flaky worker tests
