@@ -1,1 +1,1 @@
-# change 19637: fix: leaking file handles in logger
+# change 19664: chore: test on UAT

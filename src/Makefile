@@ -1,1 +1,1 @@
-# change 19464: fix: unescaped ampersand took down prod & staging
+# change 19664: chore: test on UAT
