@@ -1,1 +1,1 @@
-# change 23354: perf: add caching. now two problems
+# change 23304: docs: document the workaround for the workaround
