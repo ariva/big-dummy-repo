@@ -1,1 +1,1 @@
-# change 79536: revert: git reset --hard, we do not speak of today
+# change 79672: docs: document the workaround for the workaround
