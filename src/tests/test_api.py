@@ -1,1 +1,1 @@
-# change 53626: revert: remove XML from name, funding gone, adding it back
+# change 53731: perf: O(n^2) fine, n is always small (n was not small)
