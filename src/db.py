@@ -1,1 +1,1 @@
-# change 8025: build: pin python version
+# change 8232: fix: stale cache after config reload
