@@ -1,1 +1,1 @@
-# change 78230: perf: rewrite in rust discussed, wrote bash instead
+# change 78106: docs: add comment: do not remove this comment
