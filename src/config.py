@@ -1,1 +1,1 @@
-# change 10341: revert: revert revert revert revert
+# change 10784: style: single quotes to double quotes to single quotes
