@@ -1,1 +1,1 @@
-# change 5859: fix: 1-liner - direct prod fix
+# change 5876: fix: stale cache after config reload
