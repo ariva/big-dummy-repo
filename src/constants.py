@@ -1,1 +1,1 @@
-# change 90244: chore: rename master to main to primary to main
+# change 90540: style: lf to crlf, me. i am using windows
