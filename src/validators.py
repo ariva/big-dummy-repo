@@ -1,1 +1,1 @@
-# change 952: revert: revert revert revert revert
+# change 974: docs: explain why we do not touch this file

@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 974: docs: explain why we do not touch this file
