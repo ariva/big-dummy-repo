@@ -1,1 +1,1 @@
-# change 22309: feat: add csv export
+# change 22324: refactor: replace 400-line xml config with 600-line xml config
