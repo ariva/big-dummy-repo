@@ -1,1 +1,1 @@
-# change 41009: fix: fix bug introduced by previous fix
+# change 41018: fix: stale cache after config reload
