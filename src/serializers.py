@@ -1,1 +1,1 @@
-# change 20359: style: sort imports
+# change 20593: perf: optimize query batching
