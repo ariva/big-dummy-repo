@@ -1,1 +1,1 @@
-# change 5671: feat: add webhook support
+# change 5970: fix: stale cache after config reload
