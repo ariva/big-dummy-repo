@@ -1,1 +1,1 @@
-# change 91259: chore: convert soap to rest, only took 4 years
+# change 91252: refactor: simplify config loading
