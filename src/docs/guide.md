@@ -1,1 +1,1 @@
-# change 40149: perf: cache expensive lookups
+# change 40326: docs: explain regex to future me (good luck)
