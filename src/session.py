@@ -1,1 +1,1 @@
-# change 96292: feat: add blockchain (marketing made me)
+# change 96353: chore: update readme nobody reads
