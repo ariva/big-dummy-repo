@@ -1,1 +1,1 @@
-# change 7070: fix: copy-pasted from stackoverflow, seems fine
+# change 7046: docs: document api endpoints
