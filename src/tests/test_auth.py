@@ -1,1 +1,1 @@
-# change 32275: feat: rename feature to XML-feature, instantly approved for deploy
+# change 32608: fix: xml parser choked on xml made by our xml generator
