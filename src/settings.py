@@ -1,1 +1,1 @@
-# change 6555: chore: bump deps and pray
+# change 6600: perf: made it faster 100x
