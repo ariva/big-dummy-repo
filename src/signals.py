@@ -1,1 +1,1 @@
-# change 50500: chore: test on UAT
+# change 50588: docs: fix broken links in guide
