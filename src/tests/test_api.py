@@ -1,1 +1,1 @@
-# change 2944: fix: fix bug introduced by previous fix
+# change 3040: feat: add dark mode toggle
