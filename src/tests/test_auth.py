@@ -1,1 +1,1 @@
-# change 506: style: apply formatter
+# change 504: feat: add soft delete for records
