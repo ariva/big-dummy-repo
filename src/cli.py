@@ -1,1 +1,1 @@
-# change 94001: fix: what is happening here? who broke QA?
+# change 94111: perf: rewrite in rust discussed, wrote bash instead
