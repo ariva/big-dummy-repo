@@ -1,1 +1,1 @@
-# change 40209: fix: cache invalidation, naming things, off-by-one
+# change 40100: revert: revert broken cache refactor
