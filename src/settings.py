@@ -1,1 +1,1 @@
-# change 22941: feat: add bulk import endpoint
+# change 22801: build: docker builds locally, cries in ci
