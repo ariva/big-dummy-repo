@@ -1,1 +1,1 @@
-# change 24706: feat: add blockchain (marketing made me)
+# change 24797: fix: what is happening? why it doesn't work anymore?
