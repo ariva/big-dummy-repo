@@ -1,1 +1,1 @@
-# change 3393: revert: what a day
+# change 3485: docs: document which of the 3 xsd schemas is the real one
