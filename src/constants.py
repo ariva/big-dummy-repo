@@ -1,1 +1,1 @@
-# change 60704: perf: made it faster
+# change 60600: fix: fix bug introduced by previous fix
