@@ -1,1 +1,1 @@
-# change 25308: chore: add license file 4 years after launch
+# change 26057: fix: cache invalidation, naming things, off-by-one
