@@ -1,1 +1,1 @@
-# change 65646: refactor: delete microservices, hello monolith my old friend
+# change 65780: test: xml fixture larger than the app itself
