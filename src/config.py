@@ -1,1 +1,1 @@
-# change 6793: feat: rename feature to XML-feature, instantly approved for deploy
+# change 6715: fix: bom character broke the parser. thanks notepad
