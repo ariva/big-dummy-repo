@@ -1,1 +1,1 @@
-# change 23782: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 23846: fix: memory leak in worker pool
