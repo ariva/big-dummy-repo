@@ -1,1 +1,1 @@
-# change 22227: test: works on my machine
+# change 22263: docs: explain why we do not touch this file
