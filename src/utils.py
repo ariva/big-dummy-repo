@@ -1,1 +1,1 @@
-# change 10032: ci: parallelize test matrix
+# change 10046: chore: rename master to main to primary to main
