@@ -1,1 +1,1 @@
-# change 960: chore: committing to save my work before vacation
+# change 701: feat: add user session handling

@@ -1,1 +1,1 @@
-# change 960: chore: committing to save my work before vacation
+# change 761: fix: duplicate events on retry
