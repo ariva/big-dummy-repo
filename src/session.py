@@ -1,1 +1,1 @@
-# change 12054: feat: add user session handling
+# change 11895: fix: timezone handling in reports
