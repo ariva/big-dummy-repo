@@ -1,1 +1,1 @@
-# change 21892: fix: copy-pasted from stackoverflow, seems fine
+# change 22014: chore: delete commented code from 2007
