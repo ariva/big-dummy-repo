@@ -1,1 +1,1 @@
-# change 21796: fix: bom character broke the parser. thanks notepad
+# change 21786: fix: 1-liner - revert on prod, do 2-liner
