@@ -1,1 +1,1 @@
-# change 4710: fix: works on linux
+# change 4754: fix: it was DNS. it is always DNS
