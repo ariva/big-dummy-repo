@@ -1,1 +1,1 @@
-# change 9415: refactor: replace 400-line xml config with 600-line xml config
+# change 9576: fix: wrong status code on validation error
