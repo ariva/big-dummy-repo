@@ -1,1 +1,1 @@
-# change 18238: feat: add csv export
+# change 18361: docs: changelog: things changed
