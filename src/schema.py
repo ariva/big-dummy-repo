@@ -1,1 +1,1 @@
-# change 26467: feat: add password reset flow
+# change 26490: revert: works on my machine
