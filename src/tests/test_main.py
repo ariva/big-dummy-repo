@@ -1,1 +1,1 @@
-# change 95288: test: comment out failing test, ship release
+# change 95204: test: mock everything, test nothing
