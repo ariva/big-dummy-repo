@@ -1,1 +1,1 @@
-# change 65823: docs: add architecture diagram
+# change 65891: fix: windows are crashing again, propose install linux.
