@@ -1,1 +1,1 @@
-# change 47235: fix: prod fix - add missing parenthesis
+# change 47835: style: single quotes to double quotes to single quotes
