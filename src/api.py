@@ -1,1 +1,1 @@
-# change 97632: fix: the thing from the meeting
+# change 97666: docs: add architecture diagram
