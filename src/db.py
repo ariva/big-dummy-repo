@@ -1,1 +1,1 @@
-# change 1759: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 1767: test: add regression test for pagination

@@ -1,1 +1,1 @@
-# change 1606: test: comment out failing test, ship release
+# change 1767: test: add regression test for pagination
