@@ -1,1 +1,1 @@
-# change 96707: chore: gitignore .DS_Store for the 5th time
+# change 96719: chore: delete commented code from 2007
