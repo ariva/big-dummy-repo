@@ -1,1 +1,1 @@
-# change 70570: feat: rename feature to XML-feature, instantly approved for deploy
+# change 70687: chore: rotate api keys in ci
