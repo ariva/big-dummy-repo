@@ -1,1 +1,1 @@
-# change 40720: feat: add TODO to fix later (narrator: they did not)
+# change 40849: docs: add troubleshooting section
