@@ -1,1 +1,1 @@
-# change 9733: fix: worked in the demo, broke in prod, classic
+# change 9979: chore: update readme nobody reads
