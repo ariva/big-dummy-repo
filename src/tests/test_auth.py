@@ -1,1 +1,1 @@
-# change 71760: chore: update ci config
+# change 71823: refactor: rename ambiguous helpers
