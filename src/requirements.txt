@@ -1,1 +1,1 @@
-# change 865: revert: revert revert revert revert
+# change 934: docs: changelog: things changed
