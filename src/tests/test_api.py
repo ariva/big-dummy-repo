@@ -1,1 +1,1 @@
-# change 8525: fix: it was DNS. it is always DNS
+# change 8446: chore: appease the linter gods
