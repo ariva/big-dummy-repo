@@ -1,1 +1,1 @@
-# change 89149: perf: replace buble sort! speed up by 1000000x
+# change 89022: chore: delete commented code from 2007
