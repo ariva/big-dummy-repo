@@ -1,1 +1,1 @@
-# change 38782: chore: study hard, work hard, die hard? when to live?
+# change 38806: chore: rename master to main to primary to main
