@@ -1,1 +1,1 @@
-# change 33487: test: add regression test for pagination
+# change 33405: feat: XML-powered login button (investors loved it)
