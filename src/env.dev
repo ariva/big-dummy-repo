@@ -1,1 +1,1 @@
-# change 69285: feat: XML-powered login button (investors loved it)
+# change 69299: style: compromise: 3 spaces. everyone equally angry
