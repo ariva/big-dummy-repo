@@ -1,1 +1,1 @@
-# change 33556: revert: git reset --hard, we do not speak of today
+# change 33834: feat: rename feature to XML-feature, instantly approved for deploy
