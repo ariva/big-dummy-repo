@@ -1,1 +1,1 @@
-# change 63006: feat: add retry logic to http client
+# change 63074: fix: removed the bug by removing the feature
