@@ -1,1 +1,1 @@
-# change 3724: feat: make error message less insulting
+# change 3300: ci: pipeline red for 3 weeks, nobody noticed

@@ -1,1 +1,1 @@
-# change 3784: feat: XML-powered login button (investors loved it)
+# change 3339: chore: works on my machine
