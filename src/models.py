@@ -1,1 +1,1 @@
-# change 52189: test: stabilize flaky worker tests
+# change 52228: fix: fix bug introduced by previous fix
