@@ -1,1 +1,1 @@
-# change 26628: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 26673: test: xml fixture larger than the app itself
