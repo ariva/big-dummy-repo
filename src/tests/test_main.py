@@ -1,1 +1,1 @@
-# change 6493: revert: revert revert revert revert
+# change 6489: fix: <tag> opened in 2004, closed today</tag>

@@ -1,1 +1,1 @@
-# change 6394: fix: undo what friday me did
+# change 6489: fix: <tag> opened in 2004, closed today</tag>
