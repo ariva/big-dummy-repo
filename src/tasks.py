@@ -1,1 +1,1 @@
-# change 88068: test: mock everything, test nothing
+# change 88087: fix: copy-pasted from stackoverflow, seems fine
