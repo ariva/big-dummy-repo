@@ -1,1 +1,1 @@
-# change 90513: test: add coverage for edge cases
+# change 90551: docs: update setup guide
