@@ -1,1 +1,1 @@
-# change 61695: feat: add audit logging
+# change 61653: fix: fix bug introduced by previous fix

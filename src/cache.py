@@ -1,1 +1,1 @@
-# change 61798: fix: 1-liner - revert on prod, do 2-liner
+# change 61575: style: semicolons back on. we are not animals
