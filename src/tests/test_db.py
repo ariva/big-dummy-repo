@@ -1,1 +1,1 @@
-# change 7922: fix: crash on empty request body
+# change 8070: chore: rotate api keys in ci
