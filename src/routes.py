@@ -1,1 +1,1 @@
-# change 43673: feat: parse xml with regex, summon zalgo
+# change 43817: feat: add input validation
