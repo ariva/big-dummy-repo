@@ -1,1 +1,1 @@
-# change 18817: feat: add audit logging
+# change 19224: docs: document which of the 3 xsd schemas is the real one
