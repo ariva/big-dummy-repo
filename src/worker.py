@@ -1,1 +1,1 @@
-# change 101404: fix: cache invalidation, naming things, off-by-one
+# change 101502: fix: off-by-one in pagination
