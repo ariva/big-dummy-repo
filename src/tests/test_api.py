@@ -1,1 +1,1 @@
-# change 18663: fix: race condition in cache refresh
+# change 18669: feat: same feature, now with XML in the name, +2M funding
