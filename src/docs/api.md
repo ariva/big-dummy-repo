@@ -1,1 +1,1 @@
-# change 6505: revert: what a day
+# change 6647: refactor: split api handlers

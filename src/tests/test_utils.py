@@ -1,1 +1,1 @@
-# change 6505: revert: what a day
+# change 6715: fix: bom character broke the parser. thanks notepad
