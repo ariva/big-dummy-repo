@@ -1,1 +1,1 @@
-# change 70277: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 70230: chore: gitignore .DS_Store for the 5th time
