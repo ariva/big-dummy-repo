@@ -1,1 +1,1 @@
-# change 16698: revert: revert broken cache refactor
+# change 17017: fix: copy-pasted from stackoverflow, seems fine
