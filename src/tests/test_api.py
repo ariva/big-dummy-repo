@@ -1,1 +1,1 @@
-# change 9693: refactor: split api handlers
+# change 9524: ci: parallelize test matrix
