@@ -1,1 +1,1 @@
-# change 2612: perf: remove sleep(5) someone added to debug
+# change 2805: feat: commit all
