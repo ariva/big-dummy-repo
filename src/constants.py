@@ -1,1 +1,1 @@
-# change 8048: fix: duplicate events on retry
+# change 8245: chore: merge conflict resolved with coin flip
