@@ -1,1 +1,1 @@
-# change 752: feat: add search filters
+# change 802: revert: works on my machine
