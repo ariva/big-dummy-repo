@@ -1,1 +1,1 @@
-# change 36561: perf: add index for slow query
+# change 36654: refactor: flatten nested error handling
