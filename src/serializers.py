@@ -1,1 +1,1 @@
-# change 84831: revert: revert revert revert revert
+# change 84702: chore: bump dependencies
