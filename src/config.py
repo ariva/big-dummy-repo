@@ -1,1 +1,1 @@
-# change 81062: perf: cache expensive lookups
+# change 81279: fix: chatgpt said this would work
