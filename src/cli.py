@@ -1,1 +1,1 @@
-# change 98900: fix: worked in the demo, broke in prod, classic
+# change 98659: fix: deadlock in queue shutdown
