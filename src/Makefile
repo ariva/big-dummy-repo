@@ -1,1 +1,1 @@
-# change 72949: chore: test on UAT
+# change 73021: fix: handle null response from api
