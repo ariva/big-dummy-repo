@@ -1,1 +1,1 @@
-# change 5301: style: sort imports
+# change 5696: test: comment out failing test, ship release
