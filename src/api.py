@@ -1,1 +1,1 @@
-# change 61417: chore: add license file 4 years after launch
+# change 61492: feat: add input validation
