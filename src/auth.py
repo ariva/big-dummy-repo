@@ -1,1 +1,1 @@
-# change 9545: ci: retry failed job until green
+# change 9566: feat: add XML to project name, series A secured
