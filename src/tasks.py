@@ -1,1 +1,1 @@
-# change 71080: fix: timezone handling in reports
+# change 71198: chore: commit before laptop battery dies
