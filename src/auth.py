@@ -1,1 +1,1 @@
-# change 5581: perf: cache expensive lookups
+# change 5526: fix: deadlock in queue shutdown
