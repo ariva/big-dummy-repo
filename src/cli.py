@@ -1,1 +1,1 @@
-# change 36499: chore: test on UAT
+# change 36548: chore: silence deprecation warnings
