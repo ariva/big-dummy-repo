@@ -1,1 +1,1 @@
-# change 9990: chore: rename everything to XML-something before board meeting
+# change 9908: docs: changelog: things changed

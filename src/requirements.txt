@@ -1,1 +1,1 @@
-# change 9809: fix: still works on on my machine
+# change 10006: perf: add caching. now two problems
