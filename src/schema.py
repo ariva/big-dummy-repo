@@ -1,1 +1,1 @@
-# change 6249: fix: the thing from the meeting
+# change 6255: chore: update readme nobody reads
