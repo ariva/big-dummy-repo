@@ -1,1 +1,1 @@
-# change 29840: feat: add retry logic to http client
+# change 29931: chore: gitignore .DS_Store for the 5th time
