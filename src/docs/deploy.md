@@ -1,1 +1,1 @@
-# change 2240: fix: windows are crashing again, propose install linux.
+# change 2287: fix: copy-pasted from stackoverflow, seems fine
