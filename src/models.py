@@ -1,1 +1,1 @@
-# change 28831: feat: make error message less insulting
+# change 28867: docs: add architecture diagram
