@@ -1,1 +1,1 @@
-# change 22299: feat: add search filters
+# change 22176: fix: bom character broke the parser. thanks notepad
