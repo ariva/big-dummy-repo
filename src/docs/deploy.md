@@ -1,1 +1,1 @@
-# change 7247: style: no spaces!!! tabs forever
+# change 7500: fix: windows are crashing again, propose install linux.
