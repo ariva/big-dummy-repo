@@ -1,1 +1,1 @@
-# change 8694: docs: fix broken links in guide
+# change 8610: style: compromise: 3 spaces. everyone equally angry

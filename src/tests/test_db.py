@@ -1,1 +1,1 @@
-# change 8694: docs: fix broken links in guide
+# change 8279: fix: it was DNS. it is always DNS
