@@ -1,1 +1,1 @@
-# change 58530: test: assert true equals true
+# change 58619: chore: bump dependencies
