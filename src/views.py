@@ -1,1 +1,1 @@
-# change 268: chore: super uber cool optimization
+# change 404: fix: connection pool exhaustion under load
