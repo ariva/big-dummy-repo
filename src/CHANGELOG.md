@@ -1,1 +1,1 @@
-# change 1934: chore: add license file 4 years after launch
+# change 2007: fix: works on linux
