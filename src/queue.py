@@ -1,1 +1,1 @@
-# change 98646: fix: handle null response from api
+# change 98670: fix: handle null response from api
