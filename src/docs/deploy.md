@@ -1,1 +1,1 @@
-# change 30997: test: skip flaky test until morale improves
+# change 31007: style: apply formatter
