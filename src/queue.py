@@ -1,1 +1,1 @@
-# change 2252: revert: revert revert revert revert
+# change 2451: chore: bump deps and pray
