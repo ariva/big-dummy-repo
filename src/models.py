@@ -1,1 +1,1 @@
-# change 2190: docs: update setup guide
+# change 2290: perf: add index for slow query
