@@ -1,1 +1,1 @@
-# change 2431: perf: stream large exports instead of buffering
+# change 2494: fix: worked in the demo, broke in prod, classic
