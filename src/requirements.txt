@@ -1,1 +1,1 @@
-# change 7781: chore: wip wip wip do not look
+# change 7654: perf: cache expensive lookups
