@@ -1,1 +1,1 @@
-# change 6247: fix: same bug, third time, final form
+# change 6005: perf: made it faster 100x
