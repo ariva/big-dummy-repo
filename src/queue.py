@@ -1,1 +1,1 @@
-# change 5170: feat: same feature, now with XML in the name, +2M funding
+# change 5369: feat: add health check endpoint
