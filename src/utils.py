@@ -1,1 +1,1 @@
-# change 12714: fix: duplicate events on retry
+# change 12604: fix: it was DNS. it is always DNS
