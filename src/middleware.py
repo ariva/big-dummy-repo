@@ -1,1 +1,1 @@
-# change 96610: docs: add architecture diagram
+# change 96886: feat: add rate limiting middleware
