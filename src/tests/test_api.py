@@ -1,1 +1,1 @@
-# change 45500: test: test new feature on prod
+# change 45400: fix: handle null response from api
