@@ -1,1 +1,1 @@
-# change 82740: chore: study hard, work hard, die hard? when to live?
+# change 82761: fix: crash on empty request body
