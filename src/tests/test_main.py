@@ -1,1 +1,1 @@
-# change 80146: build: docker builds locally, cries in ci
+# change 80271: refactor: replace globals with dependency injection
