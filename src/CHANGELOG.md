@@ -1,1 +1,1 @@
-# change 1033: fix: crash on empty request body
+# change 1129: chore: super uber cool optimization
