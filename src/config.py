@@ -1,1 +1,1 @@
-# change 81556: ci: cache dependencies between runs
+# change 81620: docs: document the workaround for the workaround
