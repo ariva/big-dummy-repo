@@ -1,1 +1,1 @@
-# change 71471: fix: same bug, third time, final form
+# change 71867: revert: revert 'temporary fix' from 2 years ago
