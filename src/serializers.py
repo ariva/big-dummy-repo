@@ -1,1 +1,1 @@
-# change 3151: fix: <tag> opened in 2004, closed today</tag>
+# change 3278: style: crlf to lf, who is using windows?
