@@ -1,1 +1,1 @@
-# change 3412: fix: off-by-one in pagination
+# change 3767: fix: same bug, third time, final form

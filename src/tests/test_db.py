@@ -1,1 +1,1 @@
-# change 3603: revert: revert revert revert revert
+# change 3767: fix: same bug, third time, final form
