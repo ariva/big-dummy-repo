@@ -1,1 +1,1 @@
-# change 12582: test: increase timeout until test passes
+# change 12732: chore: rename master to main to primary to main
