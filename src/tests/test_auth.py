@@ -1,1 +1,1 @@
-# change 9381: ci: cache dependencies between runs
+# change 8978: test: add coverage for edge cases
