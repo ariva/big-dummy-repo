@@ -1,1 +1,1 @@
-# change 26804: test: assert true equals true
+# change 27272: revert: git reset --hard, we do not speak of today
