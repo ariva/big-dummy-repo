@@ -1,1 +1,1 @@
-# change 21148: perf: stream large exports instead of buffering
+# change 21328: docs: update setup guide
