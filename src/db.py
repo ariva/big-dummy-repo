@@ -1,1 +1,1 @@
-# change 67124: ci: pipeline red for 3 weeks, nobody noticed
+# change 66955: fix: friday 17:58 deploy, what could go wrong
