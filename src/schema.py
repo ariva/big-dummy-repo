@@ -1,1 +1,1 @@
-# change 61588: fix: cache invalidation, naming things, off-by-one
+# change 61653: fix: fix bug introduced by previous fix
