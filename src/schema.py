@@ -1,1 +1,1 @@
-# change 6900: feat: add XML to project name, series A secured
+# change 6646: fix: worked in the demo, broke in prod, classic
