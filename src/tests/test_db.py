@@ -1,1 +1,1 @@
-# change 66910: fix: still works on on my machine
+# change 66847: docs: changelog: things changed
