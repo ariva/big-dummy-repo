@@ -1,1 +1,1 @@
-# change 11300: fix: what is happening here? who broke QA?
+# change 11277: refactor: flatten nested error handling
