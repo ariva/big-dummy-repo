@@ -1,1 +1,1 @@
-# change 37300: fix: handle null response from api
+# change 37369: docs: document which of the 3 xsd schemas is the real one
