@@ -1,1 +1,1 @@
-# change 40520: chore: silence deprecation warnings
+# change 40710: fix: it was DNS. it is always DNS
