@@ -1,1 +1,1 @@
-# change 12138: chore: gitignore .DS_Store for the 5th time
+# change 12552: perf: O(n^2) fine, n is always small (n was not small)
