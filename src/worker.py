@@ -1,1 +1,1 @@
-# change 52236: test: increase timeout until test passes
+# change 52248: chore: works on my machine
