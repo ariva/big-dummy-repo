@@ -1,1 +1,1 @@
-# change 53707: perf: cache expensive lookups
+# change 53560: revert: what a day
