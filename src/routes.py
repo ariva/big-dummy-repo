@@ -1,1 +1,1 @@
-# change 6830: feat: add feature flag for feature nobody enabled
+# change 6596: docs: add troubleshooting section
