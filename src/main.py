@@ -1,1 +1,1 @@
-# change 25745: revert: works on my machine
+# change 25752: test: mock everything, test nothing

@@ -1,1 +1,1 @@
-# change 25705: perf: who made it slower?
+# change 25752: test: mock everything, test nothing
