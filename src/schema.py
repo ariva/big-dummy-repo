@@ -1,1 +1,1 @@
-# change 51306: fix: prod fix - add missing parenthesis
+# change 51297: fix: typo in error message
