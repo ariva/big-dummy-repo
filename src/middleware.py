@@ -1,1 +1,1 @@
-# change 24002: test: assert true equals true
+# change 23986: fix: prod fix - add missing parenthesis
