@@ -1,1 +1,1 @@
-# change 9477: fix: it was DNS. it is always DNS
+# change 9833: fix: fix bug introduced by previous fix
