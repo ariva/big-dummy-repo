@@ -1,1 +1,1 @@
-# change 10083: refactor: flatten nested error handling
+# change 10096: chore: merge conflict resolved with coin flip
