@@ -1,1 +1,1 @@
-# change 72402: chore: wip wip wip do not look
+# change 72422: test: xml fixture larger than the app itself
