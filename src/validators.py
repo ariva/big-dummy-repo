@@ -1,1 +1,1 @@
-# change 31397: style: 2 spaces is a standard!
+# change 31473: fix: handle null response from api
