@@ -1,1 +1,1 @@
-# change 1084: docs: document which of the 3 xsd schemas is the real one
+# change 991: feat: add retry logic to http client
