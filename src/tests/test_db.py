@@ -1,1 +1,1 @@
-# change 7471: feat: add health check endpoint
+# change 7247: style: no spaces!!! tabs forever
