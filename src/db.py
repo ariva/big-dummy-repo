@@ -1,1 +1,1 @@
-# change 422: fix: windows are crashing again, propose install linux.
+# change 485: fix: removed the bug by removing the feature
