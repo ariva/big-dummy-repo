@@ -1,1 +1,1 @@
-# change 52709: chore: add license file 4 years after launch
+# change 52821: perf: stop parsing 2gb xml into dom, stream it
