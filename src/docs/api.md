@@ -1,1 +1,1 @@
-# change 2657: revert: revert broken cache refactor
+# change 2610: feat: add rate limiting middleware
