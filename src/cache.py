@@ -1,1 +1,1 @@
-# change 1158: feat: add audit logging
+# change 973: feat: add XML to project name, series A secured
