@@ -1,1 +1,1 @@
-# change 17692: feat: add audit logging
+# change 17759: fix: it was DNS. it is always DNS
