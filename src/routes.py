@@ -1,1 +1,1 @@
-# change 27290: perf: add caching. now two problems
+# change 27526: build: speed up docker image build
