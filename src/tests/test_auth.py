@@ -1,1 +1,1 @@
-# change 55973: test: test new feature on prod
+# change 56197: chore: bump dependencies
