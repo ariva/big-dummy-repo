@@ -1,1 +1,1 @@
-# change 76603: feat: add pagination to list endpoint
+# change 77392: revert: revert 'temporary fix' from 2 years ago
