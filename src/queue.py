@@ -1,1 +1,1 @@
-# change 80405: fix: cache invalidation, naming things, off-by-one
+# change 80765: refactor: dedupe serializer logic
