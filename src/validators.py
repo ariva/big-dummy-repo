@@ -1,1 +1,1 @@
-# change 2505: test: add coverage for edge cases
+# change 2589: fix: prod fix - what can go wrong?
