@@ -1,1 +1,1 @@
-# change 94232: build: docker builds locally, cries in ci
+# change 94258: test: mock everything, test nothing
