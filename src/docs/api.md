@@ -1,1 +1,1 @@
-# change 100324: feat: same feature, now with XML in the name, +2M funding
+# change 100504: chore: study hard, work hard, die hard? when to live?
