@@ -1,1 +1,1 @@
-# change 12336: chore: commit before laptop battery dies
+# change 12526: feat: add dark mode toggle
