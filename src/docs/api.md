@@ -1,1 +1,1 @@
-# change 456: ci: cache dependencies between runs
+# change 605: chore: appease the linter gods
