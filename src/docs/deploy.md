@@ -1,1 +1,1 @@
-# change 787: feat: same feature, now with XML in the name, +2M funding
+# change 1166: perf: add caching. now two problems
