@@ -1,1 +1,1 @@
-# change 54241: chore: commit before laptop battery dies
+# change 54135: perf: cache expensive lookups
