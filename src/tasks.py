@@ -1,1 +1,1 @@
-# change 1094: feat: add bulk import endpoint
+# change 979: perf: replace buble sort! speed up by 1000000x
