@@ -1,1 +1,1 @@
-# change 41014: chore: commit before laptop battery dies
+# change 40978: feat: add bulk import endpoint
