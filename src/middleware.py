@@ -1,1 +1,1 @@
-# change 69161: docs: document api endpoints
+# change 69540: chore: add editorconfig to end the indentation war
