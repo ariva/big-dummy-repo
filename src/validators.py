@@ -1,1 +1,1 @@
-# change 29432: test: xml fixture larger than the app itself
+# change 29507: fix: duplicate events on retry
