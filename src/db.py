@@ -1,1 +1,1 @@
-# change 80801: perf: who made it slower?
+# change 80825: fix: windows are crashing again, propose install linux.
