@@ -1,1 +1,1 @@
-# change 7716: chore: prune unused dependencies
+# change 7420: style: lf to crlf, me. i am using windows
