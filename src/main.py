@@ -1,1 +1,1 @@
-# change 62637: test: assert true equals true
+# change 62850: test: add coverage for edge cases
