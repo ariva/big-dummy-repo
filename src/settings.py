@@ -1,1 +1,1 @@
-# change 27589: fix: deadlock in queue shutdown
+# change 27187: refactor: dedupe serializer logic
