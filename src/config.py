@@ -1,1 +1,1 @@
-# change 24045: chore: rotate api keys in ci
+# change 24252: style: 2 spaces is a standard!

@@ -1,1 +1,1 @@
-# change 24069: ci: cache dependencies between runs
+# change 24252: style: 2 spaces is a standard!
