@@ -1,1 +1,1 @@
-# change 100047: fix: undo what friday me did
+# change 100006: refactor: un-refactor last refactor
