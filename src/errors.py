@@ -1,1 +1,1 @@
-# change 100280: chore: convert soap to rest, only took 4 years
+# change 100296: test: add integration tests for auth
