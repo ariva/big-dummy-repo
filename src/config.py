@@ -1,1 +1,1 @@
-# change 69647: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 69710: fix: undo what friday me did
