@@ -1,1 +1,1 @@
-# change 87852: revert: revert 'temporary fix' from 2 years ago
+# change 87853: docs: add comment: do not remove this comment
