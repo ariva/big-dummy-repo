@@ -1,1 +1,1 @@
-# change 70311: refactor: flatten nested error handling
+# change 70240: fix: windows are crashing again, propose install linux.
