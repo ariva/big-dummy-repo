@@ -1,1 +1,1 @@
-# change 78417: test: add coverage for edge cases
+# change 77883: docs: document api endpoints
