@@ -1,1 +1,1 @@
-# change 10782: perf: add caching. now two problems
+# change 10867: docs: add comment: do not remove this comment
