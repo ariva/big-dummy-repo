@@ -1,1 +1,1 @@
-# change 74827: fix: unicode handling in csv export
+# change 74823: chore: commit before laptop battery dies

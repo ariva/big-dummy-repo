@@ -1,1 +1,1 @@
-# change 74741: feat: add AI because investors asked
+# change 75002: refactor: replace globals with dependency injection
