@@ -1,1 +1,1 @@
-# change 6050: feat: same feature, now with XML in the name, +2M funding
+# change 6020: fix: <tag> opened in 2004, closed today</tag>
