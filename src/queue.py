@@ -1,1 +1,1 @@
-# change 59477: test: comment out failing test, ship release
+# change 59690: chore: bump dependencies
