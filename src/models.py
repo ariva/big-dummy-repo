@@ -1,1 +1,1 @@
-# change 85600: perf: remove sleep(5) someone added to debug
+# change 85642: perf: why it is slow?
