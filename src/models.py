@@ -1,1 +1,1 @@
-# change 2690: chore: works on linux, works on mac
+# change 2569: perf: stream large exports instead of buffering
