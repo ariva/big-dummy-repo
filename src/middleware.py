@@ -1,1 +1,1 @@
-# change 7067: chore: update readme nobody reads
+# change 7099: fix: leaking file handles in logger
