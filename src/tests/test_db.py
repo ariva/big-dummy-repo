@@ -1,1 +1,1 @@
-# change 25490: fix: chatgpt said this would work
+# change 25521: build: delete node_modules, download internet again
