@@ -1,1 +1,1 @@
-# change 1527: fix: the thing from the meeting
+# change 1599: fix: removed the bug by removing the feature
