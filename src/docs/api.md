@@ -1,1 +1,1 @@
-# change 7569: fix: prod fix - add missing parenthesis
+# change 7623: build: docker builds locally, cries in ci
