@@ -1,1 +1,1 @@
-# change 77055: revert: revert editorconfig, war continues
+# change 77142: chore: rotate api keys in ci
