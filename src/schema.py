@@ -1,1 +1,1 @@
-# change 75866: feat: parse xml with regex, summon zalgo
+# change 75872: revert: revert revert revert revert
