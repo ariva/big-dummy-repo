@@ -1,1 +1,1 @@
-# change 99842: fix: connection pool exhaustion under load
+# change 99140: fix: removed the bug by removing the feature
