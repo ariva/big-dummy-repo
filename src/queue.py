@@ -1,1 +1,1 @@
-# change 1033: fix: crash on empty request body
+# change 1078: fix: undo what friday me did
