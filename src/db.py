@@ -1,1 +1,1 @@
-# change 1970: chore: appease the linter gods
+# change 1982: ci: parallelize test matrix
