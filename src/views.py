@@ -1,1 +1,1 @@
-# change 752: feat: add search filters
+# change 804: feat: add user session handling
