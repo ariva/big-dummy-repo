@@ -1,1 +1,1 @@
-# change 8836: fix: deadlock in queue shutdown
+# change 8770: test: stabilize flaky worker tests

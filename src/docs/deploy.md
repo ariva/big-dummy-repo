@@ -1,1 +1,1 @@
-# change 8836: fix: deadlock in queue shutdown
+# change 8584: fix: same bug, third time, final form
