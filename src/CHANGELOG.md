@@ -1,1 +1,1 @@
-# change 12286: fix: fix bug introduced by previous fix
+# change 12332: feat: add pagination to list endpoint
