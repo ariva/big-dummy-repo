@@ -1,1 +1,1 @@
-# change 80099: feat: add soft delete for records
+# change 80446: fix: wrong status code on validation error
