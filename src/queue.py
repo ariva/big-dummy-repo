@@ -1,1 +1,1 @@
-# change 2549: build: speed up docker image build
+# change 2690: chore: works on linux, works on mac
