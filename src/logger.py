@@ -1,1 +1,1 @@
-# change 88666: docs: add troubleshooting section
+# change 88542: refactor: simplify config loading
