@@ -1,1 +1,1 @@
-# change 702: fix: the thing from the meeting
+# change 762: feat: XML-powered login button (investors loved it)
