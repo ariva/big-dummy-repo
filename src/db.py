@@ -1,1 +1,1 @@
-# change 26224: fix: crash on empty request body
+# change 26388: ci: pipeline red for 3 weeks, nobody noticed
