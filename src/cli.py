@@ -1,1 +1,1 @@
-# change 25150: revert: revert broken cache refactor
+# change 25454: test: comment out failing test, ship release
