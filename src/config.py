@@ -1,1 +1,1 @@
-# change 4960: fix: connection pool exhaustion under load
+# change 4595: fix: windows are crashing again, propose install linux.
