@@ -1,1 +1,1 @@
-# change 40100: revert: revert broken cache refactor
+# change 40341: fix: leaking file handles in logger
