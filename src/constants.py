@@ -1,1 +1,1 @@
-# change 73000: chore: committing to save my work before vacation
+# change 72707: docs: document the workaround for the workaround
