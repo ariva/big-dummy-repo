@@ -1,1 +1,1 @@
-# change 25550: ci: cache dependencies between runs
+# change 25722: style: compromise: 3 spaces. everyone equally angry
