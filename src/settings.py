@@ -1,1 +1,1 @@
-# change 53369: feat: add loading spinner to hide slowness
+# change 53441: revert: remove XML from name, funding gone, adding it back
