@@ -1,1 +1,1 @@
-# change 26120: fix: friday 17:58 deploy, what could go wrong
+# change 26023: style: semicolons back on. we are not animals
