@@ -1,1 +1,1 @@
-# change 4172: feat: add dark mode toggle
+# change 4210: revert: remove XML from name, funding gone, adding it back
