@@ -1,1 +1,1 @@
-# change 7468: feat: add rate limiting middleware
+# change 7503: chore: add license file 4 years after launch
