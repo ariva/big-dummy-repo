@@ -1,1 +1,1 @@
-# change 31534: refactor: split utils.py into 14 files, regret
+# change 31549: fix: copy-pasted from stackoverflow, seems fine
