@@ -1,1 +1,1 @@
-# change 24258: feat: add csv export
+# change 24406: fix: cache invalidation, naming things, off-by-one
