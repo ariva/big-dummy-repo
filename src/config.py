@@ -1,1 +1,1 @@
-# change 80664: feat: add retry logic to http client
+# change 80866: perf: stream large exports instead of buffering
