@@ -1,1 +1,1 @@
-# change 40541: test: increase timeout until test passes
+# change 40606: fix: connection pool exhaustion under load
