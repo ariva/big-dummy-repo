@@ -1,1 +1,1 @@
-# change 12192: feat: add retry logic to http client
+# change 12534: ci: retry failed job until green
