@@ -1,1 +1,1 @@
-# change 19607: fix: wrong status code on validation error
+# change 19670: fix: the thing from the meeting
