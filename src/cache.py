@@ -1,1 +1,1 @@
-# change 17671: revert: revert revert revert revert
+# change 17532: fix: typo in error message
