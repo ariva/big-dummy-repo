@@ -1,1 +1,1 @@
-# change 53394: refactor: simplify config loading
+# change 53471: fix: chatgpt said this would work
