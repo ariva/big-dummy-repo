@@ -1,1 +1,1 @@
-# change 92027: docs: explain regex to future me (good luck)
+# change 92030: refactor: flatten nested error handling
