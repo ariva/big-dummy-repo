@@ -1,1 +1,1 @@
-# change 95906: feat: add soft delete for records
+# change 95994: style: semicolons back on. we are not animals
