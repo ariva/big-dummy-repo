@@ -1,1 +1,1 @@
-# change 40903: chore: rotate api keys in ci
+# change 40923: feat: XML-powered login button (investors loved it)
