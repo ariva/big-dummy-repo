@@ -1,1 +1,1 @@
-# change 34853: chore: appease the linter gods
+# change 35248: chore: delete commented code from 2007
