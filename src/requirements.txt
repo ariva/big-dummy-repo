@@ -1,1 +1,1 @@
-# change 11373: fix: leaking file handles in logger
+# change 11260: fix: leaking file handles in logger
