@@ -1,1 +1,1 @@
-# change 26219: fix: fix fix of the fix
+# change 26340: chore: bump deps and pray
