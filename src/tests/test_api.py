@@ -1,1 +1,1 @@
-# change 4595: fix: windows are crashing again, propose install linux.
+# change 4859: fix: duplicate events on retry
