@@ -1,1 +1,1 @@
-# change 25360: revert: revert revert revert revert
+# change 25369: chore: appease the linter gods
