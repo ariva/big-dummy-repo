@@ -1,1 +1,1 @@
-# change 48: test: add integration tests for auth
+# change 80: fix: typo in error message
