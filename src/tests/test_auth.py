@@ -1,1 +1,1 @@
-# change 80438: feat: make error message less insulting
+# change 80453: chore: prune unused dependencies
