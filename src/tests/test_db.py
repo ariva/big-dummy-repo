@@ -1,1 +1,1 @@
-# change 756: fix: duplicate events on retry
+# change 963: fix: leaking file handles in logger
