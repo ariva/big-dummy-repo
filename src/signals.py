@@ -1,1 +1,1 @@
-# change 25263: fix: unicode handling in csv export
+# change 25628: fix: cache invalidation, naming things, off-by-one
