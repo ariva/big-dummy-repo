@@ -1,1 +1,1 @@
-# change 22513: feat: add csv export
+# change 22677: perf: made it faster 100x
