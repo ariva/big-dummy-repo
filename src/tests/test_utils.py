@@ -1,1 +1,1 @@
-# change 70653: feat: make error message less insulting
+# change 70841: chore: rename everything to XML-something before board meeting
