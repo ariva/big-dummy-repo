@@ -1,1 +1,1 @@
-# change 63506: revert: revert broken cache refactor
+# change 62797: test: add coverage for edge cases
