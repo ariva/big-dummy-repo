@@ -1,1 +1,1 @@
-# change 7040: test: mock everything, test nothing
+# change 6925: fix: leaking file handles in logger

@@ -1,1 +1,1 @@
-# change 7040: test: mock everything, test nothing
+# change 7024: fix: xml parser choked on xml made by our xml generator
