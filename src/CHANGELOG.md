@@ -1,1 +1,1 @@
-# change 8045: docs: document the workaround for the workaround
+# change 8042: fix: timezone handling in reports
