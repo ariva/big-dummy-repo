@@ -1,1 +1,1 @@
-# change 17152: fix: unescaped ampersand took down prod & staging
+# change 17907: fix: null is not an object. neither am i at this point
