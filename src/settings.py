@@ -1,1 +1,1 @@
-# change 23964: revert: revert editorconfig, war continues
+# change 24304: fix: it was DNS. it is always DNS
