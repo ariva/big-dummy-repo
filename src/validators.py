@@ -1,1 +1,1 @@
-# change 56054: chore: merge conflict resolved with coin flip
+# change 55993: perf: cache expensive lookups
