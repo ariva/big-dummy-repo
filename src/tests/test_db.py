@@ -1,1 +1,1 @@
-# change 404: fix: connection pool exhaustion under load
+# change 529: chore: works on my machine
