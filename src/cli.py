@@ -1,1 +1,1 @@
-# change 92241: perf: why it is slow?
+# change 92773: docs: document the workaround for the workaround
