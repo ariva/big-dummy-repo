@@ -1,1 +1,1 @@
-# change 6891: fix: prod fix - what can go wrong?
+# change 7080: revert: git reset --hard, we do not speak of today
