@@ -1,1 +1,1 @@
-# change 14416: perf: optimize query batching
+# change 14345: fix: unescaped ampersand took down prod & staging
