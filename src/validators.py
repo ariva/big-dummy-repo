@@ -1,1 +1,1 @@
-# change 80713: fix: duplicate events on retry
+# change 80797: fix: memory leak in worker pool
