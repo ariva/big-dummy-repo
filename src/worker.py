@@ -1,1 +1,1 @@
-# change 44187: fix: what is happening here? who broke QA?
+# change 44312: feat: make error message less insulting
