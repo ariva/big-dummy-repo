@@ -1,1 +1,1 @@
-# change 100820: fix: same bug, third time, final form
+# change 100701: fix: wrong status code on validation error

@@ -1,1 +1,1 @@
-# change 100930: chore: merge conflict resolved with coin flip
+# change 100701: fix: wrong status code on validation error
