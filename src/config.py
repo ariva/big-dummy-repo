@@ -1,1 +1,1 @@
-# change 8004: fix: the thing from the meeting
+# change 8294: feat: make error message less insulting

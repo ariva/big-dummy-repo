@@ -1,1 +1,1 @@
-# change 7474: chore: wip wip wip do not look
+# change 8294: feat: make error message less insulting
