@@ -1,1 +1,1 @@
-# change 15264: style: apply formatter
+# change 15273: docs: add comment: do not remove this comment
