@@ -1,1 +1,1 @@
-# change 98560: refactor: replace 400-line xml config with 600-line xml config
+# change 98670: fix: handle null response from api
