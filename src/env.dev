@@ -1,1 +1,1 @@
-# change 80046: build: speed up docker image build
+# change 80238: feat: make error message less insulting
