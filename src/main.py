@@ -1,1 +1,1 @@
-# change 12376: feat: add audit logging
+# change 12551: test: xml fixture larger than the app itself
