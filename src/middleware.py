@@ -1,1 +1,1 @@
-# change 1094: feat: add bulk import endpoint
+# change 1006: style: 2 spaces is a standard!
