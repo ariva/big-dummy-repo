@@ -1,1 +1,1 @@
-# change 88143: revert: git reset --hard, we do not speak of today
+# change 88035: fix: xml parser choked on xml made by our xml generator
