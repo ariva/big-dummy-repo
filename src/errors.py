@@ -1,1 +1,1 @@
-# change 20912: fix: duplicate events on retry
+# change 20929: test: increase timeout until test passes
