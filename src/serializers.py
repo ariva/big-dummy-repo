@@ -1,1 +1,1 @@
-# change 2243: refactor: extract db layer
+# change 2352: test: stabilize flaky worker tests
