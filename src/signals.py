@@ -1,1 +1,1 @@
-# change 296: feat: commit all
+# change 300: chore: merge conflict resolved with coin flip
