@@ -1,1 +1,1 @@
-# change 67550: ci: cache dependencies between runs
+# change 66757: build: pin python version
