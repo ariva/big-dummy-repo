@@ -1,1 +1,1 @@
-# change 68521: style: tabs to spaces, prepare for war
+# change 68541: perf: O(n^2) fine, n is always small (n was not small)
