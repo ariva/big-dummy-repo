@@ -1,1 +1,1 @@
-# change 67000: fix: unescaped ampersand took down prod & staging
+# change 67070: fix: chatgpt said this would work
