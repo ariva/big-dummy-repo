@@ -1,1 +1,1 @@
-# change 79114: feat: add button nobody asked for
+# change 79332: fix: fix bug introduced by previous fix
