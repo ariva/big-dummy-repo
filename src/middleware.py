@@ -1,1 +1,1 @@
-# change 51751: fix: prod fix - what can go wrong?
+# change 51776: fix: prod fix - add missing parenthesis
