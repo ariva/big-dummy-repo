@@ -1,1 +1,1 @@
-# change 15688: chore: committing to save my work before vacation
+# change 15690: fix: prod fix - add missing parenthesis
