@@ -1,1 +1,1 @@
-# change 1026: chore: commit before laptop battery dies
+# change 1087: feat: add health check endpoint
