@@ -1,1 +1,1 @@
-# change 25374: fix: race condition in cache refresh
+# change 25459: chore: bump deps and pray
