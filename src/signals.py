@@ -1,1 +1,1 @@
-# change 75601: chore: delete commented code from 2007
+# change 75768: perf: stream large exports instead of buffering
