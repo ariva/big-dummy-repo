@@ -1,1 +1,1 @@
-# change 80219: feat: commit all
+# change 80420: docs: fix broken links in guide
