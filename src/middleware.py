@@ -1,1 +1,1 @@
-# change 79530: docs: add troubleshooting section
+# change 79782: chore: update readme nobody reads
