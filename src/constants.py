@@ -1,1 +1,1 @@
-# change 1982: ci: parallelize test matrix
+# change 2004: fix: unescaped ampersand took down prod & staging

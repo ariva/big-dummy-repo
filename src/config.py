@@ -1,1 +1,1 @@
-# change 1982: ci: parallelize test matrix
+# change 1986: test: add coverage for edge cases
