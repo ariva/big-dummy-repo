@@ -1,1 +1,1 @@
-# change 43657: revert: revert editorconfig, war continues
+# change 43973: fix: handle null response from api
