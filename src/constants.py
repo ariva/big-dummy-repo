@@ -1,1 +1,1 @@
-# change 20197: chore: rotate api keys in ci
+# change 20824: build: docker builds locally, cries in ci
