@@ -1,1 +1,1 @@
-# change 5540: fix: connection pool exhaustion under load
+# change 5508: chore: update ci config
