@@ -1,1 +1,1 @@
-# change 49749: refactor: split api handlers
+# change 49575: revert: revert editorconfig, war continues
