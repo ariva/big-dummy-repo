@@ -1,1 +1,1 @@
-# change 57330: feat: add audit logging
+# change 57324: perf: cache expensive lookups
