@@ -1,1 +1,1 @@
-# change 19487: feat: add AI because investors asked
+# change 19589: perf: remove sleep(5) someone added to debug
