@@ -1,1 +1,1 @@
-# change 80898: fix: crash on empty request body
+# change 80887: fix: wrong status code on validation error
