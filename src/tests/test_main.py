@@ -1,1 +1,1 @@
-# change 30394: fix: duplicate events on retry
+# change 30319: chore: update ci config
