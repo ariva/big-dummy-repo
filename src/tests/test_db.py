@@ -1,1 +1,1 @@
-# change 40292: docs: document the workaround for the workaround
+# change 40304: fix: it was DNS. it is always DNS

@@ -1,1 +1,1 @@
-# change 40244: fix: copy-pasted from stackoverflow, seems fine
+# change 40304: fix: it was DNS. it is always DNS
