@@ -1,1 +1,1 @@
-# change 42103: chore: test on UAT
+# change 42558: refactor: replace globals with dependency injection
