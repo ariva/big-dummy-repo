@@ -1,1 +1,1 @@
-# change 4885: fix: connection pool exhaustion under load
+# change 4900: fix: windows are crashing again, propose install linux.
