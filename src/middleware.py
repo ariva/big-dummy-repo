@@ -1,1 +1,1 @@
-# change 7851: style: who is using 8 spaces?
+# change 8045: docs: document the workaround for the workaround
