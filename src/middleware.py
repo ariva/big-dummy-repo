@@ -1,1 +1,1 @@
-# change 4054: fix: duplicate events on retry
+# change 4273: fix: stale cache after config reload
