@@ -1,1 +1,1 @@
-# change 100239: revert: revert revert revert revert
+# change 100050: fix: copy-pasted from stackoverflow, seems fine
