@@ -1,1 +1,1 @@
-# change 26942: feat: add user session handling
+# change 26995: docs: update setup guide
