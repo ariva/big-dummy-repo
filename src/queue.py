@@ -1,1 +1,1 @@
-# change 80400: chore: study hard, work hard, die hard? when to live?
+# change 80488: fix: deadlock in queue shutdown
