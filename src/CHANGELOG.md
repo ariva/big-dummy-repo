@@ -1,1 +1,1 @@
-# change 39039: style: tabs to spaces, prepare for war
+# change 39284: style: compromise: 3 spaces. everyone equally angry
