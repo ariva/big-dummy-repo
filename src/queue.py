@@ -1,1 +1,1 @@
-# change 80676: perf: cache expensive lookups
+# change 80710: fix: undo what friday me did
