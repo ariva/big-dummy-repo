@@ -1,1 +1,1 @@
-# change 47503: fix: worked in the demo, broke in prod, classic
+# change 47507: fix: removed the bug by removing the feature
