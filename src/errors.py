@@ -1,1 +1,1 @@
-# change 21213: chore: rename master to main to primary to main
+# change 20808: fix: friday 17:58 deploy, what could go wrong
