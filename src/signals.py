@@ -1,1 +1,1 @@
-# change 1543: feat: add webhook support
+# change 1947: test: xml fixture larger than the app itself
