@@ -1,1 +1,1 @@
-# change 33897: style: who is using 8 spaces?
+# change 34035: fix: handle null response from api
