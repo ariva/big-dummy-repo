@@ -1,1 +1,1 @@
-# change 46837: fix: <tag> opened in 2004, closed today</tag>
+# change 46632: chore: add license file 4 years after launch
