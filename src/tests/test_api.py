@@ -1,1 +1,1 @@
-# change 43722: ci: parallelize test matrix
+# change 43398: chore: rename everything to XML-something before board meeting
