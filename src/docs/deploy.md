@@ -1,1 +1,1 @@
-# change 100271: chore: commit before laptop battery dies
+# change 100532: test: comment out failing test, ship release
