@@ -1,1 +1,1 @@
-# change 88555: chore: committing to save my work before vacation
+# change 88542: refactor: simplify config loading
