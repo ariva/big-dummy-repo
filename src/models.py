@@ -1,1 +1,1 @@
-# change 39415: feat: add user session handling
+# change 39447: fix: 1-liner - revert on prod, do 2-liner
