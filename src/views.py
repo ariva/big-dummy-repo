@@ -1,1 +1,1 @@
-# change 10961: fix: prod fix - what can go wrong?
+# change 10949: test: stabilize flaky worker tests
