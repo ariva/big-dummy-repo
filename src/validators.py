@@ -1,1 +1,1 @@
-# change 80446: fix: wrong status code on validation error
+# change 80604: perf: cache expensive lookups
