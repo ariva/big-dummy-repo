@@ -1,1 +1,1 @@
-# change 87230: fix: cache invalidation, naming things, off-by-one
+# change 87117: docs: update setup guide
