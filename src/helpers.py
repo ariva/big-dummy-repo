@@ -1,1 +1,1 @@
-# change 9830: perf: made it faster
+# change 9900: fix: windows are crashing again, propose install linux.
