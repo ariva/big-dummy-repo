@@ -1,1 +1,1 @@
-# change 8084: feat: add bulk import endpoint
+# change 8303: fix: deadlock in queue shutdown
