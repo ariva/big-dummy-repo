@@ -1,1 +1,1 @@
-# change 10597: feat: add input validation
+# change 10286: chore: delete commented code from 2007
