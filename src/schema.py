@@ -1,1 +1,1 @@
-# change 23067: test: add integration tests for auth
+# change 23104: fix: crash on empty request body
