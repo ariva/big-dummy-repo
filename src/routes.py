@@ -1,1 +1,1 @@
-# change 29466: perf: replace buble sort! speed up by 1000000x
+# change 29477: fix: typo in error message
