@@ -1,1 +1,1 @@
-# change 1646: chore: test on UAT
+# change 1527: fix: the thing from the meeting
