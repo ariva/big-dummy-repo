@@ -1,1 +1,1 @@
-# change 10856: fix: worked in the demo, broke in prod, classic
+# change 10895: build: speed up docker image build
