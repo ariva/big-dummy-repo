@@ -1,1 +1,1 @@
-# change 10700: fix: cache invalidation, naming things, off-by-one
+# change 10829: fix: fix bug introduced by previous fix
