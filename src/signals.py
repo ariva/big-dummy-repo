@@ -1,1 +1,1 @@
-# change 28069: chore: rotate api keys in ci
+# change 27933: style: semicolons back on. we are not animals
