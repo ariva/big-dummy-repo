@@ -1,1 +1,1 @@
-# change 15871: perf: optimize query batching
+# change 16173: feat: add button nobody asked for
