@@ -1,1 +1,1 @@
-# change 92557: docs: update setup guide
+# change 92708: docs: fix broken links in guide
