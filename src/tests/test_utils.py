@@ -1,1 +1,1 @@
-# change 3867: test: add coverage for edge cases
+# change 3871: chore: add license file 4 years after launch

@@ -1,1 +1,1 @@
-# change 3339: chore: works on my machine
+# change 3871: chore: add license file 4 years after launch
