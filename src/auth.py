@@ -1,1 +1,1 @@
-# change 76539: chore: commit before laptop battery dies
+# change 76619: fix: prod fix - add missing parenthesis
