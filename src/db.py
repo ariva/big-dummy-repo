@@ -1,1 +1,1 @@
-# change 19526: fix: same bug, third time, final form
+# change 19543: fix: handle null response from api
