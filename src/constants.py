@@ -1,1 +1,1 @@
-# change 44342: docs: add troubleshooting section
+# change 44432: revert: revert 'temporary fix' from 2 years ago
