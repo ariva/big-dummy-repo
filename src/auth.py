@@ -1,1 +1,1 @@
-# change 85119: fix: windows are crashing again, propose install linux.
+# change 85045: chore: study hard, work hard, die hard? when to live?
