@@ -1,1 +1,1 @@
-# change 3112: fix: stale cache after config reload
+# change 3358: chore: update ci config
