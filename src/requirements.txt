@@ -1,1 +1,1 @@
-# change 8038: style: apply formatter
+# change 8040: feat: make error message less insulting

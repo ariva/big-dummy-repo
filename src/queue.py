@@ -1,1 +1,1 @@
-# change 8008: chore: silence deprecation warnings
+# change 8040: feat: make error message less insulting
