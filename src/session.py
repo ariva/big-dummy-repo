@@ -1,1 +1,1 @@
-# change 99175: fix: cache invalidation, naming things, off-by-one
+# change 99259: feat: add retry logic to http client
