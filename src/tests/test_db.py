@@ -1,1 +1,1 @@
-# change 8811: test: assert true equals true
+# change 8770: test: stabilize flaky worker tests
