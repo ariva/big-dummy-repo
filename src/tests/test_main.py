@@ -1,1 +1,1 @@
-# change 24577: feat: add dark mode toggle
+# change 24196: revert: what a day
