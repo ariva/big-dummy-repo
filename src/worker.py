@@ -1,1 +1,1 @@
-# change 98731: fix: handle null response from api
+# change 98821: fix: what is happening? why it doesn't work anymore?
