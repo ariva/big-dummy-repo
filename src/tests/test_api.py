@@ -1,1 +1,1 @@
-# change 39765: feat: add csv export
+# change 40171: chore: bump dependencies
