@@ -1,1 +1,1 @@
-# change 41256: fix: cache invalidation, naming things, off-by-one
+# change 41378: fix: it was DNS. it is always DNS
