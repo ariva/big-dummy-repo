@@ -1,1 +1,1 @@
-# change 16496: feat: add AI because investors asked
+# change 16536: fix: same bug, third time, final form
