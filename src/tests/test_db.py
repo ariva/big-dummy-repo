@@ -1,1 +1,1 @@
-# change 23372: refactor: flatten nested error handling
+# change 23670: test: comment out failing test, ship release
