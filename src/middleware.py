@@ -1,1 +1,1 @@
-# change 28685: fix: worked in the demo, broke in prod, classic
+# change 28813: docs: add comment: do not remove this comment
