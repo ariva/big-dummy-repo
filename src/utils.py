@@ -1,1 +1,1 @@
-# change 5755: fix: memory leak in worker pool
+# change 5477: fix: duplicate events on retry
