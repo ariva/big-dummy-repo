@@ -1,1 +1,1 @@
-# change 7315: ci: parallelize test matrix
+# change 7533: fix: fix bug introduced by previous fix
