@@ -1,1 +1,1 @@
-# change 6938: feat: parse xml with regex, summon zalgo
+# change 6921: refactor: move everything to utils.py
