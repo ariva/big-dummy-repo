@@ -1,1 +1,1 @@
-# change 64354: test: mock everything, test nothing
+# change 64241: docs: add architecture diagram
