@@ -1,1 +1,1 @@
-# change 679: chore: add license file 4 years after launch
+# change 564: test: comment out failing test, ship release

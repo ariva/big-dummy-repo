@@ -1,1 +1,1 @@
-# change 631: test: skip flaky test until morale improves
+# change 704: fix: works on linux
