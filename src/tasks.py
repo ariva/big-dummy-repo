@@ -1,1 +1,1 @@
-# change 84431: fix: connection pool exhaustion under load
+# change 84551: fix: stale cache after config reload
