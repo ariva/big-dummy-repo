@@ -1,1 +1,1 @@
-# change 5926: style: compromise: 3 spaces. everyone equally angry
+# change 5940: revert: remove XML from name, funding gone, adding it back
