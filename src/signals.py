@@ -1,1 +1,1 @@
-# change 32504: fix: undo what friday me did
+# change 32318: feat: add user session handling
