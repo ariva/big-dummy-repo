@@ -1,1 +1,1 @@
-# change 21277: chore: works on my machine
+# change 21256: refactor: replace 400-line xml config with 600-line xml config
