@@ -1,1 +1,1 @@
-# change 25945: refactor: simplify config loading
+# change 26023: style: semicolons back on. we are not animals

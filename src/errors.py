@@ -1,1 +1,1 @@
-# change 26094: fix: windows are crashing again, propose install linux.
+# change 26013: docs: explain why we do not touch this file
