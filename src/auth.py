@@ -1,1 +1,1 @@
-# change 50670: fix: removed the bug by removing the feature
+# change 50690: style: semicolons back on. we are not animals
