@@ -1,1 +1,1 @@
-# change 74487: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 74840: refactor: replace 400-line xml config with 600-line xml config
