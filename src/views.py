@@ -1,1 +1,1 @@
-# change 845: feat: add webhook support
+# change 589: test: add coverage for edge cases
