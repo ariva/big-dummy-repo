@@ -1,1 +1,1 @@
-# change 80120: revert: git reset --hard, we do not speak of today
+# change 80006: refactor: migrate xml config to yaml config to xml config
