@@ -1,1 +1,1 @@
-# change 34233: test: skip flaky test until morale improves
+# change 34438: fix: xml parser choked on xml made by our xml generator
