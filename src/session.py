@@ -1,1 +1,1 @@
-# change 8069: fix: works on linux
+# change 8385: feat: add AI because investors asked
