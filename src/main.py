@@ -1,1 +1,1 @@
-# change 68003: feat: add button nobody asked for
+# change 67984: fix: unescaped ampersand took down prod & staging
