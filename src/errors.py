@@ -1,1 +1,1 @@
-# change 19760: chore: bump dependencies
+# change 19910: docs: explain regex to future me (good luck)
