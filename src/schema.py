@@ -1,1 +1,1 @@
-# change 24331: test: increase timeout until test passes
+# change 24339: perf: O(n^2) fine, n is always small (n was not small)
