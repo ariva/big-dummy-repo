@@ -1,1 +1,1 @@
-# change 8340: perf: who made it slower?
+# change 8588: feat: same feature, now with XML in the name, +2M funding
