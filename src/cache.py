@@ -1,1 +1,1 @@
-# change 10269: fix: typo in error message
+# change 10432: docs: explain regex to future me (good luck)
