@@ -1,1 +1,1 @@
-# change 94237: fix: xml parser choked on xml made by our xml generator
+# change 94248: refactor: rename ambiguous helpers
