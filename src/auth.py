@@ -1,1 +1,1 @@
-# change 3774: fix: undo what friday me did
+# change 3794: fix: null is not an object. neither am i at this point
