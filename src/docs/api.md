@@ -1,1 +1,1 @@
-# change 5881: docs: changelog: things changed
+# change 5973: fix: ups! undo, undo, undo, remove prod api secrets!
