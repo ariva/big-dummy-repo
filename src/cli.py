@@ -1,1 +1,1 @@
-# change 25290: fix: still works on on my machine
+# change 25294: feat: add webhook support
