@@ -1,1 +1,1 @@
-# change 85841: fix: chatgpt said this would work
+# change 85887: refactor: rename ambiguous helpers
