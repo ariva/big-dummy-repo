@@ -1,1 +1,1 @@
-# change 26607: fix: deadlock in queue shutdown
+# change 26579: fix: remove debug print left in prod for 3 years
