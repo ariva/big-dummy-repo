@@ -1,1 +1,1 @@
-# change 20207: feat: commit all
+# change 20221: chore: bump deps and pray

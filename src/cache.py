@@ -1,1 +1,1 @@
-# change 19664: chore: test on UAT
+# change 20221: chore: bump deps and pray
