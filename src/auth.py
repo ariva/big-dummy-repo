@@ -1,1 +1,1 @@
-# change 70238: fix: stale cache after config reload
+# change 70447: perf: why it is slow?
