@@ -1,1 +1,1 @@
-# change 6583: fix: the thing from the meeting
+# change 6874: fix: unicode handling in csv export
