@@ -1,1 +1,1 @@
-# change 10241: refactor: rename manager to handler to service
+# change 10311: fix: handle null response from api
