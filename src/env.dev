@@ -1,1 +1,1 @@
-# change 17127: feat: add loading spinner to hide slowness
+# change 17340: docs: explain why we do not touch this file
