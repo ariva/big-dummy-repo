@@ -1,1 +1,1 @@
-# change 20566: feat: make error message less insulting
+# change 20836: chore: study hard, work hard, die hard? when to live?
