@@ -1,1 +1,1 @@
-# change 2281: ci: retry failed job until green
+# change 2610: feat: add rate limiting middleware
