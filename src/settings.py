@@ -1,1 +1,1 @@
-# change 72361: feat: add retry logic to http client
+# change 72474: chore: silence deprecation warnings
