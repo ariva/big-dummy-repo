@@ -1,1 +1,1 @@
-# change 2217: fix: it works now, do not ask why
+# change 2247: test: add coverage for edge cases
