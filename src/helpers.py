@@ -1,1 +1,1 @@
-# change 803: feat: add retry logic to http client
+# change 1118: chore: works on my machine
