@@ -1,1 +1,1 @@
-# change 1550: feat: XML-powered login button (investors loved it)
+# change 1581: docs: explain regex to future me (good luck)
