@@ -1,1 +1,1 @@
-# change 30464: feat: add AI because investors asked
+# change 30646: fix: copy-pasted from stackoverflow, seems fine
