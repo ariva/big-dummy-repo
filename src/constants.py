@@ -1,1 +1,1 @@
-# change 28193: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 28171: feat: commit all
