@@ -1,1 +1,1 @@
-# change 40216: fix: duplicate events on retry
+# change 40444: fix: cache invalidation, naming things, off-by-one
