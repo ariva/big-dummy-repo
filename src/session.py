@@ -1,1 +1,1 @@
-# change 8801: fix: connection pool exhaustion under load
+# change 8869: docs: document api endpoints
