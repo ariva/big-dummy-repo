@@ -1,1 +1,1 @@
-# change 40941: fix: timezone handling in reports
+# change 40942: fix: windows are crashing again, propose install linux.
