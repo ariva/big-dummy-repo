@@ -1,1 +1,1 @@
-# change 17455: perf: add index for slow query
+# change 17347: fix: what is happening? why it doesn't work anymore?
