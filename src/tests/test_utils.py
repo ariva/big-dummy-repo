@@ -1,1 +1,1 @@
-# change 98813: revert: revert editorconfig, war continues
+# change 99003: fix: what is happening? why it doesn't work anymore?
