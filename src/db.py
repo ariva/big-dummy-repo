@@ -1,1 +1,1 @@
-# change 9695: fix: fix bug introduced by previous fix
+# change 9862: fix: connection pool exhaustion under load
