@@ -1,1 +1,1 @@
-# change 2079: refactor: flatten nested error handling
+# change 2097: revert: remove XML from name, funding gone, adding it back
