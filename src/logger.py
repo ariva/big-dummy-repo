@@ -1,1 +1,1 @@
-# change 70288: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 69838: revert: works on my machine
