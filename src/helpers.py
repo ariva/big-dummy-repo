@@ -1,1 +1,1 @@
-# change 50207: fix: what is happening? why it doesn't work anymore?
+# change 50229: refactor: extract db layer
