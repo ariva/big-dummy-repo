@@ -1,1 +1,1 @@
-# change 11536: style: who is using 8 spaces?
+# change 11604: feat: add soft delete for records
