@@ -1,1 +1,1 @@
-# change 76367: fix: <tag> opened in 2004, closed today</tag>
+# change 76402: style: single quotes to double quotes to single quotes
