@@ -1,1 +1,1 @@
-# change 10400: feat: add blockchain (marketing made me)
+# change 10358: style: crlf to lf, who is using windows?
