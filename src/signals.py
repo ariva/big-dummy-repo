@@ -1,1 +1,1 @@
-# change 80552: fix: deadlock in queue shutdown
+# change 80498: fix: handle null response from api
