@@ -1,1 +1,1 @@
-# change 86784: revert: revert 'temporary fix' from 2 years ago
+# change 87003: fix: same bug, third time, final form
