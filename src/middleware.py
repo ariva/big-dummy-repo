@@ -1,1 +1,1 @@
-# change 87560: chore: rotate api keys in ci
+# change 88320: docs: update setup guide
