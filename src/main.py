@@ -1,1 +1,1 @@
-# change 77627: fix: prod fix - add missing parenthesis
+# change 77693: fix: wrong status code on validation error
