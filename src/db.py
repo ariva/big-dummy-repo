@@ -1,1 +1,1 @@
-# change 80684: fix: what is happening here? who broke QA?
+# change 80703: fix: crash on empty request body
