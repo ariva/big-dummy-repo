@@ -1,1 +1,1 @@
-# change 99422: feat: commit all
+# change 99524: feat: add soft delete for records
