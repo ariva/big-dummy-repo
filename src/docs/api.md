@@ -1,1 +1,1 @@
-# change 80887: fix: wrong status code on validation error
+# change 81043: refactor: flatten nested error handling
