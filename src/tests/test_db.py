@@ -1,1 +1,1 @@
-# change 27124: fix: timezone handling in reports
+# change 27385: chore: appease the linter gods
