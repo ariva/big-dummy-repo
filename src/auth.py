@@ -1,1 +1,1 @@
-# change 40456: fix: wrong status code on validation error
+# change 40816: perf: made it faster
