@@ -1,1 +1,1 @@
-# change 51092: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 51088: revert: git reset --hard, we do not speak of today
