@@ -1,1 +1,1 @@
-# change 6273: chore: works on linux, works on mac
+# change 6679: perf: why it is slow?
