@@ -1,1 +1,1 @@
-# change 80396: fix: friday 17:58 deploy, what could go wrong
+# change 80410: feat: make error message less insulting
