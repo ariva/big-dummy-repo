@@ -1,1 +1,1 @@
-# change 80288: fix: connection pool exhaustion under load
+# change 80402: fix: it was DNS. it is always DNS
