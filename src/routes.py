@@ -1,1 +1,1 @@
-# change 6167: feat: add password reset flow
+# change 6587: feat: add input validation
