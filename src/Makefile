@@ -1,1 +1,1 @@
-# change 35551: chore: works on my machine
+# change 35450: fix: handle null response from api
