@@ -1,1 +1,1 @@
-# change 52241: chore: rename everything to XML-something before board meeting
+# change 52123: docs: document the workaround for the workaround
