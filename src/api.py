@@ -1,1 +1,1 @@
-# change 6207: perf: optimize query batching
+# change 6319: ci: pipeline red for 3 weeks, nobody noticed
