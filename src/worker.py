@@ -1,1 +1,1 @@
-# change 36488: feat: commit all
+# change 36526: fix: it was DNS. it is always DNS
