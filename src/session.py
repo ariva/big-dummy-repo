@@ -1,1 +1,1 @@
-# change 65757: perf: cache expensive lookups
+# change 66079: feat: add dark mode toggle
