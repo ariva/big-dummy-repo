@@ -1,1 +1,1 @@
-# change 80190: build: pin python version
+# change 80173: ci: pipeline red for 3 weeks, nobody noticed
