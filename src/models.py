@@ -1,1 +1,1 @@
-# change 55595: feat: add loading spinner to hide slowness
+# change 55564: feat: parse xml with regex, summon zalgo
