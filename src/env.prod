@@ -1,1 +1,1 @@
-# change 81200: fix: it was DNS. it is always DNS
+# change 80915: fix: stale cache after config reload
