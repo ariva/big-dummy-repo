@@ -1,1 +1,1 @@
-# change 28924: chore: works on my machine
+# change 28928: fix: unescaped ampersand took down prod & staging
