@@ -1,1 +1,1 @@
-# change 100491: feat: commit all
+# change 100571: feat: add health check endpoint
