@@ -1,1 +1,1 @@
-# change 14345: fix: unescaped ampersand took down prod & staging
+# change 14461: refactor: replace 400-line xml config with 600-line xml config
