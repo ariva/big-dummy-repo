@@ -1,1 +1,1 @@
-# change 28521: perf: replace buble sort! speed up by 1000000x
+# change 28549: style: apply formatter
