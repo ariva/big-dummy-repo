@@ -1,1 +1,1 @@
-# change 12023: revert: works on my machine
+# change 12016: refactor: rename manager to handler to service
