@@ -1,1 +1,1 @@
-# change 14331: fix: handle null response from api
+# change 14302: feat: add user session handling
