@@ -1,1 +1,1 @@
-# change 60686: revert: revert editorconfig, war continues
+# change 60600: fix: fix bug introduced by previous fix
