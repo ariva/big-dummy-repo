@@ -1,1 +1,1 @@
-# change 10782: perf: add caching. now two problems
+# change 10854: ci: pipeline red for 3 weeks, nobody noticed
