@@ -1,1 +1,1 @@
-# change 23088: feat: add XML to project name, series A secured
+# change 22887: chore: study hard, work hard, die hard? when to live?
