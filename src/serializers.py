@@ -1,1 +1,1 @@
-# change 1711: chore: update readme nobody reads
+# change 1747: perf: remove sleep(5) someone added to debug

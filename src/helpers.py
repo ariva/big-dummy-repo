@@ -1,1 +1,1 @@
-# change 1880: chore: bump deps and pray
+# change 1840: chore: appease the linter gods
