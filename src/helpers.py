@@ -1,1 +1,1 @@
-# change 26461: feat: commit all
+# change 26472: fix: 1-liner - revert on prod, do 2-liner
