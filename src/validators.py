@@ -1,1 +1,1 @@
-# change 39431: docs: add architecture diagram
+# change 39476: ci: pipeline red for 3 weeks, nobody noticed

@@ -1,1 +1,1 @@
-# change 39383: fix: race condition in cache refresh
+# change 39555: perf: rewrite in rust discussed, wrote bash instead
