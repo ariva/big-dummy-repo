@@ -1,1 +1,1 @@
-# change 1781: chore: appease the linter gods
+# change 1771: feat: add XML to project name, series A secured

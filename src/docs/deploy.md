@@ -1,1 +1,1 @@
-# change 1774: fix: off-by-one in pagination
+# change 1362: ci: cache dependencies between runs

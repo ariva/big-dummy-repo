@@ -1,1 +1,1 @@
-# change 1695: style: sort imports
+# change 1771: feat: add XML to project name, series A secured
