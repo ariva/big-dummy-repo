@@ -1,1 +1,1 @@
-# change 11558: test: comment out failing test, ship release
+# change 11622: test: add coverage for edge cases
