@@ -1,1 +1,1 @@
-# change 9150: fix: handle null response from api
+# change 9220: docs: explain why we do not touch this file
