@@ -1,1 +1,1 @@
-# change 80367: fix: deadlock in queue shutdown
+# change 80477: fix: wrong status code on validation error

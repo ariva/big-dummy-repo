@@ -1,1 +1,1 @@
-# change 80140: perf: who made it slower?
+# change 80286: perf: add caching. now two problems
