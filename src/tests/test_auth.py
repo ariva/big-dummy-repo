@@ -1,1 +1,1 @@
-# change 93074: ci: cache dependencies between runs
+# change 92951: perf: cache expensive lookups
