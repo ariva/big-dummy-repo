@@ -1,1 +1,1 @@
-# change 7365: docs: update setup guide
+# change 7406: fix: it works now, do not ask why
