@@ -1,1 +1,1 @@
-# change 71500: fix: what is happening here? who broke QA?
+# change 71570: ci: pipeline red for 3 weeks, nobody noticed
