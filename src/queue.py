@@ -1,1 +1,1 @@
-# change 65049: style: compromise: 3 spaces. everyone equally angry
+# change 65055: refactor: dedupe serializer logic
