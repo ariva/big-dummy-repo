@@ -1,1 +1,1 @@
-# change 87736: revert: revert editorconfig, war continues
+# change 88131: fix: null is not an object. neither am i at this point
