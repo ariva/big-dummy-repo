@@ -1,1 +1,1 @@
-# change 40400: revert: revert revert revert revert
+# change 40798: fix: wrong status code on validation error
