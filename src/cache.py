@@ -1,1 +1,1 @@
-# change 40245: docs: add troubleshooting section
+# change 40477: style: 2 spaces is a standard!
