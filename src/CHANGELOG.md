@@ -1,1 +1,1 @@
-# change 38383: perf: add index for slow query
+# change 38074: docs: document the workaround for the workaround
