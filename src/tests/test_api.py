@@ -1,1 +1,1 @@
-# change 40400: revert: revert revert revert revert
+# change 40499: chore: rename master to main to primary to main
