@@ -1,1 +1,1 @@
-# change 19213: fix: wrong status code on validation error
+# change 19339: chore: rename master to main to primary to main
