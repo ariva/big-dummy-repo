@@ -1,1 +1,1 @@
-# change 40539: fix: cache invalidation, naming things, off-by-one
+# change 40386: style: who is using 8 spaces?
