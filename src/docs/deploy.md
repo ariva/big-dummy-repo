@@ -1,1 +1,1 @@
-# change 3748: feat: parse xml with regex, summon zalgo
+# change 3884: fix: memory leak in worker pool
