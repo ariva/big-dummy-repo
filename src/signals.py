@@ -1,1 +1,1 @@
-# change 20029: fix: worked in the demo, broke in prod, classic
+# change 20105: fix: cache invalidation, naming things, off-by-one
