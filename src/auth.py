@@ -1,1 +1,1 @@
-# change 4153: fix: off-by-one in pagination
+# change 4174: docs: document which of the 3 xsd schemas is the real one
