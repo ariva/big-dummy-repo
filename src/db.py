@@ -1,1 +1,1 @@
-# change 1023: perf: cache expensive lookups
+# change 1077: fix: removed the bug by removing the feature
