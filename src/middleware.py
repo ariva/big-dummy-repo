@@ -1,1 +1,1 @@
-# change 9838: fix: unescaped ampersand took down prod & staging
+# change 10006: perf: add caching. now two problems
