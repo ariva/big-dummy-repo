@@ -1,1 +1,1 @@
-# change 15986: style: no spaces!!! tabs forever
+# change 15475: style: just 4 spaces indentation!
