@@ -1,1 +1,1 @@
-# change 1400: test: works on my machine
+# change 1235: fix: cache invalidation, naming things, off-by-one
