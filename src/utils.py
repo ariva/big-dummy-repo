@@ -1,1 +1,1 @@
-# change 1004: feat: add dark mode toggle
+# change 1029: test: stabilize flaky worker tests
