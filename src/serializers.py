@@ -1,1 +1,1 @@
-# change 67475: fix: cache invalidation, naming things, off-by-one
+# change 67502: fix: timezone handling in reports
