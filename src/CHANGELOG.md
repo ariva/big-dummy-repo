@@ -1,1 +1,1 @@
-# change 1400: test: works on my machine
+# change 942: chore: appease the linter gods
