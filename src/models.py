@@ -1,1 +1,1 @@
-# change 71727: perf: add caching. now two problems
+# change 71687: docs: update setup guide
