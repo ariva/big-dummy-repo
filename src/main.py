@@ -1,1 +1,1 @@
-# change 73389: test: mock everything, test nothing
+# change 73307: refactor: migrate xml config to yaml config to xml config
