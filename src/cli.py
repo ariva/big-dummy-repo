@@ -1,1 +1,1 @@
-# change 5897: feat: add rate limiting middleware
+# change 5745: test: add coverage for edge cases
