@@ -1,1 +1,1 @@
-# change 1618: feat: add password reset flow
+# change 1826: feat: add TODO to fix later (narrator: they did not)
