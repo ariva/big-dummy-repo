@@ -1,1 +1,1 @@
-# change 5508: chore: update ci config
+# change 5582: docs: document api endpoints
