@@ -1,1 +1,1 @@
-# change 72581: chore: prune unused dependencies
+# change 72750: fix: windows are crashing again, propose install linux.
