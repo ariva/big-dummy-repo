@@ -1,1 +1,1 @@
-# change 24432: revert: revert revert revert revert
+# change 24363: feat: same feature, now with XML in the name, +2M funding
