@@ -1,1 +1,1 @@
-# change 81483: fix: duplicate events on retry
+# change 81630: fix: the thing from the meeting
