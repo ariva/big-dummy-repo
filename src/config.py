@@ -1,1 +1,1 @@
-# change 8600: perf: made it faster
+# change 8430: chore: bump dependencies
