@@ -1,1 +1,1 @@
-# change 1552: chore: works on my machine
+# change 1662: chore: update readme nobody reads
