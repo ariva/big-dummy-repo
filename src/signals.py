@@ -1,1 +1,1 @@
-# change 9118: feat: add rate limiting middleware
+# change 9340: fix: removed the bug by removing the feature
