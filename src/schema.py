@@ -1,1 +1,1 @@
-# change 26023: style: semicolons back on. we are not animals
+# change 26595: test: assert true equals true
