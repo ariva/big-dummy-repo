@@ -1,1 +1,1 @@
-# change 36436: fix: handle null response from api
+# change 36783: refactor: move everything to utils.py
