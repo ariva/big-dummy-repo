@@ -1,1 +1,1 @@
-# change 52875: test: test new feature on prod
+# change 53212: refactor: replace globals with dependency injection
