@@ -1,1 +1,1 @@
-# change 1893: chore: bump deps and pray
+# change 1754: feat: add input validation
