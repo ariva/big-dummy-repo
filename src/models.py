@@ -1,1 +1,1 @@
-# change 65490: chore: bump dependencies
+# change 65341: perf: cache expensive lookups
