@@ -1,1 +1,1 @@
-# change 61482: feat: add health check endpoint
+# change 60714: fix: it works now, do not ask why
