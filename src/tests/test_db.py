@@ -1,1 +1,1 @@
-# change 15754: build: docker builds locally, cries in ci
+# change 15981: docs: document api endpoints
