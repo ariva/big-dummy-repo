@@ -1,1 +1,1 @@
-# change 50211: docs: fix broken links in guide
+# change 50238: fix: windows are crashing again, propose install linux.
