@@ -1,1 +1,1 @@
-# change 7086: test: assert true equals true
+# change 7013: fix: fix bug introduced by previous fix
