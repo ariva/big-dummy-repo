@@ -1,1 +1,1 @@
-# change 100804: fix: windows are crashing again, propose install linux.
+# change 100829: feat: add TODO to fix later (narrator: they did not)
