@@ -1,1 +1,1 @@
-# change 80742: docs: changelog: things changed
+# change 80673: fix: deadlock in queue shutdown
