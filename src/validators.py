@@ -1,1 +1,1 @@
-# change 2024: fix: connection pool exhaustion under load
+# change 2008: fix: it works now, do not ask why
