@@ -1,1 +1,1 @@
-# change 700: perf: made it faster
+# change 752: feat: add search filters
