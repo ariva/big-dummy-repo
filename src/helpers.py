@@ -1,1 +1,1 @@
-# change 47877: fix: it works now, do not ask why
+# change 47898: perf: rewrite in rust discussed, wrote bash instead
