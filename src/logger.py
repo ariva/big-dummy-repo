@@ -1,1 +1,1 @@
-# change 25782: chore: works on linux, works on mac
+# change 25980: style: single quotes to double quotes to single quotes
