@@ -1,1 +1,1 @@
-# change 10660: fix: connection pool exhaustion under load
+# change 10601: fix: chatgpt said this would work
