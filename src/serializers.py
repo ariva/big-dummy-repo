@@ -1,1 +1,1 @@
-# change 8332: fix: memory leak in worker pool
+# change 8366: fix: cache invalidation, naming things, off-by-one

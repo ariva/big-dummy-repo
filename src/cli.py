@@ -1,1 +1,1 @@
-# change 8442: revert: revert revert revert revert
+# change 8366: fix: cache invalidation, naming things, off-by-one
