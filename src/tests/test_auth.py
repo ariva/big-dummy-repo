@@ -1,1 +1,1 @@
-# change 66688: perf: rewrite in rust discussed, wrote bash instead
+# change 66870: refactor: extract db layer
