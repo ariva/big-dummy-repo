@@ -1,1 +1,1 @@
-# change 49270: feat: add TODO to fix later (narrator: they did not)
+# change 49828: fix: connection pool exhaustion under load
