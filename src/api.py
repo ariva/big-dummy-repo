@@ -1,1 +1,1 @@
-# change 18835: feat: add audit logging
+# change 19074: docs: explain why we do not touch this file
