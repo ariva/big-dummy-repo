@@ -1,1 +1,1 @@
-# change 80485: perf: made it faster
+# change 80616: fix: xml parser choked on xml made by our xml generator
