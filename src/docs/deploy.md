@@ -1,1 +1,1 @@
-# change 75762: chore: test on UAT
+# change 75696: fix: removed the bug by removing the feature
