@@ -1,1 +1,1 @@
-# change 59422: feat: parse xml with regex, summon zalgo
+# change 59424: fix: handle null response from api
