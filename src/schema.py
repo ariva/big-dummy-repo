@@ -1,1 +1,1 @@
-# change 2140: feat: add button nobody asked for
+# change 2545: test: xml fixture larger than the app itself
