@@ -1,1 +1,1 @@
-# change 1933: fix: friday 17:58 deploy, what could go wrong
+# change 1729: fix: bom character broke the parser. thanks notepad
