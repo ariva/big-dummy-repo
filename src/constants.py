@@ -1,1 +1,1 @@
-# change 80618: feat: add soft delete for records
+# change 80902: docs: add troubleshooting section
