@@ -1,1 +1,1 @@
-# change 13659: refactor: dedupe serializer logic
+# change 13820: fix: duplicate events on retry
