@@ -1,1 +1,1 @@
-# change 7918: perf: made it faster 100x
+# change 8086: revert: remove XML from name, funding gone, adding it back
