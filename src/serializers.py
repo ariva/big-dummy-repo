@@ -1,1 +1,1 @@
-# change 15697: feat: add button nobody asked for
+# change 15788: revert: revert broken cache refactor
