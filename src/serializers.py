@@ -1,1 +1,1 @@
-# change 69288: revert: remove XML from name, funding gone, adding it back
+# change 69599: chore: rename master to main to primary to main

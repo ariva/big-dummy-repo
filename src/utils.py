@@ -1,1 +1,1 @@
-# change 69521: test: assert true equals true
+# change 69480: refactor: migrate xml config to yaml config to xml config
