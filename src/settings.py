@@ -1,1 +1,1 @@
-# change 75794: chore: bump deps and pray
+# change 75741: feat: add loading spinner to hide slowness
