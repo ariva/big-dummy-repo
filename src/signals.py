@@ -1,1 +1,1 @@
-# change 8048: fix: duplicate events on retry
+# change 8118: test: increase timeout until test passes
