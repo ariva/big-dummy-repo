@@ -1,1 +1,1 @@
-# change 7290: fix: deadlock in queue shutdown
+# change 7388: fix: fix bug introduced by previous fix
