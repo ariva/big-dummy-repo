@@ -1,1 +1,1 @@
-# change 32935: perf: made it faster 100x
+# change 32942: revert: remove XML from name, funding gone, adding it back
