@@ -1,1 +1,1 @@
-# change 27986: style: single quotes to double quotes to single quotes
+# change 27982: docs: add comment: do not remove this comment

@@ -1,1 +1,1 @@
-# change 28043: fix: removed the bug by removing the feature
+# change 27972: ci: parallelize test matrix
