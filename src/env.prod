@@ -1,1 +1,1 @@
-# change 80755: fix: memory leak in worker pool
+# change 80848: feat: add XML to project name, series A secured
