@@ -1,1 +1,1 @@
-# change 29179: fix: fix fix of the fix
+# change 29231: fix: connection pool exhaustion under load
