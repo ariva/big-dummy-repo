@@ -1,1 +1,1 @@
-# change 1013: refactor: simplify config loading
+# change 803: feat: add retry logic to http client

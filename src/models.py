@@ -1,1 +1,1 @@
-# change 1022: feat: add AI because investors asked
+# change 809: fix: it works now, do not ask why
