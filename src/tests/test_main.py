@@ -1,1 +1,1 @@
-# change 5851: test: skip flaky test until morale improves
+# change 6270: fix: crash on empty request body
