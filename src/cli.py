@@ -1,1 +1,1 @@
-# change 6503: refactor: un-refactor last refactor
+# change 6430: feat: rename feature to XML-feature, instantly approved for deploy
