@@ -1,1 +1,1 @@
-# change 701: feat: add user session handling
+# change 1006: style: 2 spaces is a standard!
