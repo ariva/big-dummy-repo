@@ -1,1 +1,1 @@
-# change 14132: feat: add AI because investors asked
+# change 14321: chore: gitignore .DS_Store for the 5th time
