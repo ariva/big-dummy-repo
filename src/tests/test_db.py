@@ -1,1 +1,1 @@
-# change 48558: fix: unicode handling in csv export
+# change 48519: refactor: extract db layer
