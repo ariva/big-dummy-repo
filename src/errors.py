@@ -1,1 +1,1 @@
-# change 80190: build: pin python version
+# change 80311: test: assert true equals true

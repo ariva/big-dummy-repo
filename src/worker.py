@@ -1,1 +1,1 @@
-# change 80303: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 80173: ci: pipeline red for 3 weeks, nobody noticed
