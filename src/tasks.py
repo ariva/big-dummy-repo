@@ -1,1 +1,1 @@
-# change 15298: feat: XML-powered login button (investors loved it)
+# change 15457: revert: revert 'temporary fix' from 2 years ago
