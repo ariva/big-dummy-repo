@@ -1,1 +1,1 @@
-# change 978: feat: commit all
+# change 614: feat: add health check endpoint

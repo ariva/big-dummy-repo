@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 580: docs: document api endpoints

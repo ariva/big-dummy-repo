@@ -1,1 +1,1 @@
-# change 849: feat: add csv export
+# change 982: docs: add troubleshooting section
