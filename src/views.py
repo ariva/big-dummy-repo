@@ -1,1 +1,1 @@
-# change 25506: fix: friday 17:58 deploy, what could go wrong
+# change 25561: feat: add dark mode toggle
