@@ -1,1 +1,1 @@
-# change 10656: perf: add index for slow query
+# change 10531: fix: xml parser choked on xml made by our xml generator
