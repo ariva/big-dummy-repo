@@ -1,1 +1,1 @@
-# change 11247: docs: fix broken links in guide
+# change 11300: fix: what is happening here? who broke QA?
