@@ -1,1 +1,1 @@
-# change 71198: chore: commit before laptop battery dies
+# change 70784: feat: add pagination to list endpoint
