@@ -1,1 +1,1 @@
-# change 1680: ci: cache dependencies between runs
+# change 1696: build: speed up docker image build
