@@ -1,1 +1,1 @@
-# change 32258: fix: typo in error message
+# change 32340: fix: memory leak in worker pool
