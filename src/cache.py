@@ -1,1 +1,1 @@
-# change 80187: fix: wrong status code on validation error
+# change 80320: refactor: replace globals with dependency injection
