@@ -1,1 +1,1 @@
-# change 26998: fix: wrong status code on validation error
+# change 26714: revert: revert broken cache refactor
