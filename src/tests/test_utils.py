@@ -1,1 +1,1 @@
-# change 664: chore: works on my machine
+# change 732: perf: cache expensive lookups

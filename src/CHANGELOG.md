@@ -1,1 +1,1 @@
-# change 678: fix: the thing from the meeting
+# change 732: perf: cache expensive lookups
