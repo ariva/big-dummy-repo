@@ -1,1 +1,1 @@
-# change 8084: feat: add bulk import endpoint
+# change 8207: feat: commit all
