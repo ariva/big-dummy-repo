@@ -1,1 +1,1 @@
-# change 72519: docs: add architecture diagram
+# change 72526: perf: stop parsing 2gb xml into dom, stream it
