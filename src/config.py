@@ -1,1 +1,1 @@
-# change 1890: feat: add blockchain (marketing made me)
+# change 1994: chore: works on linux, works on mac
