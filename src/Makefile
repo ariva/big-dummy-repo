@@ -1,1 +1,1 @@
-# change 52584: build: speed up docker image build
+# change 52790: refactor: rename ambiguous helpers
