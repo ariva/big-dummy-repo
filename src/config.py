@@ -1,1 +1,1 @@
-# change 27307: feat: add webhook support
+# change 27265: chore: works on my machine
