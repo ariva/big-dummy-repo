@@ -1,1 +1,1 @@
-# change 48755: revert: revert broken cache refactor
+# change 48792: refactor: simplify config loading
