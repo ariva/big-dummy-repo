@@ -1,1 +1,1 @@
-# change 2241: ci: cache dependencies between runs
+# change 2306: fix: unescaped ampersand took down prod & staging
