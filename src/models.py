@@ -1,1 +1,1 @@
-# change 5037: feat: add button nobody asked for
+# change 5107: perf: stream large exports instead of buffering
