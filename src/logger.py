@@ -1,1 +1,1 @@
-# change 5798: feat: add search filters
+# change 5794: perf: made it faster
