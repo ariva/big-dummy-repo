@@ -1,1 +1,1 @@
-# change 1498: feat: add AI because investors asked
+# change 1461: chore: add license file 4 years after launch
