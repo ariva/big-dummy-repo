@@ -1,1 +1,1 @@
-# change 4482: feat: commit all
+# change 4504: fix: fix bug introduced by previous fix
