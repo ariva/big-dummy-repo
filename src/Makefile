@@ -1,1 +1,1 @@
-# change 43798: chore: committing to save my work before vacation
+# change 43593: perf: add index for slow query
