@@ -1,1 +1,1 @@
-# change 333: perf: made it faster
+# change 706: perf: remove sleep(5) someone added to debug
