@@ -1,1 +1,1 @@
-# change 3441: revert: revert broken cache refactor
+# change 3587: build: speed up docker image build
