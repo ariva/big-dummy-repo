@@ -1,1 +1,1 @@
-# change 3123: fix: the thing from the meeting
+# change 3598: fix: wrong status code on validation error
