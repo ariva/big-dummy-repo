@@ -1,1 +1,1 @@
-# change 70382: style: 2 spaces is a standard!
+# change 70240: fix: windows are crashing again, propose install linux.
