@@ -1,1 +1,1 @@
-# change 13704: revert: what a day
+# change 13789: test: comment out failing test, ship release
