@@ -1,1 +1,1 @@
-# change 10911: revert: revert revert revert revert
+# change 10914: refactor: migrate xml config to yaml config to xml config
