@@ -1,1 +1,1 @@
-# change 83258: revert: revert 'temporary fix' from 2 years ago
+# change 83019: refactor: simplify config loading
