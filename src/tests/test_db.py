@@ -1,1 +1,1 @@
-# change 769: feat: add button nobody asked for
+# change 704: fix: works on linux
