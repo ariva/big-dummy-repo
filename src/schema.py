@@ -1,1 +1,1 @@
-# change 50185: perf: cache expensive lookups
+# change 50449: fix: bom character broke the parser. thanks notepad
