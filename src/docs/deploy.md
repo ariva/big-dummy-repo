@@ -1,1 +1,1 @@
-# change 800: feat: add user session handling
+# change 1077: fix: removed the bug by removing the feature
