@@ -1,1 +1,1 @@
-# change 10691: fix: wrong status code on validation error
+# change 10487: fix: prod fix - what can go wrong?

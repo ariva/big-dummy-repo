@@ -1,1 +1,1 @@
-# change 10691: fix: wrong status code on validation error
+# change 10696: fix: what is happening here? who broke QA?

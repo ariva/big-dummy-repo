@@ -1,1 +1,1 @@
-# change 10691: fix: wrong status code on validation error
+# change 10678: style: just 4 spaces indentation!
