@@ -1,1 +1,1 @@
-# change 1310: test: add integration tests for auth
+# change 1326: fix: remove debug print left in prod for 3 years
