@@ -1,1 +1,1 @@
-# change 27333: fix: 1-liner - revert on prod, do 2-liner
+# change 27403: docs: add architecture diagram
