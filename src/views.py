@@ -1,1 +1,1 @@
-# change 2588: feat: add webhook support
+# change 2721: feat: add password reset flow
