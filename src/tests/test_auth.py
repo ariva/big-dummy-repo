@@ -1,1 +1,1 @@
-# change 917: chore: study hard, work hard, die hard? when to live?
+# change 1034: perf: made it faster 100x
