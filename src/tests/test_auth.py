@@ -1,1 +1,1 @@
-# change 19826: chore: update readme nobody reads
+# change 19831: fix: windows are crashing again, propose install linux.
