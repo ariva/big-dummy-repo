@@ -1,1 +1,1 @@
-# change 5049: fix: windows are crashing again, propose install linux.
+# change 5080: refactor: simplify config loading

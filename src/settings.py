@@ -1,1 +1,1 @@
-# change 5065: test: stabilize flaky worker tests
+# change 5080: refactor: simplify config loading
