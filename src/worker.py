@@ -1,1 +1,1 @@
-# change 23337: docs: changelog: things changed
+# change 23366: refactor: delete microservices, hello monolith my old friend
