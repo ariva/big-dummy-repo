@@ -1,1 +1,1 @@
-# change 26775: refactor: delete microservices, hello monolith my old friend
+# change 27319: refactor: replace 400-line xml config with 600-line xml config
