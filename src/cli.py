@@ -1,1 +1,1 @@
-# change 42733: fix: handle null response from api
+# change 43064: style: lf to crlf, me. i am using windows
