@@ -1,1 +1,1 @@
-# change 19559: refactor: split api handlers
+# change 19799: fix: unescaped ampersand took down prod & staging
