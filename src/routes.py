@@ -1,1 +1,1 @@
-# change 410: chore: here we go again
+# change 486: test: add integration tests for auth
