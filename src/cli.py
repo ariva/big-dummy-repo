@@ -1,1 +1,1 @@
-# change 67784: fix: still works on on my machine
+# change 68037: chore: prune unused dependencies
