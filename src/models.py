@@ -1,1 +1,1 @@
-# change 81944: fix: windows are crashing again, propose install linux.
+# change 81970: chore: study hard, work hard, die hard? when to live?
