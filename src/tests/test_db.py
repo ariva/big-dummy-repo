@@ -1,1 +1,1 @@
-# change 2693: docs: fix broken links in guide
+# change 2718: fix: handle null response from api
