@@ -1,1 +1,1 @@
-# change 80713: fix: duplicate events on retry
+# change 80898: fix: crash on empty request body

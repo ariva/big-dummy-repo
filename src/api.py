@@ -1,1 +1,1 @@
-# change 80909: fix: unescaped ampersand took down prod & staging
+# change 80898: fix: crash on empty request body

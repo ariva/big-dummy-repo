@@ -1,1 +1,1 @@
-# change 80967: ci: parallelize test matrix
+# change 80898: fix: crash on empty request body
