@@ -1,1 +1,1 @@
-# change 72620: docs: add troubleshooting section
+# change 72712: chore: add license file 4 years after launch
