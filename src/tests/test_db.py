@@ -1,1 +1,1 @@
-# change 60938: chore: rotate api keys in ci
+# change 60838: perf: optimize query batching
