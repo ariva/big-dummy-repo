@@ -1,1 +1,1 @@
-# change 50092: fix: still works on on my machine
+# change 50104: chore: update ci config
