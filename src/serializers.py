@@ -1,1 +1,1 @@
-# change 65374: chore: add editorconfig to end the indentation war
+# change 66019: fix: what is happening? why it doesn't work anymore?
