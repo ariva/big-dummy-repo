@@ -1,1 +1,1 @@
-# change 9639: revert: revert editorconfig, war continues
+# change 9829: chore: convert soap to rest, only took 4 years
