@@ -1,1 +1,1 @@
-# change 46833: perf: optimize query batching
+# change 46262: style: apply formatter
