@@ -1,1 +1,1 @@
-# change 64334: chore: update readme nobody reads
+# change 64478: perf: O(n^2) fine, n is always small (n was not small)
