@@ -1,1 +1,1 @@
-# change 39431: docs: add architecture diagram
+# change 39577: fix: chatgpt said this would work
