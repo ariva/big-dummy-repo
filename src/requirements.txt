@@ -1,1 +1,1 @@
-# change 91879: fix: fix fix of the fix
+# change 91719: refactor: flatten nested error handling
