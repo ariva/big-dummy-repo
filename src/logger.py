@@ -1,1 +1,1 @@
-# change 69559: docs: fix broken links in guide
+# change 69767: fix: same bug, third time, final form
