@@ -1,1 +1,1 @@
-# change 80783: feat: add rate limiting middleware
+# change 80672: fix: memory leak in worker pool

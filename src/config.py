@@ -1,1 +1,1 @@
-# change 80807: docs: changelog: things changed
+# change 80672: fix: memory leak in worker pool
