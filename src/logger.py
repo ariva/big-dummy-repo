@@ -1,1 +1,1 @@
-# change 8582: docs: add troubleshooting section
+# change 9083: feat: make error message less insulting
