@@ -1,1 +1,1 @@
-# change 15369: fix: 1-liner - revert on prod, do 2-liner
+# change 15396: docs: changelog: things changed
