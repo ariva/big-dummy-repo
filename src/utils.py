@@ -1,1 +1,1 @@
-# change 54420: build: speed up docker image build
+# change 53978: revert: revert editorconfig, war continues
