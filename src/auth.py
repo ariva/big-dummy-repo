@@ -1,1 +1,1 @@
-# change 80190: build: pin python version
+# change 80220: refactor: migrate xml config to yaml config to xml config
