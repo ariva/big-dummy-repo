@@ -1,1 +1,1 @@
-# change 80559: fix: stale cache after config reload
+# change 80606: ci: cache dependencies between runs
