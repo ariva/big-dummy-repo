@@ -1,1 +1,1 @@
-# change 94496: docs: changelog: things changed
+# change 94527: feat: add blockchain (marketing made me)
