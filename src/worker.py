@@ -1,1 +1,1 @@
-# change 52956: revert: works on my machine
+# change 52893: feat: add bulk import endpoint
