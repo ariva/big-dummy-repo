@@ -1,1 +1,1 @@
-# change 2524: test: comment out failing test, ship release
+# change 2237: chore: appease the linter gods
