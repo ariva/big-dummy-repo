@@ -1,1 +1,1 @@
-# change 59863: ci: pipeline red for 3 weeks, nobody noticed
+# change 59979: chore: rename everything to XML-something before board meeting
