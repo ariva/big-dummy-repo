@@ -1,1 +1,1 @@
-# change 7676: feat: add search filters
+# change 7872: chore: delete commented code from 2007
