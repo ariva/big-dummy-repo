@@ -1,1 +1,1 @@
-# change 25962: ci: parallelize test matrix
+# change 26111: style: single quotes to double quotes to single quotes
