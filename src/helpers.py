@@ -1,1 +1,1 @@
-# change 12566: fix: windows are crashing again, propose install linux.
+# change 12769: docs: fix broken links in guide
