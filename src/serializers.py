@@ -1,1 +1,1 @@
-# change 7380: fix: removed the bug by removing the feature
+# change 7411: chore: update ci config
