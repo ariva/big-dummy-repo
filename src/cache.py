@@ -1,1 +1,1 @@
-# change 2009: test: works on my machine
+# change 2012: ci: pipeline red for 3 weeks, nobody noticed

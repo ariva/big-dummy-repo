@@ -1,1 +1,1 @@
-# change 1966: fix: undo what friday me did
+# change 2012: ci: pipeline red for 3 weeks, nobody noticed
