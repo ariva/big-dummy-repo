@@ -1,1 +1,1 @@
-# change 2546: refactor: un-refactor last refactor
+# change 2567: test: add regression test for pagination
