@@ -1,1 +1,1 @@
-# change 72947: chore: here we go again
+# change 72707: docs: document the workaround for the workaround
