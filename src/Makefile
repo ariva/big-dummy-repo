@@ -1,1 +1,1 @@
-# change 9499: fix: connection pool exhaustion under load
+# change 9301: docs: document api endpoints
