@@ -1,1 +1,1 @@
-# change 20137: build: pin python version
+# change 20280: build: speed up docker image build
