@@ -1,1 +1,1 @@
-# change 6194: fix: works on linux, works on mac, windows tbd
+# change 6174: perf: made it faster

@@ -1,1 +1,1 @@
-# change 6185: feat: add AI because investors asked
+# change 6132: feat: add health check endpoint
