@@ -1,1 +1,1 @@
-# change 93625: fix: windows are crashing again, propose install linux.
+# change 93716: chore: study hard, work hard, die hard? when to live?
