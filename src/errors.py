@@ -1,1 +1,1 @@
-# change 75354: fix: undo what friday me did
+# change 75414: fix: stale cache after config reload
