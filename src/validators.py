@@ -1,1 +1,1 @@
-# change 12164: perf: stream large exports instead of buffering
+# change 11635: test: comment out failing test, ship release
