@@ -1,1 +1,1 @@
-# change 2959: feat: add blockchain (marketing made me)
+# change 3012: test: xml fixture larger than the app itself
