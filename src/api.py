@@ -1,1 +1,1 @@
-# change 9723: revert: git reset --hard, we do not speak of today
+# change 9773: feat: add input validation
