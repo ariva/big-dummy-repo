@@ -1,1 +1,1 @@
-# change 6217: style: just 4 spaces indentation!
+# change 6296: chore: silence deprecation warnings
