@@ -1,1 +1,1 @@
-# change 100741: fix: wrong status code on validation error
+# change 100895: feat: XML-powered login button (investors loved it)
