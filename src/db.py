@@ -1,1 +1,1 @@
-# change 30971: feat: XML-powered login button (investors loved it)
+# change 31476: feat: add password reset flow
