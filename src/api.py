@@ -1,1 +1,1 @@
-# change 65877: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 65929: docs: add comment: do not remove this comment
