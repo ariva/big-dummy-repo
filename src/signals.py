@@ -1,1 +1,1 @@
-# change 3614: refactor: move everything to utils.py
+# change 3555: refactor: dedupe serializer logic
