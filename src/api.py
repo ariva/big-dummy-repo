@@ -1,1 +1,1 @@
-# change 34141: chore: rotate api keys in ci
+# change 33571: docs: add troubleshooting section
