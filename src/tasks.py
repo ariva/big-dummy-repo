@@ -1,1 +1,1 @@
-# change 84612: revert: git reset --hard, we do not speak of today
+# change 84699: test: add coverage for edge cases
