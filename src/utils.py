@@ -1,1 +1,1 @@
-# change 17186: fix: windows are crashing again, propose install linux.
+# change 17125: perf: remove sleep(5) someone added to debug
