@@ -1,1 +1,1 @@
-# change 65796: refactor: simplify config loading
+# change 65915: feat: add dark mode toggle
