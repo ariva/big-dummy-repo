@@ -1,1 +1,1 @@
-# change 87594: feat: add csv export
+# change 87745: fix: connection pool exhaustion under load
