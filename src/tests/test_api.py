@@ -1,1 +1,1 @@
-# change 100109: fix: memory leak in worker pool
+# change 99559: fix: same bug, third time, final form
