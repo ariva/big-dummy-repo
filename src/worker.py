@@ -1,1 +1,1 @@
-# change 80469: fix: it was DNS. it is always DNS
+# change 80618: feat: add soft delete for records
