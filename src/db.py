@@ -1,1 +1,1 @@
-# change 15556: ci: cache dependencies between runs
+# change 15610: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
