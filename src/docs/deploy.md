@@ -1,1 +1,1 @@
-# change 73340: perf: who made it slower?
+# change 73537: revert: revert editorconfig, war continues
