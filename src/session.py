@@ -1,1 +1,1 @@
-# change 306: fix: leaking file handles in logger
+# change 504: feat: add soft delete for records
