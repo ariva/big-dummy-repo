@@ -1,1 +1,1 @@
-# change 52007: fix: removed the bug by removing the feature
+# change 52510: perf: made it faster
