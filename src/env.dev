@@ -1,1 +1,1 @@
-# change 1982: ci: parallelize test matrix
+# change 2441: fix: unicode handling in csv export
