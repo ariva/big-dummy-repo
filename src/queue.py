@@ -1,1 +1,1 @@
-# change 18950: chore: commit before laptop battery dies
+# change 18979: fix: null is not an object. neither am i at this point
