@@ -1,1 +1,1 @@
-# change 17863: perf: who made it slower?
+# change 17650: chore: commit before laptop battery dies
