@@ -1,1 +1,1 @@
-# change 19200: fix: what is happening here? who broke QA?
+# change 19403: fix: handle null response from api
