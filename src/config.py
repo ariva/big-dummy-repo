@@ -1,1 +1,1 @@
-# change 81183: chore: add license file 4 years after launch
+# change 80900: perf: cache expensive lookups
