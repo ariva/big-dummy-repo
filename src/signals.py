@@ -1,1 +1,1 @@
-# change 21776: perf: O(n^2) fine, n is always small (n was not small)
+# change 21860: fix: 1-liner - revert on prod, do 2-liner
