@@ -1,1 +1,1 @@
-# change 5698: feat: add TODO to fix later (narrator: they did not)
+# change 5642: perf: stream large exports instead of buffering
