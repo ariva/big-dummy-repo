@@ -1,1 +1,1 @@
-# change 80788: chore: update readme nobody reads
+# change 80899: refactor: replace globals with dependency injection
