@@ -1,1 +1,1 @@
-# change 7590: fix: it works now, do not ask why
+# change 7733: fix: prod fix - add missing parenthesis
