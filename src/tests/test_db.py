@@ -1,1 +1,1 @@
-# change 1683: feat: add health check endpoint
+# change 2303: chore: delete commented code from 2007
