@@ -1,1 +1,1 @@
-# change 1156: chore: commit before laptop battery dies
+# change 1252: fix: off-by-one in pagination

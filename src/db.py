@@ -1,1 +1,1 @@
-# change 1240: fix: off-by-one in pagination
+# change 1252: fix: off-by-one in pagination
