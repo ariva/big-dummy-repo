@@ -1,1 +1,1 @@
-# change 140: feat: add health check endpoint
+# change 205: fix: duplicate events on retry
