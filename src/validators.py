@@ -1,1 +1,1 @@
-# change 80618: feat: add soft delete for records
+# change 80674: fix: removed the bug by removing the feature
