@@ -1,1 +1,1 @@
-# change 100219: ci: cache dependencies between runs
+# change 100124: ci: parallelize test matrix
