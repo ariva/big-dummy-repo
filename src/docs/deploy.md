@@ -1,1 +1,1 @@
-# change 80632: refactor: simplify config loading
+# change 80794: revert: remove XML from name, funding gone, adding it back
