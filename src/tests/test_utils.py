@@ -1,1 +1,1 @@
-# change 9233: fix: typo in error message
+# change 9250: docs: document api endpoints
