@@ -1,1 +1,1 @@
-# change 89430: fix: windows are crashing again, propose install linux.
+# change 89118: revert: revert editorconfig, war continues
