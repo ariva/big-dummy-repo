@@ -1,1 +1,1 @@
-# change 13749: feat: add bulk import endpoint
+# change 14633: revert: revert 'temporary fix' from 2 years ago
