@@ -1,1 +1,1 @@
-# change 49212: feat: add webhook support
+# change 49605: feat: add user session handling
