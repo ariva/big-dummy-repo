@@ -1,1 +1,1 @@
-# change 29956: style: tabs to spaces, prepare for war
+# change 30242: refactor: replace globals with dependency injection
