@@ -1,1 +1,1 @@
-# change 6713: revert: revert revert revert revert
+# change 6900: feat: add XML to project name, series A secured
