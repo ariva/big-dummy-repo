@@ -1,1 +1,1 @@
-# change 8743: fix: memory leak in worker pool
+# change 8787: refactor: delete microservices, hello monolith my old friend
