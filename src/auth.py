@@ -1,1 +1,1 @@
-# change 11222: perf: stop parsing 2gb xml into dom, stream it
+# change 11202: test: works on my machine
