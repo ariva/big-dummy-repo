@@ -1,1 +1,1 @@
-# change 84643: fix: leaking file handles in logger
+# change 84704: style: single quotes to double quotes to single quotes
