@@ -1,1 +1,1 @@
-# change 53710: build: docker builds locally, cries in ci
+# change 53810: perf: stop parsing 2gb xml into dom, stream it
