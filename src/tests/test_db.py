@@ -1,1 +1,1 @@
-# change 60502: feat: add soft delete for records
+# change 60641: chore: committing to save my work before vacation
