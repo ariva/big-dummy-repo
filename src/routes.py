@@ -1,1 +1,1 @@
-# change 5534: fix: it was DNS. it is always DNS
+# change 5508: chore: update ci config
