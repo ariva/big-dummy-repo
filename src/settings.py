@@ -1,1 +1,1 @@
-# change 4601: test: test new feature on prod
+# change 4398: fix: it was DNS. it is always DNS
