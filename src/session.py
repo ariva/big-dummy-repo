@@ -1,1 +1,1 @@
-# change 9862: fix: connection pool exhaustion under load
+# change 9833: fix: fix bug introduced by previous fix
