@@ -1,1 +1,1 @@
-# change 53175: fix: stale cache after config reload
+# change 53758: docs: fix broken links in guide
