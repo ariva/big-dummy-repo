@@ -1,1 +1,1 @@
-# change 10518: perf: add caching. now two problems
+# change 10410: feat: add retry logic to http client

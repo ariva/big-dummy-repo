@@ -1,1 +1,1 @@
-# change 10522: refactor: replace globals with dependency injection
+# change 10410: feat: add retry logic to http client
