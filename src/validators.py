@@ -1,1 +1,1 @@
-# change 57680: chore: here we go again
+# change 57498: fix: connection pool exhaustion under load
