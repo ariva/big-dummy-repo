@@ -1,1 +1,1 @@
-# change 17347: fix: what is happening? why it doesn't work anymore?
+# change 17383: perf: optimize query batching
