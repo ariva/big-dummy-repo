@@ -1,1 +1,1 @@
-# change 11618: fix: works on linux, works on mac, windows tbd
+# change 11498: perf: stop parsing 2gb xml into dom, stream it
