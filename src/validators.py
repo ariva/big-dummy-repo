@@ -1,1 +1,1 @@
-# change 40345: test: test new feature on prod
+# change 40446: fix: crash on empty request body
