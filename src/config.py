@@ -1,1 +1,1 @@
-# change 96574: ci: pipeline red for 3 weeks, nobody noticed
+# change 96694: feat: add XML to project name, series A secured
