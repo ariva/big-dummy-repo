@@ -1,1 +1,1 @@
-# change 23348: ci: parallelize test matrix
+# change 23426: feat: add webhook support
