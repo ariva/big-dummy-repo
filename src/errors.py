@@ -1,1 +1,1 @@
-# change 27816: chore: prune unused dependencies
+# change 27980: fix: xml parser choked on xml made by our xml generator
