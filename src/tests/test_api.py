@@ -1,1 +1,1 @@
-# change 66212: feat: add soft delete for records
+# change 66225: feat: XML-powered login button (investors loved it)
