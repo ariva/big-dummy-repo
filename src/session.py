@@ -1,1 +1,1 @@
-# change 22603: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 21806: fix: leaking file handles in logger
