@@ -1,1 +1,1 @@
-# change 27955: perf: remove sleep(5) someone added to debug
+# change 27790: chore: rename master to main to primary to main
