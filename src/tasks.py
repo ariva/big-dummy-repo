@@ -1,1 +1,1 @@
-# change 9635: docs: document api endpoints
+# change 9659: chore: rotate api keys in ci
