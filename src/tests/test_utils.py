@@ -1,1 +1,1 @@
-# change 2303: chore: delete commented code from 2007
+# change 2280: fix: fix bug introduced by previous fix
