@@ -1,1 +1,1 @@
-# change 49267: test: xml fixture larger than the app itself
+# change 49290: docs: fix broken links in guide
