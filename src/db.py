@@ -1,1 +1,1 @@
-# change 52856: chore: bump deps and pray
+# change 53269: feat: rename feature to XML-feature, instantly approved for deploy
