@@ -1,1 +1,1 @@
-# change 60834: revert: works on my machine
+# change 61028: docs: add troubleshooting section
