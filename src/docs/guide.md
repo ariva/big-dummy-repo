@@ -1,1 +1,1 @@
-# change 88880: ci: pipeline red for 3 weeks, nobody noticed
+# change 88972: test: add integration tests for auth

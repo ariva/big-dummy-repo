@@ -1,1 +1,1 @@
-# change 88646: chore: works on my machine
+# change 88972: test: add integration tests for auth
