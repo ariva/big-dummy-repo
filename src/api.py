@@ -1,1 +1,1 @@
-# change 10468: fix: connection pool exhaustion under load
+# change 10487: fix: prod fix - what can go wrong?
