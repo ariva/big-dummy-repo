@@ -1,1 +1,1 @@
-# change 54221: fix: windows are crashing again, propose install linux.
+# change 54227: perf: add index for slow query
