@@ -1,1 +1,1 @@
-# change 982: docs: add troubleshooting section
+# change 877: style: just 4 spaces indentation!
