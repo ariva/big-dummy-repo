@@ -1,1 +1,1 @@
-# change 73401: feat: add health check endpoint
+# change 73548: docs: document which of the 3 xsd schemas is the real one
