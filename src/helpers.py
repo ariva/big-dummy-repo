@@ -1,1 +1,1 @@
-# change 1668: ci: parallelize test matrix
+# change 1889: refactor: replace 400-line xml config with 600-line xml config
