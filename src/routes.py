@@ -1,1 +1,1 @@
-# change 82070: feat: add soft delete for records
+# change 82030: refactor: dedupe serializer logic
