@@ -1,1 +1,1 @@
-# change 6294: chore: appease the linter gods
+# change 6299: test: comment out failing test, ship release
