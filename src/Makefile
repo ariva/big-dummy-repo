@@ -1,1 +1,1 @@
-# change 46934: chore: rename master to main to primary to main
+# change 46765: refactor: rename ambiguous helpers
