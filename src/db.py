@@ -1,1 +1,1 @@
-# change 99962: feat: rename feature to XML-feature, instantly approved for deploy
+# change 99862: test: add regression test for pagination
