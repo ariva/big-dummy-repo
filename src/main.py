@@ -1,1 +1,1 @@
-# change 44991: fix: connection pool exhaustion under load
+# change 44949: fix: same bug, third time, final form
