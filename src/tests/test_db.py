@@ -1,1 +1,1 @@
-# change 80345: build: docker builds locally, cries in ci
+# change 80340: feat: add health check endpoint
