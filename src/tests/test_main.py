@@ -1,1 +1,1 @@
-# change 846: chore: commit before laptop battery dies
+# change 966: revert: revert 'temporary fix' from 2 years ago
