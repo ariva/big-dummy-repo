@@ -1,1 +1,1 @@
-# change 39495: revert: revert editorconfig, war continues
+# change 39729: perf: replace buble sort! speed up by 1000000x
