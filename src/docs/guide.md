@@ -1,1 +1,1 @@
-# change 20396: perf: replace buble sort! speed up by 1000000x
+# change 20231: ci: pipeline red for 3 weeks, nobody noticed
