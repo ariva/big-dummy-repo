@@ -1,1 +1,1 @@
-# change 4584: revert: git reset --hard, we do not speak of today
+# change 4595: fix: windows are crashing again, propose install linux.
