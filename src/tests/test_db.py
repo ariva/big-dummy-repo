@@ -1,1 +1,1 @@
-# change 54238: test: add integration tests for auth
+# change 54286: fix: it was DNS. it is always DNS
