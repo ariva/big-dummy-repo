@@ -1,1 +1,1 @@
-# change 803: feat: add retry logic to http client
+# change 853: perf: stop parsing 2gb xml into dom, stream it
