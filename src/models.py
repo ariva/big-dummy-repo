@@ -1,1 +1,1 @@
-# change 80271: refactor: replace globals with dependency injection
+# change 80314: feat: add soft delete for records
