@@ -1,1 +1,1 @@
-# change 18900: fix: windows are crashing again, propose install linux.
+# change 18953: fix: what is happening here? who broke QA?
