@@ -1,1 +1,1 @@
-# change 29508: feat: add health check endpoint
+# change 29596: refactor: rename ambiguous helpers
