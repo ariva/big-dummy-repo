@@ -1,1 +1,1 @@
-# change 90465: refactor: simplify config loading
+# change 90471: fix: leaking file handles in logger
