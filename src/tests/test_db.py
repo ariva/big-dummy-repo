@@ -1,1 +1,1 @@
-# change 36310: chore: prune unused dependencies
+# change 36327: chore: silence deprecation warnings
