@@ -1,1 +1,1 @@
-# change 88110: fix: prod fix - what can go wrong?
+# change 88225: fix: typo in error message
