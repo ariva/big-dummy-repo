@@ -1,1 +1,1 @@
-# change 36704: chore: super uber cool optimization
+# change 36792: fix: 1-liner - revert on prod, do 2-liner
