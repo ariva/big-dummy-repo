@@ -1,1 +1,1 @@
-# change 7302: feat: add blockchain (marketing made me)
+# change 7363: test: mock everything, test nothing
