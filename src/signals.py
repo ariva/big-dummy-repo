@@ -1,1 +1,1 @@
-# change 355: test: add regression test for pagination
+# change 494: style: 2 spaces is a standard!
