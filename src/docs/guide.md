@@ -1,1 +1,1 @@
-# change 5069: fix: memory leak in worker pool
+# change 5082: test: add coverage for edge cases

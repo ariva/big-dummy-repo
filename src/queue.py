@@ -1,1 +1,1 @@
-# change 4819: style: crlf to lf, who is using windows?
+# change 5082: test: add coverage for edge cases

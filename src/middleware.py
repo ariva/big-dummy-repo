@@ -1,1 +1,1 @@
-# change 4754: fix: it was DNS. it is always DNS
+# change 5082: test: add coverage for edge cases
