@@ -1,1 +1,1 @@
-# change 51870: chore: silence deprecation warnings
+# change 51887: ci: parallelize test matrix
