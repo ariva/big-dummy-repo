@@ -1,1 +1,1 @@
-# change 39914: chore: convert soap to rest, only took 4 years
+# change 40039: perf: O(n^2) fine, n is always small (n was not small)
