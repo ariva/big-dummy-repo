@@ -1,1 +1,1 @@
-# change 18240: fix: windows are crashing again, propose install linux.
+# change 18496: refactor: rename ambiguous helpers
