@@ -1,1 +1,1 @@
-# change 49671: chore: add editorconfig to end the indentation war
+# change 49702: refactor: replace 400-line xml config with 600-line xml config
