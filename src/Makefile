@@ -1,1 +1,1 @@
-# change 4648: feat: add button nobody asked for
+# change 4095: revert: remove XML from name, funding gone, adding it back
