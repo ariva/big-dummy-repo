@@ -1,1 +1,1 @@
-# change 58124: chore: silence deprecation warnings
+# change 58214: perf: add index for slow query
