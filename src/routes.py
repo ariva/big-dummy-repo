@@ -1,1 +1,1 @@
-# change 13598: feat: add retry logic to http client
+# change 13741: refactor: dedupe serializer logic
