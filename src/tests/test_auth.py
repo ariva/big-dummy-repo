@@ -1,1 +1,1 @@
-# change 87868: build: docker builds locally, cries in ci
+# change 87488: docs: document the workaround for the workaround
