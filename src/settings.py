@@ -1,1 +1,1 @@
-# change 2172: test: test new feature on prod
+# change 2280: fix: fix bug introduced by previous fix
