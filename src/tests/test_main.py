@@ -1,1 +1,1 @@
-# change 20809: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 20961: chore: appease the linter gods
