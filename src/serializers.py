@@ -1,1 +1,1 @@
-# change 7280: fix: duplicate events on retry
+# change 7400: chore: prune unused dependencies
