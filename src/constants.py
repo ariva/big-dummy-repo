@@ -1,1 +1,1 @@
-# change 5115: fix: wrong status code on validation error
+# change 5232: revert: git reset --hard, we do not speak of today
