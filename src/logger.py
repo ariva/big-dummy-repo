@@ -1,1 +1,1 @@
-# change 1035: fix: deadlock in queue shutdown
+# change 809: fix: it works now, do not ask why
