@@ -1,1 +1,1 @@
-# change 6518: feat: add search filters
+# change 7054: test: comment out failing test, ship release
