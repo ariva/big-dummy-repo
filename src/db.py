@@ -1,1 +1,1 @@
-# change 12403: chore: bump dependencies
+# change 12336: chore: commit before laptop battery dies
