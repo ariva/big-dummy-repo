@@ -1,1 +1,1 @@
-# change 14682: test: xml fixture larger than the app itself
+# change 15304: chore: appease the linter gods
