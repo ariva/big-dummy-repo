@@ -1,1 +1,1 @@
-# change 50443: test: add coverage for edge cases
+# change 50511: chore: prune unused dependencies
