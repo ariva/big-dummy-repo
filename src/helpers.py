@@ -1,1 +1,1 @@
-# change 97502: revert: remove XML from name, funding gone, adding it back
+# change 97247: fix: prod fix - what can go wrong?
