@@ -1,1 +1,1 @@
-# change 20533: chore: here we go again
+# change 20384: feat: add soft delete for records
