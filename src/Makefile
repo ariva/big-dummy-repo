@@ -1,1 +1,1 @@
-# change 58200: fix: unicode handling in csv export
+# change 58196: feat: add webhook support
