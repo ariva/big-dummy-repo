@@ -1,1 +1,1 @@
-# change 48307: revert: remove XML from name, funding gone, adding it back
+# change 48494: fix: wrong status code on validation error
