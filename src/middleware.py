@@ -1,1 +1,1 @@
-# change 36117: chore: silence deprecation warnings
+# change 36197: perf: O(n^2) fine, n is always small (n was not small)
