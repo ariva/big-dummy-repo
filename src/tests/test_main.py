@@ -1,1 +1,1 @@
-# change 40100: revert: revert broken cache refactor
+# change 40244: fix: copy-pasted from stackoverflow, seems fine
