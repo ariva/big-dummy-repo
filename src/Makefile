@@ -1,1 +1,1 @@
-# change 3301: fix: leaking file handles in logger
+# change 3483: fix: worked in the demo, broke in prod, classic
