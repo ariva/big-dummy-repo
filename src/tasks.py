@@ -1,1 +1,1 @@
-# change 51433: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 51960: chore: works on my machine
