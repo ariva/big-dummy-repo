@@ -1,1 +1,1 @@
-# change 42814: style: no spaces!!! tabs forever
+# change 43020: refactor: rename manager to handler to service
