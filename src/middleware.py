@@ -1,1 +1,1 @@
-# change 70628: revert: revert broken cache refactor
+# change 71268: fix: handle null response from api
