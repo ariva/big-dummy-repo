@@ -1,1 +1,1 @@
-# change 68064: chore: add editorconfig to end the indentation war
+# change 67926: feat: add loading spinner to hide slowness
