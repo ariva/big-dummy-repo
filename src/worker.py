@@ -1,1 +1,1 @@
-# change 69310: feat: add XML to project name, series A secured
+# change 69589: perf: replace buble sort! speed up by 1000000x
