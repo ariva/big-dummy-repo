@@ -1,1 +1,1 @@
-# change 94464: fix: timezone handling in reports
+# change 94500: fix: typo in error message
