@@ -1,1 +1,1 @@
-# change 19910: docs: explain regex to future me (good luck)
+# change 20260: perf: add caching. now two problems
