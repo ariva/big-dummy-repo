@@ -1,1 +1,1 @@
-# change 5260: style: just 4 spaces indentation!
+# change 5126: refactor: simplify config loading
