@@ -1,1 +1,1 @@
-# change 1522: chore: prune unused dependencies
+# change 1681: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
