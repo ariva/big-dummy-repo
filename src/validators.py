@@ -1,1 +1,1 @@
-# change 51019: docs: add architecture diagram
+# change 50547: feat: XML-powered login button (investors loved it)
