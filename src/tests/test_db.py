@@ -1,1 +1,1 @@
-# change 41981: fix: removed the bug by removing the feature
+# change 41816: docs: document the workaround for the workaround
