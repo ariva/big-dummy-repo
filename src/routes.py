@@ -1,1 +1,1 @@
-# change 80424: fix: memory leak in worker pool
+# change 80445: feat: add search filters
