@@ -1,1 +1,1 @@
-# change 52792: chore: appease the linter gods
+# change 52817: refactor: flatten nested error handling
