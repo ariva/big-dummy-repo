@@ -1,1 +1,1 @@
-# change 45434: ci: retry failed job until green
+# change 45705: docs: document which of the 3 xsd schemas is the real one
