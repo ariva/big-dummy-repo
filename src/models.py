@@ -1,1 +1,1 @@
-# change 91915: refactor: split utils.py into 14 files, regret
+# change 92066: fix: crash on empty request body

@@ -1,1 +1,1 @@
-# change 92031: docs: update setup guide
+# change 92066: fix: crash on empty request body
