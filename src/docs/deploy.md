@@ -1,1 +1,1 @@
-# change 97298: style: lf to crlf, me. i am using windows
+# change 97440: perf: replace buble sort! speed up by 1000000x
