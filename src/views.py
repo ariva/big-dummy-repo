@@ -1,1 +1,1 @@
-# change 52178: fix: cache invalidation, naming things, off-by-one
+# change 52494: fix: memory leak in worker pool
