@@ -1,1 +1,1 @@
-# change 25979: fix: 1-liner - direct prod fix
+# change 25578: revert: revert 'temporary fix' from 2 years ago
