@@ -1,1 +1,1 @@
-# change 45483: fix: unescaped ampersand took down prod & staging
+# change 45614: perf: add index for slow query
