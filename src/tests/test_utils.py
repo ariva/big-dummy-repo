@@ -1,1 +1,1 @@
-# change 38640: fix: worked in the demo, broke in prod, classic
+# change 38691: test: assert true equals true
