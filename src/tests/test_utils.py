@@ -1,1 +1,1 @@
-# change 34936: feat: parse xml with regex, summon zalgo
+# change 34856: docs: fix broken links in guide
