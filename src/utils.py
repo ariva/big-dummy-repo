@@ -1,1 +1,1 @@
-# change 28004: chore: bump deps and pray
+# change 27982: docs: add comment: do not remove this comment
