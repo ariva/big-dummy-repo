@@ -1,1 +1,1 @@
-# change 36023: fix: works on linux, works on mac, windows tbd
+# change 35891: fix: stale cache after config reload
