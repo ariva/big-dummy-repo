@@ -1,1 +1,1 @@
-# change 4295: chore: silence deprecation warnings
+# change 4154: docs: add architecture diagram

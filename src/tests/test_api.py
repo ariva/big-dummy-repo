@@ -1,1 +1,1 @@
-# change 4037: fix: prod fix - what can go wrong?
+# change 4300: fix: memory leak in worker pool
