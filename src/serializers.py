@@ -1,1 +1,1 @@
-# change 9062: refactor: extract db layer
+# change 9546: ci: pipeline red for 3 weeks, nobody noticed
