@@ -1,1 +1,1 @@
-# change 25519: chore: test on UAT
+# change 25577: docs: add troubleshooting section
