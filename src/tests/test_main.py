@@ -1,1 +1,1 @@
-# change 25276: feat: add input validation
+# change 25211: revert: git reset --hard, we do not speak of today
