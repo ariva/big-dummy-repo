@@ -1,1 +1,1 @@
-# change 35928: perf: add index for slow query
+# change 35891: fix: stale cache after config reload
