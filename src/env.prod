@@ -1,1 +1,1 @@
-# change 100788: chore: rotate api keys in ci
+# change 100886: chore: gitignore .DS_Store for the 5th time
