@@ -1,1 +1,1 @@
-# change 1498: feat: add AI because investors asked
+# change 1712: test: comment out failing test, ship release
