@@ -1,1 +1,1 @@
-# change 90608: fix: cache invalidation, naming things, off-by-one
+# change 90607: chore: bump dependencies
