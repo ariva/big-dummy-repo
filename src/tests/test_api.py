@@ -1,1 +1,1 @@
-# change 80314: feat: add soft delete for records
+# change 80329: docs: document api endpoints
