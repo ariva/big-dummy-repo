@@ -1,1 +1,1 @@
-# change 60657: fix: leaking file handles in logger
+# change 61006: fix: windows are crashing again, propose install linux.
