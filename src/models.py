@@ -1,1 +1,1 @@
-# change 51: style: just 4 spaces indentation!
+# change 69: test: add regression test for pagination
