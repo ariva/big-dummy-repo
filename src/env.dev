@@ -1,1 +1,1 @@
-# change 80887: fix: wrong status code on validation error
+# change 80992: feat: XML-powered login button (investors loved it)
