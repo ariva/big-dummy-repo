@@ -1,1 +1,1 @@
-# change 95104: test: increase timeout until test passes
+# change 95251: docs: update setup guide
