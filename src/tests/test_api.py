@@ -1,1 +1,1 @@
-# change 56735: style: just 4 spaces indentation!
+# change 57027: feat: add soft delete for records
