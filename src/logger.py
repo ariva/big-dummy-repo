@@ -1,1 +1,1 @@
-# change 12083: build: delete node_modules, download internet again
+# change 12194: fix: deadlock in queue shutdown
