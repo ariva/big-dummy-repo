@@ -1,1 +1,1 @@
-# change 9339: docs: update setup guide
+# change 9370: fix: same bug, third time, final form
