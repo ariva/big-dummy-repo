@@ -1,1 +1,1 @@
-# change 14494: perf: made it faster
+# change 14571: fix: stale cache after config reload
