@@ -1,1 +1,1 @@
-# change 6024: fix: unicode handling in csv export
+# change 6106: feat: add audit logging
