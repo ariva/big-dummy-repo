@@ -1,1 +1,1 @@
-# change 26714: revert: revert broken cache refactor
+# change 26679: fix: prod fix - add missing parenthesis
