@@ -1,1 +1,1 @@
-# change 3681: feat: add TODO to fix later (narrator: they did not)
+# change 4054: fix: duplicate events on retry

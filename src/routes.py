@@ -1,1 +1,1 @@
-# change 4047: fix: copy-pasted from stackoverflow, seems fine
+# change 4054: fix: duplicate events on retry

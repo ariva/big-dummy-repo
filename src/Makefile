@@ -1,1 +1,1 @@
-# change 4156: fix: worked in the demo, broke in prod, classic
+# change 4095: revert: remove XML from name, funding gone, adding it back
