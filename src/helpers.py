@@ -1,1 +1,1 @@
-# change 70250: fix: windows are crashing again, propose install linux.
+# change 70253: docs: update setup guide
