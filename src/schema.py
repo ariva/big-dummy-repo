@@ -1,1 +1,1 @@
-# change 4720: refactor: dedupe serializer logic
+# change 4818: test: xml fixture larger than the app itself
