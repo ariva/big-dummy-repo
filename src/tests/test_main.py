@@ -1,1 +1,1 @@
-# change 52575: docs: document the workaround for the workaround
+# change 52538: feat: parse xml with regex, summon zalgo
