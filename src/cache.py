@@ -1,1 +1,1 @@
-# change 76677: perf: stream large exports instead of buffering
+# change 76793: chore: gitignore .DS_Store for the 5th time
