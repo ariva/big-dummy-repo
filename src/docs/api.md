@@ -1,1 +1,1 @@
-# change 9009: fix: handle null response from api
+# change 8809: fix: xml parser choked on xml made by our xml generator
