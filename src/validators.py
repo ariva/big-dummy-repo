@@ -1,1 +1,1 @@
-# change 25882: feat: parse xml with regex, summon zalgo
+# change 26054: fix: worked in the demo, broke in prod, classic
