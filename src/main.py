@@ -1,1 +1,1 @@
-# change 18817: feat: add audit logging
+# change 19077: refactor: rename ambiguous helpers
