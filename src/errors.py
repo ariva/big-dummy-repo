@@ -1,1 +1,1 @@
-# change 8731: chore: rotate api keys in ci
+# change 8759: feat: add user session handling
