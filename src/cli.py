@@ -1,1 +1,1 @@
-# change 2938: chore: super uber cool optimization
+# change 2924: perf: cache expensive lookups
