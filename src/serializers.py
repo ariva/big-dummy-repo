@@ -1,1 +1,1 @@
-# change 12347: perf: made it faster 100x
+# change 12378: fix: fix bug introduced by previous fix
