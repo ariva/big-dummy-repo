@@ -1,1 +1,1 @@
-# change 911: feat: add retry logic to http client
+# change 929: test: add integration tests for auth
