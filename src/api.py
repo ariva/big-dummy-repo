@@ -1,1 +1,1 @@
-# change 44691: test: add coverage for edge cases
+# change 44693: chore: prune unused dependencies
