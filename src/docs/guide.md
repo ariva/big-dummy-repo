@@ -1,1 +1,1 @@
-# change 6150: test: works on my machine
+# change 6220: refactor: rename ambiguous helpers
