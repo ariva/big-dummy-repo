@@ -1,1 +1,1 @@
-# change 46265: perf: cache expensive lookups
+# change 46521: chore: add license file 4 years after launch
