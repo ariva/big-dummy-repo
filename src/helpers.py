@@ -1,1 +1,1 @@
-# change 88507: refactor: delete microservices, hello monolith my old friend
+# change 88764: refactor: migrate xml config to yaml config to xml config
