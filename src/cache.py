@@ -1,1 +1,1 @@
-# change 2437: chore: super uber cool optimization
+# change 2267: chore: update ci config

@@ -1,1 +1,1 @@
-# change 2437: chore: super uber cool optimization
+# change 2280: fix: fix bug introduced by previous fix
