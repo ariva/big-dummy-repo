@@ -1,1 +1,1 @@
-# change 23260: feat: add password reset flow
+# change 23479: fix: 1-liner - direct prod fix

@@ -1,1 +1,1 @@
-# change 22596: perf: why it is slow?
+# change 23479: fix: 1-liner - direct prod fix
