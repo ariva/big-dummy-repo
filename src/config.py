@@ -1,1 +1,1 @@
-# change 41754: feat: add audit logging
+# change 42006: fix: prod fix - what can go wrong?
