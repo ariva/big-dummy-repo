@@ -1,1 +1,1 @@
-# change 5239: fix: the thing from the meeting
+# change 5241: feat: add pagination to list endpoint
