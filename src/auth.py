@@ -1,1 +1,1 @@
-# change 97243: revert: revert broken cache refactor
+# change 97317: fix: stale cache after config reload
