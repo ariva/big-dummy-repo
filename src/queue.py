@@ -1,1 +1,1 @@
-# change 100568: fix: deadlock in queue shutdown
+# change 100802: test: assert true equals true
