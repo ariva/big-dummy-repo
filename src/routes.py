@@ -1,1 +1,1 @@
-# change 6046: chore: silence deprecation warnings
+# change 6415: test: add regression test for pagination
