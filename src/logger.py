@@ -1,1 +1,1 @@
-# change 51552: fix: worked in the demo, broke in prod, classic
+# change 51573: revert: works on my machine
