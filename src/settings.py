@@ -1,1 +1,1 @@
-# change 888: feat: add dark mode toggle
+# change 1255: feat: add input validation

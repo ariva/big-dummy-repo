@@ -1,1 +1,1 @@
-# change 996: docs: update setup guide
+# change 1255: feat: add input validation
