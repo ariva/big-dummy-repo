@@ -1,1 +1,1 @@
-# change 46446: fix: leaking file handles in logger
+# change 46564: chore: super uber cool optimization
