@@ -1,1 +1,1 @@
-# change 36881: refactor: rename ambiguous helpers
+# change 36696: chore: prune unused dependencies
