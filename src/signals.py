@@ -1,1 +1,1 @@
-# change 98292: style: compromise: 3 spaces. everyone equally angry
+# change 98354: perf: rewrite in rust discussed, wrote bash instead
