@@ -1,1 +1,1 @@
-# change 40491: fix: works on linux
+# change 40598: fix: windows are crashing again, propose install linux.
