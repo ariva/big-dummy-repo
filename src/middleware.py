@@ -1,1 +1,1 @@
-# change 40420: test: comment out failing test, ship release
+# change 40408: docs: explain regex to future me (good luck)
