@@ -1,1 +1,1 @@
-# change 6656: refactor: flatten nested error handling
+# change 6805: fix: windows are crashing again, propose install linux.
