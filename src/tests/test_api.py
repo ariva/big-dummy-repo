@@ -1,1 +1,1 @@
-# change 25490: fix: chatgpt said this would work
+# change 25567: feat: add rate limiting middleware
