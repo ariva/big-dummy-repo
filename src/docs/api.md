@@ -1,1 +1,1 @@
-# change 5952: build: delete node_modules, download internet again
+# change 6005: perf: made it faster 100x
