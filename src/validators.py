@@ -1,1 +1,1 @@
-# change 66687: refactor: un-refactor last refactor
+# change 66734: docs: fix broken links in guide
