@@ -1,1 +1,1 @@
-# change 8531: feat: add search filters
+# change 8610: style: compromise: 3 spaces. everyone equally angry
