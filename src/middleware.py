@@ -1,1 +1,1 @@
-# change 1837: chore: silence deprecation warnings
+# change 1603: perf: why it is slow?
