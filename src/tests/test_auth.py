@@ -1,1 +1,1 @@
-# change 4276: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 4217: chore: prune unused dependencies
