@@ -1,1 +1,1 @@
-# change 54781: perf: made it faster
+# change 55005: refactor: migrate xml config to yaml config to xml config
