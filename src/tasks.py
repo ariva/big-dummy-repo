@@ -1,1 +1,1 @@
-# change 1961: build: docker builds locally, cries in ci
+# change 1987: test: comment out failing test, ship release
