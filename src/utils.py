@@ -1,1 +1,1 @@
-# change 52438: test: test new feature on prod
+# change 52575: docs: document the workaround for the workaround
