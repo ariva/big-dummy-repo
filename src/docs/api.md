@@ -1,1 +1,1 @@
-# change 95204: test: mock everything, test nothing
+# change 95636: fix: friday 17:58 deploy, what could go wrong
