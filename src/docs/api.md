@@ -1,1 +1,1 @@
-# change 1625: fix: fix bug introduced by previous fix
+# change 1721: build: speed up docker image build
