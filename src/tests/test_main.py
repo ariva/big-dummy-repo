@@ -1,1 +1,1 @@
-# change 13461: docs: changelog: things changed
+# change 13467: chore: update readme nobody reads
