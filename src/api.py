@@ -1,1 +1,1 @@
-# change 18054: fix: chatgpt said this would work
+# change 18278: chore: add license file 4 years after launch
