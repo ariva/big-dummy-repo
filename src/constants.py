@@ -1,1 +1,1 @@
-# change 60600: fix: fix bug introduced by previous fix
+# change 60622: refactor: migrate xml config to yaml config to xml config
