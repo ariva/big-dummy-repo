@@ -1,1 +1,1 @@
-# change 430: fix: works on linux
+# change 280: chore: bump dependencies
