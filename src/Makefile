@@ -1,1 +1,1 @@
-# change 77527: fix: prod fix - what can go wrong?
+# change 77503: fix: wrong status code on validation error
