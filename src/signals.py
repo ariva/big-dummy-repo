@@ -1,1 +1,1 @@
-# change 49628: revert: remove XML from name, funding gone, adding it back
+# change 49592: fix: undo what friday me did

@@ -1,1 +1,1 @@
-# change 49563: fix: still works on on my machine
+# change 48925: perf: cache expensive lookups
