@@ -1,1 +1,1 @@
-# change 2084: fix: works on linux
+# change 1974: fix: cache invalidation, naming things, off-by-one
