@@ -1,1 +1,1 @@
-# change 80536: build: pin python version
+# change 80498: fix: handle null response from api
