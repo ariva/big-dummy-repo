@@ -1,1 +1,1 @@
-# change 100405: docs: document api endpoints
+# change 100623: chore: rotate api keys in ci
