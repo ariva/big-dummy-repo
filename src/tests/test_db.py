@@ -1,1 +1,1 @@
-# change 31661: docs: add troubleshooting section
+# change 32141: test: add integration tests for auth
