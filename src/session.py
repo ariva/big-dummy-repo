@@ -1,1 +1,1 @@
-# change 36813: revert: revert revert revert revert
+# change 36436: fix: handle null response from api
