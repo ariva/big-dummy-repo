@@ -1,1 +1,1 @@
-# change 452: feat: add dark mode toggle
+# change 540: build: speed up docker image build
