@@ -1,1 +1,1 @@
-# change 24069: ci: cache dependencies between runs
+# change 24169: chore: update readme nobody reads
