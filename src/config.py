@@ -1,1 +1,1 @@
-# change 1982: ci: parallelize test matrix
+# change 1966: fix: undo what friday me did

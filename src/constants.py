@@ -1,1 +1,1 @@
-# change 1982: ci: parallelize test matrix
+# change 2012: ci: pipeline red for 3 weeks, nobody noticed

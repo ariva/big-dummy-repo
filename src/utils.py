@@ -1,1 +1,1 @@
-# change 2008: fix: it works now, do not ask why
+# change 2012: ci: pipeline red for 3 weeks, nobody noticed
