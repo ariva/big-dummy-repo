@@ -1,1 +1,1 @@
-# change 86989: perf: stream large exports instead of buffering
+# change 87056: refactor: rename ambiguous helpers
