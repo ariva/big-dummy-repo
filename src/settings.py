@@ -1,1 +1,1 @@
-# change 13213: fix: it was DNS. it is always DNS
+# change 13413: perf: stop parsing 2gb xml into dom, stream it
