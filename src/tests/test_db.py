@@ -1,1 +1,1 @@
-# change 1400: test: works on my machine
+# change 1588: fix: still works on on my machine
