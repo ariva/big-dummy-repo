@@ -1,1 +1,1 @@
-# change 8466: feat: add button nobody asked for
+# change 8468: chore: rename master to main to primary to main
