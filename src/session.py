@@ -1,1 +1,1 @@
-# change 2891: perf: who made it slower?
+# change 2939: fix: race condition in cache refresh
