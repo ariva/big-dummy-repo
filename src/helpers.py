@@ -1,1 +1,1 @@
-# change 10442: refactor: extract db layer
+# change 10580: feat: add TODO to fix later (narrator: they did not)
