@@ -1,1 +1,1 @@
-# change 2846: ci: parallelize test matrix
+# change 2610: feat: add rate limiting middleware

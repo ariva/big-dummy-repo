@@ -1,1 +1,1 @@
-# change 2846: ci: parallelize test matrix
+# change 2979: feat: add audit logging
