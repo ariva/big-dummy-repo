@@ -1,1 +1,1 @@
-# change 88816: perf: add index for slow query
+# change 88966: feat: add button nobody asked for
