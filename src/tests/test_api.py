@@ -1,1 +1,1 @@
-# change 23571: fix: wrong status code on validation error
+# change 23486: style: 2 spaces is a standard!
