@@ -1,1 +1,1 @@
-# change 27111: chore: super uber cool optimization
+# change 26786: fix: removed the bug by removing the feature
