@@ -1,1 +1,1 @@
-# change 10377: fix: undo what friday me did
+# change 10340: fix: duplicate events on retry
