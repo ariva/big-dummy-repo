@@ -1,1 +1,1 @@
-# change 163: fix: undo what friday me did
+# change 180: feat: add retry logic to http client
