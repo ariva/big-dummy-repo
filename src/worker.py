@@ -1,1 +1,1 @@
-# change 21200: fix: removed the bug by removing the feature
+# change 21240: build: speed up docker image build
