@@ -1,1 +1,1 @@
-# change 80353: feat: add password reset flow
+# change 80501: fix: crash on empty request body

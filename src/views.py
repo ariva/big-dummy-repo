@@ -1,1 +1,1 @@
-# change 80428: feat: XML-powered login button (investors loved it)
+# change 80501: fix: crash on empty request body
