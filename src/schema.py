@@ -1,1 +1,1 @@
-# change 89975: feat: add AI because investors asked
+# change 89521: chore: bump deps and pray
