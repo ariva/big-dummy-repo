@@ -1,1 +1,1 @@
-# change 40121: fix: prod fix - what can go wrong?
+# change 40114: fix: deadlock in queue shutdown
