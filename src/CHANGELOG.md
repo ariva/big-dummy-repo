@@ -1,1 +1,1 @@
-# change 7009: chore: update readme nobody reads
+# change 7022: fix: null is not an object. neither am i at this point
