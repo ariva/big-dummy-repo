@@ -1,1 +1,1 @@
-# change 88010: fix: prod fix - what can go wrong?
+# change 87423: docs: fix broken links in guide
