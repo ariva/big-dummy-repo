@@ -1,1 +1,1 @@
-# change 68456: refactor: split api handlers
+# change 68464: style: semicolons back on. we are not animals
