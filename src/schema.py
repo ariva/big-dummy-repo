@@ -1,1 +1,1 @@
-# change 90730: fix: same bug, third time, final form
+# change 90580: feat: add bulk import endpoint
