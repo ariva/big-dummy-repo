@@ -1,1 +1,1 @@
-# change 3476: feat: add search filters
+# change 3501: feat: add loading spinner to hide slowness
