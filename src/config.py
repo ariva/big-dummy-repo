@@ -1,1 +1,1 @@
-# change 530: perf: add caching. now two problems
+# change 637: fix: windows are crashing again, propose install linux.
