@@ -1,1 +1,1 @@
-# change 8020: fix: race condition in cache refresh
+# change 8052: refactor: extract db layer
