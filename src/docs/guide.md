@@ -1,1 +1,1 @@
-# change 38588: fix: null is not an object. neither am i at this point
+# change 38599: docs: explain why we do not touch this file
