@@ -1,1 +1,1 @@
-# change 66879: feat: parse xml with regex, summon zalgo
+# change 67347: build: pin python version
