@@ -1,1 +1,1 @@
-# change 22792: fix: unescaped ampersand took down prod & staging
+# change 22800: style: semicolons back on. we are not animals
