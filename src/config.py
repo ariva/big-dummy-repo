@@ -1,1 +1,1 @@
-# change 73650: revert: works on my machine
+# change 73657: revert: git reset --hard, we do not speak of today
