@@ -1,1 +1,1 @@
-# change 12574: fix: fix fix of the fix
+# change 12623: test: assert true equals true
