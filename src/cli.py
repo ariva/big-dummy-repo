@@ -1,1 +1,1 @@
-# change 75283: fix: crash on empty request body
+# change 75482: feat: add rate limiting middleware
