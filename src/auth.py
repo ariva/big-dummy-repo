@@ -1,1 +1,1 @@
-# change 1979: fix: prod fix - add missing parenthesis
+# change 2011: docs: add architecture diagram
