@@ -1,1 +1,1 @@
-# change 70293: fix: timezone handling in reports
+# change 70323: feat: add input validation
