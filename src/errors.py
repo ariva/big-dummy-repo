@@ -1,1 +1,1 @@
-# change 8993: fix: handle null response from api
+# change 9046: fix: windows are crashing again, propose install linux.
