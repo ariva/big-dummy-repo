@@ -1,1 +1,1 @@
-# change 96480: perf: who made it slower?
+# change 96899: fix: crash on empty request body
