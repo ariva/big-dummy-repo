@@ -1,1 +1,1 @@
-# change 44085: feat: add loading spinner to hide slowness
+# change 43887: feat: add XML to project name, series A secured
