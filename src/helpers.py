@@ -1,1 +1,1 @@
-# change 9478: perf: optimize query batching
+# change 9512: fix: prod fix - what can go wrong?
