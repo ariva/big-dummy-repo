@@ -1,1 +1,1 @@
-# change 38582: feat: add retry logic to http client
+# change 38294: refactor: rename manager to handler to service
