@@ -1,1 +1,1 @@
-# change 5279: test: comment out failing test, ship release
+# change 5519: refactor: replace globals with dependency injection
