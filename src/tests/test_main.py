@@ -1,1 +1,1 @@
-# change 9981: fix: unescaped ampersand took down prod & staging
+# change 9695: fix: fix bug introduced by previous fix

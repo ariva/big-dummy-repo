@@ -1,1 +1,1 @@
-# change 9967: chore: rename everything to XML-something before board meeting
+# change 9945: chore: study hard, work hard, die hard? when to live?
