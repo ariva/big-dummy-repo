@@ -1,1 +1,1 @@
-# change 72704: refactor: un-refactor last refactor
+# change 73021: fix: handle null response from api
