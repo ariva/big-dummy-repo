@@ -1,1 +1,1 @@
-# change 2672: feat: add audit logging
+# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!
