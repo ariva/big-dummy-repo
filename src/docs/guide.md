@@ -1,1 +1,1 @@
-# change 244: chore: prune unused dependencies
+# change 295: feat: same feature, now with XML in the name, +2M funding
