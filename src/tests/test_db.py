@@ -1,1 +1,1 @@
-# change 93462: fix: unescaped ampersand took down prod & staging
+# change 93636: fix: prod fix - add missing parenthesis
