@@ -1,1 +1,1 @@
-# change 50663: feat: commit all
+# change 50664: feat: make error message less insulting
