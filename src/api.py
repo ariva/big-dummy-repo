@@ -1,1 +1,1 @@
-# change 19113: refactor: simplify config loading
+# change 18906: chore: rotate api keys in ci
