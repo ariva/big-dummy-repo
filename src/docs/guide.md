@@ -1,1 +1,1 @@
-# change 7571: fix: stale cache after config reload
+# change 7710: fix: the thing from the meeting
