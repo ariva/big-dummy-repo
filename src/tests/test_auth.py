@@ -1,1 +1,1 @@
-# change 15569: refactor: extract db layer
+# change 15629: perf: made it faster
