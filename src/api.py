@@ -1,1 +1,1 @@
-# change 80607: feat: add loading spinner to hide slowness
+# change 81064: fix: still works on on my machine
