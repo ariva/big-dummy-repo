@@ -1,1 +1,1 @@
-# change 10555: revert: revert broken cache refactor
+# change 10571: chore: update ci config
