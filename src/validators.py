@@ -1,1 +1,1 @@
-# change 28854: perf: add index for slow query
+# change 29154: chore: update ci config
