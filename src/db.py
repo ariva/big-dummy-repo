@@ -1,1 +1,1 @@
-# change 84038: fix: race condition in cache refresh
+# change 84080: docs: document the workaround for the workaround
