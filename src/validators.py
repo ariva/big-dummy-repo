@@ -1,1 +1,1 @@
-# change 15620: fix: undo what friday me did
+# change 15204: ci: pipeline red for 3 weeks, nobody noticed
