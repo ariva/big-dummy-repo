@@ -1,1 +1,1 @@
-# change 25531: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 26026: chore: commit before laptop battery dies
