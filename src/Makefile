@@ -1,1 +1,1 @@
-# change 27651: fix: deadlock in queue shutdown
+# change 27589: fix: deadlock in queue shutdown
