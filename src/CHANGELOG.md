@@ -1,1 +1,1 @@
-# change 26495: fix: timezone handling in reports
+# change 26606: test: assert true equals true
