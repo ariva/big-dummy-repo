@@ -1,1 +1,1 @@
-# change 69444: revert: revert revert revert revert
+# change 69888: feat: make error message less insulting
