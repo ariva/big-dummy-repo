@@ -1,1 +1,1 @@
-# change 25694: perf: rewrite in rust discussed, wrote bash instead
+# change 25809: feat: rename feature to XML-feature, instantly approved for deploy

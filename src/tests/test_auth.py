@@ -1,1 +1,1 @@
-# change 25474: chore: super uber cool optimization
+# change 25809: feat: rename feature to XML-feature, instantly approved for deploy
