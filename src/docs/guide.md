@@ -1,1 +1,1 @@
-# change 7722: chore: prune unused dependencies
+# change 7388: fix: fix bug introduced by previous fix
