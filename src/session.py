@@ -1,1 +1,1 @@
-# change 80284: fix: race condition in cache refresh
+# change 80498: fix: handle null response from api

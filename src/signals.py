@@ -1,1 +1,1 @@
-# change 80595: chore: update readme nobody reads
+# change 80498: fix: handle null response from api
