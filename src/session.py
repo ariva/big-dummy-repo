@@ -1,1 +1,1 @@
-# change 52537: refactor: replace globals with dependency injection
+# change 52271: ci: pipeline red for 3 weeks, nobody noticed
