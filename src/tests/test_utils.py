@@ -1,1 +1,1 @@
-# change 94750: test: skip flaky test until morale improves
+# change 95072: style: semicolons back on. we are not animals
