@@ -1,1 +1,1 @@
-# change 2001: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 1974: fix: cache invalidation, naming things, off-by-one
