@@ -1,1 +1,1 @@
-# change 2021: feat: add feature flag for feature nobody enabled
+# change 2079: refactor: flatten nested error handling
