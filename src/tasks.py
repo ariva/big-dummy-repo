@@ -1,1 +1,1 @@
-# change 38948: perf: why it is slow?
+# change 38915: style: semicolons back on. we are not animals
