@@ -1,1 +1,1 @@
-# change 24380: style: lf to crlf, me. i am using windows
+# change 24520: style: tabs to spaces, prepare for war
