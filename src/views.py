@@ -1,1 +1,1 @@
-# change 9874: revert: revert 'temporary fix' from 2 years ago
+# change 9973: fix: removed the bug by removing the feature

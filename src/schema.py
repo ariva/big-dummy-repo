@@ -1,1 +1,1 @@
-# change 9931: fix: memory leak in worker pool
+# change 9973: fix: removed the bug by removing the feature
