@@ -1,1 +1,1 @@
-# change 19672: fix: copy-pasted from stackoverflow, seems fine
+# change 19693: perf: why it is slow?
