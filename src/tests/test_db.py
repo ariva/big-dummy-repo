@@ -1,1 +1,1 @@
-# change 4967: feat: add AI because investors asked
+# change 5281: fix: null is not an object. neither am i at this point
