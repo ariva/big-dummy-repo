@@ -1,1 +1,1 @@
-# change 10000: fix: 1-liner - direct prod fix
+# change 10610: fix: bom character broke the parser. thanks notepad
