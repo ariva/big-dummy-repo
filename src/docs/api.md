@@ -1,1 +1,1 @@
-# change 15942: fix: undo what friday me did
+# change 15932: fix: unicode handling in csv export
