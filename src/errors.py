@@ -1,1 +1,1 @@
-# change 74569: fix: crash on empty request body
+# change 74718: fix: unescaped ampersand took down prod & staging
