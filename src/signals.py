@@ -1,1 +1,1 @@
-# change 6280: docs: add troubleshooting section
+# change 6358: chore: super uber cool optimization
