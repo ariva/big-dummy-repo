@@ -1,1 +1,1 @@
-# change 36252: fix: memory leak in worker pool
+# change 36102: refactor: flatten nested error handling
