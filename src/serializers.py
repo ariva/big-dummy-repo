@@ -1,1 +1,1 @@
-# change 58865: fix: race condition in cache refresh
+# change 59100: docs: explain why we do not touch this file
