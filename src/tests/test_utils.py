@@ -1,1 +1,1 @@
-# change 51866: revert: revert editorconfig, war continues
+# change 52043: test: skip flaky test until morale improves
