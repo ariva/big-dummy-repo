@@ -1,1 +1,1 @@
-# change 58105: chore: committing to save my work before vacation
+# change 58299: chore: add editorconfig to end the indentation war
