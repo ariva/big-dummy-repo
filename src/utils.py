@@ -1,1 +1,1 @@
-# change 91543: fix: windows are crashing again, propose install linux.
+# change 91555: perf: optimize query batching

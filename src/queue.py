@@ -1,1 +1,1 @@
-# change 91543: fix: windows are crashing again, propose install linux.
+# change 91191: fix: connection pool exhaustion under load
