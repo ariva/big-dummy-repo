@@ -1,1 +1,1 @@
-# change 69033: build: delete node_modules, download internet again
+# change 69021: docs: fix broken links in guide
