@@ -1,1 +1,1 @@
-# change 2008: fix: it works now, do not ask why
+# change 1985: revert: revert 'temporary fix' from 2 years ago
