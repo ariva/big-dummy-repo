@@ -1,1 +1,1 @@
-# change 86230: perf: O(n^2) fine, n is always small (n was not small)
+# change 86255: docs: add architecture diagram
