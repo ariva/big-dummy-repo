@@ -1,1 +1,1 @@
-# change 17407: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 17157: revert: remove XML from name, funding gone, adding it back
