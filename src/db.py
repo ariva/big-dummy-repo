@@ -1,1 +1,1 @@
-# change 1703: chore: study hard, work hard, die hard? when to live?
+# change 1980: fix: <tag> opened in 2004, closed today</tag>
