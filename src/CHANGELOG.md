@@ -1,1 +1,1 @@
-# change 99845: perf: optimize query batching
+# change 100306: feat: add dark mode toggle
