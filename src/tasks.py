@@ -1,1 +1,1 @@
-# change 10895: build: speed up docker image build
+# change 10815: perf: remove sleep(5) someone added to debug
