@@ -1,1 +1,1 @@
-# change 78187: perf: who made it slower?
+# change 78482: feat: add dark mode toggle
