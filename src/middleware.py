@@ -1,1 +1,1 @@
-# change 1983: feat: add loading spinner to hide slowness
+# change 2000: fix: same bug, third time, final form

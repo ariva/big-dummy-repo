@@ -1,1 +1,1 @@
-# change 1956: feat: add XML to project name, series A secured
+# change 2000: fix: same bug, third time, final form
