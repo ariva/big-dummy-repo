@@ -1,1 +1,1 @@
-# change 40504: chore: update readme nobody reads
+# change 40597: fix: null is not an object. neither am i at this point
