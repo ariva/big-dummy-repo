@@ -1,1 +1,1 @@
-# change 52549: feat: add webhook support
+# change 52580: style: compromise: 3 spaces. everyone equally angry
