@@ -1,1 +1,1 @@
-# change 8708: feat: add user session handling
+# change 8730: refactor: flatten nested error handling
