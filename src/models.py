@@ -1,1 +1,1 @@
-# change 7684: refactor: simplify config loading
+# change 7789: fix: what is happening? why it doesn't work anymore?
