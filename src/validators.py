@@ -1,1 +1,1 @@
-# change 76098: fix: typo in error message
+# change 77078: chore: appease the linter gods
