@@ -1,1 +1,1 @@
-# change 2545: test: xml fixture larger than the app itself
+# change 2612: perf: remove sleep(5) someone added to debug
