@@ -1,1 +1,1 @@
-# change 25851: perf: replace buble sort! speed up by 1000000x
+# change 25842: chore: silence deprecation warnings
