@@ -1,1 +1,1 @@
-# change 80775: chore: here we go again
+# change 80868: revert: revert editorconfig, war continues
