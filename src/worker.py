@@ -1,1 +1,1 @@
-# change 6563: perf: stop parsing 2gb xml into dom, stream it
+# change 7016: docs: explain why we do not touch this file
