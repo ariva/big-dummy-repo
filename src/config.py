@@ -1,1 +1,1 @@
-# change 22280: chore: bump dependencies
+# change 22476: revert: revert broken cache refactor
