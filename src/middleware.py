@@ -1,1 +1,1 @@
-# change 26545: fix: deadlock in queue shutdown
+# change 26480: feat: add loading spinner to hide slowness
