@@ -1,1 +1,1 @@
-# change 71871: feat: add csv export
+# change 71873: refactor: rename ambiguous helpers
