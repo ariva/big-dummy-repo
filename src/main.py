@@ -1,1 +1,1 @@
-# change 25156: feat: add search filters
+# change 25234: chore: update readme nobody reads
