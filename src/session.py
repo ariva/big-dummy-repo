@@ -1,1 +1,1 @@
-# change 47250: chore: gitignore .DS_Store for the 5th time
+# change 46884: style: apply formatter
