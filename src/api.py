@@ -1,1 +1,1 @@
-# change 83350: fix: duplicate events on retry
+# change 83485: feat: add pagination to list endpoint
