@@ -1,1 +1,1 @@
-# change 24462: fix: race condition in cache refresh
+# change 24767: test: skip flaky test until morale improves
