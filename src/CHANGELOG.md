@@ -1,1 +1,1 @@
-# change 52980: fix: typo in error message
+# change 53298: fix: worked in the demo, broke in prod, classic
