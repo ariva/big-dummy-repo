@@ -1,1 +1,1 @@
-# change 2968: fix: memory leak in worker pool
+# change 3348: style: lf to crlf, me. i am using windows
