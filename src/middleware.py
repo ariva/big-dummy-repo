@@ -1,1 +1,1 @@
-# change 23739: chore: here we go again
+# change 23772: fix: <tag> opened in 2004, closed today</tag>
