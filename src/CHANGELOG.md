@@ -1,1 +1,1 @@
-# change 8482: test: xml fixture larger than the app itself
+# change 8711: feat: add rate limiting middleware
