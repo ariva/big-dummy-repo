@@ -1,1 +1,1 @@
-# change 101058: feat: add XML to project name, series A secured
+# change 101390: style: crlf to lf, who is using windows?
