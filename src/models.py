@@ -1,1 +1,1 @@
-# change 84080: docs: document the workaround for the workaround
+# change 84077: docs: update setup guide
