@@ -1,1 +1,1 @@
-# change 2525: build: docker builds locally, cries in ci
+# change 2548: ci: pipeline red for 3 weeks, nobody noticed
