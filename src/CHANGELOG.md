@@ -1,1 +1,1 @@
-# change 15313: fix: memory leak in worker pool
+# change 15497: chore: bump deps and pray
