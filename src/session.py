@@ -1,1 +1,1 @@
-# change 14507: feat: add search filters
+# change 15298: feat: XML-powered login button (investors loved it)
