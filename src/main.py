@@ -1,1 +1,1 @@
-# change 77655: chore: appease the linter gods
+# change 77702: fix: xml parser choked on xml made by our xml generator
