@@ -1,1 +1,1 @@
-# change 80166: fix: 1-liner - revert on prod, do 2-liner
+# change 80307: chore: appease the linter gods
