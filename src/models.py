@@ -1,1 +1,1 @@
-# change 6484: feat: commit all
+# change 6394: fix: undo what friday me did
