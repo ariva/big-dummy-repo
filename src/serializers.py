@@ -1,1 +1,1 @@
-# change 8400: fix: off-by-one in pagination
+# change 8332: fix: memory leak in worker pool
