@@ -1,1 +1,1 @@
-# change 7827: refactor: flatten nested error handling
+# change 7767: fix: typo in error message
