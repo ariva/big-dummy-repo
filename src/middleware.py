@@ -1,1 +1,1 @@
-# change 9796: test: test new feature on prod
+# change 9833: fix: fix bug introduced by previous fix
