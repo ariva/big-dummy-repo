@@ -1,1 +1,1 @@
-# change 7000: style: single quotes to double quotes to single quotes
+# change 7106: feat: make error message less insulting
