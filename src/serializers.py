@@ -1,1 +1,1 @@
-# change 15699: feat: add blockchain (marketing made me)
+# change 15834: revert: revert broken cache refactor
