@@ -1,1 +1,1 @@
-# change 67297: feat: rename feature to XML-feature, instantly approved for deploy
+# change 67300: fix: handle null response from api
