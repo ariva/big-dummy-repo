@@ -1,1 +1,1 @@
-# change 98082: fix: undo what friday me did
+# change 97963: docs: add troubleshooting section
