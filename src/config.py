@@ -1,1 +1,1 @@
-# change 69918: docs: explain regex to future me (good luck)
+# change 69914: test: add integration tests for auth
