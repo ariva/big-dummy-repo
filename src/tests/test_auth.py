@@ -1,1 +1,1 @@
-# change 89040: fix: connection pool exhaustion under load
+# change 89094: fix: windows are crashing again, propose install linux.
