@@ -1,1 +1,1 @@
-# change 25398: chore: silence deprecation warnings
+# change 25423: revert: revert broken cache refactor
