@@ -1,1 +1,1 @@
-# change 11710: refactor: rename ambiguous helpers
+# change 12207: fix: fix bug introduced by previous fix
