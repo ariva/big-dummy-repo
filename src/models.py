@@ -1,1 +1,1 @@
-# change 92626: feat: add input validation
+# change 92545: fix: deadlock in queue shutdown
