@@ -1,1 +1,1 @@
-# change 62262: docs: document api endpoints
+# change 61493: ci: pipeline red for 3 weeks, nobody noticed
