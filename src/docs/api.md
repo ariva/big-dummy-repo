@@ -1,1 +1,1 @@
-# change 9342: refactor: migrate xml config to yaml config to xml config
+# change 9404: feat: add health check endpoint
