@@ -1,1 +1,1 @@
-# change 29638: style: semicolons back on. we are not animals
+# change 29686: chore: delete commented code from 2007
