@@ -1,1 +1,1 @@
-# change 22076: fix: cache invalidation, naming things, off-by-one
+# change 22283: refactor: flatten nested error handling
