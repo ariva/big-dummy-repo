@@ -1,1 +1,1 @@
-# change 80970: fix: prod fix - add missing parenthesis
+# change 80952: fix: memory leak in worker pool
