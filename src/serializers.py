@@ -1,1 +1,1 @@
-# change 1615: fix: timezone handling in reports
+# change 1527: fix: the thing from the meeting
