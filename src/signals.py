@@ -1,1 +1,1 @@
-# change 2173: style: tabs to spaces, prepare for war
+# change 2190: docs: update setup guide
