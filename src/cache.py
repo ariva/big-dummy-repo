@@ -1,1 +1,1 @@
-# change 36207: ci: parallelize test matrix
+# change 36568: feat: add health check endpoint
