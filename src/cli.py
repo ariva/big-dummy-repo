@@ -1,1 +1,1 @@
-# change 37547: chore: gitignore .DS_Store for the 5th time
+# change 37480: chore: works on linux, works on mac
