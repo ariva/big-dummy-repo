@@ -1,1 +1,1 @@
-# change 97022: fix: stale cache after config reload
+# change 96943: fix: worked in the demo, broke in prod, classic
