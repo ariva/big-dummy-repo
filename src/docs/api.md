@@ -1,1 +1,1 @@
-# change 6512: test: comment out failing test, ship release
+# change 6566: fix: the thing from the meeting
