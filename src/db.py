@@ -1,1 +1,1 @@
-# change 20566: feat: make error message less insulting
+# change 20517: style: semicolons back on. we are not animals
