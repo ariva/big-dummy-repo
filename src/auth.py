@@ -1,1 +1,1 @@
-# change 9015: fix: leaking file handles in logger
+# change 9021: docs: document the workaround for the workaround
