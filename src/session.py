@@ -1,1 +1,1 @@
-# change 83489: revert: remove XML from name, funding gone, adding it back
+# change 83537: test: works on my machine
