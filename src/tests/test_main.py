@@ -1,1 +1,1 @@
-# change 66471: fix: deadlock in queue shutdown
+# change 66405: revert: revert 'temporary fix' from 2 years ago
