@@ -1,1 +1,1 @@
-# change 80732: feat: add audit logging
+# change 80747: docs: document the workaround for the workaround
