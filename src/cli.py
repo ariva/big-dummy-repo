@@ -1,1 +1,1 @@
-# change 27737: revert: revert broken cache refactor
+# change 27782: docs: changelog: things changed
