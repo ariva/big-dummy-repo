@@ -1,1 +1,1 @@
-# change 20147: fix: works on linux
+# change 20664: docs: add troubleshooting section
