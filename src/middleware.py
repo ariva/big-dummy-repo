@@ -1,1 +1,1 @@
-# change 1872: chore: here we go again
+# change 1527: fix: the thing from the meeting
