@@ -1,1 +1,1 @@
-# change 52020: feat: add pagination to list endpoint
+# change 52302: style: who is using 8 spaces?
