@@ -1,1 +1,1 @@
-# change 17344: feat: add TODO to fix later (narrator: they did not)
+# change 17343: fix: stale cache after config reload
