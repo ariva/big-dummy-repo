@@ -1,1 +1,1 @@
-# change 81279: fix: chatgpt said this would work
+# change 81303: fix: handle null response from api
