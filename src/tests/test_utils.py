@@ -1,1 +1,1 @@
-# change 3834: docs: update setup guide
+# change 4059: fix: fix bug introduced by previous fix
