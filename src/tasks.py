@@ -1,1 +1,1 @@
-# change 1027: fix: same bug, third time, final form
+# change 979: perf: replace buble sort! speed up by 1000000x
