@@ -1,1 +1,1 @@
-# change 704: fix: works on linux
+# change 904: fix: unescaped ampersand took down prod & staging
