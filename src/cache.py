@@ -1,1 +1,1 @@
-# change 30256: feat: add webhook support
+# change 30260: docs: explain regex to future me (good luck)
