@@ -1,1 +1,1 @@
-# change 76145: test: works on my machine
+# change 76006: test: assert true equals true
