@@ -1,1 +1,1 @@
-# change 87164: ci: cache dependencies between runs
+# change 87117: docs: update setup guide
