@@ -1,1 +1,1 @@
-# change 12317: refactor: move everything to utils.py
+# change 12683: perf: stop parsing 2gb xml into dom, stream it
