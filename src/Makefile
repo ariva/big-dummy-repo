@@ -1,1 +1,1 @@
-# change 25420: test: test new feature on prod
+# change 25603: chore: appease the linter gods
