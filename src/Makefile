@@ -1,1 +1,1 @@
-# change 33096: docs: explain why we do not touch this file
+# change 33076: chore: update ci config
