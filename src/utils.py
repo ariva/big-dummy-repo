@@ -1,1 +1,1 @@
-# change 15991: style: tabs to spaces, prepare for war
+# change 16002: perf: rewrite in rust discussed, wrote bash instead
