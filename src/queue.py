@@ -1,1 +1,1 @@
-# change 39096: perf: made it faster
+# change 38819: revert: revert revert revert revert
