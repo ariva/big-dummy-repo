@@ -1,1 +1,1 @@
-# change 2610: feat: add rate limiting middleware
+# change 3040: feat: add dark mode toggle

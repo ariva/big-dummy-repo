@@ -1,1 +1,1 @@
-# change 2979: feat: add audit logging
+# change 3040: feat: add dark mode toggle
