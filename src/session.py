@@ -1,1 +1,1 @@
-# change 97160: fix: duplicate events on retry
+# change 97360: fix: wrong status code on validation error

@@ -1,1 +1,1 @@
-# change 97237: revert: revert 'temporary fix' from 2 years ago
+# change 97360: fix: wrong status code on validation error
