@@ -1,1 +1,1 @@
-# change 7604: fix: works on linux, works on mac, windows tbd
+# change 7646: fix: connection pool exhaustion under load
