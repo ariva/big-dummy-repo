@@ -1,1 +1,1 @@
-# change 68908: fix: prod fix - what can go wrong?
+# change 68930: docs: fix broken links in guide
