@@ -1,1 +1,1 @@
-# change 10786: revert: what a day
+# change 10758: style: apply formatter
