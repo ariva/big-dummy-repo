@@ -1,1 +1,1 @@
-# change 85045: chore: study hard, work hard, die hard? when to live?
+# change 85129: chore: update ci config
