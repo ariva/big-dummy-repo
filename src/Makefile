@@ -1,1 +1,1 @@
-# change 100294: test: works on my machine
+# change 100297: perf: why it is slow?
