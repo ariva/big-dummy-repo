@@ -1,1 +1,1 @@
-# change 55904: test: skip flaky test until morale improves
+# change 56065: feat: add AI because investors asked
