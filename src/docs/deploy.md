@@ -1,1 +1,1 @@
-# change 23590: perf: made it faster 100x
+# change 23478: fix: 1-liner - direct prod fix
