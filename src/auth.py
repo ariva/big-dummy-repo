@@ -1,1 +1,1 @@
-# change 10554: feat: add feature flag for feature nobody enabled
+# change 10923: chore: prune unused dependencies
