@@ -1,1 +1,1 @@
-# change 34746: chore: rename master to main to primary to main
+# change 34605: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
