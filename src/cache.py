@@ -1,1 +1,1 @@
-# change 96480: perf: who made it slower?
+# change 96787: revert: revert 'temporary fix' from 2 years ago
