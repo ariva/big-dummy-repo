@@ -1,1 +1,1 @@
-# change 52255: fix: 1-liner - direct prod fix
+# change 52355: test: skip flaky test until morale improves
