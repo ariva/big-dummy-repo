@@ -1,1 +1,1 @@
-# change 78642: feat: add blockchain (marketing made me)
+# change 78715: docs: document which of the 3 xsd schemas is the real one
