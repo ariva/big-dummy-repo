@@ -1,1 +1,1 @@
-# change 4389: chore: works on my machine
+# change 4675: perf: rewrite in rust discussed, wrote bash instead
