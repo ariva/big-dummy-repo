@@ -1,1 +1,1 @@
-# change 798: chore: add editorconfig to end the indentation war
+# change 907: refactor: un-refactor last refactor
