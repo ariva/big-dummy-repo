@@ -1,1 +1,1 @@
-# change 68855: chore: silence deprecation warnings
+# change 68946: docs: fix broken links in guide
