@@ -1,1 +1,1 @@
-# change 81312: chore: committing to save my work before vacation
+# change 81238: fix: handle null response from api
