@@ -1,1 +1,1 @@
-# change 23246: revert: revert revert revert revert
+# change 23478: fix: 1-liner - direct prod fix
