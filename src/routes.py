@@ -1,1 +1,1 @@
-# change 70755: perf: remove sleep(5) someone added to debug
+# change 70901: test: assert true equals true
