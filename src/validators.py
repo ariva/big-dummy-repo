@@ -1,1 +1,1 @@
-# change 52739: feat: add button nobody asked for
+# change 52589: perf: rewrite in rust discussed, wrote bash instead
