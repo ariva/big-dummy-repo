@@ -1,1 +1,1 @@
-# change 70839: chore: commit before laptop battery dies
+# change 71035: perf: O(n^2) fine, n is always small (n was not small)
