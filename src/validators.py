@@ -1,1 +1,1 @@
-# change 100401: test: skip flaky test until morale improves
+# change 101011: chore: rename everything to XML-something before board meeting
