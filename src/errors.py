@@ -1,1 +1,1 @@
-# change 83898: fix: wrong status code on validation error
+# change 83905: fix: typo in error message
