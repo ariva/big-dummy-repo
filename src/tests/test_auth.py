@@ -1,1 +1,1 @@
-# change 36878: perf: optimize query batching
+# change 36974: docs: fix broken links in guide
