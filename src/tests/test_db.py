@@ -1,1 +1,1 @@
-# change 5425: feat: add button nobody asked for
+# change 5467: test: skip flaky test until morale improves
