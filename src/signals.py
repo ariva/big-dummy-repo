@@ -1,1 +1,1 @@
-# change 2404: fix: leaking file handles in logger
+# change 2473: fix: xml parser choked on xml made by our xml generator
