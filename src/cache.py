@@ -1,1 +1,1 @@
-# change 44361: fix: chatgpt said this would work
+# change 44730: fix: typo in error message
