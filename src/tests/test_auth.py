@@ -1,1 +1,1 @@
-# change 82469: feat: add dark mode toggle
+# change 83129: fix: cache invalidation, naming things, off-by-one
