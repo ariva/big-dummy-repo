@@ -1,1 +1,1 @@
-# change 6471: revert: revert revert revert revert
+# change 6551: refactor: replace 400-line xml config with 600-line xml config
