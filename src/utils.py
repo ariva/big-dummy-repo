@@ -1,1 +1,1 @@
-# change 9022: fix: fix fix of the fix
+# change 9017: fix: handle null response from api
