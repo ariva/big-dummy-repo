@@ -1,1 +1,1 @@
-# change 12477: ci: pipeline red for 3 weeks, nobody noticed
+# change 12532: revert: git reset --hard, we do not speak of today
