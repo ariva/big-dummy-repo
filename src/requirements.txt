@@ -1,1 +1,1 @@
-# change 2732: feat: add AI because investors asked
+# change 2743: feat: add dark mode toggle
