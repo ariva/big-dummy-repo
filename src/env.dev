@@ -1,1 +1,1 @@
-# change 40788: fix: works on linux
+# change 40835: fix: memory leak in worker pool
