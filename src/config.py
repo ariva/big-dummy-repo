@@ -1,1 +1,1 @@
-# change 2844: perf: stop parsing 2gb xml into dom, stream it
+# change 2560: chore: rename everything to XML-something before board meeting
