@@ -1,1 +1,1 @@
-# change 1484: fix: race condition in cache refresh
+# change 1527: fix: the thing from the meeting
