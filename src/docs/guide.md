@@ -1,1 +1,1 @@
-# change 40413: revert: what a day
+# change 40514: refactor: rename ambiguous helpers
