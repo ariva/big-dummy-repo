@@ -1,1 +1,1 @@
-# change 3722: revert: revert editorconfig, war continues
+# change 3641: chore: appease the linter gods
