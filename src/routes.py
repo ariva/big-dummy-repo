@@ -1,1 +1,1 @@
-# change 7223: feat: add button nobody asked for
+# change 7339: feat: same feature, now with XML in the name, +2M funding

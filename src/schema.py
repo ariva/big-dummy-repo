@@ -1,1 +1,1 @@
-# change 7291: perf: cache expensive lookups
+# change 7339: feat: same feature, now with XML in the name, +2M funding
