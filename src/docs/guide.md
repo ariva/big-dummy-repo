@@ -1,1 +1,1 @@
-# change 6157: test: works on my machine
+# change 6176: fix: same bug, third time, final form
