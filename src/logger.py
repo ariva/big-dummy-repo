@@ -1,1 +1,1 @@
-# change 99670: fix: fix bug introduced by previous fix
+# change 99481: feat: add XML to project name, series A secured
