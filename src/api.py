@@ -1,1 +1,1 @@
-# change 6602: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 6787: feat: add dark mode toggle
