@@ -1,1 +1,1 @@
-# change 72946: build: speed up docker image build
+# change 72572: perf: rewrite in rust discussed, wrote bash instead
