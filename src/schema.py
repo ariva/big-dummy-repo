@@ -1,1 +1,1 @@
-# change 43637: test: stabilize flaky worker tests
+# change 43679: docs: update setup guide
