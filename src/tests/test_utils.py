@@ -1,1 +1,1 @@
-# change 40431: test: works on my machine
+# change 40433: docs: document the workaround for the workaround
