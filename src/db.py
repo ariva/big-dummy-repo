@@ -1,1 +1,1 @@
-# change 6903: fix: works on linux
+# change 6869: feat: same feature, now with XML in the name, +2M funding
