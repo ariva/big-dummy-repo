@@ -1,1 +1,1 @@
-# change 88589: fix: prod fix - add missing parenthesis
+# change 88652: docs: fix broken links in guide
