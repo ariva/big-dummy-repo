@@ -1,1 +1,1 @@
-# change 497: revert: remove XML from name, funding gone, adding it back
+# change 620: feat: add feature flag for feature nobody enabled
