@@ -1,1 +1,1 @@
-# change 7623: build: docker builds locally, cries in ci
+# change 7513: perf: rewrite in rust discussed, wrote bash instead
