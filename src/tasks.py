@@ -1,1 +1,1 @@
-# change 25461: chore: test on UAT
+# change 25189: chore: appease the linter gods
