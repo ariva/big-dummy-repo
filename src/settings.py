@@ -1,1 +1,1 @@
-# change 101383: refactor: un-refactor last refactor
+# change 101454: docs: add architecture diagram
