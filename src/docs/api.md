@@ -1,1 +1,1 @@
-# change 97981: chore: rename master to main to primary to main
+# change 98087: fix: handle null response from api
