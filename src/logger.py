@@ -1,1 +1,1 @@
-# change 3085: chore: bump dependencies
+# change 3218: docs: update setup guide
