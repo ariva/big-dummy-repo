@@ -1,1 +1,1 @@
-# change 23238: style: sort imports
+# change 23306: fix: crash on empty request body
