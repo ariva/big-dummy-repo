@@ -1,1 +1,1 @@
-# change 33541: build: pin python version
+# change 33946: docs: document api endpoints
