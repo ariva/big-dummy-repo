@@ -1,1 +1,1 @@
-# change 20580: fix: windows are crashing again, propose install linux.
+# change 20597: refactor: simplify config loading
