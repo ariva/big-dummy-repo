@@ -1,1 +1,1 @@
-# change 9104: docs: update setup guide
+# change 9066: chore: study hard, work hard, die hard? when to live?
