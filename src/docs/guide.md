@@ -1,1 +1,1 @@
-# change 6206: chore: delete commented code from 2007
+# change 6372: docs: explain regex to future me (good luck)
