@@ -1,1 +1,1 @@
-# change 54944: feat: add webhook support
+# change 55092: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
