@@ -1,1 +1,1 @@
-# change 8261: test: mock everything, test nothing
+# change 8369: chore: delete commented code from 2007
