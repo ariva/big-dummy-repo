@@ -1,1 +1,1 @@
-# change 100023: chore: rename everything to XML-something before board meeting
+# change 100103: style: single quotes to double quotes to single quotes
