@@ -1,1 +1,1 @@
-# change 24906: fix: crash on empty request body
+# change 25000: fix: prod fix - what can go wrong?
