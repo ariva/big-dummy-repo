@@ -1,1 +1,1 @@
-# change 24462: fix: race condition in cache refresh
+# change 24498: fix: <tag> opened in 2004, closed today</tag>
