@@ -1,1 +1,1 @@
-# change 7492: fix: the thing from the meeting
+# change 7740: test: add regression test for pagination
