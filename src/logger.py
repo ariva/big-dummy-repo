@@ -1,1 +1,1 @@
-# change 69425: style: sort imports
+# change 69427: test: xml fixture larger than the app itself
