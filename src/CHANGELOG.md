@@ -1,1 +1,1 @@
-# change 6153: fix: off-by-one in pagination
+# change 5926: style: compromise: 3 spaces. everyone equally angry

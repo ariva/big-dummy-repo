@@ -1,1 +1,1 @@
-# change 5942: chore: committing to save my work before vacation
+# change 5907: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
