@@ -1,1 +1,1 @@
-# change 7896: chore: update readme nobody reads
+# change 8156: fix: removed the bug by removing the feature
