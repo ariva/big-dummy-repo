@@ -1,1 +1,1 @@
-# change 24599: docs: fix broken links in guide
+# change 24712: refactor: dedupe serializer logic
