@@ -1,1 +1,1 @@
-# change 51849: chore: here we go again
+# change 52085: chore: bump dependencies
