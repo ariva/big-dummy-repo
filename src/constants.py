@@ -1,1 +1,1 @@
-# change 8025: build: pin python version
+# change 8023: chore: commit before laptop battery dies
