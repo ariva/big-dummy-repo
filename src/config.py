@@ -1,1 +1,1 @@
-# change 33831: feat: add button nobody asked for
+# change 33926: feat: add health check endpoint
