@@ -1,1 +1,1 @@
-# change 247: feat: add dark mode toggle
+# change 284: test: add regression test for pagination
