@@ -1,1 +1,1 @@
-# change 5560: feat: add rate limiting middleware
+# change 5614: fix: stale cache after config reload
