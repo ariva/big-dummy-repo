@@ -1,1 +1,1 @@
-# change 67083: ci: cache dependencies between runs
+# change 66706: refactor: rename ambiguous helpers
