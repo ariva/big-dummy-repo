@@ -1,1 +1,1 @@
-# change 69767: fix: same bug, third time, final form
+# change 70016: docs: update setup guide
