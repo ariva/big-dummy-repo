@@ -1,1 +1,1 @@
-# change 78796: ci: cache dependencies between runs
+# change 78860: revert: revert 'temporary fix' from 2 years ago
