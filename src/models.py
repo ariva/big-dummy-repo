@@ -1,1 +1,1 @@
-# change 23154: fix: copy-pasted from stackoverflow, seems fine
+# change 23246: revert: revert revert revert revert
