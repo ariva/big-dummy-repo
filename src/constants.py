@@ -1,1 +1,1 @@
-# change 80367: fix: deadlock in queue shutdown
+# change 80373: chore: add license file 4 years after launch
