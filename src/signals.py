@@ -1,1 +1,1 @@
-# change 20459: chore: gitignore .DS_Store for the 5th time
+# change 20752: test: mock everything, test nothing
