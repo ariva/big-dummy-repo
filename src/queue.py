@@ -1,1 +1,1 @@
-# change 16161: fix: what is happening here? who broke QA?
+# change 16400: fix: leaking file handles in logger
