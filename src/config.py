@@ -1,1 +1,1 @@
-# change 8712: docs: update setup guide
+# change 8725: ci: pipeline red for 3 weeks, nobody noticed
