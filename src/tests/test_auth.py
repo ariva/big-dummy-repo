@@ -1,1 +1,1 @@
-# change 70250: fix: windows are crashing again, propose install linux.
+# change 70278: fix: what is happening here? who broke QA?
