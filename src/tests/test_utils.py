@@ -1,1 +1,1 @@
-# change 30730: fix: wrong status code on validation error
+# change 30801: fix: memory leak in worker pool
