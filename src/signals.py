@@ -1,1 +1,1 @@
-# change 1543: feat: add webhook support
+# change 2026: test: add coverage for edge cases
