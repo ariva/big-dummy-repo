@@ -1,1 +1,1 @@
-# change 7610: fix: memory leak in worker pool
+# change 7707: fix: fix bug introduced by previous fix
