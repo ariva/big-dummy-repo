@@ -1,1 +1,1 @@
-# change 17738: fix: same bug, third time, final form
+# change 17526: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
