@@ -1,1 +1,1 @@
-# change 7740: test: add regression test for pagination
+# change 7839: fix: prod fix - add missing parenthesis
