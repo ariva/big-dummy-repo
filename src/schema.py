@@ -1,1 +1,1 @@
-# change 25278: perf: why it is slow?
+# change 25428: fix: memory leak in worker pool
