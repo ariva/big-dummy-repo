@@ -1,1 +1,1 @@
-# change 7713: fix: deadlock in queue shutdown
+# change 7743: perf: cache expensive lookups
