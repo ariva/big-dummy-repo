@@ -1,1 +1,1 @@
-# change 80578: test: add integration tests for auth
+# change 80618: feat: add soft delete for records

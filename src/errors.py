@@ -1,1 +1,1 @@
-# change 80451: fix: deadlock in queue shutdown
+# change 80618: feat: add soft delete for records
