@@ -1,1 +1,1 @@
-# change 2282: ci: cache dependencies between runs
+# change 2307: test: skip flaky test until morale improves
