@@ -1,1 +1,1 @@
-# change 70604: ci: parallelize test matrix
+# change 70680: feat: add XML to project name, series A secured
