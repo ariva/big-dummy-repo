@@ -1,1 +1,1 @@
-# change 34504: chore: here we go again
+# change 34968: docs: explain why we do not touch this file
