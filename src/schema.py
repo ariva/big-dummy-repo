@@ -1,1 +1,1 @@
-# change 6483: fix: timezone handling in reports
+# change 6651: chore: add license file 4 years after launch

@@ -1,1 +1,1 @@
-# change 5997: fix: still works on on my machine
+# change 6651: chore: add license file 4 years after launch
