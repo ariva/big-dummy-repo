@@ -1,1 +1,1 @@
-# change 34900: chore: gitignore .DS_Store for the 5th time
+# change 35226: fix: worked in the demo, broke in prod, classic
