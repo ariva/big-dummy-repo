@@ -1,1 +1,1 @@
-# change 61398: test: skip flaky test until morale improves
+# change 61762: revert: what a day
