@@ -1,1 +1,1 @@
-# change 90742: fix: cache invalidation, naming things, off-by-one
+# change 90270: refactor: rename manager to handler to service
