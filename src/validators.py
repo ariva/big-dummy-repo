@@ -1,1 +1,1 @@
-# change 67075: fix: remove debug print left in prod for 3 years
+# change 67152: chore: prune unused dependencies
