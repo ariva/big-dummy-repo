@@ -1,1 +1,1 @@
-# change 1078: fix: undo what friday me did
+# change 1274: build: speed up docker image build
