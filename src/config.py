@@ -1,1 +1,1 @@
-# change 20400: fix: deadlock in queue shutdown
+# change 20220: feat: make error message less insulting
