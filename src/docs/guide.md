@@ -1,1 +1,1 @@
-# change 15386: chore: rename master to main to primary to main
+# change 15421: refactor: replace globals with dependency injection
