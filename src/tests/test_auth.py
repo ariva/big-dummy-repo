@@ -1,1 +1,1 @@
-# change 42050: fix: connection pool exhaustion under load
+# change 41914: test: increase timeout until test passes
