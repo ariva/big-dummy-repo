@@ -1,1 +1,1 @@
-# change 79248: chore: bump deps and pray
+# change 79523: docs: document api endpoints
