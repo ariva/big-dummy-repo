@@ -1,1 +1,1 @@
-# change 8216: fix: memory leak in worker pool
+# change 8286: perf: made it faster
