@@ -1,1 +1,1 @@
-# change 70052: fix: windows are crashing again, propose install linux.
+# change 70308: test: comment out failing test, ship release
