@@ -1,1 +1,1 @@
-# change 10666: fix: still works on on my machine
+# change 10680: docs: update setup guide
