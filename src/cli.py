@@ -1,1 +1,1 @@
-# change 2012: ci: pipeline red for 3 weeks, nobody noticed
+# change 2027: docs: document the workaround for the workaround
