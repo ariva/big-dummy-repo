@@ -1,1 +1,1 @@
-# change 78573: revert: revert broken cache refactor
+# change 79017: feat: add user session handling
