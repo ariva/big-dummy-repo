@@ -1,1 +1,1 @@
-# change 78904: chore: works on linux, works on mac
+# change 79237: test: xml fixture larger than the app itself
