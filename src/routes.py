@@ -1,1 +1,1 @@
-# change 40255: fix: it was DNS. it is always DNS
+# change 40299: build: docker builds locally, cries in ci
