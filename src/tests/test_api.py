@@ -1,1 +1,1 @@
-# change 36527: fix: works on linux
+# change 36524: chore: rename everything to XML-something before board meeting
