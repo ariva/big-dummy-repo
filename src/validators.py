@@ -1,1 +1,1 @@
-# change 51442: fix: cache invalidation, naming things, off-by-one
+# change 51453: chore: prune unused dependencies
