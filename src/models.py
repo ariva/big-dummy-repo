@@ -1,1 +1,1 @@
-# change 28398: style: sort imports
+# change 28672: build: pin python version
