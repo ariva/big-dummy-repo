@@ -1,1 +1,1 @@
-# change 15523: style: who is using 8 spaces?
+# change 15675: style: single quotes to double quotes to single quotes
