@@ -1,1 +1,1 @@
-# change 4923: style: semicolons back on. we are not animals
+# change 4841: test: stabilize flaky worker tests
