@@ -1,1 +1,1 @@
-# change 58245: fix: off-by-one in pagination
+# change 58931: revert: revert editorconfig, war continues
