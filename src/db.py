@@ -1,1 +1,1 @@
-# change 92329: chore: gitignore .DS_Store for the 5th time
+# change 92348: revert: revert editorconfig, war continues
