@@ -1,1 +1,1 @@
-# change 60980: fix: connection pool exhaustion under load
+# change 61076: chore: add license file 4 years after launch
