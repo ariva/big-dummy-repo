@@ -1,1 +1,1 @@
-# change 25420: test: test new feature on prod
+# change 25700: fix: 1-liner - direct prod fix
