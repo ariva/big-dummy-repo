@@ -1,1 +1,1 @@
-# change 6767: feat: add health check endpoint
+# change 6604: perf: who made it slower?
