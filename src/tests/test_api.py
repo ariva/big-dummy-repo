@@ -1,1 +1,1 @@
-# change 7419: feat: parse xml with regex, summon zalgo
+# change 7247: style: no spaces!!! tabs forever
