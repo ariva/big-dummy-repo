@@ -1,1 +1,1 @@
-# change 10600: chore: here we go again
+# change 10711: refactor: delete microservices, hello monolith my old friend
