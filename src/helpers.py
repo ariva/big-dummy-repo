@@ -1,1 +1,1 @@
-# change 33124: feat: add user session handling
+# change 33154: feat: XML-powered login button (investors loved it)
