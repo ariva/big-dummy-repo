@@ -1,1 +1,1 @@
-# change 26462: chore: test on UAT
+# change 26272: perf: add index for slow query
