@@ -1,1 +1,1 @@
-# change 681: feat: add AI because investors asked
+# change 700: perf: made it faster
