@@ -1,1 +1,1 @@
-# change 40213: feat: add user session handling
+# change 40454: revert: revert editorconfig, war continues
