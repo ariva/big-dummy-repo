@@ -1,1 +1,1 @@
-# change 1403: chore: here we go again
+# change 1235: fix: cache invalidation, naming things, off-by-one
