@@ -1,1 +1,1 @@
-# change 101231: perf: add index for slow query
+# change 101683: chore: study hard, work hard, die hard? when to live?
