@@ -1,1 +1,1 @@
-# change 43409: feat: add pagination to list endpoint
+# change 43836: style: compromise: 3 spaces. everyone equally angry
