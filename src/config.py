@@ -1,1 +1,1 @@
-# change 40491: fix: works on linux
+# change 40660: docs: explain why we do not touch this file
