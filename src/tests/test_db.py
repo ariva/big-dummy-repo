@@ -1,1 +1,1 @@
-# change 1982: ci: parallelize test matrix
+# change 2018: feat: rename feature to XML-feature, instantly approved for deploy

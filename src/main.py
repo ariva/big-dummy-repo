@@ -1,1 +1,1 @@
-# change 1930: perf: add caching. now two problems
+# change 2018: feat: rename feature to XML-feature, instantly approved for deploy
