@@ -1,1 +1,1 @@
-# change 11518: test: stabilize flaky worker tests
+# change 11710: refactor: rename ambiguous helpers

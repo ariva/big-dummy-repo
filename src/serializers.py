@@ -1,1 +1,1 @@
-# change 11535: fix: prod fix - what can go wrong?
+# change 11709: feat: add health check endpoint
