@@ -1,1 +1,1 @@
-# change 26622: feat: add password reset flow
+# change 26401: fix: worked in the demo, broke in prod, classic
