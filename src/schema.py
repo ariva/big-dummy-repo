@@ -1,1 +1,1 @@
-# change 5598: style: semicolons back on. we are not animals
+# change 5708: docs: add comment: do not remove this comment
