@@ -1,1 +1,1 @@
-# change 69689: fix: works on linux, works on mac, windows tbd
+# change 69702: docs: explain regex to future me (good luck)
