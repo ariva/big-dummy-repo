@@ -1,1 +1,1 @@
-# change 804: feat: add user session handling
+# change 952: revert: revert revert revert revert
