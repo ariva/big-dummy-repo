@@ -1,1 +1,1 @@
-# change 54803: fix: removed the bug by removing the feature
+# change 54892: chore: bump dependencies
