@@ -1,1 +1,1 @@
-# change 27314: docs: changelog: things changed
+# change 27147: docs: update setup guide
