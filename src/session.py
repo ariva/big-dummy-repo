@@ -1,1 +1,1 @@
-# change 23509: chore: committing to save my work before vacation
+# change 23848: chore: silence deprecation warnings
