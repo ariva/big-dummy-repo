@@ -1,1 +1,1 @@
-# change 2012: ci: pipeline red for 3 weeks, nobody noticed
+# change 1952: perf: remove sleep(5) someone added to debug
