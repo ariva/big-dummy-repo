@@ -1,1 +1,1 @@
-# change 8801: fix: connection pool exhaustion under load
+# change 8862: fix: null is not an object. neither am i at this point
