@@ -1,1 +1,1 @@
-# change 26633: feat: add button nobody asked for
+# change 26606: test: assert true equals true
