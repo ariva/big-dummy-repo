@@ -1,1 +1,1 @@
-# change 100701: fix: wrong status code on validation error
+# change 100786: fix: undo what friday me did
