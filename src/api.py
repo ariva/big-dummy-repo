@@ -1,1 +1,1 @@
-# change 5419: feat: add bulk import endpoint
+# change 5426: fix: crash on empty request body
