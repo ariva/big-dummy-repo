@@ -1,1 +1,1 @@
-# change 35170: refactor: dedupe serializer logic
+# change 35285: chore: add editorconfig to end the indentation war
