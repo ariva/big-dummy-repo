@@ -1,1 +1,1 @@
-# change 24303: test: mock everything, test nothing
+# change 24601: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
