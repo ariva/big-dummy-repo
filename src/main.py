@@ -1,1 +1,1 @@
-# change 7443: fix: cache invalidation, naming things, off-by-one
+# change 7672: ci: parallelize test matrix
