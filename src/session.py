@@ -1,1 +1,1 @@
-# change 7615: refactor: un-refactor last refactor
+# change 7689: ci: retry failed job until green
