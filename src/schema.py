@@ -1,1 +1,1 @@
-# change 49473: test: xml fixture larger than the app itself
+# change 49691: fix: it was DNS. it is always DNS
