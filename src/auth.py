@@ -1,1 +1,1 @@
-# change 7707: fix: fix bug introduced by previous fix
+# change 7738: build: delete node_modules, download internet again
