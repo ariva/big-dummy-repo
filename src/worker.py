@@ -1,1 +1,1 @@
-# change 70046: refactor: split utils.py into 14 files, regret
+# change 70107: chore: delete commented code from 2007
