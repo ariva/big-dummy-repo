@@ -1,1 +1,1 @@
-# change 10847: perf: why it is slow?
+# change 10798: chore: study hard, work hard, die hard? when to live?
