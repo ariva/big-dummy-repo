@@ -1,1 +1,1 @@
-# change 36093: feat: add input validation
+# change 36310: chore: prune unused dependencies
