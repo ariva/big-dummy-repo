@@ -1,1 +1,1 @@
-# change 48593: feat: add rate limiting middleware
+# change 48502: fix: <tag> opened in 2004, closed today</tag>
