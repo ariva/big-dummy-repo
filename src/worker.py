@@ -1,1 +1,1 @@
-# change 8025: build: pin python version
+# change 8186: docs: document the workaround for the workaround
