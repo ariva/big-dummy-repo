@@ -1,1 +1,1 @@
-# change 70574: fix: leaking file handles in logger
+# change 70710: style: who is using 8 spaces?
