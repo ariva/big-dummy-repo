@@ -1,1 +1,1 @@
-# change 30529: fix: handle null response from api
+# change 30486: chore: add editorconfig to end the indentation war

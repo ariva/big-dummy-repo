@@ -1,1 +1,1 @@
-# change 30602: chore: wip wip wip do not look
+# change 30600: fix: connection pool exhaustion under load
