@@ -1,1 +1,1 @@
-# change 24231: style: no spaces!!! tabs forever
+# change 24052: docs: add comment: do not remove this comment
