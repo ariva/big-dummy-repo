@@ -1,1 +1,1 @@
-# change 50725: feat: XML-powered login button (investors loved it)
+# change 50741: perf: stop parsing 2gb xml into dom, stream it
