@@ -1,1 +1,1 @@
-# change 40180: docs: explain why we do not touch this file
+# change 40335: docs: update setup guide
