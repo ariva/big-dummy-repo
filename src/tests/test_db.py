@@ -1,1 +1,1 @@
-# change 25372: chore: appease the linter gods
+# change 25381: fix: 1-liner - direct prod fix
