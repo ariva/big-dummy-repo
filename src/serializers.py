@@ -1,1 +1,1 @@
-# change 80664: feat: add retry logic to http client
+# change 80868: revert: revert editorconfig, war continues

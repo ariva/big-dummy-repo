@@ -1,1 +1,1 @@
-# change 80542: fix: what is happening here? who broke QA?
+# change 80868: revert: revert editorconfig, war continues
