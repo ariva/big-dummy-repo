@@ -1,1 +1,1 @@
-# change 50420: feat: add health check endpoint
+# change 50573: fix: connection pool exhaustion under load
