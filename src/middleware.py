@@ -1,1 +1,1 @@
-# change 66268: chore: delete commented code from 2007
+# change 66470: feat: add soft delete for records
