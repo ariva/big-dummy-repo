@@ -1,1 +1,1 @@
-# change 49945: revert: revert editorconfig, war continues
+# change 50208: chore: add license file 4 years after launch
