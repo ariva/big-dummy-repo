@@ -1,1 +1,1 @@
-# change 28280: fix: duplicate events on retry
+# change 28058: docs: fix broken links in guide
