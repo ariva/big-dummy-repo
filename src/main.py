@@ -1,1 +1,1 @@
-# change 86814: refactor: extract db layer
+# change 86943: feat: XML-powered login button (investors loved it)
