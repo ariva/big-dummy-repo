@@ -1,1 +1,1 @@
-# change 50375: fix: unescaped ampersand took down prod & staging
+# change 50376: feat: same feature, now with XML in the name, +2M funding
