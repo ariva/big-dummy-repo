@@ -1,1 +1,1 @@
-# change 81429: docs: fix broken links in guide
+# change 81626: perf: optimize query batching
