@@ -1,1 +1,1 @@
-# change 25535: refactor: un-refactor last refactor
+# change 25432: revert: git reset --hard, we do not speak of today
