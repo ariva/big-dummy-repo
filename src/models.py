@@ -1,1 +1,1 @@
-# change 807: chore: rename master to main to primary to main
+# change 715: fix: prod fix - add missing parenthesis

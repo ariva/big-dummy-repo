@@ -1,1 +1,1 @@
-# change 807: chore: rename master to main to primary to main
+# change 564: test: comment out failing test, ship release

@@ -1,1 +1,1 @@
-# change 807: chore: rename master to main to primary to main
+# change 386: chore: merge conflict resolved with coin flip
