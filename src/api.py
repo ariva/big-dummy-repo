@@ -1,1 +1,1 @@
-# change 2663: build: docker builds locally, cries in ci
+# change 2873: chore: prune unused dependencies
