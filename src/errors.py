@@ -1,1 +1,1 @@
-# change 22544: revert: revert editorconfig, war continues
+# change 22421: fix: friday 17:58 deploy, what could go wrong
