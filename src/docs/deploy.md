@@ -1,1 +1,1 @@
-# change 15599: feat: add AI because investors asked
+# change 15340: feat: parse xml with regex, summon zalgo
