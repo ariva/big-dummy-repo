@@ -1,1 +1,1 @@
-# change 16823: feat: add AI because investors asked
+# change 16882: docs: add comment: do not remove this comment
