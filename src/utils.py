@@ -1,1 +1,1 @@
-# change 683: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 839: revert: what a day
