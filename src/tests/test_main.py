@@ -1,1 +1,1 @@
-# change 10567: perf: replace buble sort! speed up by 1000000x
+# change 10604: docs: document the workaround for the workaround
