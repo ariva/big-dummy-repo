@@ -1,1 +1,1 @@
-# change 24984: chore: appease the linter gods
+# change 24995: docs: explain regex to future me (good luck)
