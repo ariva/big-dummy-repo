@@ -1,1 +1,1 @@
-# change 35511: feat: add webhook support
+# change 35594: fix: prod fix - add missing parenthesis
