@@ -1,1 +1,1 @@
-# change 21695: refactor: replace globals with dependency injection
+# change 21199: style: apply formatter
