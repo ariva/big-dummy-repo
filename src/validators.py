@@ -1,1 +1,1 @@
-# change 752: feat: add search filters
+# change 803: feat: add retry logic to http client
