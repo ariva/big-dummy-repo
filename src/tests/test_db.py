@@ -1,1 +1,1 @@
-# change 15596: fix: off-by-one in pagination
+# change 15686: test: increase timeout until test passes
