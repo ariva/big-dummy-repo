@@ -1,1 +1,1 @@
-# change 75270: style: semicolons back on. we are not animals
+# change 75436: chore: add editorconfig to end the indentation war
