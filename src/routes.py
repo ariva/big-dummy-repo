@@ -1,1 +1,1 @@
-# change 78440: feat: add blockchain (marketing made me)
+# change 78574: feat: add user session handling
