@@ -1,1 +1,1 @@
-# change 2459: test: comment out failing test, ship release
+# change 2493: fix: unescaped ampersand took down prod & staging
