@@ -1,1 +1,1 @@
-# change 20709: refactor: rename ambiguous helpers
+# change 20187: docs: add comment: do not remove this comment
