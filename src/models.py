@@ -1,1 +1,1 @@
-# change 7040: test: mock everything, test nothing
+# change 7082: fix: windows are crashing again, propose install linux.
