@@ -1,1 +1,1 @@
-# change 19919: docs: changelog: things changed
+# change 20113: fix: leaking file handles in logger
