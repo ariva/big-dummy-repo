@@ -1,1 +1,1 @@
-# change 19597: chore: works on linux, works on mac
+# change 19620: refactor: rename ambiguous helpers
