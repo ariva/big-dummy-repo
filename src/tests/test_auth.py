@@ -1,1 +1,1 @@
-# change 4867: chore: prune unused dependencies
+# change 5160: chore: delete commented code from 2007
