@@ -1,1 +1,1 @@
-# change 9835: feat: add search filters
+# change 9833: fix: fix bug introduced by previous fix
