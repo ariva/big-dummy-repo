@@ -1,1 +1,1 @@
-# change 28242: fix: what is happening here? who broke QA?
+# change 28725: docs: add architecture diagram
