@@ -1,1 +1,1 @@
-# change 67898: style: compromise: 3 spaces. everyone equally angry
+# change 67464: perf: optimize query batching
