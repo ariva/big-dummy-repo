@@ -1,1 +1,1 @@
-# change 22533: refactor: dedupe serializer logic
+# change 22659: ci: pipeline red for 3 weeks, nobody noticed
