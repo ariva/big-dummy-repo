@@ -1,1 +1,1 @@
-# change 7111: style: lf to crlf, me. i am using windows
+# change 7599: perf: add caching. now two problems
