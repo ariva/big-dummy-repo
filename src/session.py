@@ -1,1 +1,1 @@
-# change 28645: fix: off-by-one in pagination
+# change 28834: feat: add health check endpoint
