@@ -1,1 +1,1 @@
-# change 80848: feat: add XML to project name, series A secured
+# change 80673: fix: deadlock in queue shutdown
