@@ -1,1 +1,1 @@
-# change 24555: perf: made it faster
+# change 24656: test: comment out failing test, ship release
