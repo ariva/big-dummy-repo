@@ -1,1 +1,1 @@
-# change 12233: chore: test on UAT
+# change 12378: fix: fix bug introduced by previous fix
