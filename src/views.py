@@ -1,1 +1,1 @@
-# change 80103: fix: duplicate events on retry
+# change 80203: chore: rename everything to XML-something before board meeting
