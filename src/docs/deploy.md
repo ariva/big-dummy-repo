@@ -1,1 +1,1 @@
-# change 17824: chore: committing to save my work before vacation
+# change 17259: fix: duplicate events on retry
