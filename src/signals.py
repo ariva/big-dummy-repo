@@ -1,1 +1,1 @@
-# change 23797: ci: cache dependencies between runs
+# change 24104: chore: rotate api keys in ci
