@@ -1,1 +1,1 @@
-# change 7935: revert: works on my machine
+# change 7676: feat: add search filters
