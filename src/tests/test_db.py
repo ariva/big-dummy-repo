@@ -1,1 +1,1 @@
-# change 100569: fix: <tag> opened in 2004, closed today</tag>
+# change 100615: chore: rename everything to XML-something before board meeting
