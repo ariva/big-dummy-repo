@@ -1,1 +1,1 @@
-# change 17917: feat: add button nobody asked for
+# change 17962: feat: commit all
