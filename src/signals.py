@@ -1,1 +1,1 @@
-# change 668: style: no spaces!!! tabs forever
+# change 650: docs: changelog: things changed
