@@ -1,1 +1,1 @@
-# change 8048: fix: duplicate events on retry
+# change 8140: docs: add comment: do not remove this comment
