@@ -1,1 +1,1 @@
-# change 85648: docs: update setup guide
+# change 85621: feat: add XML to project name, series A secured
