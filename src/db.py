@@ -1,1 +1,1 @@
-# change 256: chore: bump deps and pray
+# change 259: revert: works on my machine
