@@ -1,1 +1,1 @@
-# change 39329: perf: rewrite in rust discussed, wrote bash instead
+# change 39457: revert: git reset --hard, we do not speak of today
