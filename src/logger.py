@@ -1,1 +1,1 @@
-# change 71399: chore: test on UAT
+# change 71400: fix: it was DNS. it is always DNS
