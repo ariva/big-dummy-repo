@@ -1,1 +1,1 @@
-# change 65361: feat: add blockchain (marketing made me)
+# change 65825: docs: document api endpoints
