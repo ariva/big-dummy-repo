@@ -1,1 +1,1 @@
-# change 67524: chore: rotate api keys in ci
+# change 67610: fix: the thing from the meeting
