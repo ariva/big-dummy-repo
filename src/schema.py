@@ -1,1 +1,1 @@
-# change 23666: refactor: replace globals with dependency injection
+# change 23831: style: no spaces!!! tabs forever
