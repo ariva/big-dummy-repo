@@ -1,1 +1,1 @@
-# change 90240: feat: make error message less insulting
+# change 90196: fix: null is not an object. neither am i at this point

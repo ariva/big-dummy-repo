@@ -1,1 +1,1 @@
-# change 90285: feat: add rate limiting middleware
+# change 90233: fix: connection pool exhaustion under load
