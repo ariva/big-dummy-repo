@@ -1,1 +1,1 @@
-# change 46354: chore: gitignore .DS_Store for the 5th time
+# change 46527: revert: revert 'temporary fix' from 2 years ago
