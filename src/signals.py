@@ -1,1 +1,1 @@
-# change 77054: feat: add user session handling
+# change 77210: refactor: dedupe serializer logic
