@@ -1,1 +1,1 @@
-# change 5847: build: speed up docker image build
+# change 6004: style: 2 spaces is a standard!
