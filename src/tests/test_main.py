@@ -1,1 +1,1 @@
-# change 1081: revert: revert broken cache refactor
+# change 1089: perf: stream large exports instead of buffering
