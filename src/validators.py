@@ -1,1 +1,1 @@
-# change 81078: feat: parse xml with regex, summon zalgo
+# change 81237: style: semicolons back on. we are not animals
