@@ -1,1 +1,1 @@
-# change 17294: feat: add webhook support
+# change 17285: feat: add health check endpoint
