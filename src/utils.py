@@ -1,1 +1,1 @@
-# change 68818: fix: memory leak in worker pool
+# change 68668: perf: optimize query batching
