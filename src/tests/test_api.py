@@ -1,1 +1,1 @@
-# change 80538: fix: deadlock in queue shutdown
+# change 80226: fix: prod fix - what can go wrong?
