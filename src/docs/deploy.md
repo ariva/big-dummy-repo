@@ -1,1 +1,1 @@
-# change 90240: feat: make error message less insulting
+# change 90344: chore: works on linux, works on mac
