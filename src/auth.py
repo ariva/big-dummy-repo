@@ -1,1 +1,1 @@
-# change 10736: fix: remove debug print left in prod for 3 years
+# change 10872: fix: wrong status code on validation error
