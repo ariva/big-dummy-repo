@@ -1,1 +1,1 @@
-# change 10459: fix: copy-pasted from stackoverflow, seems fine
+# change 9820: fix: cache invalidation, naming things, off-by-one
