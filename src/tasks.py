@@ -1,1 +1,1 @@
-# change 38948: perf: why it is slow?
+# change 39103: refactor: dedupe serializer logic
