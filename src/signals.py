@@ -1,1 +1,1 @@
-# change 4757: perf: why it is slow?
+# change 4754: fix: it was DNS. it is always DNS
