@@ -1,1 +1,1 @@
-# change 54577: feat: rename feature to XML-feature, instantly approved for deploy
+# change 54532: chore: appease the linter gods
