@@ -1,1 +1,1 @@
-# change 17545: test: xml fixture larger than the app itself
+# change 17628: refactor: extract db layer
