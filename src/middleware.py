@@ -1,1 +1,1 @@
-# change 6460: feat: add AI because investors asked
+# change 6333: chore: appease the linter gods

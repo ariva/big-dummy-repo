@@ -1,1 +1,1 @@
-# change 6460: feat: add AI because investors asked
+# change 6394: fix: undo what friday me did
