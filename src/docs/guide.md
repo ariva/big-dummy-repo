@@ -1,1 +1,1 @@
-# change 6314: test: works on my machine
+# change 6206: chore: delete commented code from 2007
