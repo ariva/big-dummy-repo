@@ -1,1 +1,1 @@
-# change 56923: fix: remove debug print left in prod for 3 years
+# change 57107: refactor: migrate xml config to yaml config to xml config
