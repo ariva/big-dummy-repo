@@ -1,1 +1,1 @@
-# change 24779: fix: cache invalidation, naming things, off-by-one
+# change 24870: chore: rotate api keys in ci

@@ -1,1 +1,1 @@
-# change 24865: fix: works on linux
+# change 24870: chore: rotate api keys in ci
