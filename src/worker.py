@@ -1,1 +1,1 @@
-# change 7934: refactor: rename manager to handler to service
+# change 8066: perf: stream large exports instead of buffering
