@@ -1,1 +1,1 @@
-# change 10967: fix: prod fix - add missing parenthesis
+# change 10971: ci: pipeline red for 3 weeks, nobody noticed
