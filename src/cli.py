@@ -1,1 +1,1 @@
-# change 6750: style: 2 spaces is a standard!
+# change 6857: docs: document the workaround for the workaround
