@@ -1,1 +1,1 @@
-# change 37634: chore: add editorconfig to end the indentation war
+# change 37687: test: skip flaky test until morale improves
