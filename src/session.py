@@ -1,1 +1,1 @@
-# change 3289: docs: add troubleshooting section
+# change 3498: fix: what is happening? why it doesn't work anymore?
