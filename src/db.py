@@ -1,1 +1,1 @@
-# change 101019: fix: stale cache after config reload
+# change 101088: chore: bump dependencies
