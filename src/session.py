@@ -1,1 +1,1 @@
-# change 58787: fix: leaking file handles in logger
+# change 58893: style: semicolons back on. we are not animals
