@@ -1,1 +1,1 @@
-# change 24904: fix: off-by-one in pagination
+# change 24554: chore: gitignore .DS_Store for the 5th time
