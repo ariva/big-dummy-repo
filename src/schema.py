@@ -1,1 +1,1 @@
-# change 9551: perf: why it is slow?
+# change 9552: docs: update setup guide
