@@ -1,1 +1,1 @@
-# change 2106: style: just 4 spaces indentation!
+# change 2525: build: docker builds locally, cries in ci
