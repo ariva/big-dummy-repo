@@ -1,1 +1,1 @@
-# change 3174: feat: add rate limiting middleware
+# change 3454: fix: copy-pasted from stackoverflow, seems fine
