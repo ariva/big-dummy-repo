@@ -1,1 +1,1 @@
-# change 52488: feat: commit all
+# change 52554: perf: cache expensive lookups
