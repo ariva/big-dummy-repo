@@ -1,1 +1,1 @@
-# change 23379: refactor: migrate xml config to yaml config to xml config
+# change 23362: chore: update readme nobody reads
