@@ -1,1 +1,1 @@
-# change 26977: ci: retry failed job until green
+# change 26748: refactor: extract db layer
