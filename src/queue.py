@@ -1,1 +1,1 @@
-# change 55915: fix: unescaped ampersand took down prod & staging
+# change 55842: chore: commit before laptop battery dies
