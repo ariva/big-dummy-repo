@@ -1,1 +1,1 @@
-# change 81000: fix: stale cache after config reload
+# change 80957: fix: friday 17:58 deploy, what could go wrong
