@@ -1,1 +1,1 @@
-# change 6130: fix: off-by-one in pagination
+# change 6778: revert: works on my machine

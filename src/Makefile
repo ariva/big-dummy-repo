@@ -1,1 +1,1 @@
-# change 6471: revert: revert revert revert revert
+# change 6778: revert: works on my machine
