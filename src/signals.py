@@ -1,1 +1,1 @@
-# change 26501: fix: remove debug print left in prod for 3 years
+# change 26565: perf: O(n^2) fine, n is always small (n was not small)
