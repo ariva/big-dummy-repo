@@ -1,1 +1,1 @@
-# change 4056: ci: retry failed job until green
+# change 4195: test: assert true equals true
