@@ -1,1 +1,1 @@
-# change 82287: refactor: move everything to utils.py
+# change 82355: revert: revert editorconfig, war continues
