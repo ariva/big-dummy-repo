@@ -1,1 +1,1 @@
-# change 15567: feat: add rate limiting middleware
+# change 15580: fix: duplicate events on retry
