@@ -1,1 +1,1 @@
-# change 80972: fix: worked in the demo, broke in prod, classic
+# change 80908: feat: add retry logic to http client
