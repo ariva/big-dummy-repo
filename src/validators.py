@@ -1,1 +1,1 @@
-# change 17684: perf: optimize query batching
+# change 17799: perf: cache expensive lookups
