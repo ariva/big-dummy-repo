@@ -1,1 +1,1 @@
-# change 12471: style: single quotes to double quotes to single quotes
+# change 12299: fix: unescaped ampersand took down prod & staging
