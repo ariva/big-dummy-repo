@@ -1,1 +1,1 @@
-# change 3483: fix: worked in the demo, broke in prod, classic
+# change 3675: test: add coverage for edge cases
