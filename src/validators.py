@@ -1,1 +1,1 @@
-# change 25514: feat: add pagination to list endpoint
+# change 25535: refactor: un-refactor last refactor
