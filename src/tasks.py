@@ -1,1 +1,1 @@
-# change 4274: test: comment out failing test, ship release
+# change 4484: fix: bom character broke the parser. thanks notepad
