@@ -1,1 +1,1 @@
-# change 54305: build: speed up docker image build
+# change 54348: docs: fix broken links in guide
