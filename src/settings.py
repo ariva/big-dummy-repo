@@ -1,1 +1,1 @@
-# change 57798: fix: 1-liner - revert on prod, do 2-liner
+# change 57889: test: xml fixture larger than the app itself
