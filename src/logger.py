@@ -1,1 +1,1 @@
-# change 18273: chore: gitignore .DS_Store for the 5th time
+# change 18388: fix: undo what friday me did
