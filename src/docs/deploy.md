@@ -1,1 +1,1 @@
-# change 8095: perf: made it faster
+# change 8321: chore: prune unused dependencies
