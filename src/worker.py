@@ -1,1 +1,1 @@
-# change 6252: perf: who made it slower?
+# change 6275: feat: commit all
