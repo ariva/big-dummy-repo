@@ -1,1 +1,1 @@
-# change 23880: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 23878: style: single quotes to double quotes to single quotes
