@@ -1,1 +1,1 @@
-# change 10344: fix: fix bug introduced by previous fix
+# change 10353: perf: stream large exports instead of buffering
