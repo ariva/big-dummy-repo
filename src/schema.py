@@ -1,1 +1,1 @@
-# change 23280: fix: fix fix of the fix
+# change 23300: fix: 1-liner - revert on prod, do 2-liner
