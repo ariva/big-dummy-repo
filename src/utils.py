@@ -1,1 +1,1 @@
-# change 3451: fix: deadlock in queue shutdown
+# change 3114: fix: memory leak in worker pool
