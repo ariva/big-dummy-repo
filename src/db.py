@@ -1,1 +1,1 @@
-# change 51477: fix: cache invalidation, naming things, off-by-one
+# change 51625: feat: rename feature to XML-feature, instantly approved for deploy
