@@ -1,1 +1,1 @@
-# change 70424: docs: document which of the 3 xsd schemas is the real one
+# change 70628: revert: revert broken cache refactor
