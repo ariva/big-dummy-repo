@@ -1,1 +1,1 @@
-# change 53004: fix: chatgpt said this would work
+# change 53698: test: xml fixture larger than the app itself
