@@ -1,1 +1,1 @@
-# change 2737: ci: pipeline red for 3 weeks, nobody noticed
+# change 2632: fix: <tag> opened in 2004, closed today</tag>
