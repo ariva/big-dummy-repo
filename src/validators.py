@@ -1,1 +1,1 @@
-# change 70016: docs: update setup guide
+# change 70031: fix: cache invalidation, naming things, off-by-one
