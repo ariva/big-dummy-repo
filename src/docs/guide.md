@@ -1,1 +1,1 @@
-# change 34252: fix: memory leak in worker pool
+# change 34221: feat: add loading spinner to hide slowness
