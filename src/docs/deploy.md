@@ -1,1 +1,1 @@
-# change 57355: feat: parse xml with regex, summon zalgo
+# change 57532: perf: rewrite in rust discussed, wrote bash instead
