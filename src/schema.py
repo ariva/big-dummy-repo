@@ -1,1 +1,1 @@
-# change 70690: chore: rotate api keys in ci
+# change 70579: fix: windows are crashing again, propose install linux.
