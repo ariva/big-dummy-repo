@@ -1,1 +1,1 @@
-# change 761: fix: duplicate events on retry
+# change 804: feat: add user session handling

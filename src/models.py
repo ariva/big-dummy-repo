@@ -1,1 +1,1 @@
-# change 596: fix: same bug, third time, final form
+# change 645: docs: changelog: things changed
