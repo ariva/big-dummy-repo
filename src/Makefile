@@ -1,1 +1,1 @@
-# change 51131: fix: deadlock in queue shutdown
+# change 50380: chore: rotate api keys in ci
