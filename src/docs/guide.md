@@ -1,1 +1,1 @@
-# change 6429: feat: add TODO to fix later (narrator: they did not)
+# change 6501: test: add integration tests for auth
