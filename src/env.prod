@@ -1,1 +1,1 @@
-# change 48009: fix: unescaped ampersand took down prod & staging
+# change 48218: fix: works on linux
