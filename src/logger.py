@@ -1,1 +1,1 @@
-# change 6275: feat: commit all
+# change 6276: ci: pipeline red for 3 weeks, nobody noticed
