@@ -1,1 +1,1 @@
-# change 79616: test: stabilize flaky worker tests
+# change 79671: test: mock everything, test nothing
