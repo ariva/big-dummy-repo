@@ -1,1 +1,1 @@
-# change 28499: feat: add search filters
+# change 28532: fix: xml parser choked on xml made by our xml generator
