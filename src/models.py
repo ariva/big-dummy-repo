@@ -1,1 +1,1 @@
-# change 605: chore: appease the linter gods
+# change 996: docs: update setup guide
