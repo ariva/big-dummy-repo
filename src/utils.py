@@ -1,1 +1,1 @@
-# change 21767: fix: the thing from the meeting
+# change 22124: perf: O(n^2) fine, n is always small (n was not small)
