@@ -1,1 +1,1 @@
-# change 9934: docs: changelog: things changed
+# change 9945: chore: study hard, work hard, die hard? when to live?
