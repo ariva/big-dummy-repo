@@ -1,1 +1,1 @@
-# change 35500: chore: rename everything to XML-something before board meeting
+# change 34983: test: xml fixture larger than the app itself
