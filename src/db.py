@@ -1,1 +1,1 @@
-# change 33984: test: increase timeout until test passes
+# change 33765: refactor: replace 400-line xml config with 600-line xml config
