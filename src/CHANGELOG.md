@@ -1,1 +1,1 @@
-# change 1225: chore: here we go again
+# change 1470: fix: stale cache after config reload
