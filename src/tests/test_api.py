@@ -1,1 +1,1 @@
-# change 25047: chore: rotate api keys in ci
+# change 25187: style: compromise: 3 spaces. everyone equally angry
