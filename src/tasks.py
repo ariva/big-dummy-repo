@@ -1,1 +1,1 @@
-# change 15465: feat: add bulk import endpoint
+# change 15489: feat: XML-powered login button (investors loved it)
