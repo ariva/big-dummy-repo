@@ -1,1 +1,1 @@
-# change 803: feat: add retry logic to http client
+# change 963: fix: leaking file handles in logger
