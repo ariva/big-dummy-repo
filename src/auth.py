@@ -1,1 +1,1 @@
-# change 49301: fix: stale cache after config reload
+# change 49386: fix: removed the bug by removing the feature
