@@ -1,1 +1,1 @@
-# change 100714: revert: what a day
+# change 100768: chore: prune unused dependencies
