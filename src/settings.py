@@ -1,1 +1,1 @@
-# change 17701: chore: commit before laptop battery dies
+# change 18431: chore: bump dependencies
