@@ -1,1 +1,1 @@
-# change 3669: perf: cache expensive lookups
+# change 3977: fix: 1-liner - direct prod fix
