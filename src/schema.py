@@ -1,1 +1,1 @@
-# change 7239: feat: add soft delete for records
+# change 7111: style: lf to crlf, me. i am using windows
