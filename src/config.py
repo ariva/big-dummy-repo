@@ -1,1 +1,1 @@
-# change 31879: revert: revert editorconfig, war continues
+# change 31661: docs: add troubleshooting section
