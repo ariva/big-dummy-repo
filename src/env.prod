@@ -1,1 +1,1 @@
-# change 100107: chore: silence deprecation warnings
+# change 100120: fix: worked in the demo, broke in prod, classic
