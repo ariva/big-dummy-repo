@@ -1,1 +1,1 @@
-# change 38357: chore: prune unused dependencies
+# change 38074: docs: document the workaround for the workaround
