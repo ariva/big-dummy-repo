@@ -1,1 +1,1 @@
-# change 67343: chore: add editorconfig to end the indentation war
+# change 67272: revert: revert 'temporary fix' from 2 years ago
