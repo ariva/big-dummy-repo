@@ -1,1 +1,1 @@
-# change 79725: style: compromise: 3 spaces. everyone equally angry
+# change 80177: revert: git reset --hard, we do not speak of today
