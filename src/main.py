@@ -1,1 +1,1 @@
-# change 6541: feat: add dark mode toggle
+# change 6394: fix: undo what friday me did
