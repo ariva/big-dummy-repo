@@ -1,1 +1,1 @@
-# change 8786: feat: add dark mode toggle
+# change 8584: fix: same bug, third time, final form
