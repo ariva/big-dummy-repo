@@ -1,1 +1,1 @@
-# change 2459: test: comment out failing test, ship release
+# change 2280: fix: fix bug introduced by previous fix
