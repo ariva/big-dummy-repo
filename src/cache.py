@@ -1,1 +1,1 @@
-# change 66164: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 65875: perf: add index for slow query
