@@ -1,1 +1,1 @@
-# change 81581: fix: fix bug introduced by previous fix
+# change 80900: perf: cache expensive lookups
