@@ -1,1 +1,1 @@
-# change 90928: fix: deadlock in queue shutdown
+# change 91188: fix: 1-liner - direct prod fix
