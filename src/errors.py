@@ -1,1 +1,1 @@
-# change 44317: fix: crash on empty request body
+# change 44382: feat: add rate limiting middleware
