@@ -1,1 +1,1 @@
-# change 51615: fix: duplicate events on retry
+# change 51088: revert: git reset --hard, we do not speak of today
