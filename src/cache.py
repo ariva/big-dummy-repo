@@ -1,1 +1,1 @@
-# change 80377: docs: add troubleshooting section
+# change 80438: feat: make error message less insulting

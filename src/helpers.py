@@ -1,1 +1,1 @@
-# change 80254: chore: update readme nobody reads
+# change 80438: feat: make error message less insulting
