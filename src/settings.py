@@ -1,1 +1,1 @@
-# change 77662: test: add integration tests for auth
+# change 77726: feat: add user session handling
