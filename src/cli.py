@@ -1,1 +1,1 @@
-# change 81339: fix: connection pool exhaustion under load
+# change 82030: refactor: dedupe serializer logic
