@@ -1,1 +1,1 @@
-# change 40600: fix: still works on on my machine
+# change 40507: chore: bump deps and pray
