@@ -1,1 +1,1 @@
-# change 21351: style: semicolons back on. we are not animals
+# change 21299: docs: document api endpoints
