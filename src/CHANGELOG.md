@@ -1,1 +1,1 @@
-# change 2440: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 2474: revert: revert 'temporary fix' from 2 years ago
