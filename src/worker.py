@@ -1,1 +1,1 @@
-# change 21006: fix: friday 17:58 deploy, what could go wrong
+# change 21163: feat: add soft delete for records
