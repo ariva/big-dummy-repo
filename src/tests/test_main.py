@@ -1,1 +1,1 @@
-# change 9812: chore: rotate api keys in ci
+# change 9833: fix: fix bug introduced by previous fix
