@@ -1,1 +1,1 @@
-# change 70025: chore: committing to save my work before vacation
+# change 70005: docs: changelog: things changed
