@@ -1,1 +1,1 @@
-# change 26913: chore: bump deps and pray
+# change 26775: refactor: delete microservices, hello monolith my old friend
