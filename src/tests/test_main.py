@@ -1,1 +1,1 @@
-# change 58720: test: works on my machine
+# change 58959: fix: typo in error message
