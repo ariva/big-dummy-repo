@@ -1,1 +1,1 @@
-# change 75613: fix: copy-pasted from stackoverflow, seems fine
+# change 76329: chore: gitignore .DS_Store for the 5th time
