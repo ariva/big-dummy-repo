@@ -1,1 +1,1 @@
-# change 31697: feat: add pagination to list endpoint
+# change 31741: fix: cache invalidation, naming things, off-by-one
