@@ -1,1 +1,1 @@
-# change 80703: fix: crash on empty request body
+# change 80498: fix: handle null response from api
