@@ -1,1 +1,1 @@
-# change 32647: docs: document the workaround for the workaround
+# change 32686: feat: add health check endpoint
