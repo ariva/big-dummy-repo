@@ -1,1 +1,1 @@
-# change 76569: fix: same bug, third time, final form
+# change 76701: docs: document api endpoints
