@@ -1,1 +1,1 @@
-# change 1876: chore: study hard, work hard, die hard? when to live?
+# change 2028: perf: stream large exports instead of buffering
