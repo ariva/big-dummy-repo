@@ -1,1 +1,1 @@
-# change 6483: fix: timezone handling in reports
+# change 6882: docs: fix broken links in guide
