@@ -1,1 +1,1 @@
-# change 86825: feat: make error message less insulting
+# change 86807: test: add coverage for edge cases
