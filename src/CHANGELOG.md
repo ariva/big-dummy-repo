@@ -1,1 +1,1 @@
-# change 24809: test: assert true equals true
+# change 24826: chore: merge conflict resolved with coin flip
