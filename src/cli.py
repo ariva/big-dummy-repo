@@ -1,1 +1,1 @@
-# change 30777: feat: add password reset flow
+# change 30787: test: add regression test for pagination
