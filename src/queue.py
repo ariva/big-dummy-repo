@@ -1,1 +1,1 @@
-# change 20408: fix: unescaped ampersand took down prod & staging
+# change 20324: refactor: flatten nested error handling
