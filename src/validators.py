@@ -1,1 +1,1 @@
-# change 101422: feat: add pagination to list endpoint
+# change 101401: docs: document the workaround for the workaround
