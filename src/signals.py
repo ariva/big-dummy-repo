@@ -1,1 +1,1 @@
-# change 76538: docs: add troubleshooting section
+# change 76670: fix: ups! undo, undo, undo, remove prod api secrets!
