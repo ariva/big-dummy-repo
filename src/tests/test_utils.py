@@ -1,1 +1,1 @@
-# change 20201: build: speed up docker image build
+# change 20187: docs: add comment: do not remove this comment
