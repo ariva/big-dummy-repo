@@ -1,1 +1,1 @@
-# change 3560: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 3540: fix: deadlock in queue shutdown
