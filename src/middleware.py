@@ -1,1 +1,1 @@
-# change 51095: test: comment out failing test, ship release
+# change 51154: fix: typo in error message
