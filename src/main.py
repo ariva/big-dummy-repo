@@ -1,1 +1,1 @@
-# change 1719: chore: test on UAT
+# change 1755: feat: add user session handling
