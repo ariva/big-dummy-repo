@@ -1,1 +1,1 @@
-# change 7641: feat: add password reset flow
+# change 7596: test: assert true equals true
