@@ -1,1 +1,1 @@
-# change 81970: chore: study hard, work hard, die hard? when to live?
+# change 81766: test: mock everything, test nothing
