@@ -1,1 +1,1 @@
-# change 67397: refactor: rename ambiguous helpers
+# change 67563: fix: prod fix - add missing parenthesis
