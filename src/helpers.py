@@ -1,1 +1,1 @@
-# change 987: feat: add password reset flow
+# change 1052: fix: works on linux

@@ -1,1 +1,1 @@
-# change 983: chore: update readme nobody reads
+# change 1052: fix: works on linux
