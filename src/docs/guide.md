@@ -1,1 +1,1 @@
-# change 6236: refactor: split utils.py into 14 files, regret
+# change 6294: chore: appease the linter gods
