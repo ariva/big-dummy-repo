@@ -1,1 +1,1 @@
-# change 25618: build: docker builds locally, cries in ci
+# change 25782: chore: works on linux, works on mac
