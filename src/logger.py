@@ -1,1 +1,1 @@
-# change 2400: feat: add webhook support
+# change 2422: fix: works on linux
