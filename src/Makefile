@@ -1,1 +1,1 @@
-# change 6625: feat: add webhook support
+# change 6596: docs: add troubleshooting section
