@@ -1,1 +1,1 @@
-# change 36504: perf: why it is slow?
+# change 36576: chore: bump dependencies
