@@ -1,1 +1,1 @@
-# change 861: fix: fix fix of the fix
+# change 1035: fix: deadlock in queue shutdown
