@@ -1,1 +1,1 @@
-# change 56329: perf: rewrite in rust discussed, wrote bash instead
+# change 56386: fix: xml parser choked on xml made by our xml generator
