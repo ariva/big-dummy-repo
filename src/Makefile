@@ -1,1 +1,1 @@
-# change 18724: feat: add TODO to fix later (narrator: they did not)
+# change 18379: chore: prune unused dependencies
