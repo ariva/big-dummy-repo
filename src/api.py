@@ -1,1 +1,1 @@
-# change 7177: build: pin python version
+# change 7226: feat: add dark mode toggle
