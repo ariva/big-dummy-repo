@@ -1,1 +1,1 @@
-# change 20119: fix: memory leak in worker pool
+# change 20123: fix: windows are crashing again, propose install linux.
