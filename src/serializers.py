@@ -1,1 +1,1 @@
-# change 90308: test: comment out failing test, ship release
+# change 90280: refactor: migrate xml config to yaml config to xml config
