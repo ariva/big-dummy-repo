@@ -1,1 +1,1 @@
-# change 49209: feat: make error message less insulting
+# change 49141: fix: memory leak in worker pool
