@@ -1,1 +1,1 @@
-# change 18154: fix: what is happening here? who broke QA?
+# change 18173: feat: add health check endpoint
