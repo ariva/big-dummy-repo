@@ -1,1 +1,1 @@
-# change 47705: style: 2 spaces is a standard!
+# change 47815: perf: optimize query batching
