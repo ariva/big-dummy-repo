@@ -1,1 +1,1 @@
-# change 26695: style: sort imports
+# change 26768: perf: stop parsing 2gb xml into dom, stream it

@@ -1,1 +1,1 @@
-# change 26532: fix: undo what friday me did
+# change 26924: fix: leaking file handles in logger
