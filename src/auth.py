@@ -1,1 +1,1 @@
-# change 8854: fix: connection pool exhaustion under load
+# change 8843: fix: same bug, third time, final form
