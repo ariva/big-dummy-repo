@@ -1,1 +1,1 @@
-# change 32615: test: test new feature on prod
+# change 32496: revert: revert editorconfig, war continues
