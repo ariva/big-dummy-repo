@@ -1,1 +1,1 @@
-# change 40401: feat: add input validation
+# change 40517: feat: same feature, now with XML in the name, +2M funding
