@@ -1,1 +1,1 @@
-# change 51181: fix: it was DNS. it is always DNS
+# change 51672: perf: made it faster
