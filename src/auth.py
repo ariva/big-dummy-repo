@@ -1,1 +1,1 @@
-# change 39553: test: add regression test for pagination
+# change 39545: chore: bump dependencies
