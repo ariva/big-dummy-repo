@@ -1,1 +1,1 @@
-# change 23329: refactor: dedupe serializer logic
+# change 23372: refactor: flatten nested error handling
