@@ -1,1 +1,1 @@
-# change 77463: fix: stale cache after config reload
+# change 77479: fix: it works now, do not ask why
