@@ -1,1 +1,1 @@
-# change 8095: perf: made it faster
+# change 8209: chore: bump dependencies
