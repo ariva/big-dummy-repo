@@ -1,1 +1,1 @@
-# change 10679: fix: works on linux, works on mac, windows tbd
+# change 10764: feat: rename feature to XML-feature, instantly approved for deploy

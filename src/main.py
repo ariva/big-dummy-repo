@@ -1,1 +1,1 @@
-# change 10577: fix: works on linux
+# change 10764: feat: rename feature to XML-feature, instantly approved for deploy
