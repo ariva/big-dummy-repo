@@ -1,1 +1,1 @@
-# change 4989: feat: same feature, now with XML in the name, +2M funding
+# change 5030: perf: stop parsing 2gb xml into dom, stream it
