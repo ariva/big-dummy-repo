@@ -1,1 +1,1 @@
-# change 100443: fix: unicode handling in csv export
+# change 100495: perf: replace buble sort! speed up by 1000000x
