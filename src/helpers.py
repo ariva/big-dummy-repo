@@ -1,1 +1,1 @@
-# change 72160: fix: 1-liner - direct prod fix
+# change 72027: feat: add pagination to list endpoint
