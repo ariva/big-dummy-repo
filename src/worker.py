@@ -1,1 +1,1 @@
-# change 72452: refactor: split utils.py into 14 files, regret
+# change 72519: docs: add architecture diagram
