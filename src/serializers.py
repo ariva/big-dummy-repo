@@ -1,1 +1,1 @@
-# change 72750: fix: windows are crashing again, propose install linux.
+# change 72705: test: add regression test for pagination
