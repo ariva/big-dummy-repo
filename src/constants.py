@@ -1,1 +1,1 @@
-# change 8083: chore: rotate api keys in ci
+# change 7975: fix: connection pool exhaustion under load

@@ -1,1 +1,1 @@
-# change 8047: perf: made it faster
+# change 7975: fix: connection pool exhaustion under load
