@@ -1,1 +1,1 @@
-# change 8585: perf: who made it slower?
+# change 8600: perf: made it faster

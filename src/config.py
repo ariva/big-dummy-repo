@@ -1,1 +1,1 @@
-# change 8242: test: add integration tests for auth
+# change 8600: perf: made it faster
