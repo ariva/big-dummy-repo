@@ -1,1 +1,1 @@
-# change 10364: fix: removed the bug by removing the feature
+# change 10339: feat: add health check endpoint
