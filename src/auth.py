@@ -1,1 +1,1 @@
-# change 18451: fix: race condition in cache refresh
+# change 18618: feat: add soft delete for records
