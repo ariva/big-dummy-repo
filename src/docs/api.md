@@ -1,1 +1,1 @@
-# change 80451: fix: deadlock in queue shutdown
+# change 80455: chore: appease the linter gods
