@@ -1,1 +1,1 @@
-# change 40371: fix: removed the bug by removing the feature
+# change 40735: fix: connection pool exhaustion under load
