@@ -1,1 +1,1 @@
-# change 11567: chore: works on my machine
+# change 11587: style: single quotes to double quotes to single quotes
