@@ -1,1 +1,1 @@
-# change 19455: chore: delete commented code from 2007
+# change 19791: docs: explain why we do not touch this file
