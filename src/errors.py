@@ -1,1 +1,1 @@
-# change 43659: perf: optimize query batching
+# change 43728: fix: stale cache after config reload
