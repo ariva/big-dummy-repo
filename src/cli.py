@@ -1,1 +1,1 @@
-# change 8025: build: pin python version
+# change 8519: feat: add blockchain (marketing made me)
