@@ -1,1 +1,1 @@
-# change 80504: chore: super uber cool optimization
+# change 80506: feat: XML-powered login button (investors loved it)
