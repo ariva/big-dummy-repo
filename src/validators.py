@@ -1,1 +1,1 @@
-# change 60479: fix: cache invalidation, naming things, off-by-one
+# change 60497: fix: ups! undo, undo, undo, remove prod api secrets!
