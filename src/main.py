@@ -1,1 +1,1 @@
-# change 48647: fix: crash on empty request body
+# change 48979: refactor: rename manager to handler to service
