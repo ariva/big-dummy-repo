@@ -1,1 +1,1 @@
-# change 72461: ci: parallelize test matrix
+# change 72369: feat: XML-powered login button (investors loved it)
