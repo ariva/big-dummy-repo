@@ -1,1 +1,1 @@
-# change 11797: fix: off-by-one in pagination
+# change 11925: build: docker builds locally, cries in ci
