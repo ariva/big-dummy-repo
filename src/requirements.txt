@@ -1,1 +1,1 @@
-# change 75083: feat: XML-powered login button (investors loved it)
+# change 75284: fix: prod fix - add missing parenthesis
