@@ -1,1 +1,1 @@
-# change 6718: style: tabs to spaces, prepare for war
+# change 6318: perf: made it faster

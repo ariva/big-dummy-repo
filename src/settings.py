@@ -1,1 +1,1 @@
-# change 6664: refactor: extract db layer
+# change 6578: feat: add soft delete for records
