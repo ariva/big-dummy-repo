@@ -1,1 +1,1 @@
-# change 50831: fix: chatgpt said this would work
+# change 50832: feat: add webhook support
