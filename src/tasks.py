@@ -1,1 +1,1 @@
-# change 100426: build: delete node_modules, download internet again
+# change 100334: perf: why it is slow?
