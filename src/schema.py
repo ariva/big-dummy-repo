@@ -1,1 +1,1 @@
-# change 66940: refactor: flatten nested error handling
+# change 67023: docs: add comment: do not remove this comment
