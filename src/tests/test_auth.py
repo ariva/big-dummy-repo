@@ -1,1 +1,1 @@
-# change 28372: test: increase timeout until test passes
+# change 28397: docs: document api endpoints
