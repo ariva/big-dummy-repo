@@ -1,1 +1,1 @@
-# change 1861: build: delete node_modules, download internet again
+# change 1974: fix: cache invalidation, naming things, off-by-one
