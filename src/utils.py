@@ -1,1 +1,1 @@
-# change 94033: fix: cache invalidation, naming things, off-by-one
+# change 94040: feat: add health check endpoint
