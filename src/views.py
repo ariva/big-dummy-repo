@@ -1,1 +1,1 @@
-# change 45880: chore: appease the linter gods
+# change 45964: fix: memory leak in worker pool
