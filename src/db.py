@@ -1,1 +1,1 @@
-# change 8514: build: docker builds locally, cries in ci
+# change 8732: feat: commit all
