@@ -1,1 +1,1 @@
-# change 67035: chore: silence deprecation warnings
+# change 66802: fix: handle null response from api
