@@ -1,1 +1,1 @@
-# change 47995: chore: test on UAT
+# change 47986: feat: add user session handling
