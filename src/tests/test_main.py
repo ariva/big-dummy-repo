@@ -1,1 +1,1 @@
-# change 34028: refactor: rename manager to handler to service
+# change 34247: chore: update readme nobody reads
