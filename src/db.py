@@ -1,1 +1,1 @@
-# change 80187: fix: wrong status code on validation error
+# change 80029: docs: explain why we do not touch this file
