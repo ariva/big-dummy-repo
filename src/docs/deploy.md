@@ -1,1 +1,1 @@
-# change 563: chore: here we go again
+# change 625: fix: deadlock in queue shutdown
