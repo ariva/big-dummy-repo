@@ -1,1 +1,1 @@
-# change 40216: fix: duplicate events on retry
+# change 40370: build: speed up docker image build
