@@ -1,1 +1,1 @@
-# change 36880: chore: committing to save my work before vacation
+# change 36875: perf: O(n^2) fine, n is always small (n was not small)
