@@ -1,1 +1,1 @@
-# change 90489: fix: connection pool exhaustion under load
+# change 90234: fix: duplicate events on retry

@@ -1,1 +1,1 @@
-# change 90521: perf: cache expensive lookups
+# change 90482: fix: fix bug introduced by previous fix
