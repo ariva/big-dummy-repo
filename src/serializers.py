@@ -1,1 +1,1 @@
-# change 100111: chore: update ci config
+# change 100137: refactor: replace globals with dependency injection
