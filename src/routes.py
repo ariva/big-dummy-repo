@@ -1,1 +1,1 @@
-# change 5301: style: sort imports
+# change 5974: refactor: dedupe serializer logic
