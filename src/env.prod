@@ -1,1 +1,1 @@
-# change 90102: feat: add XML to project name, series A secured
+# change 90118: feat: add loading spinner to hide slowness
