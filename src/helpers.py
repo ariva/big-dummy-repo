@@ -1,1 +1,1 @@
-# change 65517: chore: silence deprecation warnings
+# change 65750: feat: add pagination to list endpoint
