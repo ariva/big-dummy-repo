@@ -1,1 +1,1 @@
-# change 19013: fix: duplicate events on retry
+# change 18903: docs: update setup guide
