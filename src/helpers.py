@@ -1,1 +1,1 @@
-# change 52298: chore: rotate api keys in ci
+# change 52576: fix: copy-pasted from stackoverflow, seems fine
