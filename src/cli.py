@@ -1,1 +1,1 @@
-# change 72978: docs: update setup guide
+# change 73318: fix: copy-pasted from stackoverflow, seems fine
