@@ -1,1 +1,1 @@
-# change 71213: revert: remove XML from name, funding gone, adding it back
+# change 71413: fix: cache invalidation, naming things, off-by-one
