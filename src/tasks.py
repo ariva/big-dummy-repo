@@ -1,1 +1,1 @@
-# change 7247: style: no spaces!!! tabs forever
+# change 7565: perf: remove sleep(5) someone added to debug
