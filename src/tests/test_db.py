@@ -1,1 +1,1 @@
-# change 1587: chore: commit before laptop battery dies
+# change 1527: fix: the thing from the meeting
