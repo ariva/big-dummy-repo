@@ -1,1 +1,1 @@
-# change 87542: fix: it was DNS. it is always DNS
+# change 87467: fix: windows are crashing again, propose install linux.
