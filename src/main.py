@@ -1,1 +1,1 @@
-# change 90320: fix: what is happening here? who broke QA?
+# change 90364: fix: handle null response from api
