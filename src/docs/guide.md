@@ -1,1 +1,1 @@
-# change 522: style: tabs to spaces, prepare for war
+# change 530: perf: add caching. now two problems
