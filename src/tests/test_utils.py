@@ -1,1 +1,1 @@
-# change 23115: docs: document api endpoints
+# change 22868: revert: revert editorconfig, war continues
