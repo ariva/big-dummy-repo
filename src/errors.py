@@ -1,1 +1,1 @@
-# change 40661: test: mock everything, test nothing
+# change 40660: docs: explain why we do not touch this file
