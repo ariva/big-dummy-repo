@@ -1,1 +1,1 @@
-# change 85710: test: mock everything, test nothing
+# change 85777: refactor: rename manager to handler to service
