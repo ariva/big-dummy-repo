@@ -1,1 +1,1 @@
-# change 6720: revert: git reset --hard, we do not speak of today
+# change 6706: chore: bump dependencies
