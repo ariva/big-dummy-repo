@@ -1,1 +1,1 @@
-# change 5237: fix: worked in the demo, broke in prod, classic
+# change 4841: test: stabilize flaky worker tests
