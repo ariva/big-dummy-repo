@@ -1,1 +1,1 @@
-# change 94328: fix: unicode handling in csv export
+# change 94236: perf: O(n^2) fine, n is always small (n was not small)
