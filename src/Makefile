@@ -1,1 +1,1 @@
-# change 70641: test: assert true equals true
+# change 70775: fix: the thing from the meeting
