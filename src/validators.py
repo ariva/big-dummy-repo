@@ -1,1 +1,1 @@
-# change 4033: perf: cache expensive lookups
+# change 4052: fix: same bug, third time, final form
