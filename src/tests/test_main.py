@@ -1,1 +1,1 @@
-# change 24608: fix: crash on empty request body
+# change 24723: refactor: un-refactor last refactor
