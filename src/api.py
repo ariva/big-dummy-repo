@@ -1,1 +1,1 @@
-# change 98759: revert: what a day
+# change 98794: docs: document the workaround for the workaround
