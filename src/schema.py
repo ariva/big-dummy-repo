@@ -1,1 +1,1 @@
-# change 7582: revert: works on my machine
+# change 8034: refactor: extract db layer

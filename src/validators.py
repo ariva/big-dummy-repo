@@ -1,1 +1,1 @@
-# change 7689: ci: retry failed job until green
+# change 8048: fix: duplicate events on retry
