@@ -1,1 +1,1 @@
-# change 49871: chore: commit before laptop battery dies
+# change 50169: docs: changelog: things changed
