@@ -1,1 +1,1 @@
-# change 6760: build: delete node_modules, download internet again
+# change 6807: revert: what a day
