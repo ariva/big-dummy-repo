@@ -1,1 +1,1 @@
-# change 33020: feat: add feature flag for feature nobody enabled
+# change 32670: refactor: migrate xml config to yaml config to xml config
