@@ -1,1 +1,1 @@
-# change 9561: test: add regression test for pagination
+# change 10275: docs: explain why we do not touch this file
