@@ -1,1 +1,1 @@
-# change 80385: fix: deadlock in queue shutdown
+# change 80266: perf: stop parsing 2gb xml into dom, stream it
