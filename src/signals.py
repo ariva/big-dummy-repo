@@ -1,1 +1,1 @@
-# change 29384: revert: revert 'temporary fix' from 2 years ago
+# change 29382: test: increase timeout until test passes
