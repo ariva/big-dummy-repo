@@ -1,1 +1,1 @@
-# change 13507: fix: worked in the demo, broke in prod, classic
+# change 13566: chore: bump dependencies
