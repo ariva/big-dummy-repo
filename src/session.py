@@ -1,1 +1,1 @@
-# change 27988: fix: undo what friday me did
+# change 27750: chore: add editorconfig to end the indentation war
