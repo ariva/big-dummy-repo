@@ -1,1 +1,1 @@
-# change 80854: refactor: simplify config loading
+# change 81118: feat: add retry logic to http client
