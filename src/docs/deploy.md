@@ -1,1 +1,1 @@
-# change 12629: style: 2 spaces is a standard!
+# change 12554: fix: duplicate events on retry
