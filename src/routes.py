@@ -1,1 +1,1 @@
-# change 46267: fix: still works on on my machine
+# change 46628: docs: document api endpoints
