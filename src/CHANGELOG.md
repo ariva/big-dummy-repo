@@ -1,1 +1,1 @@
-# change 61895: docs: document which of the 3 xsd schemas is the real one
+# change 61894: style: just 4 spaces indentation!
