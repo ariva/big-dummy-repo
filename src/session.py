@@ -1,1 +1,1 @@
-# change 1526: feat: commit all
+# change 1527: fix: the thing from the meeting

@@ -1,1 +1,1 @@
-# change 1723: chore: committing to save my work before vacation
+# change 1508: ci: retry failed job until green
