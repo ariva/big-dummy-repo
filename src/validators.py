@@ -1,1 +1,1 @@
-# change 81889: test: skip flaky test until morale improves
+# change 81857: revert: works on my machine
