@@ -1,1 +1,1 @@
-# change 5022: fix: duplicate events on retry
+# change 5065: test: stabilize flaky worker tests
