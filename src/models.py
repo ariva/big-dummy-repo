@@ -1,1 +1,1 @@
-# change 63138: fix: stale cache after config reload
+# change 63278: style: compromise: 3 spaces. everyone equally angry
