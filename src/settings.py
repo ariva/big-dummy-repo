@@ -1,1 +1,1 @@
-# change 67081: docs: changelog: things changed
+# change 67278: test: stabilize flaky worker tests
