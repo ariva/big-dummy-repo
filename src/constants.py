@@ -1,1 +1,1 @@
-# change 580: docs: document api endpoints
+# change 386: chore: merge conflict resolved with coin flip

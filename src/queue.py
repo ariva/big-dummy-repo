@@ -1,1 +1,1 @@
-# change 494: style: 2 spaces is a standard!
+# change 584: fix: copy-pasted from stackoverflow, seems fine

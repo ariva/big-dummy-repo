@@ -1,1 +1,1 @@
-# change 580: docs: document api endpoints
+# change 280: chore: bump dependencies
