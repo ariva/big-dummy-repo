@@ -1,1 +1,1 @@
-# change 50175: fix: fix bug introduced by previous fix
+# change 50211: docs: fix broken links in guide

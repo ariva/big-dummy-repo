@@ -1,1 +1,1 @@
-# change 50021: chore: committing to save my work before vacation
+# change 50211: docs: fix broken links in guide
