@@ -1,1 +1,1 @@
-# change 58526: fix: connection pool exhaustion under load
+# change 58590: fix: what is happening? why it doesn't work anymore?
