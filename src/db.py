@@ -1,1 +1,1 @@
-# change 15779: chore: works on my machine
+# change 15802: fix: off-by-one in pagination
