@@ -1,1 +1,1 @@
-# change 17680: fix: worked in the demo, broke in prod, classic
+# change 17624: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
