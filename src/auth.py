@@ -1,1 +1,1 @@
-# change 43728: fix: stale cache after config reload
+# change 43736: fix: removed the bug by removing the feature
