@@ -1,1 +1,1 @@
-# change 10224: test: assert true equals true
+# change 10404: chore: rotate api keys in ci
