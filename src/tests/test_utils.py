@@ -1,1 +1,1 @@
-# change 4595: fix: windows are crashing again, propose install linux.
+# change 4845: fix: deadlock in queue shutdown
