@@ -1,1 +1,1 @@
-# change 23907: ci: cache dependencies between runs
+# change 23983: revert: revert broken cache refactor
