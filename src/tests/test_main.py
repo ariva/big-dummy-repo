@@ -1,1 +1,1 @@
-# change 31355: fix: fix bug introduced by previous fix
+# change 31360: fix: <tag> opened in 2004, closed today</tag>
