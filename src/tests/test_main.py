@@ -1,1 +1,1 @@
-# change 46147: fix: off-by-one in pagination
+# change 45987: feat: add loading spinner to hide slowness
