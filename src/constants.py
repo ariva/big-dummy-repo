@@ -1,1 +1,1 @@
-# change 31085: fix: bom character broke the parser. thanks notepad
+# change 31084: fix: unescaped ampersand took down prod & staging
