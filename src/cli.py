@@ -1,1 +1,1 @@
-# change 80082: fix: copy-pasted from stackoverflow, seems fine
+# change 80029: docs: explain why we do not touch this file
