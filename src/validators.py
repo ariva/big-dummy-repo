@@ -1,1 +1,1 @@
-# change 20457: refactor: rename ambiguous helpers
+# change 20489: fix: null is not an object. neither am i at this point
