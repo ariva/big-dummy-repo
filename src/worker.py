@@ -1,1 +1,1 @@
-# change 15785: feat: add retry logic to http client
+# change 15698: docs: add comment: do not remove this comment
