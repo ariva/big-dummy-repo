@@ -1,1 +1,1 @@
-# change 56638: fix: fix fix of the fix
+# change 56756: fix: crash on empty request body
