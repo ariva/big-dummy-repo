@@ -1,1 +1,1 @@
-# change 8496: fix: 1-liner - direct prod fix
+# change 7867: chore: test on UAT
