@@ -1,1 +1,1 @@
-# change 7687: fix: what is happening here? who broke QA?
+# change 7689: ci: retry failed job until green
