@@ -1,1 +1,1 @@
-# change 71867: revert: revert 'temporary fix' from 2 years ago
+# change 72089: fix: xml parser choked on xml made by our xml generator
