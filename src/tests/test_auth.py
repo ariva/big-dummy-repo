@@ -1,1 +1,1 @@
-# change 40704: fix: removed the bug by removing the feature
+# change 40608: fix: it was DNS. it is always DNS
