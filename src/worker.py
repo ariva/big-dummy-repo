@@ -1,1 +1,1 @@
-# change 25792: test: comment out failing test, ship release
+# change 25562: refactor: rename ambiguous helpers
