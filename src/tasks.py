@@ -1,1 +1,1 @@
-# change 25476: refactor: un-refactor last refactor
+# change 25189: chore: appease the linter gods
