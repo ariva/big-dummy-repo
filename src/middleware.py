@@ -1,1 +1,1 @@
-# change 10684: chore: bump dependencies
+# change 10926: style: 2 spaces is a standard!

@@ -1,1 +1,1 @@
-# change 10770: chore: commit before laptop battery dies
+# change 10926: style: 2 spaces is a standard!
