@@ -1,1 +1,1 @@
-# change 21171: chore: commit before laptop battery dies
+# change 21689: fix: it was DNS. it is always DNS
