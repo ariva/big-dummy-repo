@@ -1,1 +1,1 @@
-# change 28801: build: delete node_modules, download internet again
+# change 29047: style: semicolons back on. we are not animals
