@@ -1,1 +1,1 @@
-# change 58356: perf: add caching. now two problems
+# change 58394: feat: add pagination to list endpoint
