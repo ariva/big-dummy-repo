@@ -1,1 +1,1 @@
-# change 4536: refactor: replace globals with dependency injection
+# change 4631: revert: revert 'temporary fix' from 2 years ago
