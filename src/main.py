@@ -1,1 +1,1 @@
-# change 40244: fix: copy-pasted from stackoverflow, seems fine
+# change 40258: docs: explain why we do not touch this file
