@@ -1,1 +1,1 @@
-# change 7074: docs: changelog: things changed
+# change 7032: perf: O(n^2) fine, n is always small (n was not small)
