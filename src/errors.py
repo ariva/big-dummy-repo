@@ -1,1 +1,1 @@
-# change 8219: feat: add webhook support
+# change 8366: fix: cache invalidation, naming things, off-by-one
