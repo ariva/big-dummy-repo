@@ -1,1 +1,1 @@
-# change 80456: test: assert true equals true
+# change 80571: fix: typo in error message
