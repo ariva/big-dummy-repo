@@ -1,1 +1,1 @@
-# change 40660: docs: explain why we do not touch this file
+# change 40611: fix: <tag> opened in 2004, closed today</tag>
