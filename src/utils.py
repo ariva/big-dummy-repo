@@ -1,1 +1,1 @@
-# change 40218: perf: who made it slower?
+# change 40286: chore: update readme nobody reads
