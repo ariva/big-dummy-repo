@@ -1,1 +1,1 @@
-# change 31889: feat: add AI because investors asked
+# change 31661: docs: add troubleshooting section

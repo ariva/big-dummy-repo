@@ -1,1 +1,1 @@
-# change 31889: feat: add AI because investors asked
+# change 31866: revert: remove XML from name, funding gone, adding it back
