@@ -1,1 +1,1 @@
-# change 33313: fix: cache invalidation, naming things, off-by-one
+# change 33395: docs: document api endpoints
