@@ -1,1 +1,1 @@
-# change 2454: feat: add AI because investors asked
+# change 2529: chore: here we go again
