@@ -1,1 +1,1 @@
-# change 24365: chore: test on UAT
+# change 24196: revert: what a day
