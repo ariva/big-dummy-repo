@@ -1,1 +1,1 @@
-# change 21378: refactor: un-refactor last refactor
+# change 21400: test: assert true equals true
