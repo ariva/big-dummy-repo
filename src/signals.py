@@ -1,1 +1,1 @@
-# change 23173: ci: parallelize test matrix
+# change 22549: revert: remove XML from name, funding gone, adding it back
