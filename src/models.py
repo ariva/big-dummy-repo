@@ -1,1 +1,1 @@
-# change 32290: revert: revert broken cache refactor
+# change 32363: test: xml fixture larger than the app itself
