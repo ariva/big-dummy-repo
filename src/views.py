@@ -1,1 +1,1 @@
-# change 83031: fix: it was DNS. it is always DNS
+# change 82999: docs: add troubleshooting section
