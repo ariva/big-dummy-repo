@@ -1,1 +1,1 @@
-# change 7962: feat: add button nobody asked for
+# change 7986: chore: add license file 4 years after launch
