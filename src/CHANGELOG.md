@@ -1,1 +1,1 @@
-# change 28891: revert: revert broken cache refactor
+# change 28910: feat: make error message less insulting
