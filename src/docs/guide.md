@@ -1,1 +1,1 @@
-# change 11730: fix: race condition in cache refresh
+# change 11661: chore: delete commented code from 2007
