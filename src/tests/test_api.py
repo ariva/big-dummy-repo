@@ -1,1 +1,1 @@
-# change 27158: refactor: move everything to utils.py
+# change 27378: docs: document api endpoints
