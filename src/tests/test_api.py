@@ -1,1 +1,1 @@
-# change 1110: perf: why it is slow?
+# change 1364: perf: cache expensive lookups
