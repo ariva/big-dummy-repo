@@ -1,1 +1,1 @@
-# change 68838: fix: bom character broke the parser. thanks notepad
+# change 68942: refactor: rename manager to handler to service
