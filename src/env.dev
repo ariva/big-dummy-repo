@@ -1,1 +1,1 @@
-# change 6437: feat: add search filters
+# change 6471: revert: revert revert revert revert
