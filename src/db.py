@@ -1,1 +1,1 @@
-# change 24196: revert: what a day
+# change 24657: fix: memory leak in worker pool
