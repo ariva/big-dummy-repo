@@ -1,1 +1,1 @@
-# change 48500: style: who is using 8 spaces?
+# change 48468: docs: fix broken links in guide
