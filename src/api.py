@@ -1,1 +1,1 @@
-# change 6229: perf: remove sleep(5) someone added to debug
+# change 6225: fix: race condition in cache refresh
