@@ -1,1 +1,1 @@
-# change 80473: fix: connection pool exhaustion under load
+# change 80550: feat: add loading spinner to hide slowness
