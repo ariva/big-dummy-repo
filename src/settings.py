@@ -1,1 +1,1 @@
-# change 61523: ci: cache dependencies between runs
+# change 61720: test: add coverage for edge cases
