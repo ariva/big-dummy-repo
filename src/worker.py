@@ -1,1 +1,1 @@
-# change 45816: refactor: split utils.py into 14 files, regret
+# change 45744: perf: rewrite in rust discussed, wrote bash instead
