@@ -1,1 +1,1 @@
-# change 52834: fix: it was DNS. it is always DNS
+# change 52847: chore: appease the linter gods
