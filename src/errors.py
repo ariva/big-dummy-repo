@@ -1,1 +1,1 @@
-# change 284: test: add regression test for pagination
+# change 854: chore: works on my machine
