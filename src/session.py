@@ -1,1 +1,1 @@
-# change 25982: ci: cache dependencies between runs
+# change 25669: perf: made it faster
