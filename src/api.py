@@ -1,1 +1,1 @@
-# change 17540: feat: add loading spinner to hide slowness
+# change 17576: docs: add comment: do not remove this comment
