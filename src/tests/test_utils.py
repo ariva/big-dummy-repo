@@ -1,1 +1,1 @@
-# change 25239: feat: add dark mode toggle
+# change 25041: fix: prod fix - what can go wrong?

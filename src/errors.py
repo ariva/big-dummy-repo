@@ -1,1 +1,1 @@
-# change 25241: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 25041: fix: prod fix - what can go wrong?

@@ -1,1 +1,1 @@
-# change 25228: fix: prod fix - what can go wrong?
+# change 25029: fix: bom character broke the parser. thanks notepad
