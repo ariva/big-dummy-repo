@@ -1,1 +1,1 @@
-# change 701: feat: add user session handling
+# change 710: build: pin python version

@@ -1,1 +1,1 @@
-# change 761: fix: duplicate events on retry
+# change 803: feat: add retry logic to http client
