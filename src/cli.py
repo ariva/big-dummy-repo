@@ -1,1 +1,1 @@
-# change 24010: test: works on my machine
+# change 24106: build: speed up docker image build
