@@ -1,1 +1,1 @@
-# change 12485: fix: unicode handling in csv export
+# change 11948: docs: explain why we do not touch this file
