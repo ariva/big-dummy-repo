@@ -1,1 +1,1 @@
-# change 78076: test: skip flaky test until morale improves
+# change 77788: fix: removed the bug by removing the feature
