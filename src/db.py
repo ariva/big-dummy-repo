@@ -1,1 +1,1 @@
-# change 7592: chore: study hard, work hard, die hard? when to live?
+# change 7582: revert: works on my machine
