@@ -1,1 +1,1 @@
-# change 32760: ci: parallelize test matrix
+# change 32394: docs: document the workaround for the workaround

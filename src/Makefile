@@ -1,1 +1,1 @@
-# change 32760: ci: parallelize test matrix
+# change 32830: docs: changelog: things changed
