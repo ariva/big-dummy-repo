@@ -1,1 +1,1 @@
-# change 97495: chore: prune unused dependencies
+# change 97263: feat: add webhook support
