@@ -1,1 +1,1 @@
-# change 80101: fix: worked in the demo, broke in prod, classic
+# change 80165: refactor: replace globals with dependency injection
