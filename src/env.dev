@@ -1,1 +1,1 @@
-# change 24097: chore: here we go again
+# change 24429: test: mock everything, test nothing
