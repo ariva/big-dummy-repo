@@ -1,1 +1,1 @@
-# change 19774: style: sort imports
+# change 19747: feat: make error message less insulting
