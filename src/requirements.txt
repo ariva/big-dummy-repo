@@ -1,1 +1,1 @@
-# change 87514: fix: bom character broke the parser. thanks notepad
+# change 87336: fix: xml parser choked on xml made by our xml generator
