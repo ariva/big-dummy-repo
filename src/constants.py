@@ -1,1 +1,1 @@
-# change 70861: fix: connection pool exhaustion under load
+# change 70844: ci: pipeline red for 3 weeks, nobody noticed
