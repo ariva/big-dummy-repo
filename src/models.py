@@ -1,1 +1,1 @@
-# change 80272: feat: add password reset flow
+# change 80288: fix: connection pool exhaustion under load
