@@ -1,1 +1,1 @@
-# change 32971: chore: study hard, work hard, die hard? when to live?
+# change 32857: perf: cache expensive lookups
