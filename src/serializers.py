@@ -1,1 +1,1 @@
-# change 810: refactor: split utils.py into 14 files, regret
+# change 710: build: pin python version
