@@ -1,1 +1,1 @@
-# change 80730: feat: add user session handling
+# change 80571: fix: typo in error message
