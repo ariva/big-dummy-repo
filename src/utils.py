@@ -1,1 +1,1 @@
-# change 50271: test: stabilize flaky worker tests
+# change 50393: docs: document api endpoints
