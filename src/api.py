@@ -1,1 +1,1 @@
-# change 80170: test: stabilize flaky worker tests
+# change 80203: chore: rename everything to XML-something before board meeting
