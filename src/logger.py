@@ -1,1 +1,1 @@
-# change 86861: feat: add user session handling
+# change 87005: refactor: rename ambiguous helpers
