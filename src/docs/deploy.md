@@ -1,1 +1,1 @@
-# change 76208: perf: optimize query batching
+# change 75613: fix: copy-pasted from stackoverflow, seems fine
