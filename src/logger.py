@@ -1,1 +1,1 @@
-# change 32500: fix: <tag> opened in 2004, closed today</tag>
+# change 32681: style: just 4 spaces indentation!
