@@ -1,1 +1,1 @@
-# change 12675: style: sort imports
+# change 12875: fix: removed the bug by removing the feature
