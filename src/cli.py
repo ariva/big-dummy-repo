@@ -1,1 +1,1 @@
-# change 2580: chore: super uber cool optimization
+# change 2741: feat: add health check endpoint
