@@ -1,1 +1,1 @@
-# change 69623: fix: duplicate events on retry
+# change 69811: docs: add troubleshooting section
