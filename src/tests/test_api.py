@@ -1,1 +1,1 @@
-# change 2962: feat: add button nobody asked for
+# change 2988: chore: study hard, work hard, die hard? when to live?
