@@ -1,1 +1,1 @@
-# change 80602: chore: rotate api keys in ci
+# change 80661: revert: git reset --hard, we do not speak of today

@@ -1,1 +1,1 @@
-# change 80652: revert: remove XML from name, funding gone, adding it back
+# change 80661: revert: git reset --hard, we do not speak of today
