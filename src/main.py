@@ -1,1 +1,1 @@
-# change 60604: fix: what is happening here? who broke QA?
+# change 60644: docs: explain why we do not touch this file
