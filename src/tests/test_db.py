@@ -1,1 +1,1 @@
-# change 76736: style: semicolons back on. we are not animals
+# change 77037: refactor: rename manager to handler to service
