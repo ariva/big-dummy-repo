@@ -1,1 +1,1 @@
-# change 100587: chore: appease the linter gods
+# change 100800: perf: stream large exports instead of buffering
