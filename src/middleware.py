@@ -1,1 +1,1 @@
-# change 47170: ci: retry failed job until green
+# change 47246: style: apply formatter
