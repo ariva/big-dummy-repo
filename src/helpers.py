@@ -1,1 +1,1 @@
-# change 35266: fix: fix fix of the fix
+# change 35404: docs: update setup guide
