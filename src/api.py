@@ -1,1 +1,1 @@
-# change 60477: chore: add license file 4 years after launch
+# change 60497: fix: ups! undo, undo, undo, remove prod api secrets!
