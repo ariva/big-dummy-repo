@@ -1,1 +1,1 @@
-# change 85492: revert: what a day
+# change 85519: fix: friday 17:58 deploy, what could go wrong
