@@ -1,1 +1,1 @@
-# change 6656: refactor: flatten nested error handling
+# change 6686: fix: deadlock in queue shutdown
