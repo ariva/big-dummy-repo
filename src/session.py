@@ -1,1 +1,1 @@
-# change 58746: chore: rotate api keys in ci
+# change 59115: feat: XML-powered login button (investors loved it)
