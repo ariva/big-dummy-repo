@@ -1,1 +1,1 @@
-# change 60190: build: speed up docker image build
+# change 60244: chore: update ci config
