@@ -1,1 +1,1 @@
-# change 5080: refactor: simplify config loading
+# change 5114: fix: deadlock in queue shutdown
