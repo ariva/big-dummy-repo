@@ -1,1 +1,1 @@
-# change 46123: chore: prune unused dependencies
+# change 46282: chore: test on UAT
