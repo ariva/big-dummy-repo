@@ -1,1 +1,1 @@
-# change 20362: fix: fix fix of the fix
+# change 20209: chore: bump dependencies
