@@ -1,1 +1,1 @@
-# change 37023: fix: deadlock in queue shutdown
+# change 37151: fix: fix bug introduced by previous fix
