@@ -1,1 +1,1 @@
-# change 86990: fix: connection pool exhaustion under load
+# change 86784: revert: revert 'temporary fix' from 2 years ago
