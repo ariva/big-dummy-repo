@@ -1,1 +1,1 @@
-# change 70876: build: pin python version
+# change 70910: refactor: dedupe serializer logic
