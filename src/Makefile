@@ -1,1 +1,1 @@
-# change 88299: refactor: rename manager to handler to service
+# change 88423: chore: gitignore .DS_Store for the 5th time
