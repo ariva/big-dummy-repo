@@ -1,1 +1,1 @@
-# change 4064: feat: add user session handling
+# change 4065: chore: rename everything to XML-something before board meeting
