@@ -1,1 +1,1 @@
-# change 48402: fix: leaking file handles in logger
+# change 48494: fix: wrong status code on validation error
