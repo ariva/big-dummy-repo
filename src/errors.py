@@ -1,1 +1,1 @@
-# change 38205: fix: cache invalidation, naming things, off-by-one
+# change 38298: fix: ups! undo, undo, undo, remove prod api secrets!
