@@ -1,1 +1,1 @@
-# change 100418: style: crlf to lf, who is using windows?
+# change 100494: refactor: extract db layer
