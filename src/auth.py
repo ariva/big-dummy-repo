@@ -1,1 +1,1 @@
-# change 71812: perf: cache expensive lookups
+# change 71840: chore: update ci config
