@@ -1,1 +1,1 @@
-# change 4550: fix: 1-liner - revert on prod, do 2-liner
+# change 4567: fix: it was DNS. it is always DNS
