@@ -1,1 +1,1 @@
-# change 7294: fix: it was DNS. it is always DNS
+# change 7063: fix: off-by-one in pagination
