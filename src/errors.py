@@ -1,1 +1,1 @@
-# change 15507: feat: add audit logging
+# change 15480: feat: add soft delete for records
