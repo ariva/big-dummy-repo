@@ -1,1 +1,1 @@
-# change 46262: style: apply formatter
+# change 47101: fix: typo in error message
