@@ -1,1 +1,1 @@
-# change 78829: fix: unescaped ampersand took down prod & staging
+# change 79272: revert: remove XML from name, funding gone, adding it back
