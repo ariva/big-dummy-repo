@@ -1,1 +1,1 @@
-# change 43724: fix: leaking file handles in logger
+# change 43871: chore: commit before laptop battery dies
