@@ -1,1 +1,1 @@
-# change 19360: perf: replace buble sort! speed up by 1000000x
+# change 19370: build: speed up docker image build
