@@ -1,1 +1,1 @@
-# change 97044: refactor: dedupe serializer logic
+# change 96884: feat: make error message less insulting
