@@ -1,1 +1,1 @@
-# change 50880: perf: stop parsing 2gb xml into dom, stream it
+# change 50899: refactor: migrate xml config to yaml config to xml config
