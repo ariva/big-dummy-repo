@@ -1,1 +1,1 @@
-# change 6500: perf: stream large exports instead of buffering
+# change 6760: build: delete node_modules, download internet again

@@ -1,1 +1,1 @@
-# change 6543: chore: prune unused dependencies
+# change 6760: build: delete node_modules, download internet again
