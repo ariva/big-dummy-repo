@@ -1,1 +1,1 @@
-# change 19600: docs: document api endpoints
+# change 19672: fix: copy-pasted from stackoverflow, seems fine
