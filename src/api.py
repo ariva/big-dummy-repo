@@ -1,1 +1,1 @@
-# change 70240: fix: windows are crashing again, propose install linux.
+# change 70288: fix: ups! undo, undo, undo, remove prod api secrets!
