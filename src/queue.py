@@ -1,1 +1,1 @@
-# change 33: fix: the thing from the meeting
+# change 41: docs: add troubleshooting section
