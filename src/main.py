@@ -1,1 +1,1 @@
-# change 56919: chore: gitignore .DS_Store for the 5th time
+# change 56970: chore: rename master to main to primary to main
