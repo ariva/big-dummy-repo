@@ -1,1 +1,1 @@
-# change 91672: refactor: replace globals with dependency injection
+# change 91618: feat: rename feature to XML-feature, instantly approved for deploy
