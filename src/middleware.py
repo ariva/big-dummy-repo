@@ -1,1 +1,1 @@
-# change 39288: perf: remove sleep(5) someone added to debug
+# change 39072: feat: add health check endpoint
