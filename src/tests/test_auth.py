@@ -1,1 +1,1 @@
-# change 30332: feat: add webhook support
+# change 30342: chore: delete commented code from 2007
