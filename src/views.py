@@ -1,1 +1,1 @@
-# change 77788: fix: removed the bug by removing the feature
+# change 78167: revert: revert 'temporary fix' from 2 years ago
