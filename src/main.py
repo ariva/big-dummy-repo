@@ -1,1 +1,1 @@
-# change 11419: fix: deadlock in queue shutdown
+# change 11425: chore: works on linux, works on mac
