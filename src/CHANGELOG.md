@@ -1,1 +1,1 @@
-# change 79940: fix: windows are crashing again, propose install linux.
+# change 79658: docs: explain why we do not touch this file
