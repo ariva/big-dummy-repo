@@ -1,1 +1,1 @@
-# change 931: chore: works on linux, works on mac
+# change 934: docs: changelog: things changed

@@ -1,1 +1,1 @@
-# change 955: test: add regression test for pagination
+# change 804: feat: add user session handling

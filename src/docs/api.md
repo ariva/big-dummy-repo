@@ -1,1 +1,1 @@
-# change 867: test: works on my machine
+# change 934: docs: changelog: things changed

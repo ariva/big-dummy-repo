@@ -1,1 +1,1 @@
-# change 854: chore: works on my machine
+# change 934: docs: changelog: things changed

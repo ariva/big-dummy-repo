@@ -1,1 +1,1 @@
-# change 867: test: works on my machine
+# change 804: feat: add user session handling
