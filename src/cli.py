@@ -1,1 +1,1 @@
-# change 39218: feat: add bulk import endpoint
+# change 38906: test: comment out failing test, ship release
