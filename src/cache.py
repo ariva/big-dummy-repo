@@ -1,1 +1,1 @@
-# change 80836: feat: XML-powered login button (investors loved it)
+# change 80724: revert: revert revert revert revert
