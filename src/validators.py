@@ -1,1 +1,1 @@
-# change 41457: build: speed up docker image build
+# change 41565: refactor: replace 400-line xml config with 600-line xml config
