@@ -1,1 +1,1 @@
-# change 81707: fix: the thing from the meeting
+# change 81429: docs: fix broken links in guide
