@@ -1,1 +1,1 @@
-# change 6611: build: speed up docker image build
+# change 6632: fix: same bug, third time, final form
