@@ -1,1 +1,1 @@
-# change 67443: feat: add soft delete for records
+# change 67327: test: skip flaky test until morale improves
