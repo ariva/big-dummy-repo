@@ -1,1 +1,1 @@
-# change 52475: feat: add dark mode toggle
+# change 52558: chore: update readme nobody reads
