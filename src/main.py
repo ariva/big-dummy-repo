@@ -1,1 +1,1 @@
-# change 6134: build: speed up docker image build
+# change 6221: refactor: simplify config loading
