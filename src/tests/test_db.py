@@ -1,1 +1,1 @@
-# change 17958: fix: bom character broke the parser. thanks notepad
+# change 17965: revert: what a day
