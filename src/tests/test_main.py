@@ -1,1 +1,1 @@
-# change 62562: fix: timezone handling in reports
+# change 62978: fix: connection pool exhaustion under load
