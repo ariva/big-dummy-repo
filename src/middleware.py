@@ -1,1 +1,1 @@
-# change 70002: docs: fix broken links in guide
+# change 70082: fix: wrong status code on validation error
