@@ -1,1 +1,1 @@
-# change 26284: perf: remove sleep(5) someone added to debug
+# change 26291: style: crlf to lf, who is using windows?
