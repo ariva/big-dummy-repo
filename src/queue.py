@@ -1,1 +1,1 @@
-# change 87866: chore: rotate api keys in ci
+# change 88143: revert: git reset --hard, we do not speak of today
