@@ -1,1 +1,1 @@
-# change 100804: fix: windows are crashing again, propose install linux.
+# change 100727: fix: race condition in cache refresh
