@@ -1,1 +1,1 @@
-# change 48356: feat: add bulk import endpoint
+# change 48365: refactor: migrate xml config to yaml config to xml config
