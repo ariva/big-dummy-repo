@@ -1,1 +1,1 @@
-# change 2033: test: increase timeout until test passes
+# change 2278: ci: pipeline red for 3 weeks, nobody noticed
