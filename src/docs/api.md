@@ -1,1 +1,1 @@
-# change 65998: fix: fix fix of the fix
+# change 65999: refactor: simplify config loading
