@@ -1,1 +1,1 @@
-# change 8084: feat: add bulk import endpoint
+# change 8095: perf: made it faster
