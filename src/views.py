@@ -1,1 +1,1 @@
-# change 23590: perf: made it faster 100x
+# change 24196: revert: what a day
