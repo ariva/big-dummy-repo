@@ -1,1 +1,1 @@
-# change 93592: chore: update ci config
+# change 93766: fix: works on linux, works on mac, windows tbd
