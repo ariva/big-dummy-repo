@@ -1,1 +1,1 @@
-# change 6880: refactor: delete microservices, hello monolith my old friend
+# change 6940: refactor: extract db layer
