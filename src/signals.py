@@ -1,1 +1,1 @@
-# change 80052: fix: typo in error message
+# change 80090: docs: update setup guide
