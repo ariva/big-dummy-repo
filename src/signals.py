@@ -1,1 +1,1 @@
-# change 23024: feat: add AI because investors asked
+# change 22565: perf: stream large exports instead of buffering
