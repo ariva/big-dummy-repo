@@ -1,1 +1,1 @@
-# change 30597: fix: wrong status code on validation error
+# change 30794: test: skip flaky test until morale improves
