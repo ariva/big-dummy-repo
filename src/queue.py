@@ -1,1 +1,1 @@
-# change 101671: perf: made it faster 100x
+# change 101883: chore: delete commented code from 2007
