@@ -1,1 +1,1 @@
-# change 101876: test: skip flaky test until morale improves
+# change 101789: ci: retry failed job until green
