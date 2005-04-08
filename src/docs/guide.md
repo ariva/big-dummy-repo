@@ -1,1 +1,1 @@
-# change 101791: feat: commit all
+# change 101710: test: mock everything, test nothing
