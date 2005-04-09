@@ -1,1 +1,1 @@
-# change 101827: fix: 1-liner - revert on prod, do 2-liner
+# change 101925: refactor: extract db layer
