@@ -1,1 +1,1 @@
-# change 101872: perf: made it faster
+# change 101715: perf: why it is slow?
