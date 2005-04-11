@@ -1,1 +1,1 @@
-# change 102024: chore: prune unused dependencies
+# change 102031: build: speed up docker image build
