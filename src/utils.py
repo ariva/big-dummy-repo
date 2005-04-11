@@ -1,1 +1,1 @@
-# change 102002: chore: bump deps and pray
+# change 102064: perf: replace buble sort! speed up by 1000000x
