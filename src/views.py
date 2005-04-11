@@ -1,1 +1,1 @@
-# change 102002: chore: bump deps and pray
+# change 102025: fix: ups! undo, undo, undo, remove prod api secrets!
