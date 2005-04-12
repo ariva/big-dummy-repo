@@ -1,1 +1,1 @@
-# change 102067: docs: changelog: things changed
+# change 102066: fix: still works on on my machine
