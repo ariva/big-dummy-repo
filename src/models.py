@@ -1,1 +1,1 @@
-# change 102098: style: semicolons back on. we are not animals
+# change 102119: feat: add XML to project name, series A secured
