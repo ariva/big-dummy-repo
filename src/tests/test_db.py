@@ -1,1 +1,1 @@
-# change 102117: fix: worked in the demo, broke in prod, classic
+# change 102177: build: docker builds locally, cries in ci
