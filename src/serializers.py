@@ -1,1 +1,1 @@
-# change 102110: fix: 1-liner - direct prod fix
+# change 102119: feat: add XML to project name, series A secured
