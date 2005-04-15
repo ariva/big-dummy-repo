@@ -1,1 +1,1 @@
-# change 102175: feat: add loading spinner to hide slowness
+# change 101733: chore: prune unused dependencies
