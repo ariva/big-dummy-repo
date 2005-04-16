@@ -1,1 +1,1 @@
-# change 102220: chore: prune unused dependencies
+# change 102329: revert: revert broken cache refactor
