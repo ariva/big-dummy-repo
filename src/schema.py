@@ -1,1 +1,1 @@
-# change 102103: revert: revert broken cache refactor
+# change 101966: refactor: simplify config loading
