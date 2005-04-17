@@ -1,1 +1,1 @@
-# change 102220: chore: prune unused dependencies
+# change 102359: fix: wrong status code on validation error
