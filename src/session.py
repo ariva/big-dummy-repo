@@ -1,1 +1,1 @@
-# change 102066: fix: still works on on my machine
+# change 102377: chore: delete commented code from 2007
