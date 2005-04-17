@@ -1,1 +1,1 @@
-# change 102313: docs: changelog: things changed
+# change 102225: test: add coverage for edge cases
