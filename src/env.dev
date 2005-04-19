@@ -1,1 +1,1 @@
-# change 102475: fix: typo in error message
+# change 102437: fix: bom character broke the parser. thanks notepad
