@@ -1,1 +1,1 @@
-# change 102244: feat: same feature, now with XML in the name, +2M funding
+# change 102469: build: speed up docker image build
