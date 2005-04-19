@@ -1,1 +1,1 @@
-# change 102321: chore: committing to save my work before vacation
+# change 102503: fix: it was DNS. it is always DNS
