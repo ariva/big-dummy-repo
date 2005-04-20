@@ -1,1 +1,1 @@
-# change 102327: style: semicolons back on. we are not animals
+# change 102434: test: mock everything, test nothing
