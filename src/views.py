@@ -1,1 +1,1 @@
-# change 102492: ci: parallelize test matrix
+# change 102469: build: speed up docker image build
