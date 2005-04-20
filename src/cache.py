@@ -1,1 +1,1 @@
-# change 102531: fix: undo what friday me did
+# change 102485: refactor: simplify config loading
