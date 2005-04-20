@@ -1,1 +1,1 @@
-# change 102220: chore: prune unused dependencies
+# change 102544: perf: O(n^2) fine, n is always small (n was not small)
