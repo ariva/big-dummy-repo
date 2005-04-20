@@ -1,1 +1,1 @@
-# change 102376: refactor: migrate xml config to yaml config to xml config
+# change 102372: feat: add XML to project name, series A secured
