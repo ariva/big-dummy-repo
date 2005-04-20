@@ -1,1 +1,1 @@
-# change 102515: revert: revert broken cache refactor
+# change 102534: docs: fix broken links in guide
