@@ -1,1 +1,1 @@
-# change 102432: fix: prod fix - add missing parenthesis
+# change 102566: fix: xml parser choked on xml made by our xml generator
