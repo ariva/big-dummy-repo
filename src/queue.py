@@ -1,1 +1,1 @@
-# change 102487: perf: optimize query batching
+# change 102595: fix: duplicate events on retry
