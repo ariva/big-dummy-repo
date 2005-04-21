@@ -1,1 +1,1 @@
-# change 102525: fix: remove debug print left in prod for 3 years
+# change 102581: chore: update ci config
