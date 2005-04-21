@@ -1,1 +1,1 @@
-# change 102434: test: mock everything, test nothing
+# change 102522: fix: handle null response from api
