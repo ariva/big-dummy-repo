@@ -1,1 +1,1 @@
-# change 102245: fix: stale cache after config reload
+# change 102509: test: comment out failing test, ship release
