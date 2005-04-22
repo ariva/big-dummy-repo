@@ -1,1 +1,1 @@
-# change 102598: fix: same bug, third time, final form
+# change 102631: revert: revert editorconfig, war continues
