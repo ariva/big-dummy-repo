@@ -1,1 +1,1 @@
-# change 102524: style: no spaces!!! tabs forever
+# change 102477: perf: why it is slow?
