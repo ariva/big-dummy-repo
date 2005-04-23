@@ -1,1 +1,1 @@
-# change 102585: fix: off-by-one in pagination
+# change 102429: build: speed up docker image build
