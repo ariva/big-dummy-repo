@@ -1,1 +1,1 @@
-# change 102173: revert: what a day
+# change 102714: refactor: move everything to utils.py
