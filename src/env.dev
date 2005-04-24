@@ -1,1 +1,1 @@
-# change 102749: feat: add bulk import endpoint
+# change 102752: fix: off-by-one in pagination
