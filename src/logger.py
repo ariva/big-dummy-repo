@@ -1,1 +1,1 @@
-# change 102567: feat: add pagination to list endpoint
+# change 102759: fix: xml parser choked on xml made by our xml generator
