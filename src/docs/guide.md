@@ -1,1 +1,1 @@
-# change 102434: test: mock everything, test nothing
+# change 102714: refactor: move everything to utils.py
