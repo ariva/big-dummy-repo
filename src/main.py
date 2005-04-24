@@ -1,1 +1,1 @@
-# change 102670: chore: test on UAT
+# change 102672: feat: make error message less insulting
