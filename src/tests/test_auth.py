@@ -1,1 +1,1 @@
-# change 102717: chore: commit before laptop battery dies
+# change 102819: perf: add caching. now two problems
