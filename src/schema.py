@@ -1,1 +1,1 @@
-# change 102477: perf: why it is slow?
+# change 102789: fix: typo in error message
