@@ -1,1 +1,1 @@
-# change 102672: feat: make error message less insulting
+# change 102785: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
