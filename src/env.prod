@@ -1,1 +1,1 @@
-# change 102741: feat: add bulk import endpoint
+# change 102811: fix: stale cache after config reload
