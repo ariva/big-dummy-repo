@@ -1,1 +1,1 @@
-# change 102793: chore: here we go again
+# change 102487: perf: optimize query batching
