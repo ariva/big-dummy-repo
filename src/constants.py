@@ -1,1 +1,1 @@
-# change 102908: revert: revert editorconfig, war continues
+# change 102819: perf: add caching. now two problems
