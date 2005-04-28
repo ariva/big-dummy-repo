@@ -1,1 +1,1 @@
-# change 102710: build: docker builds locally, cries in ci
+# change 102954: ci: pipeline red for 3 weeks, nobody noticed
