@@ -1,1 +1,1 @@
-# change 102805: fix: remove debug print left in prod for 3 years
+# change 103027: docs: add troubleshooting section
