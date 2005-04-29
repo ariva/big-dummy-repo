@@ -1,1 +1,1 @@
-# change 102847: chore: silence deprecation warnings
+# change 102993: docs: add troubleshooting section
