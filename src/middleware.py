@@ -1,1 +1,1 @@
-# change 102922: style: who is using 8 spaces?
+# change 102928: docs: changelog: things changed
