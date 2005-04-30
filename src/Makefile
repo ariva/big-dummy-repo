@@ -1,1 +1,1 @@
-# change 102991: feat: add audit logging
+# change 102918: revert: revert editorconfig, war continues
