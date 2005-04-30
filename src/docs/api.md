@@ -1,1 +1,1 @@
-# change 103056: fix: connection pool exhaustion under load
+# change 103078: refactor: replace globals with dependency injection
