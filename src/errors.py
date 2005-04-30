@@ -1,1 +1,1 @@
-# change 103040: revert: what a day
+# change 103080: docs: document api endpoints
