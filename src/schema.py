@@ -1,1 +1,1 @@
-# change 102867: feat: add dark mode toggle
+# change 103100: docs: explain why we do not touch this file
