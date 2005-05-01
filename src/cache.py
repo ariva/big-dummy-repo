@@ -1,1 +1,1 @@
-# change 103116: feat: add feature flag for feature nobody enabled
+# change 103119: fix: handle null response from api
