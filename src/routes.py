@@ -1,1 +1,1 @@
-# change 103124: fix: it was DNS. it is always DNS
+# change 103136: refactor: rename ambiguous helpers
