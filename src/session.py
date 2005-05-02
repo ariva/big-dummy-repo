@@ -1,1 +1,1 @@
-# change 103020: chore: test on UAT
+# change 103189: perf: optimize query batching
