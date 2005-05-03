@@ -1,1 +1,1 @@
-# change 103210: chore: gitignore .DS_Store for the 5th time
+# change 102714: refactor: move everything to utils.py
