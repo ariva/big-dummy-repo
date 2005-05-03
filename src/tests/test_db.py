@@ -1,1 +1,1 @@
-# change 103154: fix: wrong status code on validation error
+# change 102928: docs: changelog: things changed
