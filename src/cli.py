@@ -1,1 +1,1 @@
-# change 103161: refactor: rename ambiguous helpers
+# change 103258: fix: stale cache after config reload
