@@ -1,1 +1,1 @@
-# change 103200: feat: add AI because investors asked
+# change 103283: revert: revert 'temporary fix' from 2 years ago
