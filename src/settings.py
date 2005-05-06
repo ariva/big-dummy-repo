@@ -1,1 +1,1 @@
-# change 103371: feat: add TODO to fix later (narrator: they did not)
+# change 103368: fix: wrong status code on validation error

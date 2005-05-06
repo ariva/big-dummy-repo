@@ -1,1 +1,1 @@
-# change 103350: fix: connection pool exhaustion under load
+# change 103368: fix: wrong status code on validation error
