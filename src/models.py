@@ -1,1 +1,1 @@
-# change 103307: perf: why it is slow?
+# change 103410: feat: add retry logic to http client
