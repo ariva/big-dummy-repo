@@ -1,1 +1,1 @@
-# change 102928: docs: changelog: things changed
+# change 103411: feat: add soft delete for records
