@@ -1,1 +1,1 @@
-# change 103327: fix: windows are crashing again, propose install linux.
+# change 103365: test: add regression test for pagination
