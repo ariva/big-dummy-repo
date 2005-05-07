@@ -1,1 +1,1 @@
-# change 103382: fix: duplicate events on retry
+# change 103442: feat: add user session handling
