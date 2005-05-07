@@ -1,1 +1,1 @@
-# change 103446: test: increase timeout until test passes
+# change 103479: revert: git reset --hard, we do not speak of today
