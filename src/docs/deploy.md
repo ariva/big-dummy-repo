@@ -1,1 +1,1 @@
-# change 103458: fix: it was DNS. it is always DNS
+# change 103481: fix: bom character broke the parser. thanks notepad
