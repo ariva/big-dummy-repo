@@ -1,1 +1,1 @@
-# change 103757: revert: git reset --hard, we do not speak of today
+# change 103819: chore: add license file 4 years after launch
