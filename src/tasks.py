@@ -1,1 +1,1 @@
-# change 103074: fix: memory leak in worker pool
+# change 103962: chore: add license file 4 years after launch
