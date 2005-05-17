@@ -1,1 +1,1 @@
-# change 103812: refactor: dedupe serializer logic
+# change 103811: chore: silence deprecation warnings
