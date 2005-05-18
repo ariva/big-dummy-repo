@@ -1,1 +1,1 @@
-# change 103938: refactor: rename manager to handler to service
+# change 104059: feat: add search filters
