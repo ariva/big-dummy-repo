@@ -1,1 +1,1 @@
-# change 103838: perf: cache expensive lookups
+# change 104010: docs: document which of the 3 xsd schemas is the real one
