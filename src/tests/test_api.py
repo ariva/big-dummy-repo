@@ -1,1 +1,1 @@
-# change 104068: feat: add retry logic to http client
+# change 104047: fix: stale cache after config reload
