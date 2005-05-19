@@ -1,1 +1,1 @@
-# change 103955: refactor: rename manager to handler to service
+# change 104107: style: compromise: 3 spaces. everyone equally angry
