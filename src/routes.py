@@ -1,1 +1,1 @@
-# change 104025: docs: document the workaround for the workaround
+# change 104076: fix: <tag> opened in 2004, closed today</tag>
