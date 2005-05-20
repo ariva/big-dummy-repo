@@ -1,1 +1,1 @@
-# change 104174: chore: update ci config
+# change 104080: docs: add architecture diagram
