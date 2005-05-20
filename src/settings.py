@@ -1,1 +1,1 @@
-# change 103914: fix: windows are crashing again, propose install linux.
+# change 104052: refactor: migrate xml config to yaml config to xml config
