@@ -1,1 +1,1 @@
-# change 104227: fix: wrong status code on validation error
+# change 104262: fix: copy-pasted from stackoverflow, seems fine
