@@ -1,1 +1,1 @@
-# change 103975: chore: add license file 4 years after launch
+# change 103894: chore: bump deps and pray
