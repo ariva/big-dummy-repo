@@ -1,1 +1,1 @@
-# change 104013: perf: add index for slow query
+# change 104021: revert: remove XML from name, funding gone, adding it back
