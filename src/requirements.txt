@@ -1,1 +1,1 @@
-# change 104417: chore: prune unused dependencies
+# change 104211: build: pin python version
