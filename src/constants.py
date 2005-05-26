@@ -1,1 +1,1 @@
-# change 104405: fix: memory leak in worker pool
+# change 104480: docs: fix broken links in guide
