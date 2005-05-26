@@ -1,1 +1,1 @@
-# change 104457: style: semicolons back on. we are not animals
+# change 104504: fix: typo in error message
