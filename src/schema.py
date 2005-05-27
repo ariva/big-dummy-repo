@@ -1,1 +1,1 @@
-# change 104357: test: increase timeout until test passes
+# change 104550: style: semicolons back on. we are not animals
