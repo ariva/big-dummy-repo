@@ -1,1 +1,1 @@
-# change 104177: feat: add csv export
+# change 104538: refactor: simplify config loading
