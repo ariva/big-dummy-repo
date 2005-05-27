@@ -1,1 +1,1 @@
-# change 104529: fix: cache invalidation, naming things, off-by-one
+# change 104546: fix: memory leak in worker pool
