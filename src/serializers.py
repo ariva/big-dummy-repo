@@ -1,1 +1,1 @@
-# change 104405: fix: memory leak in worker pool
+# change 104576: perf: stop parsing 2gb xml into dom, stream it
