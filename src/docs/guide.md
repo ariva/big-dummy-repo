@@ -1,1 +1,1 @@
-# change 104536: feat: add user session handling
+# change 104487: perf: optimize query batching
