@@ -1,1 +1,1 @@
-# change 104668: fix: worked in the demo, broke in prod, classic
+# change 104564: ci: pipeline red for 3 weeks, nobody noticed
