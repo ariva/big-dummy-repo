@@ -1,1 +1,1 @@
-# change 104681: feat: same feature, now with XML in the name, +2M funding
+# change 104684: docs: explain why we do not touch this file
