@@ -1,1 +1,1 @@
-# change 104527: ci: parallelize test matrix
+# change 104738: docs: update setup guide
