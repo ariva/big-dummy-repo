@@ -1,1 +1,1 @@
-# change 104734: docs: add troubleshooting section
+# change 104738: docs: update setup guide

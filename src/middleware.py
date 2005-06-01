@@ -1,1 +1,1 @@
-# change 104595: fix: fix bug introduced by previous fix
+# change 104711: fix: copy-pasted from stackoverflow, seems fine
