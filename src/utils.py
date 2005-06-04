@@ -1,1 +1,1 @@
-# change 104915: chore: commit before laptop battery dies
+# change 104830: fix: windows are crashing again, propose install linux.
