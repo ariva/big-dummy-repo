@@ -1,1 +1,1 @@
-# change 104896: fix: connection pool exhaustion under load
+# change 104715: fix: windows are crashing again, propose install linux.
