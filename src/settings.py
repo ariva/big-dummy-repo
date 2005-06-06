@@ -1,1 +1,1 @@
-# change 105013: fix: unicode handling in csv export
+# change 104515: build: pin python version
