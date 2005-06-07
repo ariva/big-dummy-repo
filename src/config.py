@@ -1,1 +1,1 @@
-# change 104974: fix: chatgpt said this would work
+# change 104715: fix: windows are crashing again, propose install linux.
