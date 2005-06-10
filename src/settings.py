@@ -1,1 +1,1 @@
-# change 105087: fix: fix bug introduced by previous fix
+# change 105271: fix: handle null response from api
