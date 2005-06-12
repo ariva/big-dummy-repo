@@ -1,1 +1,1 @@
-# change 105298: fix: same bug, third time, final form
+# change 105234: style: crlf to lf, who is using windows?
