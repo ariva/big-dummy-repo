@@ -1,1 +1,1 @@
-# change 105227: revert: revert editorconfig, war continues
+# change 105300: fix: undo what friday me did
