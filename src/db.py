@@ -1,1 +1,1 @@
-# change 105396: fix: handle null response from api
+# change 105412: docs: explain why we do not touch this file
