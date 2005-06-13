@@ -1,1 +1,1 @@
-# change 104515: build: pin python version
+# change 105416: style: semicolons back on. we are not animals
