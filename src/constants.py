@@ -1,1 +1,1 @@
-# change 104553: refactor: dedupe serializer logic
+# change 105406: feat: same feature, now with XML in the name, +2M funding
