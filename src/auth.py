@@ -1,1 +1,1 @@
-# change 105222: test: comment out failing test, ship release
+# change 105236: test: xml fixture larger than the app itself
