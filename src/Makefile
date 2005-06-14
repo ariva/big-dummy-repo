@@ -1,1 +1,1 @@
-# change 105262: fix: works on linux, works on mac, windows tbd
+# change 105492: style: lf to crlf, me. i am using windows
