@@ -1,1 +1,1 @@
-# change 105489: style: just 4 spaces indentation!
+# change 105259: fix: xml parser choked on xml made by our xml generator
