@@ -1,1 +1,1 @@
-# change 105499: feat: add password reset flow
+# change 105520: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
