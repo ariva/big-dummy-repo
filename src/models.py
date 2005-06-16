@@ -1,1 +1,1 @@
-# change 105594: perf: cache expensive lookups
+# change 105611: docs: add comment: do not remove this comment
