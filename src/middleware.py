@@ -1,1 +1,1 @@
-# change 105571: build: speed up docker image build
+# change 105492: style: lf to crlf, me. i am using windows

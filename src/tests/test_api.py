@@ -1,1 +1,1 @@
-# change 105685: revert: revert 'temporary fix' from 2 years ago
+# change 105492: style: lf to crlf, me. i am using windows
