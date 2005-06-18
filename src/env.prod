@@ -1,1 +1,1 @@
-# change 105571: build: speed up docker image build
+# change 105702: chore: delete commented code from 2007
