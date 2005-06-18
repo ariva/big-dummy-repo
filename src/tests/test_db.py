@@ -1,1 +1,1 @@
-# change 105530: build: docker builds locally, cries in ci
+# change 105697: fix: wrong status code on validation error
