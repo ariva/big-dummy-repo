@@ -1,1 +1,1 @@
-# change 105471: build: pin python version
+# change 105712: refactor: replace 400-line xml config with 600-line xml config
