@@ -1,1 +1,1 @@
-# change 105520: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 105765: docs: document the workaround for the workaround
