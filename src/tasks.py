@@ -1,1 +1,1 @@
-# change 105559: fix: duplicate events on retry
+# change 105742: feat: add password reset flow
