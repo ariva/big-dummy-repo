@@ -1,1 +1,1 @@
-# change 105822: test: add coverage for edge cases
+# change 105791: feat: add loading spinner to hide slowness
