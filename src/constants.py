@@ -1,1 +1,1 @@
-# change 105816: feat: XML-powered login button (investors loved it)
+# change 105867: feat: add health check endpoint
