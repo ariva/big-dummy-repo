@@ -1,1 +1,1 @@
-# change 105835: test: increase timeout until test passes
+# change 105720: fix: it was DNS. it is always DNS
