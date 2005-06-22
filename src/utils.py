@@ -1,1 +1,1 @@
-# change 105759: feat: add csv export
+# change 105720: fix: it was DNS. it is always DNS
