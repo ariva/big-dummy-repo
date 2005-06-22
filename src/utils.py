@@ -1,1 +1,1 @@
-# change 105811: feat: add blockchain (marketing made me)
+# change 105604: feat: add input validation
