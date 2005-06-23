@@ -1,1 +1,1 @@
-# change 105571: build: speed up docker image build
+# change 105950: feat: add bulk import endpoint
