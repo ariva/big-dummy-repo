@@ -1,1 +1,1 @@
-# change 105881: fix: fix fix of the fix
+# change 105867: feat: add health check endpoint
