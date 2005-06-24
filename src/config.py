@@ -1,1 +1,1 @@
-# change 105471: build: pin python version
+# change 105996: docs: document the workaround for the workaround
