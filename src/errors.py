@@ -1,1 +1,1 @@
-# change 105970: feat: add blockchain (marketing made me)
+# change 106028: feat: add search filters

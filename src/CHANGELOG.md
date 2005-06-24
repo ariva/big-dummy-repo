@@ -1,1 +1,1 @@
-# change 105999: fix: works on linux
+# change 106028: feat: add search filters
