@@ -1,1 +1,1 @@
-# change 105996: docs: document the workaround for the workaround
+# change 105972: test: increase timeout until test passes
