@@ -1,1 +1,1 @@
-# change 105926: fix: works on linux
+# change 105978: refactor: extract db layer
