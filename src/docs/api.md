@@ -1,1 +1,1 @@
-# change 105965: fix: leaking file handles in logger
+# change 105866: fix: prod fix - add missing parenthesis
