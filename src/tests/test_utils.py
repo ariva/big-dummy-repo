@@ -1,1 +1,1 @@
-# change 105789: refactor: delete microservices, hello monolith my old friend
+# change 105883: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
