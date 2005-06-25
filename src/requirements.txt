@@ -1,1 +1,1 @@
-# change 105866: fix: prod fix - add missing parenthesis
+# change 106018: chore: rename master to main to primary to main
