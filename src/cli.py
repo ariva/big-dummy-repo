@@ -1,1 +1,1 @@
-# change 105869: feat: add loading spinner to hide slowness
+# change 106080: feat: add health check endpoint

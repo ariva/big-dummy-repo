@@ -1,1 +1,1 @@
-# change 105867: feat: add health check endpoint
+# change 106080: feat: add health check endpoint
