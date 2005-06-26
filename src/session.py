@@ -1,1 +1,1 @@
-# change 105972: test: increase timeout until test passes
+# change 106087: feat: add search filters

@@ -1,1 +1,1 @@
-# change 105836: docs: add troubleshooting section
+# change 106087: feat: add search filters
