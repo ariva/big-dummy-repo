@@ -1,1 +1,1 @@
-# change 106044: refactor: split api handlers
+# change 106101: docs: explain why we do not touch this file
