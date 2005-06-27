@@ -1,1 +1,1 @@
-# change 106061: test: works on my machine
+# change 105972: test: increase timeout until test passes

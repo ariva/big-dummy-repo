@@ -1,1 +1,1 @@
-# change 106038: chore: rename master to main to primary to main
+# change 105836: docs: add troubleshooting section
