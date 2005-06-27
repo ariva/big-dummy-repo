@@ -1,1 +1,1 @@
-# change 106141: refactor: flatten nested error handling
+# change 106048: chore: bump dependencies
