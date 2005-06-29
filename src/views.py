@@ -1,1 +1,1 @@
-# change 106229: fix: leaking file handles in logger
+# change 106048: chore: bump dependencies
