@@ -1,1 +1,1 @@
-# change 106198: chore: study hard, work hard, die hard? when to live?
+# change 106141: refactor: flatten nested error handling
