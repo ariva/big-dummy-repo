@@ -1,1 +1,1 @@
-# change 106290: perf: remove sleep(5) someone added to debug
+# change 106361: docs: changelog: things changed
