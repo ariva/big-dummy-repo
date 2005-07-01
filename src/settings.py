@@ -1,1 +1,1 @@
-# change 106022: feat: add TODO to fix later (narrator: they did not)
+# change 106391: feat: add health check endpoint
