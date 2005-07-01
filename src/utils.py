@@ -1,1 +1,1 @@
-# change 106140: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 106365: fix: windows are crashing again, propose install linux.
