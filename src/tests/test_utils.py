@@ -1,1 +1,1 @@
-# change 106360: refactor: un-refactor last refactor
+# change 106378: fix: bom character broke the parser. thanks notepad
