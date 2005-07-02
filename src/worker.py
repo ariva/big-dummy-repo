@@ -1,1 +1,1 @@
-# change 106264: fix: handle null response from api
+# change 106340: docs: document the workaround for the workaround
