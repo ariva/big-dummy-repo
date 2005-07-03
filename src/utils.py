@@ -1,1 +1,1 @@
-# change 106404: test: test new feature on prod
+# change 106263: docs: add architecture diagram
