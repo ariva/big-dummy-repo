@@ -1,1 +1,1 @@
-# change 105724: chore: works on linux, works on mac
+# change 106446: perf: stop parsing 2gb xml into dom, stream it
