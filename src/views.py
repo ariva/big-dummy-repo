@@ -1,1 +1,1 @@
-# change 106434: ci: retry failed job until green
+# change 106505: chore: appease the linter gods
