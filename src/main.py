@@ -1,1 +1,1 @@
-# change 106216: fix: off-by-one in pagination
+# change 106547: fix: crash on empty request body

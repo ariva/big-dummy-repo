@@ -1,1 +1,1 @@
-# change 106402: fix: unicode handling in csv export
+# change 106547: fix: crash on empty request body
