@@ -1,1 +1,1 @@
-# change 106478: chore: silence deprecation warnings
+# change 106529: fix: copy-pasted from stackoverflow, seems fine
