@@ -1,1 +1,1 @@
-# change 106512: fix: bom character broke the parser. thanks notepad
+# change 106696: style: who is using 8 spaces?
