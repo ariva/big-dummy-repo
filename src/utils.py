@@ -1,1 +1,1 @@
-# change 106626: refactor: extract db layer
+# change 106471: refactor: extract db layer
