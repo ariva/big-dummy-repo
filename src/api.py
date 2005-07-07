@@ -1,1 +1,1 @@
-# change 106557: chore: silence deprecation warnings
+# change 106645: feat: add user session handling
