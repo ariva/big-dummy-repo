@@ -1,1 +1,1 @@
-# change 106706: style: 2 spaces is a standard!
+# change 106701: chore: appease the linter gods
