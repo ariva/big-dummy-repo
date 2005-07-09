@@ -1,1 +1,1 @@
-# change 106760: perf: add caching. now two problems
+# change 106552: fix: the thing from the meeting
