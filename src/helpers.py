@@ -1,1 +1,1 @@
-# change 106727: fix: deadlock in queue shutdown
+# change 106748: perf: made it faster 100x
