@@ -1,1 +1,1 @@
-# change 106785: chore: committing to save my work before vacation
+# change 106841: perf: optimize query batching
