@@ -1,1 +1,1 @@
-# change 106880: feat: add input validation
+# change 106748: perf: made it faster 100x
