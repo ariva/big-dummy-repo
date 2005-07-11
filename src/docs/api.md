@@ -1,1 +1,1 @@
-# change 106471: refactor: extract db layer
+# change 106692: style: tabs to spaces, prepare for war
