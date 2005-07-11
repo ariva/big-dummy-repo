@@ -1,1 +1,1 @@
-# change 106130: feat: add pagination to list endpoint
+# change 106908: chore: add editorconfig to end the indentation war
