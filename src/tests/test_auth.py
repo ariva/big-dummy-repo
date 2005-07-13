@@ -1,1 +1,1 @@
-# change 106877: style: 2 spaces is a standard!
+# change 107029: docs: changelog: things changed
