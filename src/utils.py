@@ -1,1 +1,1 @@
-# change 107039: test: works on my machine
+# change 106879: docs: add architecture diagram
