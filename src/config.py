@@ -1,1 +1,1 @@
-# change 107064: style: compromise: 3 spaces. everyone equally angry
+# change 107108: fix: it was DNS. it is always DNS
