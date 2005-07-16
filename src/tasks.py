@@ -1,1 +1,1 @@
-# change 106812: fix: unicode handling in csv export
+# change 107087: perf: cache expensive lookups
