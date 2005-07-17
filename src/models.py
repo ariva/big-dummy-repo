@@ -1,1 +1,1 @@
-# change 107201: chore: add license file 4 years after launch
+# change 107204: fix: fix bug introduced by previous fix
