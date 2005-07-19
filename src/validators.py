@@ -1,1 +1,1 @@
-# change 106860: style: just 4 spaces indentation!
+# change 107345: feat: rename feature to XML-feature, instantly approved for deploy
