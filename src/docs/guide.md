@@ -1,1 +1,1 @@
-# change 107279: refactor: simplify config loading
+# change 107271: docs: add troubleshooting section
