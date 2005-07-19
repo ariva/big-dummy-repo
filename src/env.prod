@@ -1,1 +1,1 @@
-# change 107150: feat: add bulk import endpoint
+# change 107308: chore: add editorconfig to end the indentation war
