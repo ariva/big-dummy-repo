@@ -1,1 +1,1 @@
-# change 107333: fix: memory leak in worker pool
+# change 106819: feat: add blockchain (marketing made me)
