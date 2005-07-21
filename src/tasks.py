@@ -1,1 +1,1 @@
-# change 107101: perf: cache expensive lookups
+# change 107301: feat: parse xml with regex, summon zalgo
