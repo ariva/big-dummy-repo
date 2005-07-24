@@ -1,1 +1,1 @@
-# change 107565: chore: silence deprecation warnings
+# change 107618: docs: document api endpoints
