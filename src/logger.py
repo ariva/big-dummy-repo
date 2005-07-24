@@ -1,1 +1,1 @@
-# change 107492: chore: update ci config
+# change 107499: feat: add bulk import endpoint
