@@ -1,1 +1,1 @@
-# change 107574: feat: add health check endpoint
+# change 107678: fix: it was DNS. it is always DNS

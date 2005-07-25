@@ -1,1 +1,1 @@
-# change 107594: style: sort imports
+# change 107619: fix: stale cache after config reload
