@@ -1,1 +1,1 @@
-# change 107083: docs: document the workaround for the workaround
+# change 106816: feat: add XML to project name, series A secured
