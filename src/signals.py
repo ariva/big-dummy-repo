@@ -1,1 +1,1 @@
-# change 107557: feat: add AI because investors asked
+# change 107675: docs: fix broken links in guide
