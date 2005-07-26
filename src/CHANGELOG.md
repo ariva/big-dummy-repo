@@ -1,1 +1,1 @@
-# change 107175: refactor: dedupe serializer logic
+# change 107697: chore: gitignore .DS_Store for the 5th time
