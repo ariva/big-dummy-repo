@@ -1,1 +1,1 @@
-# change 107685: chore: commit before laptop battery dies
+# change 107749: chore: prune unused dependencies
