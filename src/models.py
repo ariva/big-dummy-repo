@@ -1,1 +1,1 @@
-# change 106860: style: just 4 spaces indentation!
+# change 107778: style: single quotes to double quotes to single quotes
