@@ -1,1 +1,1 @@
-# change 107116: style: no spaces!!! tabs forever
+# change 107261: perf: made it faster
