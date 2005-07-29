@@ -1,1 +1,1 @@
-# change 107830: feat: same feature, now with XML in the name, +2M funding
+# change 107688: feat: add soft delete for records
