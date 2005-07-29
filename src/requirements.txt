@@ -1,1 +1,1 @@
-# change 107499: feat: add bulk import endpoint
+# change 107839: revert: git reset --hard, we do not speak of today
