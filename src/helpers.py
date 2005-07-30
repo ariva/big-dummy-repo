@@ -1,1 +1,1 @@
-# change 107873: perf: why it is slow?
+# change 107913: docs: document which of the 3 xsd schemas is the real one
