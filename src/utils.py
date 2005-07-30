@@ -1,1 +1,1 @@
-# change 107547: refactor: un-refactor last refactor
+# change 107922: docs: document the workaround for the workaround

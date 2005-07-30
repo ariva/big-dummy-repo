@@ -1,1 +1,1 @@
-# change 107726: fix: remove debug print left in prod for 3 years
+# change 107922: docs: document the workaround for the workaround
