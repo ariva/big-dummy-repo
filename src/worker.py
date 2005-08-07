@@ -1,1 +1,1 @@
-# change 108345: fix: duplicate events on retry
+# change 107907: chore: commit before laptop battery dies
