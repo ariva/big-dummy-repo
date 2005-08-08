@@ -1,1 +1,1 @@
-# change 108318: feat: add blockchain (marketing made me)
+# change 107935: refactor: rename manager to handler to service
