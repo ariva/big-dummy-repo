@@ -1,1 +1,1 @@
-# change 108298: test: xml fixture larger than the app itself
+# change 107935: refactor: rename manager to handler to service
