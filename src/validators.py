@@ -1,1 +1,1 @@
-# change 108402: feat: commit all
+# change 107725: perf: stop parsing 2gb xml into dom, stream it
