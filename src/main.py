@@ -1,1 +1,1 @@
-# change 108560: perf: add index for slow query
+# change 108561: fix: prod fix - what can go wrong?
