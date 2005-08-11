@@ -1,1 +1,1 @@
-# change 108358: fix: handle null response from api
+# change 108528: chore: update ci config
