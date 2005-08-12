@@ -1,1 +1,1 @@
-# change 108393: feat: add dark mode toggle
+# change 108603: fix: prod fix - add missing parenthesis
