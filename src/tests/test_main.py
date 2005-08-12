@@ -1,1 +1,1 @@
-# change 108595: refactor: simplify config loading
+# change 108597: perf: remove sleep(5) someone added to debug
