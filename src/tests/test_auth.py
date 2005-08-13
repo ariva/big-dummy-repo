@@ -1,1 +1,1 @@
-# change 108675: fix: stale cache after config reload
+# change 108583: fix: leaking file handles in logger
