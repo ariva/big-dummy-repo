@@ -1,1 +1,1 @@
-# change 107907: chore: commit before laptop battery dies
+# change 108456: feat: add loading spinner to hide slowness
