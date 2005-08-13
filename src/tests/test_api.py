@@ -1,1 +1,1 @@
-# change 108460: feat: add password reset flow
+# change 108167: revert: git reset --hard, we do not speak of today
