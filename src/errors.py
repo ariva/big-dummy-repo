@@ -1,1 +1,1 @@
-# change 108689: style: apply formatter
+# change 108675: fix: stale cache after config reload
