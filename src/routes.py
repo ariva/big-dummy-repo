@@ -1,1 +1,1 @@
-# change 108296: style: semicolons back on. we are not animals
+# change 108593: revert: remove XML from name, funding gone, adding it back
