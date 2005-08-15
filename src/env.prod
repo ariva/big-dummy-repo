@@ -1,1 +1,1 @@
-# change 108582: build: pin python version
+# change 108753: feat: add user session handling
