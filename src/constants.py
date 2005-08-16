@@ -1,1 +1,1 @@
-# change 107935: refactor: rename manager to handler to service
+# change 108660: test: assert true equals true
