@@ -1,1 +1,1 @@
-# change 108821: chore: convert soap to rest, only took 4 years
+# change 108855: feat: add bulk import endpoint
