@@ -1,1 +1,1 @@
-# change 108796: docs: changelog: things changed
+# change 108848: chore: update ci config
