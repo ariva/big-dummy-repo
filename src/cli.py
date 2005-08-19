@@ -1,1 +1,1 @@
-# change 108866: fix: unicode handling in csv export
+# change 108759: perf: rewrite in rust discussed, wrote bash instead
