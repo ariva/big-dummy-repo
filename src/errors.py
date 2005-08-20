@@ -1,1 +1,1 @@
-# change 108675: fix: stale cache after config reload
+# change 109018: feat: make error message less insulting
