@@ -1,1 +1,1 @@
-# change 109118: feat: add rate limiting middleware
+# change 107935: refactor: rename manager to handler to service
