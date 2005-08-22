@@ -1,1 +1,1 @@
-# change 108627: test: works on my machine
+# change 109041: chore: update ci config
