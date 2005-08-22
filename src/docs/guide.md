@@ -1,1 +1,1 @@
-# change 108849: feat: add pagination to list endpoint
+# change 109112: docs: fix broken links in guide
