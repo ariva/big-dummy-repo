@@ -1,1 +1,1 @@
-# change 108948: revert: revert editorconfig, war continues
+# change 109126: feat: rename feature to XML-feature, instantly approved for deploy
