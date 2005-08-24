@@ -1,1 +1,1 @@
-# change 109166: perf: add index for slow query
+# change 107935: refactor: rename manager to handler to service
