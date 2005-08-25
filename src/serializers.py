@@ -1,1 +1,1 @@
-# change 109276: refactor: split utils.py into 14 files, regret
+# change 107935: refactor: rename manager to handler to service
