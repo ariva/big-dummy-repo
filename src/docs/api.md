@@ -1,1 +1,1 @@
-# change 109081: fix: crash on empty request body
+# change 109206: chore: bump dependencies
