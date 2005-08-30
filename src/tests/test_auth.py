@@ -1,1 +1,1 @@
-# change 109447: refactor: simplify config loading
+# change 109501: refactor: rename manager to handler to service
