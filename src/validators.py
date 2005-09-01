@@ -1,1 +1,1 @@
-# change 109596: fix: prod fix - add missing parenthesis
+# change 109626: refactor: replace 400-line xml config with 600-line xml config
