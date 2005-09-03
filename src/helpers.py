@@ -1,1 +1,1 @@
-# change 109502: perf: replace buble sort! speed up by 1000000x
+# change 109754: fix: 1-liner - revert on prod, do 2-liner
