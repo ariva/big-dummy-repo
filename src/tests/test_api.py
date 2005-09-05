@@ -1,1 +1,1 @@
-# change 109235: build: pin python version
+# change 109516: fix: crash on empty request body
