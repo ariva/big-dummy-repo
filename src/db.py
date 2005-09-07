@@ -1,1 +1,1 @@
-# change 109939: feat: add AI because investors asked
+# change 109911: refactor: migrate xml config to yaml config to xml config
