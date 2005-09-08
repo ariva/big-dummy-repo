@@ -1,1 +1,1 @@
-# change 109624: refactor: flatten nested error handling
+# change 110049: fix: leaking file handles in logger
