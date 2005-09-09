@@ -1,1 +1,1 @@
-# change 110009: perf: add index for slow query
+# change 110071: refactor: dedupe serializer logic
