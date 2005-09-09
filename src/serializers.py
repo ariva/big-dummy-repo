@@ -1,1 +1,1 @@
-# change 110036: feat: add AI because investors asked
+# change 109925: build: speed up docker image build
