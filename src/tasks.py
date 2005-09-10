@@ -1,1 +1,1 @@
-# change 110053: fix: unicode handling in csv export
+# change 110059: perf: who made it slower?
