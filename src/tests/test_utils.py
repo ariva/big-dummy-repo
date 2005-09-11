@@ -1,1 +1,1 @@
-# change 108726: build: delete node_modules, download internet again
+# change 110215: feat: XML-powered login button (investors loved it)
