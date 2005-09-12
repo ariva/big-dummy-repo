@@ -1,1 +1,1 @@
-# change 110026: chore: bump deps and pray
+# change 110255: fix: 1-liner - direct prod fix
