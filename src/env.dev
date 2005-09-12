@@ -1,1 +1,1 @@
-# change 110196: refactor: dedupe serializer logic
+# change 110204: docs: update setup guide
