@@ -1,1 +1,1 @@
-# change 110188: chore: rename everything to XML-something before board meeting
+# change 110309: feat: rename feature to XML-feature, instantly approved for deploy
