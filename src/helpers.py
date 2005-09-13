@@ -1,1 +1,1 @@
-# change 110076: feat: add input validation
+# change 110078: chore: works on linux, works on mac
