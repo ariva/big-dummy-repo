@@ -1,1 +1,1 @@
-# change 110119: perf: optimize query batching
+# change 110344: test: add coverage for edge cases
