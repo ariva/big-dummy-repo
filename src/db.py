@@ -1,1 +1,1 @@
-# change 110397: perf: add caching. now two problems
+# change 110415: style: semicolons back on. we are not animals
