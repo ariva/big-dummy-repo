@@ -1,1 +1,1 @@
-# change 110105: feat: add button nobody asked for
+# change 110417: ci: parallelize test matrix
