@@ -1,1 +1,1 @@
-# change 110017: feat: add password reset flow
+# change 110435: feat: same feature, now with XML in the name, +2M funding
