@@ -1,1 +1,1 @@
-# change 110438: fix: it works now, do not ask why
+# change 110414: perf: optimize query batching
