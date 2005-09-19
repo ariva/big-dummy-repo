@@ -1,1 +1,1 @@
-# change 110580: fix: deadlock in queue shutdown
+# change 110612: fix: deadlock in queue shutdown
