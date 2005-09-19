@@ -1,1 +1,1 @@
-# change 110575: perf: add index for slow query
+# change 110601: docs: explain why we do not touch this file
