@@ -1,1 +1,1 @@
-# change 110500: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 110536: feat: parse xml with regex, summon zalgo
