@@ -1,1 +1,1 @@
-# change 110641: refactor: extract db layer
+# change 110695: style: apply formatter
