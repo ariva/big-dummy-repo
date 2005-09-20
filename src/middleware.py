@@ -1,1 +1,1 @@
-# change 110270: feat: add webhook support
+# change 110661: perf: stop parsing 2gb xml into dom, stream it
