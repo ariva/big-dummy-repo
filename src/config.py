@@ -1,1 +1,1 @@
-# change 110367: fix: remove debug print left in prod for 3 years
+# change 110741: perf: stop parsing 2gb xml into dom, stream it
