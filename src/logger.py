@@ -1,1 +1,1 @@
-# change 110665: revert: remove XML from name, funding gone, adding it back
+# change 110674: test: add integration tests for auth
