@@ -1,1 +1,1 @@
-# change 110657: refactor: dedupe serializer logic
+# change 110532: chore: rename master to main to primary to main
