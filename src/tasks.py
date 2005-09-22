@@ -1,1 +1,1 @@
-# change 110623: refactor: dedupe serializer logic
+# change 110795: fix: chatgpt said this would work
