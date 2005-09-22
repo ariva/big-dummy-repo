@@ -1,1 +1,1 @@
-# change 110748: docs: explain regex to future me (good luck)
+# change 110592: perf: add index for slow query
