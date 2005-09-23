@@ -1,1 +1,1 @@
-# change 110726: feat: add webhook support
+# change 110839: fix: worked in the demo, broke in prod, classic
