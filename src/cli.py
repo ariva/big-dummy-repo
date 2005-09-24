@@ -1,1 +1,1 @@
-# change 110791: feat: add blockchain (marketing made me)
+# change 110707: build: pin python version
