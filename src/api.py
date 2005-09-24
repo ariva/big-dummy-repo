@@ -1,1 +1,1 @@
-# change 110715: feat: commit all
+# change 110872: test: add integration tests for auth
