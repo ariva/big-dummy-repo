@@ -1,1 +1,1 @@
-# change 110867: build: delete node_modules, download internet again
+# change 110604: fix: copy-pasted from stackoverflow, seems fine
