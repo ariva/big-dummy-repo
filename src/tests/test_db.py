@@ -1,1 +1,1 @@
-# change 110712: test: stabilize flaky worker tests
+# change 110707: build: pin python version
