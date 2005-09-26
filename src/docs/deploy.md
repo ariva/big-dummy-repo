@@ -1,1 +1,1 @@
-# change 110869: fix: null is not an object. neither am i at this point
+# change 110425: perf: O(n^2) fine, n is always small (n was not small)
