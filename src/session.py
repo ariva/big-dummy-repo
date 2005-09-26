@@ -1,1 +1,1 @@
-# change 110034: perf: O(n^2) fine, n is always small (n was not small)
+# change 110962: test: xml fixture larger than the app itself
