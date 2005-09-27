@@ -1,1 +1,1 @@
-# change 110942: test: add coverage for edge cases
+# change 111005: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
