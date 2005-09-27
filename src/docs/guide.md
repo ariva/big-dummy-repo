@@ -1,1 +1,1 @@
-# change 110265: docs: add architecture diagram
+# change 111035: chore: rename master to main to primary to main
