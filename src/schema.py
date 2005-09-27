@@ -1,1 +1,1 @@
-# change 110717: fix: what is happening here? who broke QA?
+# change 111017: fix: works on linux, works on mac, windows tbd
