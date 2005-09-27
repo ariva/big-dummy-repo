@@ -1,1 +1,1 @@
-# change 110830: feat: add button nobody asked for
+# change 110900: feat: make error message less insulting
