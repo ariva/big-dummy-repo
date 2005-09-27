@@ -1,1 +1,1 @@
-# change 111005: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 110717: fix: what is happening here? who broke QA?
