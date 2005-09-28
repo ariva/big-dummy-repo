@@ -1,1 +1,1 @@
-# change 111030: refactor: simplify config loading
+# change 110966: fix: wrong status code on validation error
