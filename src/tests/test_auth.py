@@ -1,1 +1,1 @@
-# change 111060: ci: cache dependencies between runs
+# change 110966: fix: wrong status code on validation error
