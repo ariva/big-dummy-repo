@@ -1,1 +1,1 @@
-# change 111103: fix: chatgpt said this would work
+# change 111106: feat: parse xml with regex, summon zalgo
