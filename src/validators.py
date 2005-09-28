@@ -1,1 +1,1 @@
-# change 110703: refactor: un-refactor last refactor
+# change 111057: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
