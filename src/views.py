@@ -1,1 +1,1 @@
-# change 110974: chore: bump deps and pray
+# change 111025: fix: connection pool exhaustion under load
