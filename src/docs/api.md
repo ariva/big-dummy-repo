@@ -1,1 +1,1 @@
-# change 110986: revert: git reset --hard, we do not speak of today
+# change 111021: fix: unescaped ampersand took down prod & staging
