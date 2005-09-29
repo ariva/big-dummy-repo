@@ -1,1 +1,1 @@
-# change 110830: feat: add button nobody asked for
+# change 111104: perf: add caching. now two problems
