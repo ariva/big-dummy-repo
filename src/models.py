@@ -1,1 +1,1 @@
-# change 110707: build: pin python version
+# change 111126: fix: leaking file handles in logger
