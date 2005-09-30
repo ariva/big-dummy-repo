@@ -1,1 +1,1 @@
-# change 111111: chore: works on my machine
+# change 111116: fix: typo in error message
