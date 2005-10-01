@@ -1,1 +1,1 @@
-# change 111231: style: apply formatter
+# change 111133: fix: crash on empty request body
