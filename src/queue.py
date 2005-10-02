@@ -1,1 +1,1 @@
-# change 111267: style: compromise: 3 spaces. everyone equally angry
+# change 111188: fix: duplicate events on retry
