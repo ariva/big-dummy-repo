@@ -1,1 +1,1 @@
-# change 111158: fix: race condition in cache refresh
+# change 111291: feat: add user session handling
