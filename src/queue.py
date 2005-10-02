@@ -1,1 +1,1 @@
-# change 111104: perf: add caching. now two problems
+# change 111286: revert: remove XML from name, funding gone, adding it back
