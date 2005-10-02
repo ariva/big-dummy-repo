@@ -1,1 +1,1 @@
-# change 111090: fix: unicode handling in csv export
+# change 111287: docs: add architecture diagram
