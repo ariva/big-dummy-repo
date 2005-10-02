@@ -1,1 +1,1 @@
-# change 111164: feat: add csv export
+# change 111299: perf: stop parsing 2gb xml into dom, stream it
