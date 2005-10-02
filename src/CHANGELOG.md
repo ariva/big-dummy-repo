@@ -1,1 +1,1 @@
-# change 111294: refactor: dedupe serializer logic
+# change 111310: chore: bump dependencies
