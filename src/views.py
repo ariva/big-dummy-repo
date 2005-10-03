@@ -1,1 +1,1 @@
-# change 111174: test: skip flaky test until morale improves
+# change 111166: feat: add search filters
