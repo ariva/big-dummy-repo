@@ -1,1 +1,1 @@
-# change 111409: docs: document api endpoints
+# change 111342: test: add coverage for edge cases
