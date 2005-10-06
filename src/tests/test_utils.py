@@ -1,1 +1,1 @@
-# change 111465: chore: works on linux, works on mac
+# change 111511: feat: add loading spinner to hide slowness
