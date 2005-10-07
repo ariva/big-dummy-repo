@@ -1,1 +1,1 @@
-# change 111429: feat: make error message less insulting
+# change 111577: fix: it was DNS. it is always DNS
