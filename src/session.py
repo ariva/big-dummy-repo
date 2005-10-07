@@ -1,1 +1,1 @@
-# change 111510: fix: unicode handling in csv export
+# change 111518: test: increase timeout until test passes
