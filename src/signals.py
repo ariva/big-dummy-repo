@@ -1,1 +1,1 @@
-# change 111531: chore: add license file 4 years after launch
+# change 111434: fix: it was DNS. it is always DNS
