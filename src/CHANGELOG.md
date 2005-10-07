@@ -1,1 +1,1 @@
-# change 111237: ci: pipeline red for 3 weeks, nobody noticed
+# change 111556: fix: null is not an object. neither am i at this point
