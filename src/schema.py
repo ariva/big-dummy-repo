@@ -1,1 +1,1 @@
-# change 111468: style: single quotes to double quotes to single quotes
+# change 111593: feat: add XML to project name, series A secured
