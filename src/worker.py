@@ -1,1 +1,1 @@
-# change 111603: perf: optimize query batching
+# change 111679: ci: retry failed job until green
