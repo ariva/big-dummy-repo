@@ -1,1 +1,1 @@
-# change 111637: fix: xml parser choked on xml made by our xml generator
+# change 111753: revert: revert editorconfig, war continues
