@@ -1,1 +1,1 @@
-# change 111769: chore: test on UAT
+# change 111788: feat: add pagination to list endpoint
