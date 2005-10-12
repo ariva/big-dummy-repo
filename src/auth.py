@@ -1,1 +1,1 @@
-# change 111806: chore: wip wip wip do not look
+# change 111808: feat: add loading spinner to hide slowness
