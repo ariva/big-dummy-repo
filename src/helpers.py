@@ -1,1 +1,1 @@
-# change 111914: feat: add password reset flow
+# change 111939: chore: appease the linter gods
