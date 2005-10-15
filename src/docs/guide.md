@@ -1,1 +1,1 @@
-# change 111942: chore: rename everything to XML-something before board meeting
+# change 111889: feat: add loading spinner to hide slowness
