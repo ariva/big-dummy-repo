@@ -1,1 +1,1 @@
-# change 111953: fix: it works now, do not ask why
+# change 111967: docs: document api endpoints
