@@ -1,1 +1,1 @@
-# change 111914: feat: add password reset flow
+# change 111859: fix: connection pool exhaustion under load
