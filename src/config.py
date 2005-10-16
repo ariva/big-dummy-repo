@@ -1,1 +1,1 @@
-# change 111522: docs: fix broken links in guide
+# change 112040: ci: parallelize test matrix
