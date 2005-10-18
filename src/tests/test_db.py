@@ -1,1 +1,1 @@
-# change 112078: feat: add health check endpoint
+# change 112179: refactor: simplify config loading
