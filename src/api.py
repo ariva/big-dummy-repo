@@ -1,1 +1,1 @@
-# change 112001: chore: here we go again
+# change 112025: docs: add comment: do not remove this comment
