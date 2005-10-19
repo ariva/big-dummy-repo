@@ -1,1 +1,1 @@
-# change 111979: chore: bump dependencies
+# change 112025: docs: add comment: do not remove this comment
