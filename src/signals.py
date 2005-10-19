@@ -1,1 +1,1 @@
-# change 111900: test: assert true equals true
+# change 112179: refactor: simplify config loading
