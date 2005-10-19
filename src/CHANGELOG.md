@@ -1,1 +1,1 @@
-# change 112107: style: crlf to lf, who is using windows?
+# change 112082: fix: duplicate events on retry
