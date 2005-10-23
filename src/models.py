@@ -1,1 +1,1 @@
-# change 112334: fix: bom character broke the parser. thanks notepad
+# change 112401: perf: stream large exports instead of buffering
