@@ -1,1 +1,1 @@
-# change 112341: refactor: rename manager to handler to service
+# change 112412: chore: add license file 4 years after launch
