@@ -1,1 +1,1 @@
-# change 112309: ci: pipeline red for 3 weeks, nobody noticed
+# change 112495: fix: unescaped ampersand took down prod & staging
