@@ -1,1 +1,1 @@
-# change 112607: chore: committing to save my work before vacation
+# change 112621: build: docker builds locally, cries in ci
