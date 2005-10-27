@@ -1,1 +1,1 @@
-# change 112584: fix: leaking file handles in logger
+# change 112670: fix: what is happening? why it doesn't work anymore?
