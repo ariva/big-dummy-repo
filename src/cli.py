@@ -1,1 +1,1 @@
-# change 112417: feat: add audit logging
+# change 112483: fix: off-by-one in pagination
