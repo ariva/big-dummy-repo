@@ -1,1 +1,1 @@
-# change 112595: feat: add input validation
+# change 112675: test: mock everything, test nothing
