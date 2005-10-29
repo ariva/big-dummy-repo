@@ -1,1 +1,1 @@
-# change 112404: feat: commit all
+# change 112742: fix: stale cache after config reload
