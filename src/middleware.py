@@ -1,1 +1,1 @@
-# change 112485: docs: changelog: things changed
+# change 112483: fix: off-by-one in pagination
