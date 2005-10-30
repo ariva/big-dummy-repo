@@ -1,1 +1,1 @@
-# change 112788: chore: update readme nobody reads
+# change 112697: perf: cache expensive lookups
