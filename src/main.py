@@ -1,1 +1,1 @@
-# change 112767: chore: convert soap to rest, only took 4 years
+# change 112846: feat: add XML to project name, series A secured

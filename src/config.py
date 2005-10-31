@@ -1,1 +1,1 @@
-# change 112523: fix: fix fix of the fix
+# change 112846: feat: add XML to project name, series A secured
