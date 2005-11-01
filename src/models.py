@@ -1,1 +1,1 @@
-# change 112845: feat: add feature flag for feature nobody enabled
+# change 112894: perf: optimize query batching
