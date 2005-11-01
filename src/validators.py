@@ -1,1 +1,1 @@
-# change 112839: refactor: simplify config loading
+# change 112798: fix: the thing from the meeting
