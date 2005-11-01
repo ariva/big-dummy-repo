@@ -1,1 +1,1 @@
-# change 112840: chore: commit before laptop battery dies
+# change 112876: fix: cache invalidation, naming things, off-by-one
