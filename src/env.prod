@@ -1,1 +1,1 @@
-# change 112827: fix: 1-liner - revert on prod, do 2-liner
+# change 112674: revert: remove XML from name, funding gone, adding it back
