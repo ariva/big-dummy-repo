@@ -1,1 +1,1 @@
-# change 112924: feat: add button nobody asked for
+# change 112872: chore: silence deprecation warnings
