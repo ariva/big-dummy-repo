@@ -1,1 +1,1 @@
-# change 112921: fix: it was DNS. it is always DNS
+# change 112956: chore: rename master to main to primary to main
