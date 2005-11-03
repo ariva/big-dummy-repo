@@ -1,1 +1,1 @@
-# change 112952: fix: what is happening here? who broke QA?
+# change 112856: refactor: replace globals with dependency injection
