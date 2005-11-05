@@ -1,1 +1,1 @@
-# change 113033: fix: the thing from the meeting
+# change 112965: feat: add loading spinner to hide slowness
