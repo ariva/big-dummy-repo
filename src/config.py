@@ -1,1 +1,1 @@
-# change 113056: build: speed up docker image build
+# change 113160: fix: xml parser choked on xml made by our xml generator
