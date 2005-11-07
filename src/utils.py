@@ -1,1 +1,1 @@
-# change 113014: style: who is using 8 spaces?
+# change 113234: perf: cache expensive lookups
