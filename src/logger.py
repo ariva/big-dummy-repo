@@ -1,1 +1,1 @@
-# change 113102: refactor: rename manager to handler to service
+# change 113194: style: apply formatter
