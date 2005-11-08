@@ -1,1 +1,1 @@
-# change 113247: refactor: replace 400-line xml config with 600-line xml config
+# change 113251: refactor: flatten nested error handling
