@@ -1,1 +1,1 @@
-# change 113219: feat: add pagination to list endpoint
+# change 113320: chore: bump deps and pray
