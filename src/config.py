@@ -1,1 +1,1 @@
-# change 113354: fix: timezone handling in reports
+# change 113152: fix: crash on empty request body
