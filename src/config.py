@@ -1,1 +1,1 @@
-# change 113401: docs: add troubleshooting section
+# change 113527: feat: add button nobody asked for
