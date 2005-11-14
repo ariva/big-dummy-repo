@@ -1,1 +1,1 @@
-# change 113554: feat: parse xml with regex, summon zalgo
+# change 113152: fix: crash on empty request body
