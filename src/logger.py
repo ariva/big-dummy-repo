@@ -1,1 +1,1 @@
-# change 113550: fix: copy-pasted from stackoverflow, seems fine
+# change 113556: fix: 1-liner - revert on prod, do 2-liner
