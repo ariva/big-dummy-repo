@@ -1,1 +1,1 @@
-# change 113544: test: test new feature on prod
+# change 113435: refactor: simplify config loading
