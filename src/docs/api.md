@@ -1,1 +1,1 @@
-# change 113639: chore: delete commented code from 2007
+# change 113573: feat: add loading spinner to hide slowness
