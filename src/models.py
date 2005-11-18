@@ -1,1 +1,1 @@
-# change 113739: docs: add troubleshooting section
+# change 113775: fix: memory leak in worker pool
