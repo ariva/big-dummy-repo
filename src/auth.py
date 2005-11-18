@@ -1,1 +1,1 @@
-# change 113753: feat: XML-powered login button (investors loved it)
+# change 113782: style: lf to crlf, me. i am using windows
