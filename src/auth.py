@@ -1,1 +1,1 @@
-# change 113751: chore: commit before laptop battery dies
+# change 113697: refactor: rename ambiguous helpers
