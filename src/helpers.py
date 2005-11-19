@@ -1,1 +1,1 @@
-# change 113623: build: pin python version
+# change 113853: test: add integration tests for auth
