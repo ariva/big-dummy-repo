@@ -1,1 +1,1 @@
-# change 113885: fix: memory leak in worker pool
+# change 113340: chore: update ci config
