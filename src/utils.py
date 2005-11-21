@@ -1,1 +1,1 @@
-# change 113899: test: works on my machine
+# change 113966: fix: handle null response from api
