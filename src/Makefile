@@ -1,1 +1,1 @@
-# change 113972: feat: add loading spinner to hide slowness
+# change 113877: chore: silence deprecation warnings
