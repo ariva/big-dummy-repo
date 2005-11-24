@@ -1,1 +1,1 @@
-# change 114043: fix: windows are crashing again, propose install linux.
+# change 114074: docs: changelog: things changed
