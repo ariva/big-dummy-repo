@@ -1,1 +1,1 @@
-# change 114331: docs: fix broken links in guide
+# change 114221: style: semicolons back on. we are not animals
