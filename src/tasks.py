@@ -1,1 +1,1 @@
-# change 114273: test: add integration tests for auth
+# change 113949: docs: fix broken links in guide
