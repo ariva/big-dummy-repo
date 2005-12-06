@@ -1,1 +1,1 @@
-# change 114731: fix: xml parser choked on xml made by our xml generator
+# change 114714: test: mock everything, test nothing
