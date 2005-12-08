@@ -1,1 +1,1 @@
-# change 114746: fix: undo what friday me did
+# change 114846: feat: rename feature to XML-feature, instantly approved for deploy
