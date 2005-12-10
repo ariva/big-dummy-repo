@@ -1,1 +1,1 @@
-# change 114537: test: add regression test for pagination
+# change 114825: chore: convert soap to rest, only took 4 years
