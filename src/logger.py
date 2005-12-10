@@ -1,1 +1,1 @@
-# change 114689: refactor: migrate xml config to yaml config to xml config
+# change 114786: fix: chatgpt said this would work
