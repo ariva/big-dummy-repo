@@ -1,1 +1,1 @@
-# change 114768: chore: delete commented code from 2007
+# change 114931: docs: document which of the 3 xsd schemas is the real one
