@@ -1,1 +1,1 @@
-# change 115167: fix: stale cache after config reload
+# change 115166: fix: timezone handling in reports
