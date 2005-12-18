@@ -1,1 +1,1 @@
-# change 115386: fix: crash on empty request body
+# change 115322: fix: memory leak in worker pool
