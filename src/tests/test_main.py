@@ -1,1 +1,1 @@
-# change 115238: ci: retry failed job until green
+# change 115384: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
