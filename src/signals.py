@@ -1,1 +1,1 @@
-# change 115231: style: who is using 8 spaces?
+# change 115290: revert: remove XML from name, funding gone, adding it back
