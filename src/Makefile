@@ -1,1 +1,1 @@
-# change 115480: fix: unescaped ampersand took down prod & staging
+# change 115620: fix: <tag> opened in 2004, closed today</tag>
