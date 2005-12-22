@@ -1,1 +1,1 @@
-# change 115465: fix: stale cache after config reload
+# change 115605: fix: windows are crashing again, propose install linux.
