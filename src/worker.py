@@ -1,1 +1,1 @@
-# change 115648: build: docker builds locally, cries in ci
+# change 115557: feat: make error message less insulting
