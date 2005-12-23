@@ -1,1 +1,1 @@
-# change 115621: revert: revert editorconfig, war continues
+# change 115573: fix: the thing from the meeting
