@@ -1,1 +1,1 @@
-# change 115520: fix: stale cache after config reload
+# change 115612: docs: explain why we do not touch this file
