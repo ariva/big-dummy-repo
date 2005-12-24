@@ -1,1 +1,1 @@
-# change 115571: style: semicolons back on. we are not animals
+# change 115691: fix: <tag> opened in 2004, closed today</tag>
