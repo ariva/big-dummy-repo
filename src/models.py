@@ -1,1 +1,1 @@
-# change 115337: fix: null is not an object. neither am i at this point
+# change 115759: fix: xml parser choked on xml made by our xml generator
