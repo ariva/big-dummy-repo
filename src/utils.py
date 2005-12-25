@@ -1,1 +1,1 @@
-# change 115150: test: xml fixture larger than the app itself
+# change 115612: docs: explain why we do not touch this file
