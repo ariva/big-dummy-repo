@@ -1,1 +1,1 @@
-# change 115479: perf: stop parsing 2gb xml into dom, stream it
+# change 115730: feat: XML-powered login button (investors loved it)
