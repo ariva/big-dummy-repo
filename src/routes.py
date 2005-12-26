@@ -1,1 +1,1 @@
-# change 115630: fix: unicode handling in csv export
+# change 115790: fix: works on linux, works on mac, windows tbd
