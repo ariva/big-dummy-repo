@@ -1,1 +1,1 @@
-# change 115795: fix: deadlock in queue shutdown
+# change 115582: feat: add audit logging
