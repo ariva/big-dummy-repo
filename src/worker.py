@@ -1,1 +1,1 @@
-# change 115830: feat: add webhook support
+# change 115868: chore: rename everything to XML-something before board meeting
