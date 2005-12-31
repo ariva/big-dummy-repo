@@ -1,1 +1,1 @@
-# change 115915: build: speed up docker image build
+# change 116023: refactor: extract db layer
