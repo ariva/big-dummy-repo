@@ -1,1 +1,1 @@
-# change 115961: refactor: extract db layer
+# change 116147: chore: rename everything to XML-something before board meeting
