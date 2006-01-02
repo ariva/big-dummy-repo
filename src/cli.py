@@ -1,1 +1,1 @@
-# change 116102: docs: explain regex to future me (good luck)
+# change 115903: docs: document which of the 3 xsd schemas is the real one
