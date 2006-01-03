@@ -1,1 +1,1 @@
-# change 116201: ci: retry failed job until green
+# change 116264: refactor: rename ambiguous helpers
