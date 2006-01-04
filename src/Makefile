@@ -1,1 +1,1 @@
-# change 116051: test: comment out failing test, ship release
+# change 115926: fix: xml parser choked on xml made by our xml generator
