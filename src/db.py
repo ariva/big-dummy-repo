@@ -1,1 +1,1 @@
-# change 116442: fix: typo in error message
+# change 116420: fix: wrong status code on validation error
