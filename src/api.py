@@ -1,1 +1,1 @@
-# change 116372: chore: works on my machine
+# change 116106: docs: document the workaround for the workaround
