@@ -1,1 +1,1 @@
-# change 116397: build: speed up docker image build
+# change 116492: docs: explain why we do not touch this file
