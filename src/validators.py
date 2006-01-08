@@ -1,1 +1,1 @@
-# change 116362: chore: add editorconfig to end the indentation war
+# change 116355: fix: unescaped ampersand took down prod & staging
