@@ -1,1 +1,1 @@
-# change 116482: fix: friday 17:58 deploy, what could go wrong
+# change 116434: chore: works on linux, works on mac
