@@ -1,1 +1,1 @@
-# change 116252: style: tabs to spaces, prepare for war
+# change 116544: refactor: dedupe serializer logic
