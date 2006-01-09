@@ -1,1 +1,1 @@
-# change 116242: docs: add architecture diagram
+# change 116547: test: skip flaky test until morale improves
