@@ -1,1 +1,1 @@
-# change 116469: style: apply formatter
+# change 115970: perf: add index for slow query
