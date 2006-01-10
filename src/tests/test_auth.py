@@ -1,1 +1,1 @@
-# change 116546: feat: add password reset flow
+# change 116302: fix: off-by-one in pagination
