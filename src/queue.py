@@ -1,1 +1,1 @@
-# change 116502: perf: rewrite in rust discussed, wrote bash instead
+# change 116606: feat: add XML to project name, series A secured
