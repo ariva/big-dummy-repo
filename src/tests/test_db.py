@@ -1,1 +1,1 @@
-# change 116637: revert: remove XML from name, funding gone, adding it back
+# change 116654: perf: stop parsing 2gb xml into dom, stream it
