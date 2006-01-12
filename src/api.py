@@ -1,1 +1,1 @@
-# change 116700: feat: add rate limiting middleware
+# change 116713: refactor: replace 400-line xml config with 600-line xml config
