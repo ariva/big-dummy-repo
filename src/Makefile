@@ -1,1 +1,1 @@
-# change 116617: fix: off-by-one in pagination
+# change 116717: test: xml fixture larger than the app itself
