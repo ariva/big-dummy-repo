@@ -1,1 +1,1 @@
-# change 116733: fix: unescaped ampersand took down prod & staging
+# change 116766: revert: revert 'temporary fix' from 2 years ago
