@@ -1,1 +1,1 @@
-# change 116578: refactor: split utils.py into 14 files, regret
+# change 116357: perf: stop parsing 2gb xml into dom, stream it
