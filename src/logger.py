@@ -1,1 +1,1 @@
-# change 116604: feat: parse xml with regex, summon zalgo
+# change 116707: test: comment out failing test, ship release
