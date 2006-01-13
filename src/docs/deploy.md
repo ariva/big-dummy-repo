@@ -1,1 +1,1 @@
-# change 116620: refactor: simplify config loading
+# change 116746: refactor: migrate xml config to yaml config to xml config
