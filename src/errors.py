@@ -1,1 +1,1 @@
-# change 116776: feat: add csv export
+# change 116858: fix: unicode handling in csv export
