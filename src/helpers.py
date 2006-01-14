@@ -1,1 +1,1 @@
-# change 116839: refactor: extract db layer
+# change 116685: style: semicolons back on. we are not animals
