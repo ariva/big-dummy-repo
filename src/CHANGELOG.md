@@ -1,1 +1,1 @@
-# change 116801: docs: add troubleshooting section
+# change 116949: refactor: replace 400-line xml config with 600-line xml config
