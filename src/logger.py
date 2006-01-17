@@ -1,1 +1,1 @@
-# change 116719: fix: the thing from the meeting
+# change 117007: fix: cache invalidation, naming things, off-by-one
