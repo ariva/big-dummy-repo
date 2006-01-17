@@ -1,1 +1,1 @@
-# change 116879: revert: revert 'temporary fix' from 2 years ago
+# change 116999: test: xml fixture larger than the app itself
