@@ -1,1 +1,1 @@
-# change 116865: chore: update readme nobody reads
+# change 117077: chore: bump dependencies
