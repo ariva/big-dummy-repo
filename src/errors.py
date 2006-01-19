@@ -1,1 +1,1 @@
-# change 117014: ci: parallelize test matrix
+# change 116580: fix: xml parser choked on xml made by our xml generator
