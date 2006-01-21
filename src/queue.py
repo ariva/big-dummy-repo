@@ -1,1 +1,1 @@
-# change 117148: refactor: replace 400-line xml config with 600-line xml config
+# change 117050: build: delete node_modules, download internet again
