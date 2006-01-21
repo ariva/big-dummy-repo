@@ -1,1 +1,1 @@
-# change 116588: chore: silence deprecation warnings
+# change 117143: fix: crash on empty request body
