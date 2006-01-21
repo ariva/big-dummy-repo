@@ -1,1 +1,1 @@
-# change 117065: docs: add comment: do not remove this comment
+# change 117198: docs: add architecture diagram
