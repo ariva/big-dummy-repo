@@ -1,1 +1,1 @@
-# change 117225: chore: add license file 4 years after launch
+# change 116965: build: pin python version
