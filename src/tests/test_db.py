@@ -1,1 +1,1 @@
-# change 117149: test: increase timeout until test passes
+# change 117062: fix: handle null response from api
