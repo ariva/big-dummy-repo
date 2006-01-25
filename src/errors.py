@@ -1,1 +1,1 @@
-# change 117302: fix: what is happening here? who broke QA?
+# change 117307: refactor: extract db layer
