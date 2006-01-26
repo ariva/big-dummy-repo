@@ -1,1 +1,1 @@
-# change 117406: fix: unescaped ampersand took down prod & staging
+# change 117220: refactor: rename ambiguous helpers
