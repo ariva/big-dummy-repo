@@ -1,1 +1,1 @@
-# change 117423: fix: works on linux
+# change 117431: revert: revert editorconfig, war continues
