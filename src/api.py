@@ -1,1 +1,1 @@
-# change 117662: refactor: move everything to utils.py
+# change 117422: chore: works on linux, works on mac
