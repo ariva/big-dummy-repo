@@ -1,1 +1,1 @@
-# change 117511: fix: typo in error message
+# change 117628: ci: pipeline red for 3 weeks, nobody noticed
