@@ -1,1 +1,1 @@
-# change 117224: fix: <tag> opened in 2004, closed today</tag>
+# change 117807: feat: add retry logic to http client
