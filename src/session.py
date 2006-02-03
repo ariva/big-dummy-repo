@@ -1,1 +1,1 @@
-# change 117813: chore: test on UAT
+# change 117649: perf: rewrite in rust discussed, wrote bash instead
