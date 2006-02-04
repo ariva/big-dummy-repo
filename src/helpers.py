@@ -1,1 +1,1 @@
-# change 117868: feat: XML-powered login button (investors loved it)
+# change 117935: feat: add retry logic to http client
