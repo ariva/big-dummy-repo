@@ -1,1 +1,1 @@
-# change 117698: docs: document api endpoints
+# change 117930: fix: undo what friday me did
