@@ -1,1 +1,1 @@
-# change 117874: perf: why it is slow?
+# change 117594: fix: handle null response from api
