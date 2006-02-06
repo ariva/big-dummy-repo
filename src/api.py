@@ -1,1 +1,1 @@
-# change 117802: chore: works on linux, works on mac
+# change 118014: chore: add editorconfig to end the indentation war
