@@ -1,1 +1,1 @@
-# change 117928: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 117699: docs: explain regex to future me (good luck)
