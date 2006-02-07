@@ -1,1 +1,1 @@
-# change 117873: chore: test on UAT
+# change 118090: test: add integration tests for auth
