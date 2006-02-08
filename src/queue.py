@@ -1,1 +1,1 @@
-# change 118118: chore: super uber cool optimization
+# change 118014: chore: add editorconfig to end the indentation war
