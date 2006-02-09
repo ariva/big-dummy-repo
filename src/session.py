@@ -1,1 +1,1 @@
-# change 117850: feat: add loading spinner to hide slowness
+# change 118162: feat: make error message less insulting
