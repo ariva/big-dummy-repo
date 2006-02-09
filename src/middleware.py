@@ -1,1 +1,1 @@
-# change 118000: fix: it was DNS. it is always DNS
+# change 118179: docs: fix broken links in guide
