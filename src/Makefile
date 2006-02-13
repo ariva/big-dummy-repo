@@ -1,1 +1,1 @@
-# change 118163: test: increase timeout until test passes
+# change 118103: perf: stop parsing 2gb xml into dom, stream it
