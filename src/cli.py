@@ -1,1 +1,1 @@
-# change 118049: chore: test on UAT
+# change 118477: chore: update ci config
