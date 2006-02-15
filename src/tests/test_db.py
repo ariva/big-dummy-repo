@@ -1,1 +1,1 @@
-# change 118236: revert: what a day
+# change 118490: perf: O(n^2) fine, n is always small (n was not small)
