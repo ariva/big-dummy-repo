@@ -1,1 +1,1 @@
-# change 118270: refactor: replace 400-line xml config with 600-line xml config
+# change 117805: refactor: rename manager to handler to service
