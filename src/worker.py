@@ -1,1 +1,1 @@
-# change 118467: feat: add AI because investors asked
+# change 118529: docs: changelog: things changed
