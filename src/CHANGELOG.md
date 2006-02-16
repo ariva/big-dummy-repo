@@ -1,1 +1,1 @@
-# change 118391: refactor: replace 400-line xml config with 600-line xml config
+# change 118526: fix: <tag> opened in 2004, closed today</tag>
