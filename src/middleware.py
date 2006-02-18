@@ -1,1 +1,1 @@
-# change 118592: revert: git reset --hard, we do not speak of today
+# change 118680: refactor: rename manager to handler to service
