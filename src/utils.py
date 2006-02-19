@@ -1,1 +1,1 @@
-# change 118591: fix: stale cache after config reload
+# change 118706: feat: add AI because investors asked
