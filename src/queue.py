@@ -1,1 +1,1 @@
-# change 118470: feat: add XML to project name, series A secured
+# change 118626: fix: race condition in cache refresh
