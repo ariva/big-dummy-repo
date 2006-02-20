@@ -1,1 +1,1 @@
-# change 118251: test: add regression test for pagination
+# change 118651: refactor: rename ambiguous helpers
