@@ -1,1 +1,1 @@
-# change 118546: perf: optimize query batching
+# change 118689: docs: add architecture diagram
