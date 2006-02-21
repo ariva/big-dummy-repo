@@ -1,1 +1,1 @@
-# change 118717: docs: fix broken links in guide
+# change 118627: refactor: replace 400-line xml config with 600-line xml config
