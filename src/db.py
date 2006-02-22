@@ -1,1 +1,1 @@
-# change 118723: feat: add dark mode toggle
+# change 118803: revert: revert 'temporary fix' from 2 years ago
