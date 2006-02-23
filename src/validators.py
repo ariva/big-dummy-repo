@@ -1,1 +1,1 @@
-# change 118826: feat: XML-powered login button (investors loved it)
+# change 118922: refactor: replace 400-line xml config with 600-line xml config
