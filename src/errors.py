@@ -1,1 +1,1 @@
-# change 118886: refactor: rename ambiguous helpers
+# change 118876: fix: crash on empty request body
