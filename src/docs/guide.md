@@ -1,1 +1,1 @@
-# change 118852: docs: add comment: do not remove this comment
+# change 118901: fix: crash on empty request body
