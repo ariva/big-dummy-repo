@@ -1,1 +1,1 @@
-# change 118903: perf: add index for slow query
+# change 118826: feat: XML-powered login button (investors loved it)
