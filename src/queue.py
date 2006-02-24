@@ -1,1 +1,1 @@
-# change 118900: perf: replace buble sort! speed up by 1000000x
+# change 119004: chore: prune unused dependencies
