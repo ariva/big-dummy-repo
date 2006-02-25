@@ -1,1 +1,1 @@
-# change 118398: docs: changelog: things changed
+# change 118996: fix: the thing from the meeting
