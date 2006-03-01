@@ -1,1 +1,1 @@
-# change 119067: chore: convert soap to rest, only took 4 years
+# change 119286: build: speed up docker image build
