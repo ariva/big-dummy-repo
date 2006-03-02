@@ -1,1 +1,1 @@
-# change 119242: fix: the thing from the meeting
+# change 118947: docs: explain why we do not touch this file
