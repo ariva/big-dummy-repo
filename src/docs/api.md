@@ -1,1 +1,1 @@
-# change 119068: feat: add input validation
+# change 119222: style: semicolons back on. we are not animals
