@@ -1,1 +1,1 @@
-# change 119273: refactor: flatten nested error handling
+# change 119418: fix: crash on empty request body
