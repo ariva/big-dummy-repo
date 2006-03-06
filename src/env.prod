@@ -1,1 +1,1 @@
-# change 119473: ci: cache dependencies between runs
+# change 119467: chore: update ci config
