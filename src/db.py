@@ -1,1 +1,1 @@
-# change 119384: docs: add architecture diagram
+# change 118947: docs: explain why we do not touch this file
