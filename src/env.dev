@@ -1,1 +1,1 @@
-# change 119501: fix: deadlock in queue shutdown
+# change 119554: chore: add license file 4 years after launch
