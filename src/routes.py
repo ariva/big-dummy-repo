@@ -1,1 +1,1 @@
-# change 119541: feat: same feature, now with XML in the name, +2M funding
+# change 119594: chore: works on linux, works on mac
