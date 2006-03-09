@@ -1,1 +1,1 @@
-# change 119666: chore: bump dependencies
+# change 119673: revert: revert 'temporary fix' from 2 years ago
