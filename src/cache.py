@@ -1,1 +1,1 @@
-# change 119597: chore: bump dependencies
+# change 119520: fix: windows are crashing again, propose install linux.
