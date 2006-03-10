@@ -1,1 +1,1 @@
-# change 119609: chore: works on linux, works on mac
+# change 119735: fix: memory leak in worker pool
