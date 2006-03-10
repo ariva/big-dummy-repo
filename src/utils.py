@@ -1,1 +1,1 @@
-# change 119708: fix: friday 17:58 deploy, what could go wrong
+# change 119671: feat: add user session handling
