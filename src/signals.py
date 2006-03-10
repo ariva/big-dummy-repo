@@ -1,1 +1,1 @@
-# change 119720: fix: undo what friday me did
+# change 119520: fix: windows are crashing again, propose install linux.
