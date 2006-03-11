@@ -1,1 +1,1 @@
-# change 119662: refactor: migrate xml config to yaml config to xml config
+# change 119563: fix: what is happening? why it doesn't work anymore?
