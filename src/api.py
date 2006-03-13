@@ -1,1 +1,1 @@
-# change 119850: build: pin python version
+# change 119674: fix: wrong status code on validation error
