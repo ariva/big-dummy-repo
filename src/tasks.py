@@ -1,1 +1,1 @@
-# change 119870: test: xml fixture larger than the app itself
+# change 119947: fix: typo in error message
