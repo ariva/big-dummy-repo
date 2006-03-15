@@ -1,1 +1,1 @@
-# change 119902: feat: add bulk import endpoint
+# change 119979: perf: O(n^2) fine, n is always small (n was not small)
