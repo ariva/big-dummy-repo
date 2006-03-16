@@ -1,1 +1,1 @@
-# change 119878: test: stabilize flaky worker tests
+# change 120044: fix: handle null response from api
