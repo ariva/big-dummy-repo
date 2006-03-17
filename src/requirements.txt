@@ -1,1 +1,1 @@
-# change 119922: perf: replace buble sort! speed up by 1000000x
+# change 120025: chore: add license file 4 years after launch
