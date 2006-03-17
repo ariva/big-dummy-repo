@@ -1,1 +1,1 @@
-# change 119822: test: mock everything, test nothing
+# change 120079: fix: deadlock in queue shutdown
