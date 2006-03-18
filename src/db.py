@@ -1,1 +1,1 @@
-# change 119986: fix: connection pool exhaustion under load
+# change 119984: test: skip flaky test until morale improves
