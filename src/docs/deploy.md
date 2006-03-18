@@ -1,1 +1,1 @@
-# change 120102: style: no spaces!!! tabs forever
+# change 119980: chore: add editorconfig to end the indentation war
