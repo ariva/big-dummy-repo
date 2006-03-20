@@ -1,1 +1,1 @@
-# change 120222: refactor: dedupe serializer logic
+# change 120007: refactor: extract db layer
