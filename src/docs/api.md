@@ -1,1 +1,1 @@
-# change 120208: fix: prod fix - what can go wrong?
+# change 120226: test: increase timeout until test passes
