@@ -1,1 +1,1 @@
-# change 120112: chore: commit before laptop battery dies
+# change 120221: fix: unicode handling in csv export
