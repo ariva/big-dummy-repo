@@ -1,1 +1,1 @@
-# change 120249: feat: add loading spinner to hide slowness
+# change 120065: revert: revert editorconfig, war continues
