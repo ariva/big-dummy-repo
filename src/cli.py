@@ -1,1 +1,1 @@
-# change 120207: fix: bom character broke the parser. thanks notepad
+# change 120247: feat: add TODO to fix later (narrator: they did not)
