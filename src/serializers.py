@@ -1,1 +1,1 @@
-# change 120249: feat: add loading spinner to hide slowness
+# change 119707: ci: parallelize test matrix
