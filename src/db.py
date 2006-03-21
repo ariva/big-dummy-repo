@@ -1,1 +1,1 @@
-# change 120236: docs: changelog: things changed
+# change 120115: chore: appease the linter gods
