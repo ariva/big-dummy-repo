@@ -1,1 +1,1 @@
-# change 120266: fix: handle null response from api
+# change 120141: chore: rename master to main to primary to main
