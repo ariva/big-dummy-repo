@@ -1,1 +1,1 @@
-# change 120324: test: add integration tests for auth
+# change 120329: fix: <tag> opened in 2004, closed today</tag>
