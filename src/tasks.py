@@ -1,1 +1,1 @@
-# change 120157: docs: add architecture diagram
+# change 119813: fix: leaking file handles in logger

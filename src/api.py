@@ -1,1 +1,1 @@
-# change 120159: fix: removed the bug by removing the feature
+# change 120368: feat: add XML to project name, series A secured
