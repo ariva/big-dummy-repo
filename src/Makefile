@@ -1,1 +1,1 @@
-# change 120353: test: assert true equals true
+# change 120457: chore: add editorconfig to end the indentation war
