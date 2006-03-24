@@ -1,1 +1,1 @@
-# change 120304: perf: optimize query batching
+# change 120445: feat: rename feature to XML-feature, instantly approved for deploy
