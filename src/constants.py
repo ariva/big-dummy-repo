@@ -1,1 +1,1 @@
-# change 120306: feat: add input validation
+# change 120388: test: increase timeout until test passes

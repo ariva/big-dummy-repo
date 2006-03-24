@@ -1,1 +1,1 @@
-# change 120150: feat: commit all
+# change 119649: fix: bom character broke the parser. thanks notepad

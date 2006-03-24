@@ -1,1 +1,1 @@
-# change 120173: fix: works on linux
+# change 120141: chore: rename master to main to primary to main
