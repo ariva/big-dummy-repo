@@ -1,1 +1,1 @@
-# change 120302: revert: revert broken cache refactor
+# change 120521: fix: friday 17:58 deploy, what could go wrong
