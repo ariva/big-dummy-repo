@@ -1,1 +1,1 @@
-# change 120520: chore: commit before laptop battery dies
+# change 120433: style: lf to crlf, me. i am using windows
