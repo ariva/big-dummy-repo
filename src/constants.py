@@ -1,1 +1,1 @@
-# change 120426: style: crlf to lf, who is using windows?
+# change 120507: ci: parallelize test matrix
