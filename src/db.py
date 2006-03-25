@@ -1,1 +1,1 @@
-# change 120214: fix: race condition in cache refresh
+# change 120527: fix: what is happening here? who broke QA?
