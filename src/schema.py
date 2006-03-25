@@ -1,1 +1,1 @@
-# change 120283: feat: add soft delete for records
+# change 120476: feat: add health check endpoint
