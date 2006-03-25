@@ -1,1 +1,1 @@
-# change 120404: build: speed up docker image build
+# change 120526: build: delete node_modules, download internet again
