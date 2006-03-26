@@ -1,1 +1,1 @@
-# change 120457: chore: add editorconfig to end the indentation war
+# change 120490: fix: wrong status code on validation error
