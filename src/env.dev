@@ -1,1 +1,1 @@
-# change 120512: feat: add csv export
+# change 120573: fix: leaking file handles in logger
