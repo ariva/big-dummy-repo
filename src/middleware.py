@@ -1,1 +1,1 @@
-# change 120476: feat: add health check endpoint
+# change 119813: fix: leaking file handles in logger
