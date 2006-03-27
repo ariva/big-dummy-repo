@@ -1,1 +1,1 @@
-# change 119813: fix: leaking file handles in logger
+# change 120620: test: add coverage for edge cases
