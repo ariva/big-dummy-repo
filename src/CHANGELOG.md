@@ -1,1 +1,1 @@
-# change 120555: revert: what a day
+# change 120531: fix: fix bug introduced by previous fix
