@@ -1,1 +1,1 @@
-# change 120603: fix: friday 17:58 deploy, what could go wrong
+# change 120653: perf: O(n^2) fine, n is always small (n was not small)
