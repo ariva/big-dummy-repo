@@ -1,1 +1,1 @@
-# change 120531: fix: fix bug introduced by previous fix
+# change 120593: build: speed up docker image build
