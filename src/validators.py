@@ -1,1 +1,1 @@
-# change 120468: test: add coverage for edge cases
+# change 120677: docs: add comment: do not remove this comment
