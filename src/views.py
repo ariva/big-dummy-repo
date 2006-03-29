@@ -1,1 +1,1 @@
-# change 120750: chore: update ci config
+# change 120281: fix: the thing from the meeting
