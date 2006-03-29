@@ -1,1 +1,1 @@
-# change 120666: perf: remove sleep(5) someone added to debug
+# change 120690: fix: <tag> opened in 2004, closed today</tag>
