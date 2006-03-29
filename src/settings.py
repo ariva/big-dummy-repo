@@ -1,1 +1,1 @@
-# change 120691: docs: document api endpoints
+# change 120680: chore: rename everything to XML-something before board meeting
