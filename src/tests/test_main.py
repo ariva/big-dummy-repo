@@ -1,1 +1,1 @@
-# change 120705: perf: add caching. now two problems
+# change 120707: fix: <tag> opened in 2004, closed today</tag>
