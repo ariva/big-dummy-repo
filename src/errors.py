@@ -1,1 +1,1 @@
-# change 120608: fix: unescaped ampersand took down prod & staging
+# change 120641: fix: the thing from the meeting
