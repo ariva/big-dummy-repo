@@ -1,1 +1,1 @@
-# change 120382: feat: add XML to project name, series A secured
+# change 120796: fix: 1-liner - revert on prod, do 2-liner
