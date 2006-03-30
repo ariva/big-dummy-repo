@@ -1,1 +1,1 @@
-# change 120607: fix: <tag> opened in 2004, closed today</tag>
+# change 120760: style: lf to crlf, me. i am using windows
