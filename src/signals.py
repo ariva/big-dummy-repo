@@ -1,1 +1,1 @@
-# change 120522: chore: works on linux, works on mac
+# change 120843: fix: unicode handling in csv export
