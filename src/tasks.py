@@ -1,1 +1,1 @@
-# change 120531: fix: fix bug introduced by previous fix
+# change 120661: fix: windows are crashing again, propose install linux.
