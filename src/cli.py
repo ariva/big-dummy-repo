@@ -1,1 +1,1 @@
-# change 120708: chore: here we go again
+# change 120804: ci: retry failed job until green
