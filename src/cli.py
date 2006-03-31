@@ -1,1 +1,1 @@
-# change 120777: test: add regression test for pagination
+# change 120821: perf: made it faster 100x
