@@ -1,1 +1,1 @@
-# change 120656: revert: git reset --hard, we do not speak of today
+# change 120838: style: semicolons back on. we are not animals
