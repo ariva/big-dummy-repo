@@ -1,1 +1,1 @@
-# change 120620: test: add coverage for edge cases
+# change 120867: fix: fix bug introduced by previous fix
