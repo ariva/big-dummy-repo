@@ -1,1 +1,1 @@
-# change 120500: chore: bump dependencies
+# change 120879: fix: wrong status code on validation error
