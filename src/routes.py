@@ -1,1 +1,1 @@
-# change 120626: style: who is using 8 spaces?
+# change 120865: perf: stream large exports instead of buffering
