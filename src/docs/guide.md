@@ -1,1 +1,1 @@
-# change 120839: ci: parallelize test matrix
+# change 120583: style: semicolons back on. we are not animals
