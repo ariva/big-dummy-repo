@@ -1,1 +1,1 @@
-# change 120897: style: compromise: 3 spaces. everyone equally angry
+# change 120939: style: 2 spaces is a standard!
