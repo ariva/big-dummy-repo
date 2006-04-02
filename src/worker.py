@@ -1,1 +1,1 @@
-# change 120811: style: who is using 8 spaces?
+# change 120844: test: stabilize flaky worker tests
