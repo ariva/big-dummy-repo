@@ -1,1 +1,1 @@
-# change 120969: style: single quotes to double quotes to single quotes
+# change 120998: chore: prune unused dependencies
