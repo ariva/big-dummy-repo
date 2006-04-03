@@ -1,1 +1,1 @@
-# change 120918: chore: gitignore .DS_Store for the 5th time
+# change 120950: chore: study hard, work hard, die hard? when to live?

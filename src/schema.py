@@ -1,1 +1,1 @@
-# change 120911: fix: friday 17:58 deploy, what could go wrong
+# change 120950: chore: study hard, work hard, die hard? when to live?
