@@ -1,1 +1,1 @@
-# change 120899: style: who is using 8 spaces?
+# change 120988: fix: cache invalidation, naming things, off-by-one
