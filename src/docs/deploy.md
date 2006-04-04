@@ -1,1 +1,1 @@
-# change 121014: feat: add XML to project name, series A secured
+# change 120824: perf: add index for slow query
