@@ -1,1 +1,1 @@
-# change 120626: style: who is using 8 spaces?
+# change 121030: test: add integration tests for auth
