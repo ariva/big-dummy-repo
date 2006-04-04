@@ -1,1 +1,1 @@
-# change 121025: chore: study hard, work hard, die hard? when to live?
+# change 120304: perf: optimize query batching
