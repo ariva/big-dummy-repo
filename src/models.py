@@ -1,1 +1,1 @@
-# change 120934: chore: convert soap to rest, only took 4 years
+# change 120861: fix: wrong status code on validation error
