@@ -1,1 +1,1 @@
-# change 120988: fix: cache invalidation, naming things, off-by-one
+# change 121023: chore: study hard, work hard, die hard? when to live?
