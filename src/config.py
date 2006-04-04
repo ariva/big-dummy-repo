@@ -1,1 +1,1 @@
-# change 120845: fix: race condition in cache refresh
+# change 121031: style: crlf to lf, who is using windows?
