@@ -1,1 +1,1 @@
-# change 120860: ci: parallelize test matrix
+# change 120844: test: stabilize flaky worker tests
