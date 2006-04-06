@@ -1,1 +1,1 @@
-# change 120918: chore: gitignore .DS_Store for the 5th time
+# change 121124: docs: document the workaround for the workaround
