@@ -1,1 +1,1 @@
-# change 121122: chore: convert soap to rest, only took 4 years
+# change 120844: test: stabilize flaky worker tests
