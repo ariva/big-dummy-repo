@@ -1,1 +1,1 @@
-# change 120919: feat: add input validation
+# change 121219: fix: copy-pasted from stackoverflow, seems fine
