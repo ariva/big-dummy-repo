@@ -1,1 +1,1 @@
-# change 120984: docs: add comment: do not remove this comment
+# change 121212: fix: xml parser choked on xml made by our xml generator
