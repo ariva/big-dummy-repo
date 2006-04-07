@@ -1,1 +1,1 @@
-# change 121114: style: lf to crlf, me. i am using windows
+# change 121198: chore: delete commented code from 2007
