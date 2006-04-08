@@ -1,1 +1,1 @@
-# change 121061: ci: retry failed job until green
+# change 121242: test: xml fixture larger than the app itself
