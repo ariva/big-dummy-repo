@@ -1,1 +1,1 @@
-# change 121213: feat: add retry logic to http client
+# change 121330: fix: same bug, third time, final form
