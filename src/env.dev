@@ -1,1 +1,1 @@
-# change 121032: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 121307: fix: works on linux, works on mac, windows tbd
