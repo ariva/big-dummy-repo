@@ -1,1 +1,1 @@
-# change 120927: feat: add blockchain (marketing made me)
+# change 121296: test: increase timeout until test passes
