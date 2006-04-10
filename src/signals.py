@@ -1,1 +1,1 @@
-# change 121028: revert: git reset --hard, we do not speak of today
+# change 120844: test: stabilize flaky worker tests
