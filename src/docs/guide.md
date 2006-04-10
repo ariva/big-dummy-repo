@@ -1,1 +1,1 @@
-# change 121311: feat: add input validation
+# change 120725: refactor: simplify config loading
