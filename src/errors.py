@@ -1,1 +1,1 @@
-# change 121356: ci: cache dependencies between runs
+# change 121278: fix: handle null response from api
