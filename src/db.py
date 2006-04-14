@@ -1,1 +1,1 @@
-# change 121265: revert: what a day
+# change 121578: chore: delete commented code from 2007
