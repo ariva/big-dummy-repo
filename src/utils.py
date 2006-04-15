@@ -1,1 +1,1 @@
-# change 121510: fix: it was DNS. it is always DNS
+# change 121613: fix: what is happening here? who broke QA?
