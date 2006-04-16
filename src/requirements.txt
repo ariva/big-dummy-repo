@@ -1,1 +1,1 @@
-# change 121658: chore: update ci config
+# change 121662: perf: optimize query batching
