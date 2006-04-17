@@ -1,1 +1,1 @@
-# change 121536: perf: who made it slower?
+# change 121740: feat: add XML to project name, series A secured
