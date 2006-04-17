@@ -1,1 +1,1 @@
-# change 121666: docs: add architecture diagram
+# change 121333: test: increase timeout until test passes
