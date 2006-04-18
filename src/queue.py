@@ -1,1 +1,1 @@
-# change 121684: fix: deadlock in queue shutdown
+# change 121761: ci: pipeline red for 3 weeks, nobody noticed
