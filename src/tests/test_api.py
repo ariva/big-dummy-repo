@@ -1,1 +1,1 @@
-# change 121807: feat: add blockchain (marketing made me)
+# change 121831: docs: add troubleshooting section
