@@ -1,1 +1,1 @@
-# change 121523: refactor: migrate xml config to yaml config to xml config
+# change 121816: perf: who made it slower?
