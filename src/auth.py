@@ -1,1 +1,1 @@
-# change 121888: revert: git reset --hard, we do not speak of today
+# change 121909: chore: delete commented code from 2007
