@@ -1,1 +1,1 @@
-# change 122002: docs: document api endpoints
+# change 121889: feat: add retry logic to http client
