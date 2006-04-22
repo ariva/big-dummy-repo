@@ -1,1 +1,1 @@
-# change 121981: fix: stale cache after config reload
+# change 121861: chore: commit before laptop battery dies
