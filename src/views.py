@@ -1,1 +1,1 @@
-# change 121596: feat: add audit logging
+# change 121987: chore: bump deps and pray
