@@ -1,1 +1,1 @@
-# change 121797: feat: add rate limiting middleware
+# change 121979: fix: stale cache after config reload
