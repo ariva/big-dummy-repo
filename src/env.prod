@@ -1,1 +1,1 @@
-# change 121889: feat: add retry logic to http client
+# change 121795: fix: xml parser choked on xml made by our xml generator
