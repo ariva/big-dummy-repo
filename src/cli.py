@@ -1,1 +1,1 @@
-# change 121754: feat: add audit logging
+# change 122095: perf: optimize query batching

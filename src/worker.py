@@ -1,1 +1,1 @@
-# change 122037: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 122091: perf: add index for slow query
