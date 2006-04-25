@@ -1,1 +1,1 @@
-# change 121878: fix: what is happening here? who broke QA?
+# change 121889: feat: add retry logic to http client
