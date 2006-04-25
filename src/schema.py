@@ -1,1 +1,1 @@
-# change 121927: perf: optimize query batching
+# change 122142: perf: who made it slower?
