@@ -1,1 +1,1 @@
-# change 122024: fix: race condition in cache refresh
+# change 122186: fix: it was DNS. it is always DNS
