@@ -1,1 +1,1 @@
-# change 121861: chore: commit before laptop battery dies
+# change 122267: refactor: extract db layer
