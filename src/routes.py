@@ -1,1 +1,1 @@
-# change 122207: perf: made it faster
+# change 121817: refactor: rename ambiguous helpers
