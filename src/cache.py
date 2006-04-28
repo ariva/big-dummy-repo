@@ -1,1 +1,1 @@
-# change 121979: fix: stale cache after config reload
+# change 122229: chore: delete commented code from 2007
