@@ -1,1 +1,1 @@
-# change 122258: chore: add editorconfig to end the indentation war
+# change 122322: feat: add csv export
