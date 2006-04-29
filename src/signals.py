@@ -1,1 +1,1 @@
-# change 122237: chore: study hard, work hard, die hard? when to live?
+# change 122229: chore: delete commented code from 2007
