@@ -1,1 +1,1 @@
-# change 122344: feat: rename feature to XML-feature, instantly approved for deploy
+# change 122361: fix: connection pool exhaustion under load
