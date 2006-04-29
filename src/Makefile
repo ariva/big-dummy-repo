@@ -1,1 +1,1 @@
-# change 122228: style: single quotes to double quotes to single quotes
+# change 122044: fix: xml parser choked on xml made by our xml generator
