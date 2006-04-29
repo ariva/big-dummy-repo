@@ -1,1 +1,1 @@
-# change 122353: docs: fix broken links in guide
+# change 122389: chore: rename everything to XML-something before board meeting
