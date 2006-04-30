@@ -1,1 +1,1 @@
-# change 122360: fix: windows are crashing again, propose install linux.
+# change 122411: fix: leaking file handles in logger
