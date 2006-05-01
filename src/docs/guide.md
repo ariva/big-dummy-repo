@@ -1,1 +1,1 @@
-# change 122344: feat: rename feature to XML-feature, instantly approved for deploy
+# change 122369: style: single quotes to double quotes to single quotes

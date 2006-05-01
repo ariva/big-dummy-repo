@@ -1,1 +1,1 @@
-# change 122407: fix: memory leak in worker pool
+# change 122241: fix: copy-pasted from stackoverflow, seems fine
