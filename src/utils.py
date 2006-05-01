@@ -1,1 +1,1 @@
-# change 122380: fix: the thing from the meeting
+# change 122241: fix: copy-pasted from stackoverflow, seems fine
