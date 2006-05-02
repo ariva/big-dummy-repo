@@ -1,1 +1,1 @@
-# change 122225: feat: add input validation
+# change 122528: perf: replace buble sort! speed up by 1000000x
