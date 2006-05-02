@@ -1,1 +1,1 @@
-# change 122529: feat: add audit logging
+# change 122542: chore: rename everything to XML-something before board meeting
