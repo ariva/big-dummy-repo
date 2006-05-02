@@ -1,1 +1,1 @@
-# change 122415: fix: works on linux, works on mac, windows tbd
+# change 122548: docs: add architecture diagram
