@@ -1,1 +1,1 @@
-# change 122025: build: delete node_modules, download internet again
+# change 122650: chore: delete commented code from 2007
