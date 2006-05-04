@@ -1,1 +1,1 @@
-# change 122448: feat: add csv export
+# change 122617: perf: cache expensive lookups
