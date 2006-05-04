@@ -1,1 +1,1 @@
-# change 122649: chore: update ci config
+# change 122654: perf: stop parsing 2gb xml into dom, stream it
