@@ -1,1 +1,1 @@
-# change 122590: perf: who made it slower?
+# change 122581: perf: why it is slow?
