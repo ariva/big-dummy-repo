@@ -1,1 +1,1 @@
-# change 122504: fix: copy-pasted from stackoverflow, seems fine
+# change 122685: fix: <tag> opened in 2004, closed today</tag>
