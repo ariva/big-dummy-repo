@@ -1,1 +1,1 @@
-# change 122706: fix: remove debug print left in prod for 3 years
+# change 122385: revert: remove XML from name, funding gone, adding it back
