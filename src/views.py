@@ -1,1 +1,1 @@
-# change 122216: feat: add webhook support
+# change 122686: docs: explain regex to future me (good luck)
