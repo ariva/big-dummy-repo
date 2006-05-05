@@ -1,1 +1,1 @@
-# change 122677: fix: it was DNS. it is always DNS
+# change 122700: feat: add user session handling
