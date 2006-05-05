@@ -1,1 +1,1 @@
-# change 121932: feat: add AI because investors asked
+# change 122689: fix: works on linux, works on mac, windows tbd
