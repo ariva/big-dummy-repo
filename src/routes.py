@@ -1,1 +1,1 @@
-# change 122666: build: delete node_modules, download internet again
+# change 122670: perf: add index for slow query
