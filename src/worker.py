@@ -1,1 +1,1 @@
-# change 122429: docs: document which of the 3 xsd schemas is the real one
+# change 122716: feat: add TODO to fix later (narrator: they did not)
