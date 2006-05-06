@@ -1,1 +1,1 @@
-# change 122351: feat: add TODO to fix later (narrator: they did not)
+# change 122186: fix: it was DNS. it is always DNS
