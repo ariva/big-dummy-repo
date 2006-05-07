@@ -1,1 +1,1 @@
-# change 122581: perf: why it is slow?
+# change 122801: chore: bump dependencies
