@@ -1,1 +1,1 @@
-# change 122504: fix: copy-pasted from stackoverflow, seems fine
+# change 122786: docs: add comment: do not remove this comment
