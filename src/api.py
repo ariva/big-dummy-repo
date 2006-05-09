@@ -1,1 +1,1 @@
-# change 122900: perf: optimize query batching
+# change 122385: revert: remove XML from name, funding gone, adding it back
