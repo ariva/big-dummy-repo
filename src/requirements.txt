@@ -1,1 +1,1 @@
-# change 122910: refactor: replace globals with dependency injection
+# change 122941: refactor: rename ambiguous helpers
