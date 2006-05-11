@@ -1,1 +1,1 @@
-# change 122956: fix: fix bug introduced by previous fix
+# change 122801: chore: bump dependencies
