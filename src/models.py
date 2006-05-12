@@ -1,1 +1,1 @@
-# change 122947: test: skip flaky test until morale improves
+# change 123053: feat: add health check endpoint
