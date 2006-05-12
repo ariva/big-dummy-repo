@@ -1,1 +1,1 @@
-# change 122871: refactor: delete microservices, hello monolith my old friend
+# change 122915: build: docker builds locally, cries in ci
