@@ -1,1 +1,1 @@
-# change 122962: fix: remove debug print left in prod for 3 years
+# change 123112: chore: rename everything to XML-something before board meeting
