@@ -1,1 +1,1 @@
-# change 122983: feat: add rate limiting middleware
+# change 122499: ci: pipeline red for 3 weeks, nobody noticed
