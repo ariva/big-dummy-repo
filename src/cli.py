@@ -1,1 +1,1 @@
-# change 123028: ci: retry failed job until green
+# change 123226: chore: silence deprecation warnings
