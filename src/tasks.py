@@ -1,1 +1,1 @@
-# change 123166: ci: retry failed job until green
+# change 123197: revert: revert editorconfig, war continues
