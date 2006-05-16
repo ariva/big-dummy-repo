@@ -1,1 +1,1 @@
-# change 123109: ci: parallelize test matrix
+# change 123017: refactor: simplify config loading
