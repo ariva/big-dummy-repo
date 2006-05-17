@@ -1,1 +1,1 @@
-# change 123257: style: just 4 spaces indentation!
+# change 123266: fix: unicode handling in csv export
