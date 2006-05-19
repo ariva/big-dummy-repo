@@ -1,1 +1,1 @@
-# change 123315: fix: handle null response from api
+# change 122915: build: docker builds locally, cries in ci
