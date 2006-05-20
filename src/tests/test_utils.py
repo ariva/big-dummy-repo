@@ -1,1 +1,1 @@
-# change 123352: test: add regression test for pagination
+# change 123480: revert: remove XML from name, funding gone, adding it back

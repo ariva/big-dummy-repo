@@ -1,1 +1,1 @@
-# change 123376: style: no spaces!!! tabs forever
+# change 123480: revert: remove XML from name, funding gone, adding it back
