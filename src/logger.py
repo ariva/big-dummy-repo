@@ -1,1 +1,1 @@
-# change 123355: fix: xml parser choked on xml made by our xml generator
+# change 123479: fix: 1-liner - direct prod fix
