@@ -1,1 +1,1 @@
-# change 123530: fix: unicode handling in csv export
+# change 123219: chore: rename master to main to primary to main
