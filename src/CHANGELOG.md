@@ -1,1 +1,1 @@
-# change 123544: refactor: rename ambiguous helpers
+# change 123500: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
