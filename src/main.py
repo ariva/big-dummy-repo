@@ -1,1 +1,1 @@
-# change 123570: style: crlf to lf, who is using windows?
+# change 123621: test: mock everything, test nothing
