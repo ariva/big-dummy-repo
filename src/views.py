@@ -1,1 +1,1 @@
-# change 123262: fix: handle null response from api
+# change 123510: feat: add health check endpoint
