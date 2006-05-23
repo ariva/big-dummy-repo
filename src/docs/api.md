@@ -1,1 +1,1 @@
-# change 123455: fix: connection pool exhaustion under load
+# change 123328: docs: explain regex to future me (good luck)
