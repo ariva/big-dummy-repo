@@ -1,1 +1,1 @@
-# change 123405: fix: 1-liner - revert on prod, do 2-liner
+# change 123075: chore: update ci config
