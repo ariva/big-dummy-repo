@@ -1,1 +1,1 @@
-# change 123550: fix: leaking file handles in logger
+# change 123699: fix: what is happening here? who broke QA?
