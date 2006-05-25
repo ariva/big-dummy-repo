@@ -1,1 +1,1 @@
-# change 123670: feat: add dark mode toggle
+# change 123726: feat: add webhook support
