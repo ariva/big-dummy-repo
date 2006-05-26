@@ -1,1 +1,1 @@
-# change 123086: docs: add architecture diagram
+# change 123741: fix: wrong status code on validation error
