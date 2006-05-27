@@ -1,1 +1,1 @@
-# change 123679: chore: silence deprecation warnings
+# change 123537: fix: deadlock in queue shutdown
