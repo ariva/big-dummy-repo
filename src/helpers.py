@@ -1,1 +1,1 @@
-# change 123715: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 123827: docs: document which of the 3 xsd schemas is the real one
