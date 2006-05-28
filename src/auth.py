@@ -1,1 +1,1 @@
-# change 123372: docs: changelog: things changed
+# change 123915: chore: delete commented code from 2007
