@@ -1,1 +1,1 @@
-# change 123845: revert: works on my machine
+# change 123866: fix: same bug, third time, final form
