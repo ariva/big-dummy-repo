@@ -1,1 +1,1 @@
-# change 123328: docs: explain regex to future me (good luck)
+# change 123851: refactor: dedupe serializer logic
