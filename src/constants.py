@@ -1,1 +1,1 @@
-# change 123864: revert: works on my machine
+# change 123940: docs: changelog: things changed
