@@ -1,1 +1,1 @@
-# change 123954: docs: document the workaround for the workaround
+# change 123976: refactor: move everything to utils.py
