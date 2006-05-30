@@ -1,1 +1,1 @@
-# change 123996: feat: make error message less insulting
+# change 123830: chore: merge conflict resolved with coin flip
