@@ -1,1 +1,1 @@
-# change 124013: docs: document api endpoints
+# change 124088: feat: add pagination to list endpoint
