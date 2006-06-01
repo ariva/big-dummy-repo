@@ -1,1 +1,1 @@
-# change 123967: perf: cache expensive lookups
+# change 123782: revert: revert 'temporary fix' from 2 years ago

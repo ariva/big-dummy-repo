@@ -1,1 +1,1 @@
-# change 123834: feat: add input validation
+# change 124027: perf: cache expensive lookups
