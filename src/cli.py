@@ -1,1 +1,1 @@
-# change 124159: refactor: flatten nested error handling
+# change 124212: chore: rename everything to XML-something before board meeting
