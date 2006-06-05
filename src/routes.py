@@ -1,1 +1,1 @@
-# change 123888: perf: who made it slower?
+# change 124304: refactor: simplify config loading
