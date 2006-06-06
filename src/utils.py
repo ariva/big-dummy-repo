@@ -1,1 +1,1 @@
-# change 124221: feat: add input validation
+# change 124309: fix: leaking file handles in logger
