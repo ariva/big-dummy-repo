@@ -1,1 +1,1 @@
-# change 124288: feat: add search filters
+# change 124402: docs: document which of the 3 xsd schemas is the real one
