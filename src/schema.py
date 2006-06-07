@@ -1,1 +1,1 @@
-# change 124191: chore: rename everything to XML-something before board meeting
+# change 124229: feat: XML-powered login button (investors loved it)
