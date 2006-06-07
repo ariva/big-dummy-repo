@@ -1,1 +1,1 @@
-# change 124381: build: speed up docker image build
+# change 124210: perf: optimize query batching
