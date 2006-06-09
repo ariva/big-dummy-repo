@@ -1,1 +1,1 @@
-# change 124321: fix: duplicate events on retry
+# change 124384: fix: ups! undo, undo, undo, remove prod api secrets!
