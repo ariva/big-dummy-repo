@@ -1,1 +1,1 @@
-# change 124424: test: add regression test for pagination
+# change 124386: docs: changelog: things changed
