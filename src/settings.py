@@ -1,1 +1,1 @@
-# change 124529: feat: add dark mode toggle
+# change 124013: docs: document api endpoints
