@@ -1,1 +1,1 @@
-# change 124455: fix: race condition in cache refresh
+# change 124593: chore: bump dependencies
