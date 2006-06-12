@@ -1,1 +1,1 @@
-# change 124406: feat: add health check endpoint
+# change 124652: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
