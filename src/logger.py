@@ -1,1 +1,1 @@
-# change 124387: refactor: migrate xml config to yaml config to xml config
+# change 124726: style: just 4 spaces indentation!
