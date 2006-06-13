@@ -1,1 +1,1 @@
-# change 124664: perf: replace buble sort! speed up by 1000000x
+# change 124648: fix: crash on empty request body

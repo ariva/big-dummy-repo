@@ -1,1 +1,1 @@
-# change 124499: style: lf to crlf, me. i am using windows
+# change 124658: fix: xml parser choked on xml made by our xml generator
