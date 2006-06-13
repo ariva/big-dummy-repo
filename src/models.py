@@ -1,1 +1,1 @@
-# change 124618: feat: add bulk import endpoint
+# change 124598: revert: revert revert revert revert
