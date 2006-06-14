@@ -1,1 +1,1 @@
-# change 124647: fix: fix bug introduced by previous fix
+# change 124756: chore: delete commented code from 2007
