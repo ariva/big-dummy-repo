@@ -1,1 +1,1 @@
-# change 124669: test: works on my machine
+# change 124778: build: pin python version
