@@ -1,1 +1,1 @@
-# change 124648: fix: crash on empty request body
+# change 124829: fix: duplicate events on retry
