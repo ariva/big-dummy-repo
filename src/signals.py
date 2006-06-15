@@ -1,1 +1,1 @@
-# change 124698: feat: add XML to project name, series A secured
+# change 124792: fix: bom character broke the parser. thanks notepad
