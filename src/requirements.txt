@@ -1,1 +1,1 @@
-# change 124673: feat: add soft delete for records
+# change 124912: feat: add password reset flow
