@@ -1,1 +1,1 @@
-# change 124824: fix: unescaped ampersand took down prod & staging
+# change 125024: feat: add blockchain (marketing made me)
