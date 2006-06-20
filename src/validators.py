@@ -1,1 +1,1 @@
-# change 124621: feat: add password reset flow
+# change 125059: revert: remove XML from name, funding gone, adding it back
