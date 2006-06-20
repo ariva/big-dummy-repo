@@ -1,1 +1,1 @@
-# change 125084: fix: xml parser choked on xml made by our xml generator
+# change 124984: feat: add health check endpoint
