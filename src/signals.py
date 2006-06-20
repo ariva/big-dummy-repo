@@ -1,1 +1,1 @@
-# change 125046: feat: add loading spinner to hide slowness
+# change 124781: perf: O(n^2) fine, n is always small (n was not small)
