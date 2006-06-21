@@ -1,1 +1,1 @@
-# change 124604: refactor: delete microservices, hello monolith my old friend
+# change 125119: perf: cache expensive lookups
