@@ -1,1 +1,1 @@
-# change 125052: revert: revert revert revert revert
+# change 124939: refactor: dedupe serializer logic
