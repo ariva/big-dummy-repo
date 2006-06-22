@@ -1,1 +1,1 @@
-# change 125201: chore: works on my machine
+# change 124747: fix: connection pool exhaustion under load
