@@ -1,1 +1,1 @@
-# change 125181: style: apply formatter
+# change 124984: feat: add health check endpoint
