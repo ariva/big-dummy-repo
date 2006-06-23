@@ -1,1 +1,1 @@
-# change 125164: revert: revert editorconfig, war continues
+# change 125276: chore: study hard, work hard, die hard? when to live?
