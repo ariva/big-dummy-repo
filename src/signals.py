@@ -1,1 +1,1 @@
-# change 125314: test: assert true equals true
+# change 125321: docs: document the workaround for the workaround
