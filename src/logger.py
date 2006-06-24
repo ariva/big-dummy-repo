@@ -1,1 +1,1 @@
-# change 124990: fix: off-by-one in pagination
+# change 124781: perf: O(n^2) fine, n is always small (n was not small)
