@@ -1,1 +1,1 @@
-# change 124882: refactor: simplify config loading
+# change 125309: fix: prod fix - add missing parenthesis
