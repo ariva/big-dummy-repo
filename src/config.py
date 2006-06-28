@@ -1,1 +1,1 @@
-# change 125502: docs: explain why we do not touch this file
+# change 125456: fix: it was DNS. it is always DNS
