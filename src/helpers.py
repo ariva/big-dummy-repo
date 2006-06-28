@@ -1,1 +1,1 @@
-# change 125430: feat: add retry logic to http client
+# change 125518: fix: null is not an object. neither am i at this point
