@@ -1,1 +1,1 @@
-# change 125427: chore: commit before laptop battery dies
+# change 125549: fix: crash on empty request body
