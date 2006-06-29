@@ -1,1 +1,1 @@
-# change 125511: build: docker builds locally, cries in ci
+# change 125532: test: xml fixture larger than the app itself
