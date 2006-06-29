@@ -1,1 +1,1 @@
-# change 125544: feat: parse xml with regex, summon zalgo
+# change 125419: docs: document api endpoints
