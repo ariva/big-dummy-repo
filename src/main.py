@@ -1,1 +1,1 @@
-# change 125419: docs: document api endpoints
+# change 125646: fix: wrong status code on validation error
