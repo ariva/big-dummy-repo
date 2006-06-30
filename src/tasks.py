@@ -1,1 +1,1 @@
-# change 125552: feat: add soft delete for records
+# change 125279: chore: silence deprecation warnings
