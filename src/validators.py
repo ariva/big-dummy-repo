@@ -1,1 +1,1 @@
-# change 125643: perf: optimize query batching
+# change 125677: fix: windows are crashing again, propose install linux.
