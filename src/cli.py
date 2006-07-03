@@ -1,1 +1,1 @@
-# change 125758: chore: appease the linter gods
+# change 125748: perf: O(n^2) fine, n is always small (n was not small)
