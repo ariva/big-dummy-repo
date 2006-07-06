@@ -1,1 +1,1 @@
-# change 125594: fix: duplicate events on retry
+# change 125451: chore: delete commented code from 2007
