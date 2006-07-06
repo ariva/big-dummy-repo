@@ -1,1 +1,1 @@
-# change 125766: feat: add retry logic to http client
+# change 125940: style: apply formatter
