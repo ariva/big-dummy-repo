@@ -1,1 +1,1 @@
-# change 125816: perf: made it faster
+# change 125927: chore: update ci config
