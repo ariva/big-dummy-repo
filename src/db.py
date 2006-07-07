@@ -1,1 +1,1 @@
-# change 125961: fix: typo in error message
+# change 125983: chore: update readme nobody reads
