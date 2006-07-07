@@ -1,1 +1,1 @@
-# change 125615: fix: race condition in cache refresh
+# change 125985: chore: commit before laptop battery dies
