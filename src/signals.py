@@ -1,1 +1,1 @@
-# change 125919: feat: commit all
+# change 126032: revert: revert editorconfig, war continues
