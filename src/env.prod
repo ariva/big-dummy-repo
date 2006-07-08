@@ -1,1 +1,1 @@
-# change 126004: test: test new feature on prod
+# change 126011: refactor: replace 400-line xml config with 600-line xml config
