@@ -1,1 +1,1 @@
-# change 126077: docs: document which of the 3 xsd schemas is the real one
+# change 126104: chore: gitignore .DS_Store for the 5th time
