@@ -1,1 +1,1 @@
-# change 125981: feat: same feature, now with XML in the name, +2M funding
+# change 125643: perf: optimize query batching
