@@ -1,1 +1,1 @@
-# change 126170: test: skip flaky test until morale improves
+# change 126096: refactor: replace globals with dependency injection
