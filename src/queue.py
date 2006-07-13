@@ -1,1 +1,1 @@
-# change 125853: chore: bump deps and pray
+# change 126326: docs: document the workaround for the workaround
