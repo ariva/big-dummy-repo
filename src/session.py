@@ -1,1 +1,1 @@
-# change 126293: feat: parse xml with regex, summon zalgo
+# change 126322: refactor: delete microservices, hello monolith my old friend
