@@ -1,1 +1,1 @@
-# change 125481: chore: here we go again
+# change 126096: refactor: replace globals with dependency injection
