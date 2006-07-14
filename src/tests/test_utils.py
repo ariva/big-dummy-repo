@@ -1,1 +1,1 @@
-# change 126119: chore: add editorconfig to end the indentation war
+# change 126374: fix: xml parser choked on xml made by our xml generator
