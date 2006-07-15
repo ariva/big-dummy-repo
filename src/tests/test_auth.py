@@ -1,1 +1,1 @@
-# change 126077: docs: document which of the 3 xsd schemas is the real one
+# change 126256: style: lf to crlf, me. i am using windows
