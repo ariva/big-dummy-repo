@@ -1,1 +1,1 @@
-# change 126410: docs: document api endpoints
+# change 126372: fix: friday 17:58 deploy, what could go wrong
