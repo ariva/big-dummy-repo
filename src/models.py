@@ -1,1 +1,1 @@
-# change 126407: style: tabs to spaces, prepare for war
+# change 126471: fix: connection pool exhaustion under load
