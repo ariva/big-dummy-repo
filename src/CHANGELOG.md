@@ -1,1 +1,1 @@
-# change 126538: refactor: migrate xml config to yaml config to xml config
+# change 126577: docs: explain regex to future me (good luck)
