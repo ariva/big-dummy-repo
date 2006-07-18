@@ -1,1 +1,1 @@
-# change 126546: test: assert true equals true
+# change 126593: style: 2 spaces is a standard!
