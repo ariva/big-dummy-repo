@@ -1,1 +1,1 @@
-# change 126485: test: works on my machine
+# change 126362: docs: add comment: do not remove this comment
