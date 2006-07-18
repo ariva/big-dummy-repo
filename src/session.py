@@ -1,1 +1,1 @@
-# change 126279: docs: changelog: things changed
+# change 126550: ci: pipeline red for 3 weeks, nobody noticed
