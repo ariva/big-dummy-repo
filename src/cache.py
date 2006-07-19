@@ -1,1 +1,1 @@
-# change 126562: revert: git reset --hard, we do not speak of today
+# change 126612: feat: make error message less insulting
