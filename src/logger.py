@@ -1,1 +1,1 @@
-# change 126649: ci: cache dependencies between runs
+# change 126655: test: mock everything, test nothing
