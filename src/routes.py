@@ -1,1 +1,1 @@
-# change 126667: docs: add architecture diagram
+# change 126460: revert: what a day
