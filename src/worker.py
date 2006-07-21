@@ -1,1 +1,1 @@
-# change 126445: feat: add loading spinner to hide slowness
+# change 126760: feat: add rate limiting middleware
