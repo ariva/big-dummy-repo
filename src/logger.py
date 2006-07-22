@@ -1,1 +1,1 @@
-# change 126734: chore: test on UAT
+# change 126712: feat: rename feature to XML-feature, instantly approved for deploy
