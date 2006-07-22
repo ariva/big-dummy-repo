@@ -1,1 +1,1 @@
-# change 126230: feat: add dark mode toggle
+# change 126804: refactor: migrate xml config to yaml config to xml config
