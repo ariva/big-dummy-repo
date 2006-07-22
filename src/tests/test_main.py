@@ -1,1 +1,1 @@
-# change 126653: feat: parse xml with regex, summon zalgo
+# change 126796: test: xml fixture larger than the app itself
