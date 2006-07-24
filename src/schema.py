@@ -1,1 +1,1 @@
-# change 126799: feat: parse xml with regex, summon zalgo
+# change 126735: fix: connection pool exhaustion under load
