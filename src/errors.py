@@ -1,1 +1,1 @@
-# change 126764: chore: here we go again
+# change 126940: feat: rename feature to XML-feature, instantly approved for deploy
