@@ -1,1 +1,1 @@
-# change 126755: feat: add csv export
+# change 126990: fix: crash on empty request body
