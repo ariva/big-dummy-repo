@@ -1,1 +1,1 @@
-# change 126865: test: xml fixture larger than the app itself
+# change 126486: chore: add editorconfig to end the indentation war
