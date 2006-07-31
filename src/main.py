@@ -1,1 +1,1 @@
-# change 127256: chore: appease the linter gods
+# change 126933: refactor: replace globals with dependency injection
