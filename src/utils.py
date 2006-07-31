@@ -1,1 +1,1 @@
-# change 127219: revert: git reset --hard, we do not speak of today
+# change 127248: style: single quotes to double quotes to single quotes
