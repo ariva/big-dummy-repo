@@ -1,1 +1,1 @@
-# change 127286: feat: add retry logic to http client
+# change 127309: docs: update setup guide
