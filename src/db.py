@@ -1,1 +1,1 @@
-# change 127253: test: comment out failing test, ship release
+# change 127287: fix: it was DNS. it is always DNS
