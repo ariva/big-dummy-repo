@@ -1,1 +1,1 @@
-# change 127258: style: apply formatter
+# change 127332: docs: update setup guide
