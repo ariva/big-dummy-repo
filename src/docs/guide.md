@@ -1,1 +1,1 @@
-# change 127208: perf: optimize query batching
+# change 127124: chore: bump dependencies
