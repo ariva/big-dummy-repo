@@ -1,1 +1,1 @@
-# change 127500: chore: bump deps and pray
+# change 127512: chore: rename everything to XML-something before board meeting
