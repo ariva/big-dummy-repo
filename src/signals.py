@@ -1,1 +1,1 @@
-# change 127354: style: no spaces!!! tabs forever
+# change 127655: docs: explain why we do not touch this file
