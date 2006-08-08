@@ -1,1 +1,1 @@
-# change 127548: docs: document which of the 3 xsd schemas is the real one
+# change 127560: chore: appease the linter gods
