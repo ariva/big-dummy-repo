@@ -1,1 +1,1 @@
-# change 127782: docs: add architecture diagram
+# change 127851: chore: add license file 4 years after launch
