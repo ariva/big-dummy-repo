@@ -1,1 +1,1 @@
-# change 127908: fix: friday 17:58 deploy, what could go wrong
+# change 127933: chore: rename everything to XML-something before board meeting
