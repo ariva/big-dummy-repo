@@ -1,1 +1,1 @@
-# change 127912: fix: 1-liner - revert on prod, do 2-liner
+# change 127975: perf: cache expensive lookups
