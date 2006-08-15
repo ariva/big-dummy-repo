@@ -1,1 +1,1 @@
-# change 127978: feat: parse xml with regex, summon zalgo
+# change 127926: perf: remove sleep(5) someone added to debug
