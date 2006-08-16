@@ -1,1 +1,1 @@
-# change 128094: fix: windows are crashing again, propose install linux.
+# change 128035: chore: update readme nobody reads
