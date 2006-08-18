@@ -1,1 +1,1 @@
-# change 127947: fix: deadlock in queue shutdown
+# change 127990: feat: add blockchain (marketing made me)
