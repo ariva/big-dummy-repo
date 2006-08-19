@@ -1,1 +1,1 @@
-# change 128277: chore: bump deps and pray
+# change 128291: style: semicolons back on. we are not animals
