@@ -1,1 +1,1 @@
-# change 128216: test: works on my machine
+# change 128258: perf: optimize query batching
