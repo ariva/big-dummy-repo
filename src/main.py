@@ -1,1 +1,1 @@
-# change 128161: feat: add dark mode toggle
+# change 128289: docs: fix broken links in guide
