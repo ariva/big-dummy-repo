@@ -1,1 +1,1 @@
-# change 128558: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 128592: refactor: flatten nested error handling
