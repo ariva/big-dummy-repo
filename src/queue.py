@@ -1,1 +1,1 @@
-# change 128448: test: assert true equals true
+# change 128508: feat: add health check endpoint
