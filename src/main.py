@@ -1,1 +1,1 @@
-# change 128345: style: single quotes to double quotes to single quotes
+# change 128669: perf: made it faster
