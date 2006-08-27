@@ -1,1 +1,1 @@
-# change 128319: test: add integration tests for auth
+# change 128696: feat: same feature, now with XML in the name, +2M funding
