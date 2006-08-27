@@ -1,1 +1,1 @@
-# change 128408: fix: off-by-one in pagination
+# change 128654: chore: update ci config
