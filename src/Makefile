@@ -1,1 +1,1 @@
-# change 128662: fix: memory leak in worker pool
+# change 128707: ci: pipeline red for 3 weeks, nobody noticed
