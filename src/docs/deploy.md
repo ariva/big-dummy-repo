@@ -1,1 +1,1 @@
-# change 128624: feat: add input validation
+# change 128748: perf: stream large exports instead of buffering
