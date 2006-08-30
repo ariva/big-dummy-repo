@@ -1,1 +1,1 @@
-# change 128769: test: comment out failing test, ship release
+# change 128826: fix: fix bug introduced by previous fix
