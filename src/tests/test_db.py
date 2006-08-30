@@ -1,1 +1,1 @@
-# change 128822: docs: document the workaround for the workaround
+# change 128610: fix: ups! undo, undo, undo, remove prod api secrets!
