@@ -1,1 +1,1 @@
-# change 128765: chore: commit before laptop battery dies
+# change 128706: perf: optimize query batching
