@@ -1,1 +1,1 @@
-# change 128622: feat: add search filters
+# change 128710: feat: same feature, now with XML in the name, +2M funding
