@@ -1,1 +1,1 @@
-# change 128952: feat: add XML to project name, series A secured
+# change 129011: chore: works on linux, works on mac
