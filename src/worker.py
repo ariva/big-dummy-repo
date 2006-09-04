@@ -1,1 +1,1 @@
-# change 129039: build: speed up docker image build
+# change 128832: refactor: replace globals with dependency injection

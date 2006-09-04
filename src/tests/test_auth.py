@@ -1,1 +1,1 @@
-# change 129070: perf: stream large exports instead of buffering
+# change 128934: fix: connection pool exhaustion under load
