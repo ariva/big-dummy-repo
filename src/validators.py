@@ -1,1 +1,1 @@
-# change 129122: perf: stream large exports instead of buffering
+# change 128928: refactor: replace 400-line xml config with 600-line xml config
