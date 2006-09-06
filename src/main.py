@@ -1,1 +1,1 @@
-# change 129159: fix: deadlock in queue shutdown
+# change 129160: feat: add dark mode toggle
