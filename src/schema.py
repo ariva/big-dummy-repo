@@ -1,1 +1,1 @@
-# change 129160: feat: add dark mode toggle
+# change 129195: revert: revert editorconfig, war continues
