@@ -1,1 +1,1 @@
-# change 128903: fix: worked in the demo, broke in prod, classic
+# change 129327: fix: duplicate events on retry
