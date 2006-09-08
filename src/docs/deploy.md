@@ -1,1 +1,1 @@
-# change 129209: chore: test on UAT
+# change 128934: fix: connection pool exhaustion under load

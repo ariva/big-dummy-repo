@@ -1,1 +1,1 @@
-# change 129183: feat: make error message less insulting
+# change 128934: fix: connection pool exhaustion under load
