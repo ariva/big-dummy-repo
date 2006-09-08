@@ -1,1 +1,1 @@
-# change 129265: refactor: replace globals with dependency injection
+# change 129325: revert: revert revert revert revert
