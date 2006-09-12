@@ -1,1 +1,1 @@
-# change 129469: perf: add caching. now two problems
+# change 129515: refactor: migrate xml config to yaml config to xml config
