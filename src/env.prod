@@ -1,1 +1,1 @@
-# change 129651: style: apply formatter
+# change 129696: fix: bom character broke the parser. thanks notepad
