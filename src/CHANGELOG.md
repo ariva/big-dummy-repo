@@ -1,1 +1,1 @@
-# change 129667: test: add coverage for edge cases
+# change 129675: feat: add user session handling
