@@ -1,1 +1,1 @@
-# change 129673: chore: update readme nobody reads
+# change 129707: feat: add input validation
