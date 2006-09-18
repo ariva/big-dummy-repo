@@ -1,1 +1,1 @@
-# change 129540: chore: bump deps and pray
+# change 129764: revert: remove XML from name, funding gone, adding it back
