@@ -1,1 +1,1 @@
-# change 130042: fix: xml parser choked on xml made by our xml generator
+# change 130051: test: add coverage for edge cases
