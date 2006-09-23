@@ -1,1 +1,1 @@
-# change 129873: feat: add AI because investors asked
+# change 130016: fix: remove debug print left in prod for 3 years
