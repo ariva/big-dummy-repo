@@ -1,1 +1,1 @@
-# change 130028: fix: undo what friday me did
+# change 130019: refactor: rename ambiguous helpers
