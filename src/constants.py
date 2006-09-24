@@ -1,1 +1,1 @@
-# change 130132: fix: what is happening? why it doesn't work anymore?
+# change 130115: fix: duplicate events on retry
