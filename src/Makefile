@@ -1,1 +1,1 @@
-# change 130002: perf: optimize query batching
+# change 130170: fix: wrong status code on validation error
