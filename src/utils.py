@@ -1,1 +1,1 @@
-# change 130068: feat: add button nobody asked for
+# change 130073: fix: deadlock in queue shutdown

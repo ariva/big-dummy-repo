@@ -1,1 +1,1 @@
-# change 130068: feat: add button nobody asked for
+# change 130115: fix: duplicate events on retry
