@@ -1,1 +1,1 @@
-# change 130044: refactor: replace 400-line xml config with 600-line xml config
+# change 130171: refactor: migrate xml config to yaml config to xml config
