@@ -1,1 +1,1 @@
-# change 130211: fix: removed the bug by removing the feature
+# change 130212: style: lf to crlf, me. i am using windows
