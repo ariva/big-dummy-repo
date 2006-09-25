@@ -1,1 +1,1 @@
-# change 130222: fix: duplicate events on retry
+# change 130224: fix: fix bug introduced by previous fix

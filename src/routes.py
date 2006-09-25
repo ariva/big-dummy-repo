@@ -1,1 +1,1 @@
-# change 130219: ci: parallelize test matrix
+# change 130224: fix: fix bug introduced by previous fix
