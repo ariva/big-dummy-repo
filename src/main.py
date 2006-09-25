@@ -1,1 +1,1 @@
-# change 130125: perf: stop parsing 2gb xml into dom, stream it
+# change 130237: perf: made it faster 100x
