@@ -1,1 +1,1 @@
-# change 130247: fix: works on linux
+# change 130019: refactor: rename ambiguous helpers
