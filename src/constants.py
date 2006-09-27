@@ -1,1 +1,1 @@
-# change 130214: fix: timezone handling in reports
+# change 130292: test: add regression test for pagination
