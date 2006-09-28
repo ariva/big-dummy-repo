@@ -1,1 +1,1 @@
-# change 130354: perf: remove sleep(5) someone added to debug
+# change 130346: chore: study hard, work hard, die hard? when to live?

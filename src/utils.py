@@ -1,1 +1,1 @@
-# change 130073: fix: deadlock in queue shutdown
+# change 130361: feat: add AI because investors asked
