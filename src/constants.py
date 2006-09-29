@@ -1,1 +1,1 @@
-# change 130115: fix: duplicate events on retry
+# change 130419: fix: wrong status code on validation error
