@@ -1,1 +1,1 @@
-# change 130397: fix: what is happening here? who broke QA?
+# change 130438: test: add integration tests for auth
