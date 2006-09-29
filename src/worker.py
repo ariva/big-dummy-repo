@@ -1,1 +1,1 @@
-# change 130399: revert: revert 'temporary fix' from 2 years ago
+# change 130414: fix: works on linux, works on mac, windows tbd
