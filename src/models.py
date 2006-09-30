@@ -1,1 +1,1 @@
-# change 130436: test: add regression test for pagination
+# change 130478: test: assert true equals true
