@@ -1,1 +1,1 @@
-# change 130506: refactor: flatten nested error handling
+# change 130526: build: docker builds locally, cries in ci
