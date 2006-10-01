@@ -1,1 +1,1 @@
-# change 130169: feat: add soft delete for records
+# change 130527: chore: bump dependencies
