@@ -1,1 +1,1 @@
-# change 130447: fix: same bug, third time, final form
+# change 130448: fix: the thing from the meeting
