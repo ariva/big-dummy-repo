@@ -1,1 +1,1 @@
-# change 130547: fix: handle null response from api
+# change 130561: fix: bom character broke the parser. thanks notepad

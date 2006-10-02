@@ -1,1 +1,1 @@
-# change 130526: build: docker builds locally, cries in ci
+# change 130561: fix: bom character broke the parser. thanks notepad
