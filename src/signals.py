@@ -1,1 +1,1 @@
-# change 130528: feat: add audit logging
+# change 130584: test: increase timeout until test passes
