@@ -1,1 +1,1 @@
-# change 130507: fix: race condition in cache refresh
+# change 130545: revert: what a day
