@@ -1,1 +1,1 @@
-# change 130493: fix: memory leak in worker pool
+# change 130613: test: skip flaky test until morale improves
