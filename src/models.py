@@ -1,1 +1,1 @@
-# change 130431: fix: unescaped ampersand took down prod & staging
+# change 130610: perf: replace buble sort! speed up by 1000000x
