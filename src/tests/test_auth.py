@@ -1,1 +1,1 @@
-# change 130245: fix: friday 17:58 deploy, what could go wrong
+# change 130610: perf: replace buble sort! speed up by 1000000x
