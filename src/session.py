@@ -1,1 +1,1 @@
-# change 130466: ci: cache dependencies between runs
+# change 130524: test: works on my machine
