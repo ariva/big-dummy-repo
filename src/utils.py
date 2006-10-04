@@ -1,1 +1,1 @@
-# change 130470: feat: parse xml with regex, summon zalgo
+# change 130563: fix: friday 17:58 deploy, what could go wrong
