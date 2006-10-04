@@ -1,1 +1,1 @@
-# change 130526: build: docker builds locally, cries in ci
+# change 130674: fix: the thing from the meeting
