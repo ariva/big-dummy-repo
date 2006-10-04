@@ -1,1 +1,1 @@
-# change 130401: fix: friday 17:58 deploy, what could go wrong
+# change 130641: fix: removed the bug by removing the feature
