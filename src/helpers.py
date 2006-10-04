@@ -1,1 +1,1 @@
-# change 130604: chore: appease the linter gods
+# change 130584: test: increase timeout until test passes
