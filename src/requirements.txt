@@ -1,1 +1,1 @@
-# change 130692: refactor: rename ambiguous helpers
+# change 130698: test: increase timeout until test passes
