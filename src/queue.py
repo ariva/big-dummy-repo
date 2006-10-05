@@ -1,1 +1,1 @@
-# change 130590: fix: memory leak in worker pool
+# change 130729: fix: removed the bug by removing the feature
