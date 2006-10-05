@@ -1,1 +1,1 @@
-# change 130493: fix: memory leak in worker pool
+# change 130044: refactor: replace 400-line xml config with 600-line xml config
