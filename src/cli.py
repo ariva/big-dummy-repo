@@ -1,1 +1,1 @@
-# change 130516: test: assert true equals true
+# change 130708: test: xml fixture larger than the app itself
