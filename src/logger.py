@@ -1,1 +1,1 @@
-# change 130622: fix: works on linux, works on mac, windows tbd
+# change 130727: perf: add caching. now two problems
