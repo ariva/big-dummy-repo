@@ -1,1 +1,1 @@
-# change 130225: refactor: extract db layer
+# change 130787: test: add integration tests for auth
