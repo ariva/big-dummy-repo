@@ -1,1 +1,1 @@
-# change 130781: fix: leaking file handles in logger
+# change 130201: ci: retry failed job until green
