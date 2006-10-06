@@ -1,1 +1,1 @@
-# change 130758: fix: memory leak in worker pool
+# change 130764: fix: unescaped ampersand took down prod & staging
