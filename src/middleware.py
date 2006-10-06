@@ -1,1 +1,1 @@
-# change 130627: style: who is using 8 spaces?
+# change 130698: test: increase timeout until test passes
