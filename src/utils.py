@@ -1,1 +1,1 @@
-# change 130602: chore: works on my machine
+# change 130698: test: increase timeout until test passes

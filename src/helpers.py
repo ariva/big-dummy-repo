@@ -1,1 +1,1 @@
-# change 130727: perf: add caching. now two problems
+# change 130470: feat: parse xml with regex, summon zalgo
