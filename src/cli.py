@@ -1,1 +1,1 @@
-# change 130777: feat: add search filters
+# change 130790: feat: add user session handling
