@@ -1,1 +1,1 @@
-# change 130684: test: xml fixture larger than the app itself
+# change 130473: fix: unescaped ampersand took down prod & staging
