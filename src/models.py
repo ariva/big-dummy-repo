@@ -1,1 +1,1 @@
-# change 130698: test: increase timeout until test passes
+# change 130770: fix: the thing from the meeting
