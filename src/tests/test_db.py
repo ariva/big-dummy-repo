@@ -1,1 +1,1 @@
-# change 130804: fix: it was DNS. it is always DNS
+# change 130601: fix: crash on empty request body
