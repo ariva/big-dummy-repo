@@ -1,1 +1,1 @@
-# change 130610: perf: replace buble sort! speed up by 1000000x
+# change 130891: refactor: flatten nested error handling
