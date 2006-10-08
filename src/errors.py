@@ -1,1 +1,1 @@
-# change 130825: perf: remove sleep(5) someone added to debug
+# change 130790: feat: add user session handling
