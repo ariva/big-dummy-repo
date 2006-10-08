@@ -1,1 +1,1 @@
-# change 130880: style: tabs to spaces, prepare for war
+# change 130802: fix: memory leak in worker pool
