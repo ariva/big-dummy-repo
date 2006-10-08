@@ -1,1 +1,1 @@
-# change 130782: revert: revert editorconfig, war continues
+# change 130764: fix: unescaped ampersand took down prod & staging
