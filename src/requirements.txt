@@ -1,1 +1,1 @@
-# change 130906: revert: revert broken cache refactor
+# change 130698: test: increase timeout until test passes
