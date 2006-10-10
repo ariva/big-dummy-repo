@@ -1,1 +1,1 @@
-# change 130928: fix: windows are crashing again, propose install linux.
+# change 130996: revert: works on my machine
