@@ -1,1 +1,1 @@
-# change 130661: perf: rewrite in rust discussed, wrote bash instead
+# change 130930: fix: <tag> opened in 2004, closed today</tag>
