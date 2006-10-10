@@ -1,1 +1,1 @@
-# change 130725: refactor: extract db layer
+# change 130904: docs: explain regex to future me (good luck)
