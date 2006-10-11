@@ -1,1 +1,1 @@
-# change 130924: test: add regression test for pagination
+# change 131003: docs: add comment: do not remove this comment
