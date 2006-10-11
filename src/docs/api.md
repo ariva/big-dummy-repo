@@ -1,1 +1,1 @@
-# change 130885: fix: windows are crashing again, propose install linux.
+# change 130978: feat: add AI because investors asked
