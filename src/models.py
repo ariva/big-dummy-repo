@@ -1,1 +1,1 @@
-# change 131010: refactor: split utils.py into 14 files, regret
+# change 130698: test: increase timeout until test passes
