@@ -1,1 +1,1 @@
-# change 131031: refactor: move everything to utils.py
+# change 131110: test: increase timeout until test passes
