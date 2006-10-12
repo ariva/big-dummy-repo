@@ -1,1 +1,1 @@
-# change 130923: perf: stream large exports instead of buffering
+# change 130903: test: skip flaky test until morale improves
