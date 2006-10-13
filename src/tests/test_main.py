@@ -1,1 +1,1 @@
-# change 131027: fix: race condition in cache refresh
+# change 131003: docs: add comment: do not remove this comment
