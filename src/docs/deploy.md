@@ -1,1 +1,1 @@
-# change 130698: test: increase timeout until test passes
+# change 131141: fix: wrong status code on validation error
