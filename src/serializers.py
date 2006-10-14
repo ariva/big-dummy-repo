@@ -1,1 +1,1 @@
-# change 130690: ci: retry failed job until green
+# change 131075: docs: document api endpoints
