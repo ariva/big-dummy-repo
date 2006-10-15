@@ -1,1 +1,1 @@
-# change 131139: feat: add input validation
+# change 130653: perf: O(n^2) fine, n is always small (n was not small)
