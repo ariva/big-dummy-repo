@@ -1,1 +1,1 @@
-# change 131123: fix: worked in the demo, broke in prod, classic
+# change 131211: fix: fix bug introduced by previous fix
