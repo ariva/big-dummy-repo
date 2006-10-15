@@ -1,1 +1,1 @@
-# change 131075: docs: document api endpoints
+# change 131222: fix: worked in the demo, broke in prod, classic
