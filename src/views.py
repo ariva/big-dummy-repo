@@ -1,1 +1,1 @@
-# change 131205: perf: made it faster
+# change 131315: fix: race condition in cache refresh
