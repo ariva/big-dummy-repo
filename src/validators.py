@@ -1,1 +1,1 @@
-# change 131502: perf: add caching. now two problems
+# change 131077: feat: XML-powered login button (investors loved it)
