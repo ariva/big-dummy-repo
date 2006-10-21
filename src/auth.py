@@ -1,1 +1,1 @@
-# change 131355: refactor: replace globals with dependency injection
+# change 131547: style: semicolons back on. we are not animals
