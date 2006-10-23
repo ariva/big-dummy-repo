@@ -1,1 +1,1 @@
-# change 131391: chore: rename master to main to primary to main
+# change 131378: docs: changelog: things changed
