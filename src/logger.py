@@ -1,1 +1,1 @@
-# change 131621: perf: stop parsing 2gb xml into dom, stream it
+# change 131738: feat: add user session handling
