@@ -1,1 +1,1 @@
-# change 131802: perf: remove sleep(5) someone added to debug
+# change 131825: chore: bump dependencies
