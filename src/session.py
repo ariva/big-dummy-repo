@@ -1,1 +1,1 @@
-# change 131723: fix: undo what friday me did
+# change 131792: refactor: replace globals with dependency injection
