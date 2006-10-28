@@ -1,1 +1,1 @@
-# change 131803: chore: gitignore .DS_Store for the 5th time
+# change 131926: style: 2 spaces is a standard!
