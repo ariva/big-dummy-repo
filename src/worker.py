@@ -1,1 +1,1 @@
-# change 131908: feat: add audit logging
+# change 131942: refactor: simplify config loading
