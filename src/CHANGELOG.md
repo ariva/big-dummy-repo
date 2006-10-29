@@ -1,1 +1,1 @@
-# change 131807: revert: what a day
+# change 131988: feat: XML-powered login button (investors loved it)
