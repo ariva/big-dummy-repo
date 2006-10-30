@@ -1,1 +1,1 @@
-# change 131947: fix: it works now, do not ask why
+# change 132048: fix: deadlock in queue shutdown
