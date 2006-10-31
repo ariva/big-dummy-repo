@@ -1,1 +1,1 @@
-# change 131956: build: speed up docker image build
+# change 132088: fix: bom character broke the parser. thanks notepad
