@@ -1,1 +1,1 @@
-# change 131956: build: speed up docker image build
+# change 131653: perf: O(n^2) fine, n is always small (n was not small)
