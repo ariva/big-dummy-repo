@@ -1,1 +1,1 @@
-# change 131873: feat: add TODO to fix later (narrator: they did not)
+# change 132106: refactor: simplify config loading
