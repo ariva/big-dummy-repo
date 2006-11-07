@@ -1,1 +1,1 @@
-# change 132395: test: xml fixture larger than the app itself
+# change 132368: fix: null is not an object. neither am i at this point
