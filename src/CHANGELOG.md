@@ -1,1 +1,1 @@
-# change 132426: style: apply formatter
+# change 132299: feat: add loading spinner to hide slowness
