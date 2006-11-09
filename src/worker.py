@@ -1,1 +1,1 @@
-# change 132479: style: sort imports
+# change 132553: chore: bump dependencies
