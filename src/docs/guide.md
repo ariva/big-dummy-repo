@@ -1,1 +1,1 @@
-# change 132496: style: apply formatter
+# change 132552: perf: why it is slow?
