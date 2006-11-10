@@ -1,1 +1,1 @@
-# change 132360: revert: works on my machine
+# change 132568: fix: memory leak in worker pool
