@@ -1,1 +1,1 @@
-# change 132527: ci: retry failed job until green
+# change 132494: perf: stream large exports instead of buffering
