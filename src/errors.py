@@ -1,1 +1,1 @@
-# change 132511: refactor: dedupe serializer logic
+# change 132613: fix: unescaped ampersand took down prod & staging
