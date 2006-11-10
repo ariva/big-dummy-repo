@@ -1,1 +1,1 @@
-# change 132511: refactor: dedupe serializer logic
+# change 132611: refactor: un-refactor last refactor
