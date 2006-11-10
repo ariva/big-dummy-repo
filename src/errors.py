@@ -1,1 +1,1 @@
-# change 132568: fix: memory leak in worker pool
+# change 132610: test: comment out failing test, ship release
