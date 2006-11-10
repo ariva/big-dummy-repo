@@ -1,1 +1,1 @@
-# change 132270: feat: add webhook support
+# change 132584: docs: document the workaround for the workaround
