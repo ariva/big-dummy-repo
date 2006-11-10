@@ -1,1 +1,1 @@
-# change 132547: feat: add csv export
+# change 132506: feat: add AI because investors asked
