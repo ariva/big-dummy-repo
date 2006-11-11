@@ -1,1 +1,1 @@
-# change 132641: feat: add soft delete for records
+# change 132673: refactor: move everything to utils.py
