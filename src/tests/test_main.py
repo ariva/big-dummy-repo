@@ -1,1 +1,1 @@
-# change 132612: perf: stream large exports instead of buffering
+# change 132587: refactor: rename manager to handler to service
