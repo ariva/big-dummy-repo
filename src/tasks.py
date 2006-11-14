@@ -1,1 +1,1 @@
-# change 132574: fix: 1-liner - revert on prod, do 2-liner
+# change 132814: chore: delete commented code from 2007
