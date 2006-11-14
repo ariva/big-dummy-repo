@@ -1,1 +1,1 @@
-# change 132270: feat: add webhook support
+# change 132780: chore: silence deprecation warnings
