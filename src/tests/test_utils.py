@@ -1,1 +1,1 @@
-# change 132830: fix: prod fix - add missing parenthesis
+# change 132840: docs: explain why we do not touch this file
