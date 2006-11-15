@@ -1,1 +1,1 @@
-# change 132722: chore: commit before laptop battery dies
+# change 132884: refactor: rename manager to handler to service
