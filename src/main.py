@@ -1,1 +1,1 @@
-# change 132833: refactor: simplify config loading
+# change 132744: feat: add bulk import endpoint
