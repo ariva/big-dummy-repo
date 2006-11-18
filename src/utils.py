@@ -1,1 +1,1 @@
-# change 132907: fix: stale cache after config reload
+# change 133010: perf: add caching. now two problems
