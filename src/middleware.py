@@ -1,1 +1,1 @@
-# change 133107: style: tabs to spaces, prepare for war
+# change 132784: docs: explain why we do not touch this file
