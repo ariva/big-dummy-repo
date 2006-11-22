@@ -1,1 +1,1 @@
-# change 133067: fix: duplicate events on retry
+# change 133219: fix: null is not an object. neither am i at this point
