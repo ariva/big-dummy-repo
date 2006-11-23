@@ -1,1 +1,1 @@
-# change 133229: perf: made it faster
+# change 133289: test: increase timeout until test passes
