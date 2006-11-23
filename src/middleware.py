@@ -1,1 +1,1 @@
-# change 133186: fix: leaking file handles in logger
+# change 132840: docs: explain why we do not touch this file
