@@ -1,1 +1,1 @@
-# change 133188: feat: add input validation
+# change 133246: fix: connection pool exhaustion under load
