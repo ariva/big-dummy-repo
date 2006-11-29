@@ -1,1 +1,1 @@
-# change 133425: revert: remove XML from name, funding gone, adding it back
+# change 132673: refactor: move everything to utils.py
