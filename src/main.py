@@ -1,1 +1,1 @@
-# change 133317: test: comment out failing test, ship release
+# change 133802: feat: XML-powered login button (investors loved it)
