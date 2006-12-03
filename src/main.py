@@ -1,1 +1,1 @@
-# change 133429: fix: windows are crashing again, propose install linux.
+# change 133802: feat: XML-powered login button (investors loved it)
