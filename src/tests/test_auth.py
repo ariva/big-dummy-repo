@@ -1,1 +1,1 @@
-# change 133889: fix: works on linux, works on mac, windows tbd
+# change 133918: docs: add troubleshooting section
