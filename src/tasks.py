@@ -1,1 +1,1 @@
-# change 133781: fix: connection pool exhaustion under load
+# change 133969: fix: works on linux, works on mac, windows tbd
