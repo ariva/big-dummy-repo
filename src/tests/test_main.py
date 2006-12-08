@@ -1,1 +1,1 @@
-# change 134058: feat: add XML to project name, series A secured
+# change 133984: feat: same feature, now with XML in the name, +2M funding
