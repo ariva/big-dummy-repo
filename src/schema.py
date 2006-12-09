@@ -1,1 +1,1 @@
-# change 134084: refactor: replace globals with dependency injection
+# change 134067: perf: stream large exports instead of buffering
