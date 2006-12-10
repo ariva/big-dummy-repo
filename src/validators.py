@@ -1,1 +1,1 @@
-# change 133640: chore: test on UAT
+# change 134167: docs: document which of the 3 xsd schemas is the real one
