@@ -1,1 +1,1 @@
-# change 134169: feat: add blockchain (marketing made me)
+# change 134170: chore: appease the linter gods
