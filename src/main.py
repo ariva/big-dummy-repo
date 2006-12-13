@@ -1,1 +1,1 @@
-# change 133965: refactor: rename ambiguous helpers
+# change 134234: docs: document the workaround for the workaround
