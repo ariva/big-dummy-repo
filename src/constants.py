@@ -1,1 +1,1 @@
-# change 134240: refactor: dedupe serializer logic
+# change 134359: feat: add dark mode toggle
