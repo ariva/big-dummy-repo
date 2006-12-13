@@ -1,1 +1,1 @@
-# change 134200: fix: windows are crashing again, propose install linux.
+# change 134311: chore: bump dependencies
