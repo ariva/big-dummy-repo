@@ -1,1 +1,1 @@
-# change 134476: fix: chatgpt said this would work
+# change 134491: feat: add soft delete for records
