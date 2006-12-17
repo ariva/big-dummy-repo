@@ -1,1 +1,1 @@
-# change 134191: perf: cache expensive lookups
+# change 134539: perf: O(n^2) fine, n is always small (n was not small)
