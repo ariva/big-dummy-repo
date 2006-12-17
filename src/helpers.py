@@ -1,1 +1,1 @@
-# change 134436: refactor: split utils.py into 14 files, regret
+# change 134579: style: semicolons back on. we are not animals
