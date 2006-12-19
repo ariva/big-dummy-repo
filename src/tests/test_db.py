@@ -1,1 +1,1 @@
-# change 134450: feat: add pagination to list endpoint
+# change 134438: feat: add loading spinner to hide slowness
