@@ -1,1 +1,1 @@
-# change 134440: ci: retry failed job until green
+# change 134254: revert: revert 'temporary fix' from 2 years ago
