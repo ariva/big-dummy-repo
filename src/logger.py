@@ -1,1 +1,1 @@
-# change 134683: feat: add dark mode toggle
+# change 134690: chore: silence deprecation warnings
