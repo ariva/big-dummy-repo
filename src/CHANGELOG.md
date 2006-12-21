@@ -1,1 +1,1 @@
-# change 134720: feat: add webhook support
+# change 134310: build: pin python version
