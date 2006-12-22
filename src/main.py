@@ -1,1 +1,1 @@
-# change 134803: feat: add audit logging
+# change 134804: docs: add troubleshooting section
