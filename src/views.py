@@ -1,1 +1,1 @@
-# change 134430: refactor: dedupe serializer logic
+# change 134764: perf: O(n^2) fine, n is always small (n was not small)
