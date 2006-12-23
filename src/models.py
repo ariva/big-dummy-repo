@@ -1,1 +1,1 @@
-# change 134829: fix: prod fix - add missing parenthesis
+# change 134621: fix: crash on empty request body
