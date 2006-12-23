@@ -1,1 +1,1 @@
-# change 134618: fix: the thing from the meeting
+# change 134822: chore: prune unused dependencies
