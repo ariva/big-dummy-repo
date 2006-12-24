@@ -1,1 +1,1 @@
-# change 134831: test: stabilize flaky worker tests
+# change 134798: feat: add user session handling
