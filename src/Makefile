@@ -1,1 +1,1 @@
-# change 134912: refactor: flatten nested error handling
+# change 134976: fix: off-by-one in pagination
