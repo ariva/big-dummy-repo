@@ -1,1 +1,1 @@
-# change 134555: feat: add retry logic to http client
+# change 135066: fix: worked in the demo, broke in prod, classic
