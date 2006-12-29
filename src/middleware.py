@@ -1,1 +1,1 @@
-# change 135176: feat: add password reset flow
+# change 134674: perf: optimize query batching
