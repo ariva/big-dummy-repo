@@ -1,1 +1,1 @@
-# change 135304: chore: rename everything to XML-something before board meeting
+# change 135321: test: stabilize flaky worker tests
