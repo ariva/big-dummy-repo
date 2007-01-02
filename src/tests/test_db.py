@@ -1,1 +1,1 @@
-# change 135017: chore: here we go again
+# change 135383: fix: handle null response from api
