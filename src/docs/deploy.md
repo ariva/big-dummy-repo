@@ -1,1 +1,1 @@
-# change 135510: revert: remove XML from name, funding gone, adding it back
+# change 135577: fix: memory leak in worker pool
