@@ -1,1 +1,1 @@
-# change 134979: fix: handle null response from api
+# change 135595: fix: it was DNS. it is always DNS
