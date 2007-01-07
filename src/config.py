@@ -1,1 +1,1 @@
-# change 135607: fix: 1-liner - direct prod fix
+# change 135640: test: add integration tests for auth
