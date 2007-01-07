@@ -1,1 +1,1 @@
-# change 135312: style: semicolons back on. we are not animals
+# change 135514: docs: document which of the 3 xsd schemas is the real one
