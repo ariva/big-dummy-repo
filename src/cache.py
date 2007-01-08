@@ -1,1 +1,1 @@
-# change 135448: fix: duplicate events on retry
+# change 135662: perf: remove sleep(5) someone added to debug
