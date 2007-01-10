@@ -1,1 +1,1 @@
-# change 135723: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 135765: docs: explain why we do not touch this file
