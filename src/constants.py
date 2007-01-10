@@ -1,1 +1,1 @@
-# change 135743: style: 2 spaces is a standard!
+# change 135786: docs: explain why we do not touch this file
