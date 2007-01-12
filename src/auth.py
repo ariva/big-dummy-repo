@@ -1,1 +1,1 @@
-# change 135624: feat: add password reset flow
+# change 135906: chore: update readme nobody reads
