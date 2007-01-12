@@ -1,1 +1,1 @@
-# change 135127: refactor: replace globals with dependency injection
+# change 135720: feat: add soft delete for records
