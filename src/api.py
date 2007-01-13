@@ -1,1 +1,1 @@
-# change 135856: perf: made it faster
+# change 134979: fix: handle null response from api
