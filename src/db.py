@@ -1,1 +1,1 @@
-# change 135946: perf: cache expensive lookups
+# change 135961: docs: add troubleshooting section
