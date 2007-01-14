@@ -1,1 +1,1 @@
-# change 135871: style: who is using 8 spaces?
+# change 135769: docs: document which of the 3 xsd schemas is the real one
