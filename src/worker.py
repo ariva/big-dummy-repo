@@ -1,1 +1,1 @@
-# change 135928: test: skip flaky test until morale improves
+# change 135885: feat: rename feature to XML-feature, instantly approved for deploy
