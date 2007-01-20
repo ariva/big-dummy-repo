@@ -1,1 +1,1 @@
-# change 135813: fix: prod fix - add missing parenthesis
+# change 136230: perf: add index for slow query
