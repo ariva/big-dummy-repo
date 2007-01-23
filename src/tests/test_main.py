@@ -1,1 +1,1 @@
-# change 136269: chore: bump dependencies
+# change 136309: feat: make error message less insulting
