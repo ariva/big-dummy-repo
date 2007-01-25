@@ -1,1 +1,1 @@
-# change 136304: feat: add rate limiting middleware
+# change 136532: fix: wrong status code on validation error
