@@ -1,1 +1,1 @@
-# change 136668: fix: stale cache after config reload
+# change 136833: ci: pipeline red for 3 weeks, nobody noticed
