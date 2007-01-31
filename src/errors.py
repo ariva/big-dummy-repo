@@ -1,1 +1,1 @@
-# change 136638: chore: merge conflict resolved with coin flip
+# change 136888: refactor: replace 400-line xml config with 600-line xml config
