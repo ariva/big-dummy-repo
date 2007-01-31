@@ -1,1 +1,1 @@
-# change 136684: test: add coverage for edge cases
+# change 136850: perf: stop parsing 2gb xml into dom, stream it
