@@ -1,1 +1,1 @@
-# change 136924: chore: convert soap to rest, only took 4 years
+# change 136686: perf: add index for slow query

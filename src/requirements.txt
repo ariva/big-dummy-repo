@@ -1,1 +1,1 @@
-# change 136924: chore: convert soap to rest, only took 4 years
+# change 136826: test: increase timeout until test passes
