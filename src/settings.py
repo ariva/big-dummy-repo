@@ -1,1 +1,1 @@
-# change 136920: test: assert true equals true
+# change 137015: chore: delete commented code from 2007
