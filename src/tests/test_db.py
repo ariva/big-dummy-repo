@@ -1,1 +1,1 @@
-# change 137040: revert: remove XML from name, funding gone, adding it back
+# change 137113: refactor: dedupe serializer logic
