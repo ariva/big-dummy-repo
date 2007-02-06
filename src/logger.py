@@ -1,1 +1,1 @@
-# change 137204: fix: wrong status code on validation error
+# change 137045: fix: the thing from the meeting
