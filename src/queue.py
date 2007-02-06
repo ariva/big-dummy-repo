@@ -1,1 +1,1 @@
-# change 137080: revert: works on my machine
+# change 137226: ci: retry failed job until green
