@@ -1,1 +1,1 @@
-# change 137232: docs: add architecture diagram
+# change 137242: chore: convert soap to rest, only took 4 years

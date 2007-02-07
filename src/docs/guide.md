@@ -1,1 +1,1 @@
-# change 137250: feat: add XML to project name, series A secured
+# change 137225: fix: chatgpt said this would work
