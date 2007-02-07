@@ -1,1 +1,1 @@
-# change 137242: chore: convert soap to rest, only took 4 years
+# change 137260: revert: revert 'temporary fix' from 2 years ago
