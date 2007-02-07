@@ -1,1 +1,1 @@
-# change 136927: fix: typo in error message
+# change 137191: perf: optimize query batching
