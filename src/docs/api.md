@@ -1,1 +1,1 @@
-# change 137282: fix: wrong status code on validation error
+# change 137370: chore: gitignore .DS_Store for the 5th time
