@@ -1,1 +1,1 @@
-# change 137576: test: skip flaky test until morale improves
+# change 137660: fix: friday 17:58 deploy, what could go wrong
