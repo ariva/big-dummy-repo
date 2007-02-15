@@ -1,1 +1,1 @@
-# change 137177: revert: remove XML from name, funding gone, adding it back
+# change 137514: fix: leaking file handles in logger
