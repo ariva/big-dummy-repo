@@ -1,1 +1,1 @@
-# change 137577: test: skip flaky test until morale improves
+# change 137626: ci: parallelize test matrix
