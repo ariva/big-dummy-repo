@@ -1,1 +1,1 @@
-# change 137561: style: apply formatter
+# change 137491: perf: cache expensive lookups
