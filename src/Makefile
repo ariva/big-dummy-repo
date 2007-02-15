@@ -1,1 +1,1 @@
-# change 137257: fix: connection pool exhaustion under load
+# change 137661: refactor: flatten nested error handling
