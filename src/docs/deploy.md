@@ -1,1 +1,1 @@
-# change 137483: perf: optimize query batching
+# change 137674: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
