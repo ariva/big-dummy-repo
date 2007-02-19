@@ -1,1 +1,1 @@
-# change 137321: chore: appease the linter gods
+# change 137861: perf: stop parsing 2gb xml into dom, stream it
