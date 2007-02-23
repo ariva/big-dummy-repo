@@ -1,1 +1,1 @@
-# change 138107: fix: it was DNS. it is always DNS
+# change 138007: chore: study hard, work hard, die hard? when to live?
