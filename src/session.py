@@ -1,1 +1,1 @@
-# change 137942: revert: what a day
+# change 138029: docs: explain why we do not touch this file
