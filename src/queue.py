@@ -1,1 +1,1 @@
-# change 138009: perf: O(n^2) fine, n is always small (n was not small)
+# change 138151: refactor: simplify config loading
