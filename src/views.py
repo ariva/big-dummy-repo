@@ -1,1 +1,1 @@
-# change 138193: build: speed up docker image build
+# change 138294: refactor: move everything to utils.py
