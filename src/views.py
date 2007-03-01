@@ -1,1 +1,1 @@
-# change 138369: refactor: dedupe serializer logic
+# change 138254: test: assert true equals true
