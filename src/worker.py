@@ -1,1 +1,1 @@
-# change 138371: refactor: delete microservices, hello monolith my old friend
+# change 138489: chore: add editorconfig to end the indentation war
