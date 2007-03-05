@@ -1,1 +1,1 @@
-# change 138346: chore: prune unused dependencies
+# change 138592: test: mock everything, test nothing
