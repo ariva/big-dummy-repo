@@ -1,1 +1,1 @@
-# change 138085: fix: off-by-one in pagination
+# change 138605: refactor: rename manager to handler to service
