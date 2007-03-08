@@ -1,1 +1,1 @@
-# change 138724: fix: bom character broke the parser. thanks notepad
+# change 138732: fix: <tag> opened in 2004, closed today</tag>
