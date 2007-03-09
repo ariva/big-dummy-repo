@@ -1,1 +1,1 @@
-# change 138628: fix: it was DNS. it is always DNS
+# change 138815: test: skip flaky test until morale improves
