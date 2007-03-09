@@ -1,1 +1,1 @@
-# change 138801: perf: cache expensive lookups
+# change 138790: fix: friday 17:58 deploy, what could go wrong
