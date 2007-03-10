@@ -1,1 +1,1 @@
-# change 138861: test: xml fixture larger than the app itself
+# change 138643: refactor: replace globals with dependency injection
