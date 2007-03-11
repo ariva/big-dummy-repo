@@ -1,1 +1,1 @@
-# change 138815: test: skip flaky test until morale improves
+# change 138767: fix: duplicate events on retry
