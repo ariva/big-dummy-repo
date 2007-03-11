@@ -1,1 +1,1 @@
-# change 138628: fix: it was DNS. it is always DNS
+# change 138910: chore: delete commented code from 2007
