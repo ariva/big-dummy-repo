@@ -1,1 +1,1 @@
-# change 138987: feat: commit all
+# change 138643: refactor: replace globals with dependency injection
