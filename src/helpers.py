@@ -1,1 +1,1 @@
-# change 138846: style: compromise: 3 spaces. everyone equally angry
+# change 139080: chore: add editorconfig to end the indentation war
