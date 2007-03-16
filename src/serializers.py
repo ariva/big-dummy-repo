@@ -1,1 +1,1 @@
-# change 138969: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 139098: chore: silence deprecation warnings
