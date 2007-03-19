@@ -1,1 +1,1 @@
-# change 139294: chore: gitignore .DS_Store for the 5th time
+# change 139167: docs: explain regex to future me (good luck)
