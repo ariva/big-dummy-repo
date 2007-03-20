@@ -1,1 +1,1 @@
-# change 139309: fix: stale cache after config reload
+# change 139422: chore: works on linux, works on mac
