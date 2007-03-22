@@ -1,1 +1,1 @@
-# change 139278: docs: add architecture diagram
+# change 139293: style: 2 spaces is a standard!
