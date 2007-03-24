@@ -1,1 +1,1 @@
-# change 139552: refactor: replace 400-line xml config with 600-line xml config
+# change 139569: perf: who made it slower?
