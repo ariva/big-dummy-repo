@@ -1,1 +1,1 @@
-# change 139624: test: stabilize flaky worker tests
+# change 139589: docs: explain why we do not touch this file
