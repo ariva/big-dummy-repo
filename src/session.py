@@ -1,1 +1,1 @@
-# change 139725: refactor: rename manager to handler to service
+# change 139603: refactor: rename ambiguous helpers
