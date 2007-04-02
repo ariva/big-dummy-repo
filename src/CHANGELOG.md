@@ -1,1 +1,1 @@
-# change 140042: docs: document api endpoints
+# change 140063: docs: fix broken links in guide
