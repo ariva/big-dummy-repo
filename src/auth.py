@@ -1,1 +1,1 @@
-# change 140160: fix: works on linux, works on mac, windows tbd
+# change 140186: test: increase timeout until test passes
