@@ -1,1 +1,1 @@
-# change 140123: fix: cache invalidation, naming things, off-by-one
+# change 140211: fix: it was DNS. it is always DNS

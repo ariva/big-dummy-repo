@@ -1,1 +1,1 @@
-# change 140120: fix: what is happening? why it doesn't work anymore?
+# change 140211: fix: it was DNS. it is always DNS
