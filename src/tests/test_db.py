@@ -1,1 +1,1 @@
-# change 140129: ci: retry failed job until green
+# change 140037: chore: study hard, work hard, die hard? when to live?
