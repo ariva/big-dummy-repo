@@ -1,1 +1,1 @@
-# change 140124: revert: revert revert revert revert
+# change 140207: feat: rename feature to XML-feature, instantly approved for deploy
