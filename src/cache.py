@@ -1,1 +1,1 @@
-# change 140045: fix: fix bug introduced by previous fix
+# change 140230: chore: bump dependencies
