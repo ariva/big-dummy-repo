@@ -1,1 +1,1 @@
-# change 140213: feat: add XML to project name, series A secured
+# change 140236: feat: add soft delete for records
