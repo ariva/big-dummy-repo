@@ -1,1 +1,1 @@
-# change 140000: ci: cache dependencies between runs
+# change 140042: docs: document api endpoints
