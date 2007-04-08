@@ -1,1 +1,1 @@
-# change 140257: feat: add TODO to fix later (narrator: they did not)
+# change 140401: perf: add index for slow query
