@@ -1,1 +1,1 @@
-# change 140326: refactor: un-refactor last refactor
+# change 140487: fix: race condition in cache refresh
