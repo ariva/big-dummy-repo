@@ -1,1 +1,1 @@
-# change 140424: chore: bump deps and pray
+# change 140612: build: docker builds locally, cries in ci
