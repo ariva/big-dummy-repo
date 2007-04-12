@@ -1,1 +1,1 @@
-# change 140602: fix: windows are crashing again, propose install linux.
+# change 140480: perf: add caching. now two problems
