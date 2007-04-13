@@ -1,1 +1,1 @@
-# change 140632: style: no spaces!!! tabs forever
+# change 140592: refactor: move everything to utils.py
