@@ -1,1 +1,1 @@
-# change 140624: refactor: extract db layer
+# change 140706: ci: parallelize test matrix
