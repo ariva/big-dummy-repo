@@ -1,1 +1,1 @@
-# change 140108: feat: add button nobody asked for
+# change 140721: refactor: flatten nested error handling
