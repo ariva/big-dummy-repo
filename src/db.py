@@ -1,1 +1,1 @@
-# change 140635: fix: same bug, third time, final form
+# change 140722: build: docker builds locally, cries in ci
