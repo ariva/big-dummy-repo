@@ -1,1 +1,1 @@
-# change 140705: perf: replace buble sort! speed up by 1000000x
+# change 140779: ci: parallelize test matrix
