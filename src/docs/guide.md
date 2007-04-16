@@ -1,1 +1,1 @@
-# change 140831: test: add regression test for pagination
+# change 140474: refactor: split api handlers
