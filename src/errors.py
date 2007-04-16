@@ -1,1 +1,1 @@
-# change 140745: test: add integration tests for auth
+# change 140824: feat: add blockchain (marketing made me)

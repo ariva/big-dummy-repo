@@ -1,1 +1,1 @@
-# change 140658: chore: study hard, work hard, die hard? when to live?
+# change 140824: feat: add blockchain (marketing made me)
