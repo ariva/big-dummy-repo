@@ -1,1 +1,1 @@
-# change 140829: docs: explain why we do not touch this file
+# change 140923: build: docker builds locally, cries in ci
