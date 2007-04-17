@@ -1,1 +1,1 @@
-# change 140910: feat: same feature, now with XML in the name, +2M funding
+# change 140911: fix: connection pool exhaustion under load
