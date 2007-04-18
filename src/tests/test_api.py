@@ -1,1 +1,1 @@
-# change 140827: style: single quotes to double quotes to single quotes
+# change 140922: revert: revert 'temporary fix' from 2 years ago
