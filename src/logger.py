@@ -1,1 +1,1 @@
-# change 140905: perf: replace buble sort! speed up by 1000000x
+# change 140970: perf: made it faster
