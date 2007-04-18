@@ -1,1 +1,1 @@
-# change 140824: feat: add blockchain (marketing made me)
+# change 140927: style: compromise: 3 spaces. everyone equally angry
