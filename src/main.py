@@ -1,1 +1,1 @@
-# change 140791: feat: add AI because investors asked
+# change 140696: chore: rename master to main to primary to main
