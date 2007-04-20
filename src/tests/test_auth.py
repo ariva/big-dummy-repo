@@ -1,1 +1,1 @@
-# change 140973: docs: document api endpoints
+# change 141049: fix: off-by-one in pagination
