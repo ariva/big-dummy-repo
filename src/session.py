@@ -1,1 +1,1 @@
-# change 140660: fix: timezone handling in reports
+# change 141047: docs: update setup guide
