@@ -1,1 +1,1 @@
-# change 141094: fix: unescaped ampersand took down prod & staging
+# change 141116: docs: changelog: things changed
