@@ -1,1 +1,1 @@
-# change 140569: fix: it works now, do not ask why
+# change 141135: fix: bom character broke the parser. thanks notepad
