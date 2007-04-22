@@ -1,1 +1,1 @@
-# change 141135: fix: bom character broke the parser. thanks notepad
+# change 141157: test: add integration tests for auth
