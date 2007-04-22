@@ -1,1 +1,1 @@
-# change 141030: feat: add user session handling
+# change 141135: fix: bom character broke the parser. thanks notepad
