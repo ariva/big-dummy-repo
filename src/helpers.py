@@ -1,1 +1,1 @@
-# change 141107: style: no spaces!!! tabs forever
+# change 141132: test: stabilize flaky worker tests
