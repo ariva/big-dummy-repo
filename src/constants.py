@@ -1,1 +1,1 @@
-# change 141148: fix: connection pool exhaustion under load
+# change 141225: refactor: simplify config loading
