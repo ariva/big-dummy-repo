@@ -1,1 +1,1 @@
-# change 141074: fix: cache invalidation, naming things, off-by-one
+# change 141002: refactor: rename ambiguous helpers
