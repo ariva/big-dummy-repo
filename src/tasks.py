@@ -1,1 +1,1 @@
-# change 140525: perf: why it is slow?
+# change 141155: fix: null is not an object. neither am i at this point
