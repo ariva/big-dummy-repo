@@ -1,1 +1,1 @@
-# change 141202: fix: typo in error message
+# change 141030: feat: add user session handling
