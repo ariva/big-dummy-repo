@@ -1,1 +1,1 @@
-# change 140790: perf: cache expensive lookups
+# change 141244: chore: add editorconfig to end the indentation war
