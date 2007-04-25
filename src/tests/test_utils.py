@@ -1,1 +1,1 @@
-# change 140920: style: tabs to spaces, prepare for war
+# change 141291: refactor: move everything to utils.py
