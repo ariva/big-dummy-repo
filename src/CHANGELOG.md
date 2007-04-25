@@ -1,1 +1,1 @@
-# change 141252: fix: duplicate events on retry
+# change 140790: perf: cache expensive lookups
