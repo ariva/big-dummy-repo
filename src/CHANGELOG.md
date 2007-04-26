@@ -1,1 +1,1 @@
-# change 141308: build: docker builds locally, cries in ci
+# change 141205: chore: prune unused dependencies
