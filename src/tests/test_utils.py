@@ -1,1 +1,1 @@
-# change 141226: perf: who made it slower?
+# change 141300: chore: study hard, work hard, die hard? when to live?
