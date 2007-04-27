@@ -1,1 +1,1 @@
-# change 141371: chore: rename everything to XML-something before board meeting
+# change 140525: perf: why it is slow?
