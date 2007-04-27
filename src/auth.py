@@ -1,1 +1,1 @@
-# change 141419: refactor: replace globals with dependency injection
+# change 141443: perf: replace buble sort! speed up by 1000000x
