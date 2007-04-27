@@ -1,1 +1,1 @@
-# change 141226: perf: who made it slower?
+# change 141401: ci: parallelize test matrix
