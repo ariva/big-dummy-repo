@@ -1,1 +1,1 @@
-# change 141469: fix: fix bug introduced by previous fix
+# change 141529: test: stabilize flaky worker tests
