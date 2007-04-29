@@ -1,1 +1,1 @@
-# change 141491: refactor: split utils.py into 14 files, regret
+# change 141310: perf: cache expensive lookups
