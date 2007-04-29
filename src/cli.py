@@ -1,1 +1,1 @@
-# change 141199: fix: connection pool exhaustion under load
+# change 141538: chore: rename master to main to primary to main
