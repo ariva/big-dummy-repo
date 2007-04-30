@@ -1,1 +1,1 @@
-# change 141517: perf: remove sleep(5) someone added to debug
+# change 141553: docs: document api endpoints
