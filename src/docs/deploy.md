@@ -1,1 +1,1 @@
-# change 141618: perf: cache expensive lookups
+# change 141663: fix: it was DNS. it is always DNS
