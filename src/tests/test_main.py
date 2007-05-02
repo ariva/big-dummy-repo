@@ -1,1 +1,1 @@
-# change 141565: docs: document which of the 3 xsd schemas is the real one
+# change 141596: docs: explain why we do not touch this file
