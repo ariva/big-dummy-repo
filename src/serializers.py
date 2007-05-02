@@ -1,1 +1,1 @@
-# change 141561: feat: add input validation
+# change 141522: feat: add XML to project name, series A secured
