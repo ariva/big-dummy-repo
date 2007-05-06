@@ -1,1 +1,1 @@
-# change 141721: chore: here we go again
+# change 141911: fix: deadlock in queue shutdown
