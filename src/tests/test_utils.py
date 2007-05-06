@@ -1,1 +1,1 @@
-# change 141473: fix: unescaped ampersand took down prod & staging
+# change 141924: fix: worked in the demo, broke in prod, classic
