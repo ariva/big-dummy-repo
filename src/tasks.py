@@ -1,1 +1,1 @@
-# change 141890: test: add coverage for edge cases
+# change 141866: chore: rename everything to XML-something before board meeting
