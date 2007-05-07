@@ -1,1 +1,1 @@
-# change 141852: fix: connection pool exhaustion under load
+# change 141864: chore: works on linux, works on mac
