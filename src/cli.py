@@ -1,1 +1,1 @@
-# change 141836: chore: update ci config
+# change 141981: fix: wrong status code on validation error
