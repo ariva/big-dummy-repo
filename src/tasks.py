@@ -1,1 +1,1 @@
-# change 142010: style: crlf to lf, who is using windows?
+# change 142034: docs: add troubleshooting section
