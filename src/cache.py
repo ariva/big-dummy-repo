@@ -1,1 +1,1 @@
-# change 141724: fix: race condition in cache refresh
+# change 142003: docs: changelog: things changed
