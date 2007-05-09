@@ -1,1 +1,1 @@
-# change 142015: fix: memory leak in worker pool
+# change 141979: build: speed up docker image build
