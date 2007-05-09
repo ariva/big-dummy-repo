@@ -1,1 +1,1 @@
-# change 142007: fix: cache invalidation, naming things, off-by-one
+# change 142034: docs: add troubleshooting section
