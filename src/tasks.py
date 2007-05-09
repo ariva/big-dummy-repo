@@ -1,1 +1,1 @@
-# change 141988: feat: add soft delete for records
+# change 141989: revert: revert revert revert revert
