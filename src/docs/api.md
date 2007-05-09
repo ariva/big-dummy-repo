@@ -1,1 +1,1 @@
-# change 141919: style: tabs to spaces, prepare for war
+# change 141966: perf: optimize query batching
