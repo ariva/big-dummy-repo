@@ -1,1 +1,1 @@
-# change 141964: fix: it works now, do not ask why
+# change 142040: test: increase timeout until test passes
