@@ -1,1 +1,1 @@
-# change 141826: chore: update ci config
+# change 142030: chore: add editorconfig to end the indentation war
