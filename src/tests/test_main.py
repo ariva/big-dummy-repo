@@ -1,1 +1,1 @@
-# change 141809: ci: retry failed job until green
+# change 142106: refactor: delete microservices, hello monolith my old friend
