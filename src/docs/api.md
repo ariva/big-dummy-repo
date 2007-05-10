@@ -1,1 +1,1 @@
-# change 142016: chore: silence deprecation warnings
+# change 142102: fix: cache invalidation, naming things, off-by-one
