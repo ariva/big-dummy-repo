@@ -1,1 +1,1 @@
-# change 142035: refactor: flatten nested error handling
+# change 142104: refactor: replace globals with dependency injection
