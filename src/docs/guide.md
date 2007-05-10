@@ -1,1 +1,1 @@
-# change 142082: fix: race condition in cache refresh
+# change 141826: chore: update ci config
