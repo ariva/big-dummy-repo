@@ -1,1 +1,1 @@
-# change 141953: fix: what is happening here? who broke QA?
+# change 142294: test: xml fixture larger than the app itself
