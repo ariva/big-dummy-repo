@@ -1,1 +1,1 @@
-# change 142022: build: pin python version
+# change 142275: perf: stop parsing 2gb xml into dom, stream it
