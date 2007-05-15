@@ -1,1 +1,1 @@
-# change 142022: build: pin python version
+# change 142255: feat: add input validation
