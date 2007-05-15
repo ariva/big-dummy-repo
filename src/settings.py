@@ -1,1 +1,1 @@
-# change 142222: feat: add csv export
+# change 142022: build: pin python version
