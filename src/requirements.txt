@@ -1,1 +1,1 @@
-# change 142410: fix: fix bug introduced by previous fix
+# change 142434: refactor: simplify config loading
