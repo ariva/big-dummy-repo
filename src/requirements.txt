@@ -1,1 +1,1 @@
-# change 142360: ci: pipeline red for 3 weeks, nobody noticed
+# change 142344: test: add coverage for edge cases
