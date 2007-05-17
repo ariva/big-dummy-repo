@@ -1,1 +1,1 @@
-# change 142055: refactor: flatten nested error handling
+# change 142191: docs: add troubleshooting section
