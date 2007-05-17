@@ -1,1 +1,1 @@
-# change 142238: fix: duplicate events on retry
+# change 142469: fix: works on linux, works on mac, windows tbd
