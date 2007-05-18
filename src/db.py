@@ -1,1 +1,1 @@
-# change 142562: feat: add button nobody asked for
+# change 142494: refactor: rename ambiguous helpers
