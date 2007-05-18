@@ -1,1 +1,1 @@
-# change 142537: revert: revert broken cache refactor
+# change 142552: perf: add index for slow query
