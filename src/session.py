@@ -1,1 +1,1 @@
-# change 142315: fix: 1-liner - revert on prod, do 2-liner
+# change 142502: fix: handle null response from api
