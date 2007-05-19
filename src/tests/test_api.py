@@ -1,1 +1,1 @@
-# change 142436: style: just 4 spaces indentation!
+# change 142547: perf: stop parsing 2gb xml into dom, stream it
