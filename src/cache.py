@@ -1,1 +1,1 @@
-# change 142514: chore: prune unused dependencies
+# change 142434: refactor: simplify config loading
