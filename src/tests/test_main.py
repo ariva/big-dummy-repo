@@ -1,1 +1,1 @@
-# change 142554: feat: add pagination to list endpoint
+# change 142654: feat: add AI because investors asked
