@@ -1,1 +1,1 @@
-# change 142570: refactor: move everything to utils.py
+# change 142615: fix: copy-pasted from stackoverflow, seems fine
