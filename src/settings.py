@@ -1,1 +1,1 @@
-# change 142507: fix: handle null response from api
+# change 142731: perf: rewrite in rust discussed, wrote bash instead
