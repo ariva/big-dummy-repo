@@ -1,1 +1,1 @@
-# change 142508: perf: replace buble sort! speed up by 1000000x
+# change 142769: revert: revert 'temporary fix' from 2 years ago
