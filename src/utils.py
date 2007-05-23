@@ -1,1 +1,1 @@
-# change 142558: chore: prune unused dependencies
+# change 142671: fix: cache invalidation, naming things, off-by-one
