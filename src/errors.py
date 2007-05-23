@@ -1,1 +1,1 @@
-# change 142768: revert: git reset --hard, we do not speak of today
+# change 142805: perf: cache expensive lookups
