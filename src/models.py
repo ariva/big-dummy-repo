@@ -1,1 +1,1 @@
-# change 142762: feat: add button nobody asked for
+# change 142806: refactor: replace 400-line xml config with 600-line xml config
