@@ -1,1 +1,1 @@
-# change 142840: chore: add license file 4 years after launch
+# change 142745: style: semicolons back on. we are not animals
