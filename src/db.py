@@ -1,1 +1,1 @@
-# change 142852: ci: cache dependencies between runs
+# change 142904: refactor: replace 400-line xml config with 600-line xml config
