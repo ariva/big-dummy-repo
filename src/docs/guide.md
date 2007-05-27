@@ -1,1 +1,1 @@
-# change 142715: feat: commit all
+# change 142988: refactor: flatten nested error handling
