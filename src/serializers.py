@@ -1,1 +1,1 @@
-# change 142912: perf: rewrite in rust discussed, wrote bash instead
+# change 143001: refactor: simplify config loading
