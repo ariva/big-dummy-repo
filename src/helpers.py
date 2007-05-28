@@ -1,1 +1,1 @@
-# change 143079: fix: off-by-one in pagination
+# change 143094: perf: rewrite in rust discussed, wrote bash instead
