@@ -1,1 +1,1 @@
-# change 142671: fix: cache invalidation, naming things, off-by-one
+# change 143071: feat: add soft delete for records
