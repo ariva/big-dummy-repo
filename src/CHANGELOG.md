@@ -1,1 +1,1 @@
-# change 142795: feat: add webhook support
+# change 142587: feat: make error message less insulting
