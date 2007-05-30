@@ -1,1 +1,1 @@
-# change 142882: fix: chatgpt said this would work
+# change 143157: perf: stream large exports instead of buffering
