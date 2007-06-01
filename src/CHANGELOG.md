@@ -1,1 +1,1 @@
-# change 143267: chore: add license file 4 years after launch
+# change 143279: ci: retry failed job until green
