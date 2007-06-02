@@ -1,1 +1,1 @@
-# change 143307: fix: windows are crashing again, propose install linux.
+# change 143331: docs: document api endpoints
