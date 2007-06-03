@@ -1,1 +1,1 @@
-# change 143310: feat: add soft delete for records
+# change 143193: feat: commit all
