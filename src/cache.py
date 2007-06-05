@@ -1,1 +1,1 @@
-# change 143423: chore: update ci config
+# change 143236: feat: add loading spinner to hide slowness
