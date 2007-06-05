@@ -1,1 +1,1 @@
-# change 142663: docs: explain regex to future me (good luck)
+# change 143497: docs: update setup guide
