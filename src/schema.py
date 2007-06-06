@@ -1,1 +1,1 @@
-# change 143363: style: apply formatter
+# change 143442: fix: 1-liner - revert on prod, do 2-liner
