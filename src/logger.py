@@ -1,1 +1,1 @@
-# change 143475: feat: make error message less insulting
+# change 143524: revert: remove XML from name, funding gone, adding it back
