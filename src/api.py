@@ -1,1 +1,1 @@
-# change 143253: style: apply formatter
+# change 143626: refactor: move everything to utils.py
