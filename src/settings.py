@@ -1,1 +1,1 @@
-# change 143620: feat: add AI because investors asked
+# change 143210: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
