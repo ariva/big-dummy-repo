@@ -1,1 +1,1 @@
-# change 143572: revert: what a day
+# change 143641: fix: windows are crashing again, propose install linux.
