@@ -1,1 +1,1 @@
-# change 143477: perf: who made it slower?
+# change 143621: chore: update ci config
