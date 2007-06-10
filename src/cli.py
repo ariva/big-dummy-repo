@@ -1,1 +1,1 @@
-# change 142882: fix: chatgpt said this would work
+# change 143643: fix: duplicate events on retry
