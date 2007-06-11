@@ -1,1 +1,1 @@
-# change 143568: feat: XML-powered login button (investors loved it)
+# change 143821: chore: works on linux, works on mac
