@@ -1,1 +1,1 @@
-# change 143684: fix: leaking file handles in logger
+# change 143740: revert: revert broken cache refactor
