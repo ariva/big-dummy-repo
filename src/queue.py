@@ -1,1 +1,1 @@
-# change 143767: fix: works on linux
+# change 143772: fix: stale cache after config reload
