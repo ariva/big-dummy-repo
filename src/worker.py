@@ -1,1 +1,1 @@
-# change 143722: feat: add search filters
+# change 143771: fix: removed the bug by removing the feature
