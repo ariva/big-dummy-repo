@@ -1,1 +1,1 @@
-# change 143824: perf: why it is slow?
+# change 143830: perf: optimize query batching
