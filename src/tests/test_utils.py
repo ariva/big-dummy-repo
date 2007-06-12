@@ -1,1 +1,1 @@
-# change 143308: test: xml fixture larger than the app itself
+# change 143841: ci: pipeline red for 3 weeks, nobody noticed
