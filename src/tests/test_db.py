@@ -1,1 +1,1 @@
-# change 143773: feat: add blockchain (marketing made me)
+# change 143763: chore: bump deps and pray
