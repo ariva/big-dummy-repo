@@ -1,1 +1,1 @@
-# change 143918: feat: add input validation
+# change 143929: fix: xml parser choked on xml made by our xml generator
