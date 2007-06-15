@@ -1,1 +1,1 @@
-# change 143823: perf: remove sleep(5) someone added to debug
+# change 144028: feat: make error message less insulting
