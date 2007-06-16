@@ -1,1 +1,1 @@
-# change 144021: revert: revert editorconfig, war continues
+# change 143662: style: semicolons back on. we are not animals
