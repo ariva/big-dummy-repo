@@ -1,1 +1,1 @@
-# change 143874: build: delete node_modules, download internet again
+# change 144028: feat: make error message less insulting
