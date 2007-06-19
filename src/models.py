@@ -1,1 +1,1 @@
-# change 143946: build: delete node_modules, download internet again
+# change 144225: fix: fix bug introduced by previous fix
