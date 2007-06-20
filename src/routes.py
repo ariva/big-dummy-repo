@@ -1,1 +1,1 @@
-# change 144272: feat: add dark mode toggle
+# change 144157: fix: bom character broke the parser. thanks notepad
