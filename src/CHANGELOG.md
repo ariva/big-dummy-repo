@@ -1,1 +1,1 @@
-# change 144037: chore: study hard, work hard, die hard? when to live?
+# change 144331: build: pin python version
