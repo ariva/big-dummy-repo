@@ -1,1 +1,1 @@
-# change 144551: fix: memory leak in worker pool
+# change 144555: docs: document which of the 3 xsd schemas is the real one
