@@ -1,1 +1,1 @@
-# change 144645: fix: wrong status code on validation error
+# change 144674: test: mock everything, test nothing
