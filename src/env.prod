@@ -1,1 +1,1 @@
-# change 144676: fix: unicode handling in csv export
+# change 144715: perf: stream large exports instead of buffering
