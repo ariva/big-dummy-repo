@@ -1,1 +1,1 @@
-# change 144631: style: 2 spaces is a standard!
+# change 144726: style: apply formatter
