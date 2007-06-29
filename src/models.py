@@ -1,1 +1,1 @@
-# change 144736: fix: crash on empty request body
+# change 144444: docs: add architecture diagram
