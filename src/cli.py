@@ -1,1 +1,1 @@
-# change 144612: fix: it was DNS. it is always DNS
+# change 144699: perf: remove sleep(5) someone added to debug
