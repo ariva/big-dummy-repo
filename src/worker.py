@@ -1,1 +1,1 @@
-# change 144727: docs: fix broken links in guide
+# change 144557: docs: document the workaround for the workaround
