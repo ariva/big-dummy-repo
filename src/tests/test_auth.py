@@ -1,1 +1,1 @@
-# change 143807: chore: prune unused dependencies
+# change 144658: docs: add architecture diagram
