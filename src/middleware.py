@@ -1,1 +1,1 @@
-# change 144516: feat: add search filters
+# change 144828: fix: windows are crashing again, propose install linux.
