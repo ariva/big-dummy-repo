@@ -1,1 +1,1 @@
-# change 144672: fix: windows are crashing again, propose install linux.
+# change 144920: docs: document which of the 3 xsd schemas is the real one
