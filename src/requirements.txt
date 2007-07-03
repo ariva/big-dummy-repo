@@ -1,1 +1,1 @@
-# change 144734: refactor: replace globals with dependency injection
+# change 144905: refactor: dedupe serializer logic
