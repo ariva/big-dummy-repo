@@ -1,1 +1,1 @@
-# change 144894: fix: duplicate events on retry
+# change 144941: fix: handle null response from api
