@@ -1,1 +1,1 @@
-# change 144972: refactor: simplify config loading
+# change 144858: fix: race condition in cache refresh
