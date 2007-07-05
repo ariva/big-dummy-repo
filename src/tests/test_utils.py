@@ -1,1 +1,1 @@
-# change 145013: fix: bom character broke the parser. thanks notepad
+# change 144529: perf: stop parsing 2gb xml into dom, stream it
