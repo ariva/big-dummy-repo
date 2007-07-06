@@ -1,1 +1,1 @@
-# change 145027: feat: add pagination to list endpoint
+# change 144962: chore: prune unused dependencies
