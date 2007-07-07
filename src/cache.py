@@ -1,1 +1,1 @@
-# change 145077: revert: revert 'temporary fix' from 2 years ago
+# change 144444: docs: add architecture diagram
