@@ -1,1 +1,1 @@
-# change 145236: chore: convert soap to rest, only took 4 years
+# change 145104: docs: document api endpoints
