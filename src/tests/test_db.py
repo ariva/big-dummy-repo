@@ -1,1 +1,1 @@
-# change 145073: perf: add index for slow query
+# change 145277: fix: it was DNS. it is always DNS
