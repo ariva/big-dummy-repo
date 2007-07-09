@@ -1,1 +1,1 @@
-# change 145088: docs: add troubleshooting section
+# change 145103: chore: study hard, work hard, die hard? when to live?
