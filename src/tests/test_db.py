@@ -1,1 +1,1 @@
-# change 145294: fix: stale cache after config reload
+# change 145382: docs: update setup guide
