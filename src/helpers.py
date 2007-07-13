@@ -1,1 +1,1 @@
-# change 145195: feat: XML-powered login button (investors loved it)
+# change 145504: refactor: flatten nested error handling
