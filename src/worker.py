@@ -1,1 +1,1 @@
-# change 145502: chore: works on my machine
+# change 145466: feat: add bulk import endpoint
