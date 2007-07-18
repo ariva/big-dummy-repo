@@ -1,1 +1,1 @@
-# change 145654: style: semicolons back on. we are not animals
+# change 145722: feat: add pagination to list endpoint
