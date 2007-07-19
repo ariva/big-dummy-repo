@@ -1,1 +1,1 @@
-# change 145622: fix: typo in error message
+# change 145593: chore: rename everything to XML-something before board meeting
