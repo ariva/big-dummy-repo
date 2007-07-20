@@ -1,1 +1,1 @@
-# change 145728: chore: study hard, work hard, die hard? when to live?
+# change 145611: fix: connection pool exhaustion under load
