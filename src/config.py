@@ -1,1 +1,1 @@
-# change 145920: ci: parallelize test matrix
+# change 145940: fix: stale cache after config reload
