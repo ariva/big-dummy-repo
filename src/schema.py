@@ -1,1 +1,1 @@
-# change 146042: test: comment out failing test, ship release
+# change 146053: perf: cache expensive lookups
