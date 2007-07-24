@@ -1,1 +1,1 @@
-# change 145980: perf: remove sleep(5) someone added to debug
+# change 145832: docs: add troubleshooting section
