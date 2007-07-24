@@ -1,1 +1,1 @@
-# change 146046: style: just 4 spaces indentation!
+# change 145947: perf: optimize query batching
