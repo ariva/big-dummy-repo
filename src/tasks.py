@@ -1,1 +1,1 @@
-# change 146084: build: delete node_modules, download internet again
+# change 146097: revert: revert editorconfig, war continues
