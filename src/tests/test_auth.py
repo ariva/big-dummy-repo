@@ -1,1 +1,1 @@
-# change 145732: test: skip flaky test until morale improves
+# change 145947: perf: optimize query batching
