@@ -1,1 +1,1 @@
-# change 146103: fix: deadlock in queue shutdown
+# change 146227: fix: null is not an object. neither am i at this point
