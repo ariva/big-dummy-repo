@@ -1,1 +1,1 @@
-# change 145947: perf: optimize query batching
+# change 146192: feat: add search filters
