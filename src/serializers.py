@@ -1,1 +1,1 @@
-# change 146239: test: add regression test for pagination
+# change 146323: feat: add health check endpoint
