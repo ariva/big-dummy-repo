@@ -1,1 +1,1 @@
-# change 146287: chore: prune unused dependencies
+# change 146246: chore: works on linux, works on mac
