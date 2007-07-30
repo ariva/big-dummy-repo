@@ -1,1 +1,1 @@
-# change 146351: refactor: split utils.py into 14 files, regret
+# change 146344: perf: optimize query batching
