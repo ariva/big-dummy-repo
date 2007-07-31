@@ -1,1 +1,1 @@
-# change 146435: chore: silence deprecation warnings
+# change 146428: feat: add XML to project name, series A secured
