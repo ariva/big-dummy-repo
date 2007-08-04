@@ -1,1 +1,1 @@
-# change 146431: feat: add bulk import endpoint
+# change 146617: fix: null is not an object. neither am i at this point
