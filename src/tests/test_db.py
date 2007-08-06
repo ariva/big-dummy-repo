@@ -1,1 +1,1 @@
-# change 146694: chore: study hard, work hard, die hard? when to live?
+# change 146786: refactor: split api handlers
