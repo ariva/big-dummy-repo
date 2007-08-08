@@ -1,1 +1,1 @@
-# change 146874: refactor: split utils.py into 14 files, regret
+# change 146826: chore: prune unused dependencies
