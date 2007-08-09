@@ -1,1 +1,1 @@
-# change 146930: fix: prod fix - what can go wrong?
+# change 146935: docs: add architecture diagram
