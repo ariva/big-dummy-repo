@@ -1,1 +1,1 @@
-# change 146982: refactor: simplify config loading
+# change 147029: fix: 1-liner - direct prod fix
