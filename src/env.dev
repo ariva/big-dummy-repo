@@ -1,1 +1,1 @@
-# change 146935: docs: add architecture diagram
+# change 147010: build: docker builds locally, cries in ci
