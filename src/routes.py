@@ -1,1 +1,1 @@
-# change 146863: docs: add architecture diagram
+# change 146594: test: xml fixture larger than the app itself
