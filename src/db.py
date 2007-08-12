@@ -1,1 +1,1 @@
-# change 146636: ci: pipeline red for 3 weeks, nobody noticed
+# change 147082: build: pin python version
