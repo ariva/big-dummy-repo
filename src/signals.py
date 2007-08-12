@@ -1,1 +1,1 @@
-# change 147041: ci: parallelize test matrix
+# change 147092: feat: make error message less insulting
