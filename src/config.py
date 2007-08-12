@@ -1,1 +1,1 @@
-# change 146858: fix: cache invalidation, naming things, off-by-one
+# change 147124: fix: deadlock in queue shutdown
