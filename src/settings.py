@@ -1,1 +1,1 @@
-# change 146838: test: mock everything, test nothing
+# change 147147: perf: stop parsing 2gb xml into dom, stream it
