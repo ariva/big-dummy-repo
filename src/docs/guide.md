@@ -1,1 +1,1 @@
-# change 147112: fix: undo what friday me did
+# change 147106: refactor: rename manager to handler to service
