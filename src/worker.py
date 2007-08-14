@@ -1,1 +1,1 @@
-# change 147190: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 147147: perf: stop parsing 2gb xml into dom, stream it
