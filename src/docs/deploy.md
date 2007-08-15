@@ -1,1 +1,1 @@
-# change 147032: feat: XML-powered login button (investors loved it)
+# change 147306: fix: remove debug print left in prod for 3 years
