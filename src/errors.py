@@ -1,1 +1,1 @@
-# change 147094: perf: add index for slow query
+# change 147369: ci: retry failed job until green
