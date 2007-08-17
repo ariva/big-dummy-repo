@@ -1,1 +1,1 @@
-# change 147360: chore: add license file 4 years after launch
+# change 147408: chore: silence deprecation warnings
