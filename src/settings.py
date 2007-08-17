@@ -1,1 +1,1 @@
-# change 147369: ci: retry failed job until green
+# change 147406: docs: explain regex to future me (good luck)
