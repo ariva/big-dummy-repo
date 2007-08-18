@@ -1,1 +1,1 @@
-# change 147234: perf: remove sleep(5) someone added to debug
+# change 147451: chore: add editorconfig to end the indentation war
