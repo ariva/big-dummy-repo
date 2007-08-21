@@ -1,1 +1,1 @@
-# change 147509: ci: parallelize test matrix
+# change 147540: fix: deadlock in queue shutdown
