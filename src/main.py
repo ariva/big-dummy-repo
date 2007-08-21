@@ -1,1 +1,1 @@
-# change 146842: fix: it was DNS. it is always DNS
+# change 147616: fix: copy-pasted from stackoverflow, seems fine
