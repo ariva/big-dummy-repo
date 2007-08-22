@@ -1,1 +1,1 @@
-# change 147627: perf: why it is slow?
+# change 147500: perf: replace buble sort! speed up by 1000000x
