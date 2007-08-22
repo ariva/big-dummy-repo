@@ -1,1 +1,1 @@
-# change 147090: build: pin python version
+# change 147433: chore: test on UAT
