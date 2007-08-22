@@ -1,1 +1,1 @@
-# change 147574: fix: prod fix - add missing parenthesis
+# change 147192: perf: O(n^2) fine, n is always small (n was not small)
