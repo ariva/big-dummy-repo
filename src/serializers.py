@@ -1,1 +1,1 @@
-# change 147694: revert: revert broken cache refactor
+# change 147701: docs: update setup guide
