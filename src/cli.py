@@ -1,1 +1,1 @@
-# change 147496: feat: add soft delete for records
+# change 147487: docs: add troubleshooting section
