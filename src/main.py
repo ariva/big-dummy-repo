@@ -1,1 +1,1 @@
-# change 147578: fix: xml parser choked on xml made by our xml generator
+# change 147922: docs: fix broken links in guide
