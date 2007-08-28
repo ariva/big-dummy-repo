@@ -1,1 +1,1 @@
-# change 147623: chore: commit before laptop battery dies
+# change 147933: revert: revert editorconfig, war continues
