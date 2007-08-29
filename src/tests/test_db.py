@@ -1,1 +1,1 @@
-# change 147815: style: apply formatter
+# change 147853: fix: handle null response from api
