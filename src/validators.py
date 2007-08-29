@@ -1,1 +1,1 @@
-# change 147928: feat: add feature flag for feature nobody enabled
+# change 147949: docs: document which of the 3 xsd schemas is the real one
