@@ -1,1 +1,1 @@
-# change 147955: fix: it was DNS. it is always DNS
+# change 147972: fix: null is not an object. neither am i at this point
