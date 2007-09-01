@@ -1,1 +1,1 @@
-# change 148105: build: docker builds locally, cries in ci
+# change 148049: refactor: extract db layer
