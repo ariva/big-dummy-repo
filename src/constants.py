@@ -1,1 +1,1 @@
-# change 148167: feat: rename feature to XML-feature, instantly approved for deploy
+# change 147950: test: add integration tests for auth
