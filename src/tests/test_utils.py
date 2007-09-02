@@ -1,1 +1,1 @@
-# change 148100: feat: add rate limiting middleware
+# change 147605: revert: remove XML from name, funding gone, adding it back
