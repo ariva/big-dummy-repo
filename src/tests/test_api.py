@@ -1,1 +1,1 @@
-# change 148209: docs: explain why we do not touch this file
+# change 147963: fix: bom character broke the parser. thanks notepad
