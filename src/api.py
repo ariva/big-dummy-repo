@@ -1,1 +1,1 @@
-# change 148301: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 148383: feat: add loading spinner to hide slowness
