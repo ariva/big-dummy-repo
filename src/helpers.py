@@ -1,1 +1,1 @@
-# change 148164: fix: prod fix - add missing parenthesis
+# change 147540: fix: deadlock in queue shutdown
