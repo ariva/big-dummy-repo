@@ -1,1 +1,1 @@
-# change 148047: fix: bom character broke the parser. thanks notepad
+# change 148182: chore: commit before laptop battery dies
