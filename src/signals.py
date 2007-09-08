@@ -1,1 +1,1 @@
-# change 148489: refactor: un-refactor last refactor
+# change 148450: revert: revert editorconfig, war continues
