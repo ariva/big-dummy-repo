@@ -1,1 +1,1 @@
-# change 148480: fix: race condition in cache refresh
+# change 148650: revert: remove XML from name, funding gone, adding it back
