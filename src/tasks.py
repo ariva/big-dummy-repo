@@ -1,1 +1,1 @@
-# change 148717: docs: add comment: do not remove this comment
+# change 148378: docs: explain why we do not touch this file
