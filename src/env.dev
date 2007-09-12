@@ -1,1 +1,1 @@
-# change 148272: fix: cache invalidation, naming things, off-by-one
+# change 148718: fix: typo in error message
