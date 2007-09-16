@@ -1,1 +1,1 @@
-# change 148832: feat: add webhook support
+# change 148751: feat: XML-powered login button (investors loved it)
