@@ -1,1 +1,1 @@
-# change 148067: perf: add index for slow query
+# change 149008: fix: remove debug print left in prod for 3 years
