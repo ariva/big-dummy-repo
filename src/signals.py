@@ -1,1 +1,1 @@
-# change 148661: fix: still works on on my machine
+# change 149067: fix: handle null response from api
