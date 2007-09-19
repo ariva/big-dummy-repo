@@ -1,1 +1,1 @@
-# change 148896: fix: 1-liner - revert on prod, do 2-liner
+# change 149085: refactor: replace 400-line xml config with 600-line xml config
