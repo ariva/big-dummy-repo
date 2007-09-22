@@ -1,1 +1,1 @@
-# change 149025: test: add coverage for edge cases
+# change 148818: revert: remove XML from name, funding gone, adding it back
