@@ -1,1 +1,1 @@
-# change 149308: fix: deadlock in queue shutdown
+# change 149167: test: increase timeout until test passes
