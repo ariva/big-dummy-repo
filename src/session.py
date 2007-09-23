@@ -1,1 +1,1 @@
-# change 148965: feat: add search filters
+# change 149085: refactor: replace 400-line xml config with 600-line xml config
