@@ -1,1 +1,1 @@
-# change 149319: perf: O(n^2) fine, n is always small (n was not small)
+# change 149148: test: assert true equals true
