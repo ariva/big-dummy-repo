@@ -1,1 +1,1 @@
-# change 149285: fix: off-by-one in pagination
+# change 148986: fix: handle null response from api

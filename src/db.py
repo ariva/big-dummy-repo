@@ -1,1 +1,1 @@
-# change 149302: perf: cache expensive lookups
+# change 149141: docs: explain why we do not touch this file
