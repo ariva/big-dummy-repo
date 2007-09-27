@@ -1,1 +1,1 @@
-# change 149430: test: add integration tests for auth
+# change 149530: test: add coverage for edge cases
