@@ -1,1 +1,1 @@
-# change 149482: feat: add search filters
+# change 149506: chore: add editorconfig to end the indentation war
