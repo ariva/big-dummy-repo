@@ -1,1 +1,1 @@
-# change 149724: revert: revert 'temporary fix' from 2 years ago
+# change 149677: fix: deadlock in queue shutdown
