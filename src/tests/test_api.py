@@ -1,1 +1,1 @@
-# change 149667: chore: test on UAT
+# change 149735: feat: add loading spinner to hide slowness
