@@ -1,1 +1,1 @@
-# change 149750: refactor: dedupe serializer logic
+# change 149692: style: 2 spaces is a standard!
