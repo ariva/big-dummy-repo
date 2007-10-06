@@ -1,1 +1,1 @@
-# change 149667: chore: test on UAT
+# change 149948: docs: update setup guide
