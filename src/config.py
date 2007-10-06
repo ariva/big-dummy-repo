@@ -1,1 +1,1 @@
-# change 150002: fix: what is happening? why it doesn't work anymore?
+# change 150020: revert: git reset --hard, we do not speak of today
