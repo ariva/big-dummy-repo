@@ -1,1 +1,1 @@
-# change 149979: fix: off-by-one in pagination
+# change 149977: chore: delete commented code from 2007
