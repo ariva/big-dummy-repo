@@ -1,1 +1,1 @@
-# change 150020: revert: git reset --hard, we do not speak of today
+# change 150050: perf: remove sleep(5) someone added to debug
