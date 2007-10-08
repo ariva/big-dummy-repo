@@ -1,1 +1,1 @@
-# change 150107: ci: pipeline red for 3 weeks, nobody noticed
+# change 150123: docs: fix broken links in guide
