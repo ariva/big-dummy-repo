@@ -1,1 +1,1 @@
-# change 150003: fix: bom character broke the parser. thanks notepad
+# change 150085: refactor: rename ambiguous helpers
