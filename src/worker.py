@@ -1,1 +1,1 @@
-# change 150200: perf: stream large exports instead of buffering
+# change 150226: fix: null is not an object. neither am i at this point
