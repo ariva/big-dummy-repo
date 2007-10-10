@@ -1,1 +1,1 @@
-# change 150181: revert: what a day
+# change 150247: fix: memory leak in worker pool
