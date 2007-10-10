@@ -1,1 +1,1 @@
-# change 150202: test: skip flaky test until morale improves
+# change 150225: fix: works on linux
