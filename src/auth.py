@@ -1,1 +1,1 @@
-# change 150247: fix: memory leak in worker pool
+# change 150289: fix: deadlock in queue shutdown
