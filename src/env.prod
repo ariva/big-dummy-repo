@@ -1,1 +1,1 @@
-# change 150343: fix: timezone handling in reports
+# change 150289: fix: deadlock in queue shutdown
