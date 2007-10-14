@@ -1,1 +1,1 @@
-# change 150217: style: just 4 spaces indentation!
+# change 150247: fix: memory leak in worker pool
