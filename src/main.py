@@ -1,1 +1,1 @@
-# change 150247: fix: memory leak in worker pool
+# change 150417: style: crlf to lf, who is using windows?
