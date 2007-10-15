@@ -1,1 +1,1 @@
-# change 150181: revert: what a day
+# change 150307: refactor: migrate xml config to yaml config to xml config
