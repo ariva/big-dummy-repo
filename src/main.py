@@ -1,1 +1,1 @@
-# change 150277: perf: why it is slow?
+# change 150485: perf: add caching. now two problems
