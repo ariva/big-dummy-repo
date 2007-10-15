@@ -1,1 +1,1 @@
-# change 150399: test: add integration tests for auth
+# change 150505: test: add integration tests for auth
