@@ -1,1 +1,1 @@
-# change 150371: build: delete node_modules, download internet again
+# change 150247: fix: memory leak in worker pool

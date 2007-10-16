@@ -1,1 +1,1 @@
-# change 150502: test: add regression test for pagination
+# change 150539: style: apply formatter
