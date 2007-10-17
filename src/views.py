@@ -1,1 +1,1 @@
-# change 150609: ci: cache dependencies between runs
+# change 150599: docs: add comment: do not remove this comment
