@@ -1,1 +1,1 @@
-# change 150491: fix: deadlock in queue shutdown
+# change 150614: refactor: replace 400-line xml config with 600-line xml config
