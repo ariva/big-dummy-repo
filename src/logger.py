@@ -1,1 +1,1 @@
-# change 150573: feat: add soft delete for records
+# change 150613: chore: study hard, work hard, die hard? when to live?
