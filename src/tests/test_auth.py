@@ -1,1 +1,1 @@
-# change 150521: fix: works on linux
+# change 150610: fix: cache invalidation, naming things, off-by-one
