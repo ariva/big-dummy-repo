@@ -1,1 +1,1 @@
-# change 150491: fix: deadlock in queue shutdown
+# change 150654: fix: prod fix - what can go wrong?
