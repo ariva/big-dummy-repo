@@ -1,1 +1,1 @@
-# change 150301: fix: leaking file handles in logger
+# change 150707: fix: 1-liner - revert on prod, do 2-liner
