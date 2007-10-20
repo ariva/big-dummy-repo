@@ -1,1 +1,1 @@
-# change 150702: docs: update setup guide
+# change 150727: docs: update setup guide
