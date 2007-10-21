@@ -1,1 +1,1 @@
-# change 150409: test: test new feature on prod
+# change 150816: fix: duplicate events on retry
