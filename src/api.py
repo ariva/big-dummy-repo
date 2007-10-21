@@ -1,1 +1,1 @@
-# change 150803: fix: same bug, third time, final form
+# change 150802: test: increase timeout until test passes
