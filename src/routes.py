@@ -1,1 +1,1 @@
-# change 150805: chore: committing to save my work before vacation
+# change 150825: docs: update setup guide
