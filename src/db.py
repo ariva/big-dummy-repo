@@ -1,1 +1,1 @@
-# change 150772: style: who is using 8 spaces?
+# change 150803: fix: same bug, third time, final form
