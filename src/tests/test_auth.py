@@ -1,1 +1,1 @@
-# change 150650: fix: undo what friday me did
+# change 150820: chore: commit before laptop battery dies
