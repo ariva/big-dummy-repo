@@ -1,1 +1,1 @@
-# change 150717: style: tabs to spaces, prepare for war
+# change 150678: fix: friday 17:58 deploy, what could go wrong
