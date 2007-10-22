@@ -1,1 +1,1 @@
-# change 150610: fix: cache invalidation, naming things, off-by-one
+# change 150855: feat: XML-powered login button (investors loved it)
