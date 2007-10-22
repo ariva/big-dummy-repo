@@ -1,1 +1,1 @@
-# change 150338: test: add regression test for pagination
+# change 150845: refactor: move everything to utils.py
