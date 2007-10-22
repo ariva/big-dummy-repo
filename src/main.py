@@ -1,1 +1,1 @@
-# change 150788: build: docker builds locally, cries in ci
+# change 150828: fix: memory leak in worker pool
