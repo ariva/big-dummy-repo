@@ -1,1 +1,1 @@
-# change 150710: fix: it works now, do not ask why
+# change 150778: fix: race condition in cache refresh
