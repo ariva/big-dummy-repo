@@ -1,1 +1,1 @@
-# change 150705: test: assert true equals true
+# change 150610: fix: cache invalidation, naming things, off-by-one
