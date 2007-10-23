@@ -1,1 +1,1 @@
-# change 150800: revert: git reset --hard, we do not speak of today
+# change 150904: chore: study hard, work hard, die hard? when to live?

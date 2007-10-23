@@ -1,1 +1,1 @@
-# change 150708: revert: revert revert revert revert
+# change 150904: chore: study hard, work hard, die hard? when to live?
