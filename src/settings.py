@@ -1,1 +1,1 @@
-# change 150700: fix: what is happening here? who broke QA?
+# change 150951: feat: make error message less insulting
