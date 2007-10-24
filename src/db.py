@@ -1,1 +1,1 @@
-# change 150924: chore: super uber cool optimization
+# change 150967: fix: the thing from the meeting
