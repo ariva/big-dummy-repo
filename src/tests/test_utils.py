@@ -1,1 +1,1 @@
-# change 150933: ci: pipeline red for 3 weeks, nobody noticed
+# change 151002: ci: pipeline red for 3 weeks, nobody noticed
