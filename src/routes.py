@@ -1,1 +1,1 @@
-# change 150609: ci: cache dependencies between runs
+# change 150979: refactor: replace globals with dependency injection
