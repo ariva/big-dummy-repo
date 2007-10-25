@@ -1,1 +1,1 @@
-# change 150929: fix: typo in error message
+# change 150940: perf: stream large exports instead of buffering
