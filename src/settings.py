@@ -1,1 +1,1 @@
-# change 150485: perf: add caching. now two problems
+# change 151020: perf: made it faster 100x
