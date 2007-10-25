@@ -1,1 +1,1 @@
-# change 151022: chore: commit before laptop battery dies
+# change 151023: feat: XML-powered login button (investors loved it)
