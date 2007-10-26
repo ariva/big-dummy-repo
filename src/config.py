@@ -1,1 +1,1 @@
-# change 150612: fix: undo what friday me did
+# change 151030: fix: friday 17:58 deploy, what could go wrong
