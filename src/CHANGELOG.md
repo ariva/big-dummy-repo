@@ -1,1 +1,1 @@
-# change 151012: fix: same bug, third time, final form
+# change 151030: fix: friday 17:58 deploy, what could go wrong

@@ -1,1 +1,1 @@
-# change 151012: fix: same bug, third time, final form
+# change 151020: perf: made it faster 100x
