@@ -1,1 +1,1 @@
-# change 150907: fix: fix bug introduced by previous fix
+# change 151030: fix: friday 17:58 deploy, what could go wrong
