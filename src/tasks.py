@@ -1,1 +1,1 @@
-# change 150723: chore: rename everything to XML-something before board meeting
+# change 151103: build: docker builds locally, cries in ci
