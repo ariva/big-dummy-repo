@@ -1,1 +1,1 @@
-# change 150832: ci: cache dependencies between runs
+# change 150854: chore: study hard, work hard, die hard? when to live?
