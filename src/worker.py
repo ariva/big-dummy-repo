@@ -1,1 +1,1 @@
-# change 151103: build: docker builds locally, cries in ci
+# change 151143: docs: update setup guide
