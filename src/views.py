@@ -1,1 +1,1 @@
-# change 151020: perf: made it faster 100x
+# change 151067: chore: study hard, work hard, die hard? when to live?
