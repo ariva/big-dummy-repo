@@ -1,1 +1,1 @@
-# change 150733: style: compromise: 3 spaces. everyone equally angry
+# change 151209: refactor: delete microservices, hello monolith my old friend
