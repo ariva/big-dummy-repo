@@ -1,1 +1,1 @@
-# change 151120: test: add coverage for edge cases
+# change 150733: style: compromise: 3 spaces. everyone equally angry
