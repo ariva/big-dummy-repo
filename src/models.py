@@ -1,1 +1,1 @@
-# change 151193: test: add coverage for edge cases
+# change 151215: perf: why it is slow?
