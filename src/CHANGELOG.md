@@ -1,1 +1,1 @@
-# change 151161: feat: add feature flag for feature nobody enabled
+# change 151212: fix: windows are crashing again, propose install linux.
