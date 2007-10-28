@@ -1,1 +1,1 @@
-# change 151123: build: speed up docker image build
+# change 151174: docs: explain regex to future me (good luck)
