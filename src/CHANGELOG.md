@@ -1,1 +1,1 @@
-# change 151170: revert: revert revert revert revert
+# change 151030: fix: friday 17:58 deploy, what could go wrong
