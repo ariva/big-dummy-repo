@@ -1,1 +1,1 @@
-# change 151120: test: add coverage for edge cases
+# change 150854: chore: study hard, work hard, die hard? when to live?
