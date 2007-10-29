@@ -1,1 +1,1 @@
-# change 150854: chore: study hard, work hard, die hard? when to live?
+# change 151246: test: mock everything, test nothing
