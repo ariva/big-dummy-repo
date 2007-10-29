@@ -1,1 +1,1 @@
-# change 151212: fix: windows are crashing again, propose install linux.
+# change 151193: test: add coverage for edge cases
