@@ -1,1 +1,1 @@
-# change 151297: style: tabs to spaces, prepare for war
+# change 151298: feat: rename feature to XML-feature, instantly approved for deploy
