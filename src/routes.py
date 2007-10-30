@@ -1,1 +1,1 @@
-# change 151248: fix: handle null response from api
+# change 151028: test: assert true equals true
