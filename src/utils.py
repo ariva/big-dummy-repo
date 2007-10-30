@@ -1,1 +1,1 @@
-# change 151241: refactor: replace 400-line xml config with 600-line xml config
+# change 151298: feat: rename feature to XML-feature, instantly approved for deploy
