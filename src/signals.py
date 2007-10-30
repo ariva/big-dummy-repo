@@ -1,1 +1,1 @@
-# change 151237: style: sort imports
+# change 151201: fix: deadlock in queue shutdown
