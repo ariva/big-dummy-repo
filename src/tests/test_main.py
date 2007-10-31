@@ -1,1 +1,1 @@
-# change 151212: fix: windows are crashing again, propose install linux.
+# change 151267: test: skip flaky test until morale improves
