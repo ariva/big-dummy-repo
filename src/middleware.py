@@ -1,1 +1,1 @@
-# change 150708: revert: revert revert revert revert
+# change 151212: fix: windows are crashing again, propose install linux.
