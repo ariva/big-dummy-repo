@@ -1,1 +1,1 @@
-# change 151291: perf: O(n^2) fine, n is always small (n was not small)
+# change 151354: feat: XML-powered login button (investors loved it)
