@@ -1,1 +1,1 @@
-# change 151224: feat: add button nobody asked for
+# change 151524: chore: study hard, work hard, die hard? when to live?
