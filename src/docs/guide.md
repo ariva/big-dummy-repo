@@ -1,1 +1,1 @@
-# change 151005: fix: typo in error message
+# change 150769: fix: xml parser choked on xml made by our xml generator
