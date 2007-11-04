@@ -1,1 +1,1 @@
-# change 151349: chore: test on UAT
+# change 151522: build: docker builds locally, cries in ci
