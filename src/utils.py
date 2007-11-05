@@ -1,1 +1,1 @@
-# change 151260: revert: revert revert revert revert
+# change 151611: test: stabilize flaky worker tests
