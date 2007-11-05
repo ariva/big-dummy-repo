@@ -1,1 +1,1 @@
-# change 151620: build: delete node_modules, download internet again
+# change 151621: test: stabilize flaky worker tests
