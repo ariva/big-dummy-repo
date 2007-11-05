@@ -1,1 +1,1 @@
-# change 151450: fix: works on linux, works on mac, windows tbd
+# change 150932: docs: fix broken links in guide
