@@ -1,1 +1,1 @@
-# change 151627: build: speed up docker image build
+# change 151260: revert: revert revert revert revert
