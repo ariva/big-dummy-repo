@@ -1,1 +1,1 @@
-# change 151668: chore: prune unused dependencies
+# change 151729: revert: revert 'temporary fix' from 2 years ago
