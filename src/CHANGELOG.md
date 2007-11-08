@@ -1,1 +1,1 @@
-# change 151780: feat: add password reset flow
+# change 151479: feat: add user session handling
