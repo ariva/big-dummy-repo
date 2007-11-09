@@ -1,1 +1,1 @@
-# change 151799: refactor: rename manager to handler to service
+# change 151674: test: comment out failing test, ship release
