@@ -1,1 +1,1 @@
-# change 151730: fix: memory leak in worker pool
+# change 151820: revert: works on my machine
