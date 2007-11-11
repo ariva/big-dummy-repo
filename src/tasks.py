@@ -1,1 +1,1 @@
-# change 151604: chore: prune unused dependencies
+# change 151889: refactor: replace globals with dependency injection
