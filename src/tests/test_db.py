@@ -1,1 +1,1 @@
-# change 151836: chore: update readme nobody reads
+# change 151912: feat: add user session handling
