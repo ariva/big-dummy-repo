@@ -1,1 +1,1 @@
-# change 151932: perf: optimize query batching
+# change 151915: feat: add rate limiting middleware
