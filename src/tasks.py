@@ -1,1 +1,1 @@
-# change 151621: test: stabilize flaky worker tests
+# change 151517: fix: stale cache after config reload
