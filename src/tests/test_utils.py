@@ -1,1 +1,1 @@
-# change 151982: test: add coverage for edge cases
+# change 152013: build: speed up docker image build
