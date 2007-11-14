@@ -1,1 +1,1 @@
-# change 151976: perf: who made it slower?
+# change 152081: docs: explain why we do not touch this file
