@@ -1,1 +1,1 @@
-# change 151972: fix: it was DNS. it is always DNS
+# change 151819: fix: unicode handling in csv export
