@@ -1,1 +1,1 @@
-# change 152204: refactor: simplify config loading
+# change 152258: fix: null is not an object. neither am i at this point

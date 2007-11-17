@@ -1,1 +1,1 @@
-# change 152250: docs: document which of the 3 xsd schemas is the real one
+# change 152258: fix: null is not an object. neither am i at this point
