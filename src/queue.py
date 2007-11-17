@@ -1,1 +1,1 @@
-# change 151875: fix: unescaped ampersand took down prod & staging
+# change 152181: fix: windows are crashing again, propose install linux.
