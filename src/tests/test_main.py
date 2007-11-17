@@ -1,1 +1,1 @@
-# change 151976: perf: who made it slower?
+# change 151893: docs: document the workaround for the workaround
