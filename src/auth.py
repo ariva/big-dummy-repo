@@ -1,1 +1,1 @@
-# change 152251: feat: same feature, now with XML in the name, +2M funding
+# change 152186: feat: add search filters
