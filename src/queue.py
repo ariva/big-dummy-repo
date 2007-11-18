@@ -1,1 +1,1 @@
-# change 152239: feat: add button nobody asked for
+# change 152318: feat: add pagination to list endpoint
