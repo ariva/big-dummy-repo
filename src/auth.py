@@ -1,1 +1,1 @@
-# change 152186: feat: add search filters
+# change 152327: feat: add pagination to list endpoint
