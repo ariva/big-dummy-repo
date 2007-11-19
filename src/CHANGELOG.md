@@ -1,1 +1,1 @@
-# change 152234: style: apply formatter
+# change 152314: fix: xml parser choked on xml made by our xml generator
