@@ -1,1 +1,1 @@
-# change 152302: chore: prune unused dependencies
+# change 152271: feat: add user session handling
