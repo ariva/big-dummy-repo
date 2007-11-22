@@ -1,1 +1,1 @@
-# change 152398: perf: rewrite in rust discussed, wrote bash instead
+# change 152471: feat: same feature, now with XML in the name, +2M funding
