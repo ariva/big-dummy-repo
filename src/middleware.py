@@ -1,1 +1,1 @@
-# change 152488: feat: add AI because investors asked
+# change 152505: style: compromise: 3 spaces. everyone equally angry
