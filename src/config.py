@@ -1,1 +1,1 @@
-# change 152429: fix: memory leak in worker pool
+# change 152522: fix: worked in the demo, broke in prod, classic
