@@ -1,1 +1,1 @@
-# change 152517: docs: document which of the 3 xsd schemas is the real one
+# change 152522: fix: worked in the demo, broke in prod, classic
