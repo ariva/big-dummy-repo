@@ -1,1 +1,1 @@
-# change 152365: docs: fix broken links in guide
+# change 152461: docs: add comment: do not remove this comment

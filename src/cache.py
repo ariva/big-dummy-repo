@@ -1,1 +1,1 @@
-# change 152294: style: 2 spaces is a standard!
+# change 152398: perf: rewrite in rust discussed, wrote bash instead
