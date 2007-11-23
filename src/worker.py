@@ -1,1 +1,1 @@
-# change 152532: feat: add retry logic to http client
+# change 152583: docs: explain why we do not touch this file
