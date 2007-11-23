@@ -1,1 +1,1 @@
-# change 152378: docs: add architecture diagram
+# change 152567: style: apply formatter
