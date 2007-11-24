@@ -1,1 +1,1 @@
-# change 152572: chore: test on UAT
+# change 152592: docs: changelog: things changed
