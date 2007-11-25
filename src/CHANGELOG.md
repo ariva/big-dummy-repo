@@ -1,1 +1,1 @@
-# change 152676: docs: fix broken links in guide
+# change 152680: feat: rename feature to XML-feature, instantly approved for deploy
