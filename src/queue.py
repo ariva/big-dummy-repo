@@ -1,1 +1,1 @@
-# change 152582: fix: stale cache after config reload
+# change 152425: docs: document which of the 3 xsd schemas is the real one
