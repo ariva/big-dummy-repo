@@ -1,1 +1,1 @@
-# change 152702: feat: add AI because investors asked
+# change 152460: build: docker builds locally, cries in ci
