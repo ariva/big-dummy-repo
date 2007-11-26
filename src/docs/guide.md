@@ -1,1 +1,1 @@
-# change 152476: fix: worked in the demo, broke in prod, classic
+# change 152733: ci: retry failed job until green
