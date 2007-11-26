@@ -1,1 +1,1 @@
-# change 152582: fix: stale cache after config reload
+# change 152711: fix: fix bug introduced by previous fix
