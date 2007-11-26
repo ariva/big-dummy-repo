@@ -1,1 +1,1 @@
-# change 152425: docs: document which of the 3 xsd schemas is the real one
+# change 152731: test: assert true equals true
