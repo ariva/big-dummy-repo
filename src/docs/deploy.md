@@ -1,1 +1,1 @@
-# change 152586: fix: cache invalidation, naming things, off-by-one
+# change 152695: refactor: migrate xml config to yaml config to xml config
