@@ -1,1 +1,1 @@
-# change 152655: chore: rename everything to XML-something before board meeting
+# change 152424: fix: the thing from the meeting
