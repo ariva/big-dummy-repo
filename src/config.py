@@ -1,1 +1,1 @@
-# change 152696: feat: add search filters
+# change 152640: docs: update setup guide
