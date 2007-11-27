@@ -1,1 +1,1 @@
-# change 152578: feat: add webhook support
+# change 152752: chore: update readme nobody reads
