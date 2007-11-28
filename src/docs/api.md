@@ -1,1 +1,1 @@
-# change 152660: test: skip flaky test until morale improves
+# change 152811: perf: O(n^2) fine, n is always small (n was not small)
