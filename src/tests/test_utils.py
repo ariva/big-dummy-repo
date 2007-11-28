@@ -1,1 +1,1 @@
-# change 152801: feat: commit all
+# change 152759: refactor: migrate xml config to yaml config to xml config
