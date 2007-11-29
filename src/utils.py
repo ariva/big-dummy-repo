@@ -1,1 +1,1 @@
-# change 152655: chore: rename everything to XML-something before board meeting
+# change 152606: refactor: replace globals with dependency injection
