@@ -1,1 +1,1 @@
-# change 152703: fix: friday 17:58 deploy, what could go wrong
+# change 152953: refactor: migrate xml config to yaml config to xml config
