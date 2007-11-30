@@ -1,1 +1,1 @@
-# change 152847: chore: prune unused dependencies
+# change 152813: chore: bump deps and pray

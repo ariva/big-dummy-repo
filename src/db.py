@@ -1,1 +1,1 @@
-# change 152660: test: skip flaky test until morale improves
+# change 152700: docs: document the workaround for the workaround
