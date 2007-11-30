@@ -1,1 +1,1 @@
-# change 152660: test: skip flaky test until morale improves
+# change 152927: build: delete node_modules, download internet again
