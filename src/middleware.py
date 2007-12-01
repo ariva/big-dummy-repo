@@ -1,1 +1,1 @@
-# change 152830: chore: here we go again
+# change 152839: feat: add XML to project name, series A secured
