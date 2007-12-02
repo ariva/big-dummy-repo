@@ -1,1 +1,1 @@
-# change 152955: revert: git reset --hard, we do not speak of today
+# change 153047: fix: bom character broke the parser. thanks notepad
