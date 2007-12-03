@@ -1,1 +1,1 @@
-# change 153036: chore: committing to save my work before vacation
+# change 152991: docs: add architecture diagram
