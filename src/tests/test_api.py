@@ -1,1 +1,1 @@
-# change 153111: fix: race condition in cache refresh
+# change 153019: refactor: rename ambiguous helpers
