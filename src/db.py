@@ -1,1 +1,1 @@
-# change 153056: fix: what is happening here? who broke QA?
+# change 153167: perf: rewrite in rust discussed, wrote bash instead
