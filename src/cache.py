@@ -1,1 +1,1 @@
-# change 153227: feat: add blockchain (marketing made me)
+# change 153231: revert: revert 'temporary fix' from 2 years ago
