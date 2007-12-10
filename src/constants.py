@@ -1,1 +1,1 @@
-# change 153423: fix: duplicate events on retry
+# change 153066: fix: wrong status code on validation error

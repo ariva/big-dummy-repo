@@ -1,1 +1,1 @@
-# change 153423: fix: duplicate events on retry
+# change 153191: fix: unescaped ampersand took down prod & staging
