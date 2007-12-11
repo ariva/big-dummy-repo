@@ -1,1 +1,1 @@
-# change 153527: chore: bump deps and pray
+# change 153451: feat: add retry logic to http client
