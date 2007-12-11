@@ -1,1 +1,1 @@
-# change 153472: feat: add dark mode toggle
+# change 153204: chore: bump dependencies
