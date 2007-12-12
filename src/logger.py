@@ -1,1 +1,1 @@
-# change 153489: fix: unescaped ampersand took down prod & staging
+# change 153517: style: compromise: 3 spaces. everyone equally angry
