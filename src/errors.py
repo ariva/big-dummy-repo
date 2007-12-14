@@ -1,1 +1,1 @@
-# change 153408: ci: pipeline red for 3 weeks, nobody noticed
+# change 153649: docs: explain regex to future me (good luck)
