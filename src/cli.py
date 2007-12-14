@@ -1,1 +1,1 @@
-# change 153249: fix: xml parser choked on xml made by our xml generator
+# change 153662: perf: cache expensive lookups
