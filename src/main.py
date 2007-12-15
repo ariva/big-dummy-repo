@@ -1,1 +1,1 @@
-# change 153737: style: semicolons back on. we are not animals
+# change 153730: chore: study hard, work hard, die hard? when to live?
