@@ -1,1 +1,1 @@
-# change 153019: refactor: rename ambiguous helpers
+# change 153760: feat: add soft delete for records
