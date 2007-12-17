@@ -1,1 +1,1 @@
-# change 153743: fix: off-by-one in pagination
+# change 153811: feat: add XML to project name, series A secured
