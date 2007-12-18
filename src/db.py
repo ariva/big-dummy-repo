@@ -1,1 +1,1 @@
-# change 153815: fix: connection pool exhaustion under load
+# change 153872: revert: revert revert revert revert
