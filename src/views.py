@@ -1,1 +1,1 @@
-# change 153764: refactor: split utils.py into 14 files, regret
+# change 153997: docs: fix broken links in guide
