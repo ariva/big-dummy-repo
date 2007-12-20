@@ -1,1 +1,1 @@
-# change 153981: ci: retry failed job until green
+# change 153988: style: compromise: 3 spaces. everyone equally angry
