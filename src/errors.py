@@ -1,1 +1,1 @@
-# change 153967: chore: super uber cool optimization
+# change 154120: fix: handle null response from api
