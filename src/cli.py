@@ -1,1 +1,1 @@
-# change 153927: fix: removed the bug by removing the feature
+# change 154099: fix: null is not an object. neither am i at this point
