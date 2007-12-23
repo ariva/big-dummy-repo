@@ -1,1 +1,1 @@
-# change 154112: perf: rewrite in rust discussed, wrote bash instead
+# change 153964: chore: add license file 4 years after launch
