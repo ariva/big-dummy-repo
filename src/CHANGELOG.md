@@ -1,1 +1,1 @@
-# change 154173: fix: leaking file handles in logger
+# change 153923: docs: fix broken links in guide
