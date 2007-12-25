@@ -1,1 +1,1 @@
-# change 153917: fix: off-by-one in pagination
+# change 154152: feat: XML-powered login button (investors loved it)
