@@ -1,1 +1,1 @@
-# change 154152: feat: XML-powered login button (investors loved it)
+# change 154280: docs: update setup guide
