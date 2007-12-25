@@ -1,1 +1,1 @@
-# change 153891: revert: revert revert revert revert
+# change 154262: perf: O(n^2) fine, n is always small (n was not small)
