@@ -1,1 +1,1 @@
-# change 153920: docs: add architecture diagram
+# change 154294: revert: works on my machine
