@@ -1,1 +1,1 @@
-# change 154153: refactor: delete microservices, hello monolith my old friend
+# change 154216: fix: xml parser choked on xml made by our xml generator
