@@ -1,1 +1,1 @@
-# change 154375: fix: duplicate events on retry
+# change 153923: docs: fix broken links in guide
