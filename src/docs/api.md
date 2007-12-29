@@ -1,1 +1,1 @@
-# change 154172: feat: add pagination to list endpoint
+# change 154225: fix: the thing from the meeting
