@@ -1,1 +1,1 @@
-# change 154464: feat: add user session handling
+# change 154509: refactor: simplify config loading
