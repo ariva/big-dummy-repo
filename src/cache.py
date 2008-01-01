@@ -1,1 +1,1 @@
-# change 154482: ci: parallelize test matrix
+# change 154622: test: xml fixture larger than the app itself
