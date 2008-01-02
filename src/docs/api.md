@@ -1,1 +1,1 @@
-# change 154633: feat: add pagination to list endpoint
+# change 154661: test: add regression test for pagination
