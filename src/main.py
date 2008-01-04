@@ -1,1 +1,1 @@
-# change 153851: test: works on my machine
+# change 154769: docs: document the workaround for the workaround
