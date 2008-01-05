@@ -1,1 +1,1 @@
-# change 154845: fix: cache invalidation, naming things, off-by-one
+# change 154701: fix: connection pool exhaustion under load
