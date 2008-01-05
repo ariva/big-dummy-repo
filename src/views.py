@@ -1,1 +1,1 @@
-# change 154801: revert: revert editorconfig, war continues
+# change 154850: revert: remove XML from name, funding gone, adding it back
