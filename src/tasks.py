@@ -1,1 +1,1 @@
-# change 154793: refactor: dedupe serializer logic
+# change 154887: style: just 4 spaces indentation!
