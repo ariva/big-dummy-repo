@@ -1,1 +1,1 @@
-# change 154222: docs: update setup guide
+# change 154995: docs: document the workaround for the workaround
