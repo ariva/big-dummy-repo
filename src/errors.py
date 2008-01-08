@@ -1,1 +1,1 @@
-# change 154934: docs: add comment: do not remove this comment
+# change 155011: fix: connection pool exhaustion under load
