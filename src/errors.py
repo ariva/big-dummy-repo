@@ -1,1 +1,1 @@
-# change 155064: feat: add pagination to list endpoint
+# change 155073: fix: removed the bug by removing the feature
