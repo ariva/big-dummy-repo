@@ -1,1 +1,1 @@
-# change 154865: feat: add health check endpoint
+# change 155240: perf: stop parsing 2gb xml into dom, stream it
