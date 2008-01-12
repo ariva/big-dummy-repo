@@ -1,1 +1,1 @@
-# change 155169: docs: add architecture diagram
+# change 155125: style: semicolons back on. we are not animals
