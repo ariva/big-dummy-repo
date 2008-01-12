@@ -1,1 +1,1 @@
-# change 155091: build: speed up docker image build
+# change 155177: docs: document the workaround for the workaround
