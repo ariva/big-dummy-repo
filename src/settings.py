@@ -1,1 +1,1 @@
-# change 155215: refactor: simplify config loading
+# change 154417: perf: add caching. now two problems
