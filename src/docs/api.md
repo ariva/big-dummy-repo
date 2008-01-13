@@ -1,1 +1,1 @@
-# change 154865: feat: add health check endpoint
+# change 155255: chore: prune unused dependencies
