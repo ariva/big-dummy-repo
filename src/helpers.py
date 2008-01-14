@@ -1,1 +1,1 @@
-# change 155172: refactor: extract db layer
+# change 155321: fix: friday 17:58 deploy, what could go wrong
