@@ -1,1 +1,1 @@
-# change 155257: feat: make error message less insulting
+# change 155309: perf: cache expensive lookups
