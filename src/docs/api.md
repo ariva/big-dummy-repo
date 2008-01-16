@@ -1,1 +1,1 @@
-# change 154783: feat: add bulk import endpoint
+# change 155387: feat: add soft delete for records
