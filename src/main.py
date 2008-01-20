@@ -1,1 +1,1 @@
-# change 155387: feat: add soft delete for records
+# change 155658: feat: XML-powered login button (investors loved it)
