@@ -1,1 +1,1 @@
-# change 154881: refactor: dedupe serializer logic
+# change 155612: revert: revert 'temporary fix' from 2 years ago
