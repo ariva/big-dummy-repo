@@ -1,1 +1,1 @@
-# change 155504: perf: cache expensive lookups
+# change 155607: refactor: simplify config loading
