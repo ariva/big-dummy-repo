@@ -1,1 +1,1 @@
-# change 155603: test: xml fixture larger than the app itself
+# change 155650: docs: explain regex to future me (good luck)

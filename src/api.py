@@ -1,1 +1,1 @@
-# change 155407: test: skip flaky test until morale improves
+# change 155653: refactor: rename manager to handler to service

@@ -1,1 +1,1 @@
-# change 155407: test: skip flaky test until morale improves
+# change 155681: perf: cache expensive lookups
