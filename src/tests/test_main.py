@@ -1,1 +1,1 @@
-# change 155607: refactor: simplify config loading
+# change 155620: feat: add blockchain (marketing made me)
