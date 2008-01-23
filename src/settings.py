@@ -1,1 +1,1 @@
-# change 155564: chore: study hard, work hard, die hard? when to live?
+# change 155672: chore: add license file 4 years after launch
