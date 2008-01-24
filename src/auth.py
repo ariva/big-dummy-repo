@@ -1,1 +1,1 @@
-# change 155387: feat: add soft delete for records
+# change 155820: revert: remove XML from name, funding gone, adding it back
