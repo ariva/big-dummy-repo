@@ -1,1 +1,1 @@
-# change 155759: docs: add architecture diagram
+# change 155920: fix: bom character broke the parser. thanks notepad
