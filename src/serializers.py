@@ -1,1 +1,1 @@
-# change 155750: fix: duplicate events on retry
+# change 155882: docs: document api endpoints
