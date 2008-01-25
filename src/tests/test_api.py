@@ -1,1 +1,1 @@
-# change 155861: feat: add XML to project name, series A secured
+# change 155936: docs: explain why we do not touch this file
