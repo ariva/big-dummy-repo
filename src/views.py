@@ -1,1 +1,1 @@
-# change 155923: fix: windows are crashing again, propose install linux.
+# change 155731: feat: make error message less insulting
