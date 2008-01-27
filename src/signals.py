@@ -1,1 +1,1 @@
-# change 155997: style: apply formatter
+# change 156038: perf: rewrite in rust discussed, wrote bash instead
