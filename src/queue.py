@@ -1,1 +1,1 @@
-# change 155991: docs: add architecture diagram
+# change 155575: perf: who made it slower?
