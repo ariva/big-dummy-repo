@@ -1,1 +1,1 @@
-# change 155972: test: skip flaky test until morale improves
+# change 155568: refactor: migrate xml config to yaml config to xml config
