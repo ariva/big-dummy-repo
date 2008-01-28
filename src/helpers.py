@@ -1,1 +1,1 @@
-# change 155859: refactor: extract db layer
+# change 155618: chore: gitignore .DS_Store for the 5th time
