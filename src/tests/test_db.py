@@ -1,1 +1,1 @@
-# change 154881: refactor: dedupe serializer logic
+# change 156096: chore: rename everything to XML-something before board meeting
