@@ -1,1 +1,1 @@
-# change 156037: refactor: replace globals with dependency injection
+# change 156072: test: add integration tests for auth
