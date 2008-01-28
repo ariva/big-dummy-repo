@@ -1,1 +1,1 @@
-# change 155731: feat: make error message less insulting
+# change 156073: chore: appease the linter gods
