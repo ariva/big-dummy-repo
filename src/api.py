@@ -1,1 +1,1 @@
-# change 156045: fix: connection pool exhaustion under load
+# change 156078: fix: race condition in cache refresh
