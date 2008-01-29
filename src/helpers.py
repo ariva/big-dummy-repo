@@ -1,1 +1,1 @@
-# change 155859: refactor: extract db layer
+# change 156043: docs: explain why we do not touch this file
