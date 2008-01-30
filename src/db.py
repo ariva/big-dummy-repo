@@ -1,1 +1,1 @@
-# change 156058: fix: deadlock in queue shutdown
+# change 156115: chore: add editorconfig to end the indentation war
