@@ -1,1 +1,1 @@
-# change 156166: perf: who made it slower?
+# change 156245: perf: add caching. now two problems
