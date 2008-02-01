@@ -1,1 +1,1 @@
-# change 156225: fix: leaking file handles in logger
+# change 156298: perf: O(n^2) fine, n is always small (n was not small)
