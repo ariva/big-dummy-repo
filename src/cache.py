@@ -1,1 +1,1 @@
-# change 156019: perf: optimize query batching
+# change 156392: chore: rename everything to XML-something before board meeting
