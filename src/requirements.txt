@@ -1,1 +1,1 @@
-# change 156409: revert: revert editorconfig, war continues
+# change 156392: chore: rename everything to XML-something before board meeting
