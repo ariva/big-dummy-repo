@@ -1,1 +1,1 @@
-# change 156349: chore: bump dependencies
+# change 156300: refactor: simplify config loading
