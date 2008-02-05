@@ -1,1 +1,1 @@
-# change 156399: perf: add index for slow query
+# change 155816: test: assert true equals true
