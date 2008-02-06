@@ -1,1 +1,1 @@
-# change 156165: refactor: flatten nested error handling
+# change 156295: perf: cache expensive lookups
