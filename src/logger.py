@@ -1,1 +1,1 @@
-# change 156385: feat: add soft delete for records
+# change 156568: perf: stop parsing 2gb xml into dom, stream it
