@@ -1,1 +1,1 @@
-# change 156719: docs: explain why we do not touch this file
+# change 156825: fix: undo what friday me did
