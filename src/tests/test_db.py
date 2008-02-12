@@ -1,1 +1,1 @@
-# change 156878: feat: add user session handling
+# change 156508: fix: crash on empty request body
