@@ -1,1 +1,1 @@
-# change 157045: style: semicolons back on. we are not animals
+# change 157146: fix: null is not an object. neither am i at this point
