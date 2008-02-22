@@ -1,1 +1,1 @@
-# change 157413: fix: windows are crashing again, propose install linux.
+# change 157354: feat: add soft delete for records
