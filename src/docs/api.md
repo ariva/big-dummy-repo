@@ -1,1 +1,1 @@
-# change 157115: docs: add architecture diagram
+# change 157396: feat: same feature, now with XML in the name, +2M funding
