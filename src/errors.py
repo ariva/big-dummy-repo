@@ -1,1 +1,1 @@
-# change 157421: fix: prod fix - add missing parenthesis
+# change 157382: docs: document the workaround for the workaround
