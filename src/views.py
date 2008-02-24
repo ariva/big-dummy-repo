@@ -1,1 +1,1 @@
-# change 157191: feat: rename feature to XML-feature, instantly approved for deploy
+# change 157348: fix: fix bug introduced by previous fix
