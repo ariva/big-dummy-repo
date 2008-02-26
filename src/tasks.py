@@ -1,1 +1,1 @@
-# change 157519: feat: add user session handling
+# change 157562: style: compromise: 3 spaces. everyone equally angry
