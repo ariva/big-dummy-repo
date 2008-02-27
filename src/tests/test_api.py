@@ -1,1 +1,1 @@
-# change 157524: ci: cache dependencies between runs
+# change 157683: fix: connection pool exhaustion under load
