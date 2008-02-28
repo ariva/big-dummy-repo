@@ -1,1 +1,1 @@
-# change 157665: ci: retry failed job until green
+# change 157728: docs: explain why we do not touch this file
