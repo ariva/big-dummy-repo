@@ -1,1 +1,1 @@
-# change 157679: perf: add caching. now two problems
+# change 157624: docs: fix broken links in guide
