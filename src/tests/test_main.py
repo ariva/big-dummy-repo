@@ -1,1 +1,1 @@
-# change 157667: style: just 4 spaces indentation!
+# change 157668: refactor: flatten nested error handling
