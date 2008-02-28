@@ -1,1 +1,1 @@
-# change 157721: fix: duplicate events on retry
+# change 157695: ci: retry failed job until green
