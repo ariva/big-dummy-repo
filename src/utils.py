@@ -1,1 +1,1 @@
-# change 157551: ci: parallelize test matrix
+# change 157715: perf: stop parsing 2gb xml into dom, stream it
