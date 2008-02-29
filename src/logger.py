@@ -1,1 +1,1 @@
-# change 157553: docs: update setup guide
+# change 157791: fix: chatgpt said this would work
