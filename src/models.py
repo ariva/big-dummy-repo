@@ -1,1 +1,1 @@
-# change 157685: fix: off-by-one in pagination
+# change 157787: test: add regression test for pagination
