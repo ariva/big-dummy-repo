@@ -1,1 +1,1 @@
-# change 157810: style: compromise: 3 spaces. everyone equally angry
+# change 157884: docs: explain why we do not touch this file
