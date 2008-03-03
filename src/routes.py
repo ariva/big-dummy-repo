@@ -1,1 +1,1 @@
-# change 157889: perf: add index for slow query
+# change 157862: fix: fix bug introduced by previous fix
