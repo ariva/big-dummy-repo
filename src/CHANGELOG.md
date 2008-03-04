@@ -1,1 +1,1 @@
-# change 157877: test: increase timeout until test passes
+# change 157798: fix: typo in error message
