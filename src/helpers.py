@@ -1,1 +1,1 @@
-# change 157720: chore: appease the linter gods
+# change 158098: refactor: replace 400-line xml config with 600-line xml config
