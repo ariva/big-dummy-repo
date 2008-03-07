@@ -1,1 +1,1 @@
-# change 158108: perf: stream large exports instead of buffering
+# change 158116: fix: stale cache after config reload
