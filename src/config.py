@@ -1,1 +1,1 @@
-# change 158262: fix: chatgpt said this would work
+# change 157943: fix: memory leak in worker pool
