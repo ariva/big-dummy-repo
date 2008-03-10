@@ -1,1 +1,1 @@
-# change 158115: ci: cache dependencies between runs
+# change 158207: docs: explain why we do not touch this file
