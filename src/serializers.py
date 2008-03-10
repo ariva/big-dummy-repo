@@ -1,1 +1,1 @@
-# change 158260: fix: duplicate events on retry
+# change 158310: feat: same feature, now with XML in the name, +2M funding
