@@ -1,1 +1,1 @@
-# change 158014: revert: revert editorconfig, war continues
+# change 158207: docs: explain why we do not touch this file
