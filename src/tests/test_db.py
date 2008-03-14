@@ -1,1 +1,1 @@
-# change 158330: refactor: extract db layer
+# change 158503: chore: add license file 4 years after launch
