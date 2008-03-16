@@ -1,1 +1,1 @@
-# change 158328: fix: stale cache after config reload
+# change 157943: fix: memory leak in worker pool
