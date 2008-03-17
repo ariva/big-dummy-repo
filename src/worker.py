@@ -1,1 +1,1 @@
-# change 158417: refactor: rename manager to handler to service
+# change 158654: docs: document which of the 3 xsd schemas is the real one
