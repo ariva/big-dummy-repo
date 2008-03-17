@@ -1,1 +1,1 @@
-# change 158653: fix: it was DNS. it is always DNS
+# change 158675: feat: rename feature to XML-feature, instantly approved for deploy
