@@ -1,1 +1,1 @@
-# change 158654: docs: document which of the 3 xsd schemas is the real one
+# change 158610: revert: revert editorconfig, war continues
