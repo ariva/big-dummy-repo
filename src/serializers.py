@@ -1,1 +1,1 @@
-# change 158692: refactor: migrate xml config to yaml config to xml config
+# change 158753: feat: add loading spinner to hide slowness
