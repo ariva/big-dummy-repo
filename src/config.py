@@ -1,1 +1,1 @@
-# change 158779: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 158602: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
