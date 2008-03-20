@@ -1,1 +1,1 @@
-# change 158732: refactor: rename manager to handler to service
+# change 158602: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
