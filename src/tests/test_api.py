@@ -1,1 +1,1 @@
-# change 158885: perf: remove sleep(5) someone added to debug
+# change 158897: docs: add architecture diagram
