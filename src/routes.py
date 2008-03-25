@@ -1,1 +1,1 @@
-# change 159048: feat: add search filters
+# change 159086: fix: null is not an object. neither am i at this point
