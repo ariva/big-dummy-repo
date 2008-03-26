@@ -1,1 +1,1 @@
-# change 158897: docs: add architecture diagram
+# change 159152: fix: copy-pasted from stackoverflow, seems fine
