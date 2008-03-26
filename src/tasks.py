@@ -1,1 +1,1 @@
-# change 159005: refactor: replace 400-line xml config with 600-line xml config
+# change 159088: revert: git reset --hard, we do not speak of today
