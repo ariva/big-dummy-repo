@@ -1,1 +1,1 @@
-# change 158742: style: apply formatter
+# change 159249: perf: stop parsing 2gb xml into dom, stream it
