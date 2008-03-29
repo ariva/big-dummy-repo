@@ -1,1 +1,1 @@
-# change 159213: chore: merge conflict resolved with coin flip
+# change 159283: feat: add user session handling
