@@ -1,1 +1,1 @@
-# change 159271: chore: add license file 4 years after launch
+# change 159318: feat: make error message less insulting
