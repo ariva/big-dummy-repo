@@ -1,1 +1,1 @@
-# change 159283: feat: add user session handling
+# change 159188: fix: fix bug introduced by previous fix
