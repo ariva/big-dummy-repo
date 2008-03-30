@@ -1,1 +1,1 @@
-# change 159243: chore: test on UAT
+# change 159142: test: mock everything, test nothing
