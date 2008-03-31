@@ -1,1 +1,1 @@
-# change 159417: docs: fix broken links in guide
+# change 159436: docs: add architecture diagram
