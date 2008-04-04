@@ -1,1 +1,1 @@
-# change 159605: fix: handle null response from api
+# change 159204: perf: add index for slow query
