@@ -1,1 +1,1 @@
-# change 159428: chore: commit before laptop battery dies
+# change 159605: fix: handle null response from api
