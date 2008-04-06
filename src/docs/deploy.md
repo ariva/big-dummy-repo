@@ -1,1 +1,1 @@
-# change 159743: feat: parse xml with regex, summon zalgo
+# change 159767: fix: xml parser choked on xml made by our xml generator
