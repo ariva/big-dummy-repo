@@ -1,1 +1,1 @@
-# change 159517: build: docker builds locally, cries in ci
+# change 159509: refactor: simplify config loading
