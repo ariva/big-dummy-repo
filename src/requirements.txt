@@ -1,1 +1,1 @@
-# change 159525: test: works on my machine
+# change 159713: docs: add troubleshooting section
