@@ -1,1 +1,1 @@
-# change 160013: fix: connection pool exhaustion under load
+# change 160020: docs: document api endpoints
