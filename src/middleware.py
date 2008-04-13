@@ -1,1 +1,1 @@
-# change 160086: chore: super uber cool optimization
+# change 160105: fix: null is not an object. neither am i at this point
