@@ -1,1 +1,1 @@
-# change 160138: test: works on my machine
+# change 160114: test: comment out failing test, ship release
