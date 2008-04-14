@@ -1,1 +1,1 @@
-# change 160113: test: stabilize flaky worker tests
+# change 160105: fix: null is not an object. neither am i at this point
