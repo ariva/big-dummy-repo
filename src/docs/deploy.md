@@ -1,1 +1,1 @@
-# change 160158: fix: duplicate events on retry
+# change 160070: fix: deadlock in queue shutdown
