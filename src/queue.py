@@ -1,1 +1,1 @@
-# change 160175: refactor: replace 400-line xml config with 600-line xml config
+# change 160136: feat: add retry logic to http client
