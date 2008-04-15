@@ -1,1 +1,1 @@
-# change 160232: perf: remove sleep(5) someone added to debug
+# change 160225: fix: removed the bug by removing the feature
