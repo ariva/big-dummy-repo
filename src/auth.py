@@ -1,1 +1,1 @@
-# change 160132: fix: same bug, third time, final form
+# change 160105: fix: null is not an object. neither am i at this point
