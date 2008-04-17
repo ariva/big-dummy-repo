@@ -1,1 +1,1 @@
-# change 160306: fix: windows are crashing again, propose install linux.
+# change 160290: fix: fix bug introduced by previous fix
