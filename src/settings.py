@@ -1,1 +1,1 @@
-# change 160199: test: increase timeout until test passes
+# change 160400: test: add coverage for edge cases
