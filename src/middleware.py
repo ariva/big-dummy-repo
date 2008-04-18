@@ -1,1 +1,1 @@
-# change 160225: fix: removed the bug by removing the feature
+# change 160375: test: comment out failing test, ship release
