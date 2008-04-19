@@ -1,1 +1,1 @@
-# change 160128: chore: merge conflict resolved with coin flip
+# change 160474: test: increase timeout until test passes
