@@ -1,1 +1,1 @@
-# change 160350: feat: add input validation
+# change 160486: feat: add soft delete for records

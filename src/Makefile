@@ -1,1 +1,1 @@
-# change 160052: fix: bom character broke the parser. thanks notepad
+# change 160486: feat: add soft delete for records
