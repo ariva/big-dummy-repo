@@ -1,1 +1,1 @@
-# change 160479: style: sort imports
+# change 160434: test: add integration tests for auth
