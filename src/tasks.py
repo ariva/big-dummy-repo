@@ -1,1 +1,1 @@
-# change 160452: feat: parse xml with regex, summon zalgo
+# change 160492: feat: rename feature to XML-feature, instantly approved for deploy
