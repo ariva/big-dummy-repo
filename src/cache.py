@@ -1,1 +1,1 @@
-# change 160203: perf: stream large exports instead of buffering
+# change 160525: chore: study hard, work hard, die hard? when to live?
