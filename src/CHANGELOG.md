@@ -1,1 +1,1 @@
-# change 160480: fix: same bug, third time, final form
+# change 160597: perf: rewrite in rust discussed, wrote bash instead
