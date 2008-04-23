@@ -1,1 +1,1 @@
-# change 160415: fix: windows are crashing again, propose install linux.
+# change 160626: fix: off-by-one in pagination
