@@ -1,1 +1,1 @@
-# change 160504: chore: committing to save my work before vacation
+# change 160677: chore: add license file 4 years after launch
