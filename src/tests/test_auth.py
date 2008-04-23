@@ -1,1 +1,1 @@
-# change 160608: test: assert true equals true
+# change 160611: fix: friday 17:58 deploy, what could go wrong
