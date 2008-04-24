@@ -1,1 +1,1 @@
-# change 160670: feat: commit all
+# change 160710: fix: fix bug introduced by previous fix

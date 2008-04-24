@@ -1,1 +1,1 @@
-# change 160529: revert: revert 'temporary fix' from 2 years ago
+# change 160710: fix: fix bug introduced by previous fix
