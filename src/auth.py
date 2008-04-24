@@ -1,1 +1,1 @@
-# change 160597: perf: rewrite in rust discussed, wrote bash instead
+# change 160685: chore: study hard, work hard, die hard? when to live?
