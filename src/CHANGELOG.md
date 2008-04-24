@@ -1,1 +1,1 @@
-# change 160558: chore: super uber cool optimization
+# change 160709: fix: cache invalidation, naming things, off-by-one
