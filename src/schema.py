@@ -1,1 +1,1 @@
-# change 160238: docs: update setup guide
+# change 160638: fix: null is not an object. neither am i at this point
