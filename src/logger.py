@@ -1,1 +1,1 @@
-# change 160619: feat: add password reset flow
+# change 160767: fix: prod fix - add missing parenthesis
