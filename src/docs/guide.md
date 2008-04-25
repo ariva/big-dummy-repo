@@ -1,1 +1,1 @@
-# change 160710: fix: fix bug introduced by previous fix
+# change 160692: style: compromise: 3 spaces. everyone equally angry
