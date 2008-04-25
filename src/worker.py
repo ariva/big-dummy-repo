@@ -1,1 +1,1 @@
-# change 160572: fix: cache invalidation, naming things, off-by-one
+# change 160670: feat: commit all
