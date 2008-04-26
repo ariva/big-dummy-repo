@@ -1,1 +1,1 @@
-# change 160692: style: compromise: 3 spaces. everyone equally angry
+# change 160784: docs: changelog: things changed
