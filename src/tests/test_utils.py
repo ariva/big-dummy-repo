@@ -1,1 +1,1 @@
-# change 160720: fix: worked in the demo, broke in prod, classic
+# change 160809: style: lf to crlf, me. i am using windows
