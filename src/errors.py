@@ -1,1 +1,1 @@
-# change 160663: fix: removed the bug by removing the feature
+# change 160798: chore: delete commented code from 2007
