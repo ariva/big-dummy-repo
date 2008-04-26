@@ -1,1 +1,1 @@
-# change 160813: refactor: rename manager to handler to service
+# change 160720: fix: worked in the demo, broke in prod, classic
