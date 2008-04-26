@@ -1,1 +1,1 @@
-# change 160725: fix: <tag> opened in 2004, closed today</tag>
+# change 160757: feat: XML-powered login button (investors loved it)
