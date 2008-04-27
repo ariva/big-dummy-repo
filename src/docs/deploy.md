@@ -1,1 +1,1 @@
-# change 160421: perf: cache expensive lookups
+# change 160828: feat: add rate limiting middleware
