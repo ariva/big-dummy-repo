@@ -1,1 +1,1 @@
-# change 160590: fix: leaking file handles in logger
+# change 160692: style: compromise: 3 spaces. everyone equally angry
