@@ -1,1 +1,1 @@
-# change 160818: revert: revert revert revert revert
+# change 160916: docs: explain regex to future me (good luck)
