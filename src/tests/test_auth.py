@@ -1,1 +1,1 @@
-# change 160902: feat: add rate limiting middleware
+# change 161021: fix: unescaped ampersand took down prod & staging
