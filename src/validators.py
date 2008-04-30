@@ -1,1 +1,1 @@
-# change 160831: fix: what is happening here? who broke QA?
+# change 161000: feat: rename feature to XML-feature, instantly approved for deploy
