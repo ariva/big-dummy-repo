@@ -1,1 +1,1 @@
-# change 161016: feat: add input validation
+# change 161030: style: compromise: 3 spaces. everyone equally angry
