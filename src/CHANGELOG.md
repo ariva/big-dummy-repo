@@ -1,1 +1,1 @@
-# change 160746: chore: commit before laptop battery dies
+# change 160274: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
