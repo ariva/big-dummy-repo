@@ -1,1 +1,1 @@
-# change 161005: revert: revert revert revert revert
+# change 161013: feat: add user session handling
