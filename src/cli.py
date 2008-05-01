@@ -1,1 +1,1 @@
-# change 161012: fix: fix fix of the fix
+# change 160934: fix: copy-pasted from stackoverflow, seems fine
