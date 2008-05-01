@@ -1,1 +1,1 @@
-# change 161034: style: tabs to spaces, prepare for war
+# change 160985: fix: deadlock in queue shutdown
