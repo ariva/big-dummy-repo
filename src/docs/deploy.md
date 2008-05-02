@@ -1,1 +1,1 @@
-# change 161041: docs: changelog: things changed
+# change 160421: perf: cache expensive lookups
