@@ -1,1 +1,1 @@
-# change 161047: perf: replace buble sort! speed up by 1000000x
+# change 161120: fix: cache invalidation, naming things, off-by-one
