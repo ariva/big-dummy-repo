@@ -1,1 +1,1 @@
-# change 161060: style: crlf to lf, who is using windows?
+# change 161177: fix: typo in error message
