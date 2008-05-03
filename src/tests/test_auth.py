@@ -1,1 +1,1 @@
-# change 161105: fix: crash on empty request body
+# change 161184: perf: cache expensive lookups
