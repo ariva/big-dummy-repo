@@ -1,1 +1,1 @@
-# change 161081: fix: same bug, third time, final form
+# change 161158: feat: add user session handling
