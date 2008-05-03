@@ -1,1 +1,1 @@
-# change 161127: fix: fix fix of the fix
+# change 161166: chore: delete commented code from 2007
