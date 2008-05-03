@@ -1,1 +1,1 @@
-# change 160831: fix: what is happening here? who broke QA?
+# change 161136: test: increase timeout until test passes
