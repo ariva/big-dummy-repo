@@ -1,1 +1,1 @@
-# change 161153: perf: cache expensive lookups
+# change 161206: test: increase timeout until test passes
