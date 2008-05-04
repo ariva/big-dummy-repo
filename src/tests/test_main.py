@@ -1,1 +1,1 @@
-# change 161011: perf: optimize query batching
+# change 161257: chore: add license file 4 years after launch
