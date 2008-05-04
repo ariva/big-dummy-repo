@@ -1,1 +1,1 @@
-# change 161222: revert: works on my machine
+# change 161226: build: docker builds locally, cries in ci
