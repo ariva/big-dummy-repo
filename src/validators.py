@@ -1,1 +1,1 @@
-# change 161130: revert: what a day
+# change 161008: chore: study hard, work hard, die hard? when to live?
