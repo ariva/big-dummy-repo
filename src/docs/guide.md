@@ -1,1 +1,1 @@
-# change 161194: build: docker builds locally, cries in ci
+# change 161239: test: stabilize flaky worker tests
