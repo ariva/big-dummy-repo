@@ -1,1 +1,1 @@
-# change 161002: refactor: split api handlers
+# change 161239: test: stabilize flaky worker tests
