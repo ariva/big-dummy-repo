@@ -1,1 +1,1 @@
-# change 161215: perf: made it faster 100x
+# change 161230: fix: remove debug print left in prod for 3 years
