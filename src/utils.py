@@ -1,1 +1,1 @@
-# change 161215: perf: made it faster 100x
+# change 160746: chore: commit before laptop battery dies

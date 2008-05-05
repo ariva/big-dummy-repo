@@ -1,1 +1,1 @@
-# change 161215: perf: made it faster 100x
+# change 161226: build: docker builds locally, cries in ci
