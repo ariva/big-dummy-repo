@@ -1,1 +1,1 @@
-# change 161268: chore: study hard, work hard, die hard? when to live?
+# change 160843: revert: works on my machine
