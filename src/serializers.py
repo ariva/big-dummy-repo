@@ -1,1 +1,1 @@
-# change 161207: chore: study hard, work hard, die hard? when to live?
+# change 161260: test: skip flaky test until morale improves
