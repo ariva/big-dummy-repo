@@ -1,1 +1,1 @@
-# change 161258: fix: friday 17:58 deploy, what could go wrong
+# change 161267: refactor: flatten nested error handling
