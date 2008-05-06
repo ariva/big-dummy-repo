@@ -1,1 +1,1 @@
-# change 160927: test: works on my machine
+# change 161340: perf: remove sleep(5) someone added to debug

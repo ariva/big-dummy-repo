@@ -1,1 +1,1 @@
-# change 161206: test: increase timeout until test passes
+# change 161340: perf: remove sleep(5) someone added to debug
