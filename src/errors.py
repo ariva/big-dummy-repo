@@ -1,1 +1,1 @@
-# change 161305: refactor: replace globals with dependency injection
+# change 160909: fix: handle null response from api
