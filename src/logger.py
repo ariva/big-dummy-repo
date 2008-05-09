@@ -1,1 +1,1 @@
-# change 161430: fix: leaking file handles in logger
+# change 161227: fix: prod fix - what can go wrong?
