@@ -1,1 +1,1 @@
-# change 161420: fix: stale cache after config reload
+# change 161390: fix: remove debug print left in prod for 3 years
