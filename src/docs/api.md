@@ -1,1 +1,1 @@
-# change 161493: style: apply formatter
+# change 161536: feat: rename feature to XML-feature, instantly approved for deploy
