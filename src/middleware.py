@@ -1,1 +1,1 @@
-# change 161486: fix: memory leak in worker pool
+# change 161433: docs: document api endpoints
