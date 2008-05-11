@@ -1,1 +1,1 @@
-# change 161227: fix: prod fix - what can go wrong?
+# change 161616: chore: study hard, work hard, die hard? when to live?
