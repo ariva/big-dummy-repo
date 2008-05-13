@@ -1,1 +1,1 @@
-# change 161526: style: apply formatter
+# change 161548: feat: make error message less insulting
