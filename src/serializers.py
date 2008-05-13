@@ -1,1 +1,1 @@
-# change 161699: docs: update setup guide
+# change 161733: test: mock everything, test nothing
