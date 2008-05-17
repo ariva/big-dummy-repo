@@ -1,1 +1,1 @@
-# change 161923: feat: add AI because investors asked
+# change 161577: chore: delete commented code from 2007
