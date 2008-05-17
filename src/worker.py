@@ -1,1 +1,1 @@
-# change 161737: feat: add search filters
+# change 161894: perf: stop parsing 2gb xml into dom, stream it
