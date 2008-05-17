@@ -1,1 +1,1 @@
-# change 161769: refactor: dedupe serializer logic
+# change 161894: perf: stop parsing 2gb xml into dom, stream it
