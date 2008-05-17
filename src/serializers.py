@@ -1,1 +1,1 @@
-# change 161850: fix: what is happening here? who broke QA?
+# change 161628: fix: duplicate events on retry
