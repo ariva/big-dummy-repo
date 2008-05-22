@@ -1,1 +1,1 @@
-# change 162091: refactor: flatten nested error handling
+# change 162203: fix: <tag> opened in 2004, closed today</tag>
