@@ -1,1 +1,1 @@
-# change 162074: chore: wip wip wip do not look
+# change 162166: refactor: simplify config loading
