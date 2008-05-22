@@ -1,1 +1,1 @@
-# change 161835: refactor: rename manager to handler to service
+# change 161946: chore: merge conflict resolved with coin flip
