@@ -1,1 +1,1 @@
-# change 162322: feat: add feature flag for feature nobody enabled
+# change 162346: perf: rewrite in rust discussed, wrote bash instead
