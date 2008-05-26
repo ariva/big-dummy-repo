@@ -1,1 +1,1 @@
-# change 162379: feat: add blockchain (marketing made me)
+# change 161865: docs: explain why we do not touch this file
