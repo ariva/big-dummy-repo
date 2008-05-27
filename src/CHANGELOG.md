@@ -1,1 +1,1 @@
-# change 162350: refactor: rename manager to handler to service
+# change 162473: fix: fix bug introduced by previous fix
