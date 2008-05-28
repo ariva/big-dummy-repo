@@ -1,1 +1,1 @@
-# change 162372: refactor: simplify config loading
+# change 162232: chore: add license file 4 years after launch
