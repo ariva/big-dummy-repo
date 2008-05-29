@@ -1,1 +1,1 @@
-# change 162589: chore: rename master to main to primary to main
+# change 162595: chore: update ci config
