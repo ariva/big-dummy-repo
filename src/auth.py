@@ -1,1 +1,1 @@
-# change 162237: fix: race condition in cache refresh
+# change 162562: fix: typo in error message
