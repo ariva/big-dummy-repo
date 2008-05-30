@@ -1,1 +1,1 @@
-# change 162597: docs: document the workaround for the workaround
+# change 162264: docs: document which of the 3 xsd schemas is the real one
