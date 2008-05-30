@@ -1,1 +1,1 @@
-# change 162524: fix: unicode handling in csv export
+# change 162341: chore: update ci config
