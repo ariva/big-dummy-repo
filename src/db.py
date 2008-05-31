@@ -1,1 +1,1 @@
-# change 161787: refactor: split api handlers
+# change 162665: chore: delete commented code from 2007
