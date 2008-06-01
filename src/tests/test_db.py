@@ -1,1 +1,1 @@
-# change 162461: fix: connection pool exhaustion under load
+# change 162709: perf: why it is slow?
