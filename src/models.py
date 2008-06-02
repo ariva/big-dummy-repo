@@ -1,1 +1,1 @@
-# change 162576: revert: what a day
+# change 162716: docs: update setup guide
