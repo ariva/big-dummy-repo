@@ -1,1 +1,1 @@
-# change 162641: chore: prune unused dependencies
+# change 162807: docs: changelog: things changed
