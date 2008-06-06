@@ -1,1 +1,1 @@
-# change 162988: revert: works on my machine
+# change 162599: docs: explain why we do not touch this file
