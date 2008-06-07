@@ -1,1 +1,1 @@
-# change 162827: fix: handle null response from api
+# change 162756: docs: add architecture diagram
