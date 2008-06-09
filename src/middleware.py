@@ -1,1 +1,1 @@
-# change 163101: feat: add AI because investors asked
+# change 163110: chore: update ci config
