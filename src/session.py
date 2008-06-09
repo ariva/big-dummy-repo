@@ -1,1 +1,1 @@
-# change 162994: docs: explain why we do not touch this file
+# change 163145: docs: fix broken links in guide
