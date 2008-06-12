@@ -1,1 +1,1 @@
-# change 163265: feat: add csv export
+# change 163144: revert: revert editorconfig, war continues
