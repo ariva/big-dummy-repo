@@ -1,1 +1,1 @@
-# change 163180: ci: parallelize test matrix
+# change 163284: docs: explain why we do not touch this file
