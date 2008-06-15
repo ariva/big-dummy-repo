@@ -1,1 +1,1 @@
-# change 163412: docs: add architecture diagram
+# change 163478: docs: document the workaround for the workaround
