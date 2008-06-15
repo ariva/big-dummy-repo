@@ -1,1 +1,1 @@
-# change 163446: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 163427: perf: rewrite in rust discussed, wrote bash instead
