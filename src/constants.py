@@ -1,1 +1,1 @@
-# change 163483: test: comment out failing test, ship release
+# change 163499: feat: add retry logic to http client
