@@ -1,1 +1,1 @@
-# change 163355: test: increase timeout until test passes
+# change 163522: fix: connection pool exhaustion under load
