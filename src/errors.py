@@ -1,1 +1,1 @@
-# change 163533: fix: xml parser choked on xml made by our xml generator
+# change 163635: fix: deadlock in queue shutdown
