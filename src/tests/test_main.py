@@ -1,1 +1,1 @@
-# change 163810: fix: off-by-one in pagination
+# change 163812: docs: document the workaround for the workaround
