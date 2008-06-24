@@ -1,1 +1,1 @@
-# change 163916: refactor: rename manager to handler to service
+# change 163963: docs: update setup guide
