@@ -1,1 +1,1 @@
-# change 163809: chore: rename everything to XML-something before board meeting
+# change 163486: feat: add pagination to list endpoint
