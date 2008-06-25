@@ -1,1 +1,1 @@
-# change 163919: feat: add bulk import endpoint
+# change 163966: feat: add search filters
