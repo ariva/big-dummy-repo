@@ -1,1 +1,1 @@
-# change 163938: chore: update ci config
+# change 163982: fix: crash on empty request body
