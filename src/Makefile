@@ -1,1 +1,1 @@
-# change 163978: style: crlf to lf, who is using windows?
+# change 163747: docs: add architecture diagram
