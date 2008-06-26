@@ -1,1 +1,1 @@
-# change 163486: feat: add pagination to list endpoint
+# change 164007: chore: appease the linter gods
