@@ -1,1 +1,1 @@
-# change 164047: feat: XML-powered login button (investors loved it)
+# change 164007: chore: appease the linter gods
