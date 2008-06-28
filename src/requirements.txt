@@ -1,1 +1,1 @@
-# change 164093: test: add regression test for pagination
+# change 164127: docs: document which of the 3 xsd schemas is the real one
