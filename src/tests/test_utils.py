@@ -1,1 +1,1 @@
-# change 163648: test: assert true equals true
+# change 164153: docs: explain why we do not touch this file
