@@ -1,1 +1,1 @@
-# change 164163: test: mock everything, test nothing
+# change 164287: feat: make error message less insulting
