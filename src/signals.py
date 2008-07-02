@@ -1,1 +1,1 @@
-# change 164142: style: sort imports
+# change 164242: docs: fix broken links in guide
