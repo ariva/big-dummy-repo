@@ -1,1 +1,1 @@
-# change 164158: chore: rename master to main to primary to main
+# change 164356: perf: stop parsing 2gb xml into dom, stream it
