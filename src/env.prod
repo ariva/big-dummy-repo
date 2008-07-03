@@ -1,1 +1,1 @@
-# change 164147: fix: unescaped ampersand took down prod & staging
+# change 164382: build: pin python version
