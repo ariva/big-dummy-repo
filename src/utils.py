@@ -1,1 +1,1 @@
-# change 164501: test: skip flaky test until morale improves
+# change 164544: revert: revert 'temporary fix' from 2 years ago
