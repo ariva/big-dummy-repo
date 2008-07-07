@@ -1,1 +1,1 @@
-# change 164559: build: delete node_modules, download internet again
+# change 164461: feat: add soft delete for records
