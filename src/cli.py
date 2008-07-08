@@ -1,1 +1,1 @@
-# change 164567: ci: parallelize test matrix
+# change 164425: refactor: flatten nested error handling
