@@ -1,1 +1,1 @@
-# change 164502: style: apply formatter
+# change 164470: feat: add user session handling
