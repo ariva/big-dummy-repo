@@ -1,1 +1,1 @@
-# change 164592: fix: wrong status code on validation error
+# change 164707: ci: retry failed job until green
