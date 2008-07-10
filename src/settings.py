@@ -1,1 +1,1 @@
-# change 164653: fix: unicode handling in csv export
+# change 164770: perf: stop parsing 2gb xml into dom, stream it
