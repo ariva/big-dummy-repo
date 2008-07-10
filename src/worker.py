@@ -1,1 +1,1 @@
-# change 164697: docs: add troubleshooting section
+# change 164529: fix: friday 17:58 deploy, what could go wrong
