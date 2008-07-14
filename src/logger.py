@@ -1,1 +1,1 @@
-# change 164929: feat: XML-powered login button (investors loved it)
+# change 165003: docs: explain why we do not touch this file
