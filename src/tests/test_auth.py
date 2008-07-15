@@ -1,1 +1,1 @@
-# change 164238: docs: document api endpoints
+# change 165009: feat: add button nobody asked for
