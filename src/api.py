@@ -1,1 +1,1 @@
-# change 165103: fix: race condition in cache refresh
+# change 165148: docs: document which of the 3 xsd schemas is the real one
