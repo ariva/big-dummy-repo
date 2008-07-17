@@ -1,1 +1,1 @@
-# change 165019: perf: optimize query batching
+# change 165147: revert: revert 'temporary fix' from 2 years ago
