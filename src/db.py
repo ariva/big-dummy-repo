@@ -1,1 +1,1 @@
-# change 165176: build: pin python version
+# change 165225: chore: update ci config
