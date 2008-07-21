@@ -1,1 +1,1 @@
-# change 165251: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 165356: chore: prune unused dependencies
