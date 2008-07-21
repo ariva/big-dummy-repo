@@ -1,1 +1,1 @@
-# change 164892: fix: memory leak in worker pool
+# change 165284: feat: add soft delete for records
