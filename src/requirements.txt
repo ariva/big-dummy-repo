@@ -1,1 +1,1 @@
-# change 165251: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 165314: refactor: dedupe serializer logic
