@@ -1,1 +1,1 @@
-# change 165305: docs: add architecture diagram
+# change 165252: feat: add dark mode toggle
