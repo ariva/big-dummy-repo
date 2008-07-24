@@ -1,1 +1,1 @@
-# change 165036: fix: stale cache after config reload
+# change 165475: test: add regression test for pagination
