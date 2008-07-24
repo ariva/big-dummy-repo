@@ -1,1 +1,1 @@
-# change 165488: fix: memory leak in worker pool
+# change 165482: ci: retry failed job until green
