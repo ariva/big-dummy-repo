@@ -1,1 +1,1 @@
-# change 165252: feat: add dark mode toggle
+# change 165668: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
