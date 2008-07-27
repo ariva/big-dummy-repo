@@ -1,1 +1,1 @@
-# change 165638: fix: duplicate events on retry
+# change 165501: feat: commit all
