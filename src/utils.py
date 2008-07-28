@@ -1,1 +1,1 @@
-# change 165622: refactor: migrate xml config to yaml config to xml config
+# change 165725: test: comment out failing test, ship release
