@@ -1,1 +1,1 @@
-# change 165399: feat: add button nobody asked for
+# change 165314: refactor: dedupe serializer logic
