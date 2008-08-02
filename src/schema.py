@@ -1,1 +1,1 @@
-# change 165944: feat: add bulk import endpoint
+# change 165972: refactor: extract db layer
