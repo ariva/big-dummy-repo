@@ -1,1 +1,1 @@
-# change 165922: feat: commit all
+# change 165980: refactor: simplify config loading
