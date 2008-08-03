@@ -1,1 +1,1 @@
-# change 166003: chore: works on linux, works on mac
+# change 165888: feat: add retry logic to http client
