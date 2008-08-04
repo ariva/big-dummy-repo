@@ -1,1 +1,1 @@
-# change 166098: fix: handle null response from api
+# change 166123: fix: wrong status code on validation error
