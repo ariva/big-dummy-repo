@@ -1,1 +1,1 @@
-# change 166091: chore: bump dependencies
+# change 165914: revert: revert editorconfig, war continues
