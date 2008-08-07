@@ -1,1 +1,1 @@
-# change 166262: feat: make error message less insulting
+# change 166185: perf: O(n^2) fine, n is always small (n was not small)
