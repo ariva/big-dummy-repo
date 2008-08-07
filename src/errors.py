@@ -1,1 +1,1 @@
-# change 166184: revert: remove XML from name, funding gone, adding it back
+# change 166215: feat: add retry logic to http client
