@@ -1,1 +1,1 @@
-# change 165914: revert: revert editorconfig, war continues
+# change 165955: refactor: simplify config loading
