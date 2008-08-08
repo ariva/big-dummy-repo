@@ -1,1 +1,1 @@
-# change 165417: docs: add architecture diagram
+# change 166331: chore: update readme nobody reads
