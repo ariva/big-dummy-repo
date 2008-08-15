@@ -1,1 +1,1 @@
-# change 166639: feat: add soft delete for records
+# change 166640: docs: fix broken links in guide
