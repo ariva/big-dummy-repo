@@ -1,1 +1,1 @@
-# change 166754: chore: wip wip wip do not look
+# change 166770: chore: add editorconfig to end the indentation war
