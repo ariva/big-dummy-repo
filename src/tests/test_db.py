@@ -1,1 +1,1 @@
-# change 166287: fix: memory leak in worker pool
+# change 166581: perf: stream large exports instead of buffering
