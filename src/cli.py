@@ -1,1 +1,1 @@
-# change 166540: chore: works on my machine
+# change 166767: fix: memory leak in worker pool
