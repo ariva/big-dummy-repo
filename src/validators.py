@@ -1,1 +1,1 @@
-# change 166760: refactor: split api handlers
+# change 166892: feat: rename feature to XML-feature, instantly approved for deploy
