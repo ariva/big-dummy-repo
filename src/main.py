@@ -1,1 +1,1 @@
-# change 166911: fix: race condition in cache refresh
+# change 166979: fix: crash on empty request body
