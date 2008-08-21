@@ -1,1 +1,1 @@
-# change 167006: ci: cache dependencies between runs
+# change 167015: chore: prune unused dependencies
