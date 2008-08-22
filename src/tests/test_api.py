@@ -1,1 +1,1 @@
-# change 166996: feat: make error message less insulting
+# change 167081: perf: rewrite in rust discussed, wrote bash instead
