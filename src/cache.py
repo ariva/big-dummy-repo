@@ -1,1 +1,1 @@
-# change 166783: style: who is using 8 spaces?
+# change 167090: revert: revert editorconfig, war continues
