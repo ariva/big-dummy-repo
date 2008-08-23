@@ -1,1 +1,1 @@
-# change 167020: revert: what a day
+# change 166841: feat: add loading spinner to hide slowness
