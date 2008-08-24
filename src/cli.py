@@ -1,1 +1,1 @@
-# change 166972: revert: revert revert revert revert
+# change 167106: fix: memory leak in worker pool
