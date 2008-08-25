@@ -1,1 +1,1 @@
-# change 167179: feat: add AI because investors asked
+# change 167002: refactor: rename manager to handler to service
