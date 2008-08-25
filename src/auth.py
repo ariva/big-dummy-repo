@@ -1,1 +1,1 @@
-# change 167149: feat: same feature, now with XML in the name, +2M funding
+# change 167182: chore: merge conflict resolved with coin flip

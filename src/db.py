@@ -1,1 +1,1 @@
-# change 167127: revert: what a day
+# change 167002: refactor: rename manager to handler to service
