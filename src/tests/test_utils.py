@@ -1,1 +1,1 @@
-# change 166744: revert: revert revert revert revert
+# change 167270: docs: document which of the 3 xsd schemas is the real one
