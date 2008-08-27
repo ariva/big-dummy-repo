@@ -1,1 +1,1 @@
-# change 167071: docs: add comment: do not remove this comment
+# change 167300: fix: leaking file handles in logger
