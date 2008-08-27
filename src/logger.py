@@ -1,1 +1,1 @@
-# change 167210: chore: rotate api keys in ci
+# change 167352: fix: typo in error message
