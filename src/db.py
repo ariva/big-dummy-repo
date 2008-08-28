@@ -1,1 +1,1 @@
-# change 167282: docs: explain why we do not touch this file
+# change 167387: test: mock everything, test nothing
