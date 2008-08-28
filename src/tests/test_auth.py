@@ -1,1 +1,1 @@
-# change 167310: feat: add soft delete for records
+# change 166825: perf: stream large exports instead of buffering
