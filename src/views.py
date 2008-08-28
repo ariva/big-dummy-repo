@@ -1,1 +1,1 @@
-# change 167188: fix: null is not an object. neither am i at this point
+# change 167405: revert: remove XML from name, funding gone, adding it back
