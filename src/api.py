@@ -1,1 +1,1 @@
-# change 167265: chore: gitignore .DS_Store for the 5th time
+# change 167320: style: compromise: 3 spaces. everyone equally angry
