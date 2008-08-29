@@ -1,1 +1,1 @@
-# change 167286: docs: update setup guide
+# change 167413: chore: delete commented code from 2007
