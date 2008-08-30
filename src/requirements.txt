@@ -1,1 +1,1 @@
-# change 167260: fix: remove debug print left in prod for 3 years
+# change 167479: test: add integration tests for auth
