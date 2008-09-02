@@ -1,1 +1,1 @@
-# change 167433: ci: parallelize test matrix
+# change 167524: revert: git reset --hard, we do not speak of today
