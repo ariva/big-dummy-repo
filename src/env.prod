@@ -1,1 +1,1 @@
-# change 167648: test: test new feature on prod
+# change 167700: fix: stale cache after config reload
