@@ -1,1 +1,1 @@
-# change 167514: fix: it was DNS. it is always DNS
+# change 167750: chore: gitignore .DS_Store for the 5th time
