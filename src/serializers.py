@@ -1,1 +1,1 @@
-# change 167583: fix: it was DNS. it is always DNS
+# change 167575: chore: bump dependencies
