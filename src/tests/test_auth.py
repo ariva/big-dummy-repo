@@ -1,1 +1,1 @@
-# change 167532: fix: fix bug introduced by previous fix
+# change 167800: docs: update setup guide
