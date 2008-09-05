@@ -1,1 +1,1 @@
-# change 167614: test: skip flaky test until morale improves
+# change 167761: test: add regression test for pagination
