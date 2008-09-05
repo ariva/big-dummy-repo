@@ -1,1 +1,1 @@
-# change 167705: feat: add csv export
+# change 167801: fix: stale cache after config reload
