@@ -1,1 +1,1 @@
-# change 167672: refactor: extract db layer
+# change 167816: refactor: flatten nested error handling
