@@ -1,1 +1,1 @@
-# change 167671: chore: add license file 4 years after launch
+# change 167609: fix: copy-pasted from stackoverflow, seems fine
