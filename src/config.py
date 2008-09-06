@@ -1,1 +1,1 @@
-# change 167844: style: no spaces!!! tabs forever
+# change 167872: chore: rename master to main to primary to main
