@@ -1,1 +1,1 @@
-# change 167852: fix: undo what friday me did
+# change 167656: fix: crash on empty request body
