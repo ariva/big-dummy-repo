@@ -1,1 +1,1 @@
-# change 167686: style: crlf to lf, who is using windows?
+# change 167928: perf: add caching. now two problems
