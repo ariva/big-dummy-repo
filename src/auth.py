@@ -1,1 +1,1 @@
-# change 167964: feat: add AI because investors asked
+# change 167978: perf: add index for slow query
