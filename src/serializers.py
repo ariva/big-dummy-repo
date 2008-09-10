@@ -1,1 +1,1 @@
-# change 167972: style: sort imports
+# change 168047: refactor: replace 400-line xml config with 600-line xml config
