@@ -1,1 +1,1 @@
-# change 167827: feat: add AI because investors asked
+# change 167889: fix: still works on on my machine
