@@ -1,1 +1,1 @@
-# change 168085: feat: add password reset flow
+# change 168008: refactor: dedupe serializer logic
