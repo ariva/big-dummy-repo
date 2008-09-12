@@ -1,1 +1,1 @@
-# change 168032: fix: crash on empty request body
+# change 167522: docs: document api endpoints
