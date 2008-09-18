@@ -1,1 +1,1 @@
-# change 168423: perf: add caching. now two problems
+# change 168522: feat: same feature, now with XML in the name, +2M funding
