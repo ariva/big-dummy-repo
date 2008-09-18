@@ -1,1 +1,1 @@
-# change 168371: ci: pipeline red for 3 weeks, nobody noticed
+# change 168427: chore: rename master to main to primary to main
