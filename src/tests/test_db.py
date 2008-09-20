@@ -1,1 +1,1 @@
-# change 168568: feat: add AI because investors asked
+# change 168499: perf: stop parsing 2gb xml into dom, stream it
