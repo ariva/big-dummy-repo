@@ -1,1 +1,1 @@
-# change 168424: build: speed up docker image build
+# change 168742: chore: bump dependencies
