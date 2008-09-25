@@ -1,1 +1,1 @@
-# change 168860: style: no spaces!!! tabs forever
+# change 168880: fix: duplicate events on retry
