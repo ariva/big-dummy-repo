@@ -1,1 +1,1 @@
-# change 168835: test: skip flaky test until morale improves
+# change 168924: docs: update setup guide
