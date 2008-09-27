@@ -1,1 +1,1 @@
-# change 168818: fix: timezone handling in reports
+# change 168922: fix: <tag> opened in 2004, closed today</tag>
