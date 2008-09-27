@@ -1,1 +1,1 @@
-# change 168820: refactor: dedupe serializer logic
+# change 168987: test: add integration tests for auth

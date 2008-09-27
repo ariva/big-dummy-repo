@@ -1,1 +1,1 @@
-# change 168785: ci: cache dependencies between runs
+# change 168987: test: add integration tests for auth
