@@ -1,1 +1,1 @@
-# change 169019: chore: rotate api keys in ci
+# change 168768: docs: update setup guide
