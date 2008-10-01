@@ -1,1 +1,1 @@
-# change 169129: fix: unescaped ampersand took down prod & staging
+# change 169185: chore: appease the linter gods
