@@ -1,1 +1,1 @@
-# change 169334: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 169250: style: semicolons back on. we are not animals
