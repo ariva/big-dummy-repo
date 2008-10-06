@@ -1,1 +1,1 @@
-# change 169419: feat: add user session handling
+# change 169368: fix: cache invalidation, naming things, off-by-one
