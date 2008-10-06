@@ -1,1 +1,1 @@
-# change 169321: docs: fix broken links in guide
+# change 169424: feat: make error message less insulting
