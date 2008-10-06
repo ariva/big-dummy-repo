@@ -1,1 +1,1 @@
-# change 169160: revert: revert editorconfig, war continues
+# change 169434: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
