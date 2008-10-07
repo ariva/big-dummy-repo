@@ -1,1 +1,1 @@
-# change 169287: fix: deadlock in queue shutdown
+# change 169371: feat: add pagination to list endpoint
