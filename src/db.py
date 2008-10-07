@@ -1,1 +1,1 @@
-# change 169351: feat: commit all
+# change 169501: docs: explain why we do not touch this file
