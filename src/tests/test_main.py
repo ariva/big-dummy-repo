@@ -1,1 +1,1 @@
-# change 169041: fix: race condition in cache refresh
+# change 169541: docs: document api endpoints
