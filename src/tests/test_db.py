@@ -1,1 +1,1 @@
-# change 169493: docs: document which of the 3 xsd schemas is the real one
+# change 169442: feat: XML-powered login button (investors loved it)
