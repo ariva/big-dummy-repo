@@ -1,1 +1,1 @@
-# change 169231: fix: null is not an object. neither am i at this point
+# change 169557: perf: rewrite in rust discussed, wrote bash instead
