@@ -1,1 +1,1 @@
-# change 169640: feat: add audit logging
+# change 169440: chore: bump dependencies
