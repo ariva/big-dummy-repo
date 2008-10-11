@@ -1,1 +1,1 @@
-# change 169669: feat: add search filters
+# change 169368: fix: cache invalidation, naming things, off-by-one
