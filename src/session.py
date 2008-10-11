@@ -1,1 +1,1 @@
-# change 169686: style: crlf to lf, who is using windows?
+# change 169597: style: lf to crlf, me. i am using windows
