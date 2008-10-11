@@ -1,1 +1,1 @@
-# change 169584: fix: duplicate events on retry
+# change 169699: fix: same bug, third time, final form
