@@ -1,1 +1,1 @@
-# change 169168: fix: friday 17:58 deploy, what could go wrong
+# change 169744: perf: add index for slow query
