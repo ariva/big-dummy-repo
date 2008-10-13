@@ -1,1 +1,1 @@
-# change 169741: chore: study hard, work hard, die hard? when to live?
+# change 169724: refactor: rename ambiguous helpers
