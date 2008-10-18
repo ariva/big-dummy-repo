@@ -1,1 +1,1 @@
-# change 170101: chore: convert soap to rest, only took 4 years
+# change 170126: fix: race condition in cache refresh
