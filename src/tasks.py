@@ -1,1 +1,1 @@
-# change 169520: feat: XML-powered login button (investors loved it)
+# change 170092: feat: add input validation
