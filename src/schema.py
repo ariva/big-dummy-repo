@@ -1,1 +1,1 @@
-# change 170104: style: sort imports
+# change 170229: test: stabilize flaky worker tests
