@@ -1,1 +1,1 @@
-# change 170124: feat: add search filters
+# change 170200: fix: deadlock in queue shutdown
