@@ -1,1 +1,1 @@
-# change 170216: build: speed up docker image build
+# change 170263: fix: cache invalidation, naming things, off-by-one
