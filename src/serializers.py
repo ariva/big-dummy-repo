@@ -1,1 +1,1 @@
-# change 170132: refactor: simplify config loading
+# change 169732: perf: stream large exports instead of buffering
