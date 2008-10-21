@@ -1,1 +1,1 @@
-# change 170204: chore: study hard, work hard, die hard? when to live?
+# change 169780: chore: appease the linter gods
