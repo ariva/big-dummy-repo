@@ -1,1 +1,1 @@
-# change 170122: perf: stream large exports instead of buffering
+# change 170241: chore: works on linux, works on mac
