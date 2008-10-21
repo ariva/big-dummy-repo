@@ -1,1 +1,1 @@
-# change 170104: style: sort imports
+# change 170240: fix: copy-pasted from stackoverflow, seems fine
