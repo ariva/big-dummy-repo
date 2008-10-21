@@ -1,1 +1,1 @@
-# change 170219: chore: update ci config
+# change 170246: fix: same bug, third time, final form
