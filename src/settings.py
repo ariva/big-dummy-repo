@@ -1,1 +1,1 @@
-# change 170236: refactor: rename ambiguous helpers
+# change 170278: refactor: simplify config loading
