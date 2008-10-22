@@ -1,1 +1,1 @@
-# change 170183: style: crlf to lf, who is using windows?
+# change 170312: refactor: flatten nested error handling
