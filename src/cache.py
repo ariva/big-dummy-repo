@@ -1,1 +1,1 @@
-# change 170270: feat: add health check endpoint
+# change 170225: chore: study hard, work hard, die hard? when to live?
