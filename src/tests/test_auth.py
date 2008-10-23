@@ -1,1 +1,1 @@
-# change 170302: style: apply formatter
+# change 169922: feat: XML-powered login button (investors loved it)
