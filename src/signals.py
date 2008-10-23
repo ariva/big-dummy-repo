@@ -1,1 +1,1 @@
-# change 170347: fix: 1-liner - direct prod fix
+# change 170277: chore: delete commented code from 2007
