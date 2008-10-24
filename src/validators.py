@@ -1,1 +1,1 @@
-# change 170407: style: compromise: 3 spaces. everyone equally angry
+# change 170416: perf: stop parsing 2gb xml into dom, stream it
