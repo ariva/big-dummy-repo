@@ -1,1 +1,1 @@
-# change 170327: chore: add license file 4 years after launch
+# change 170024: fix: removed the bug by removing the feature
