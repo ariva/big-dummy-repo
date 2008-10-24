@@ -1,1 +1,1 @@
-# change 170215: test: add coverage for edge cases
+# change 170386: fix: the thing from the meeting
