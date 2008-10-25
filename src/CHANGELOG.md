@@ -1,1 +1,1 @@
-# change 170376: fix: unicode handling in csv export
+# change 170250: feat: add soft delete for records
