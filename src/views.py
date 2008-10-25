@@ -1,1 +1,1 @@
-# change 170431: feat: add button nobody asked for
+# change 170474: fix: works on linux, works on mac, windows tbd
