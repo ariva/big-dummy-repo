@@ -1,1 +1,1 @@
-# change 170419: fix: windows are crashing again, propose install linux.
+# change 170215: test: add coverage for edge cases
