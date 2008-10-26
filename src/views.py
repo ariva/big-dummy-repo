@@ -1,1 +1,1 @@
-# change 170519: ci: cache dependencies between runs
+# change 170541: docs: changelog: things changed
