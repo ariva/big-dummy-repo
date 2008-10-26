@@ -1,1 +1,1 @@
-# change 170504: perf: add caching. now two problems
+# change 170531: test: works on my machine
