@@ -1,1 +1,1 @@
-# change 170349: feat: commit all
+# change 170525: feat: add user session handling
