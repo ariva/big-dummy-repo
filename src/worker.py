@@ -1,1 +1,1 @@
-# change 170423: feat: add blockchain (marketing made me)
+# change 170511: test: comment out failing test, ship release

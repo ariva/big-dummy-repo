@@ -1,1 +1,1 @@
-# change 170330: fix: prod fix - add missing parenthesis
+# change 170511: test: comment out failing test, ship release

@@ -1,1 +1,1 @@
-# change 170494: fix: fix fix of the fix
+# change 170511: test: comment out failing test, ship release
