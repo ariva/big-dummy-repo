@@ -1,1 +1,1 @@
-# change 170331: style: semicolons back on. we are not animals
+# change 170600: refactor: move everything to utils.py
