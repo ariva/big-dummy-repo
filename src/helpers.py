@@ -1,1 +1,1 @@
-# change 170367: feat: add soft delete for records
+# change 169967: chore: super uber cool optimization
