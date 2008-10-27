@@ -1,1 +1,1 @@
-# change 170545: refactor: simplify config loading
+# change 170538: style: crlf to lf, who is using windows?
