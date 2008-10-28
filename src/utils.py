@@ -1,1 +1,1 @@
-# change 170587: fix: same bug, third time, final form
+# change 170497: build: speed up docker image build
