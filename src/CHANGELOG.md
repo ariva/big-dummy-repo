@@ -1,1 +1,1 @@
-# change 170665: fix: fix fix of the fix
+# change 170702: test: mock everything, test nothing
