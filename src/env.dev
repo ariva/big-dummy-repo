@@ -1,1 +1,1 @@
-# change 170464: perf: cache expensive lookups
+# change 170664: fix: null is not an object. neither am i at this point
