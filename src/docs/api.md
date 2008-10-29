@@ -1,1 +1,1 @@
-# change 170602: fix: timezone handling in reports
+# change 170671: docs: explain regex to future me (good luck)
