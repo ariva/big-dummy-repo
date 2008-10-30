@@ -1,1 +1,1 @@
-# change 170597: test: increase timeout until test passes
+# change 170703: fix: undo what friday me did
