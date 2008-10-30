@@ -1,1 +1,1 @@
-# change 170509: style: semicolons back on. we are not animals
+# change 170729: refactor: migrate xml config to yaml config to xml config
