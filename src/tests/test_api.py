@@ -1,1 +1,1 @@
-# change 170703: fix: undo what friday me did
+# change 170687: style: lf to crlf, me. i am using windows
