@@ -1,1 +1,1 @@
-# change 170767: refactor: flatten nested error handling
+# change 170823: test: skip flaky test until morale improves
