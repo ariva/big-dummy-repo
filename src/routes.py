@@ -1,1 +1,1 @@
-# change 170771: style: no spaces!!! tabs forever
+# change 170822: refactor: extract db layer
