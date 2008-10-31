@@ -1,1 +1,1 @@
-# change 170696: feat: commit all
+# change 170680: refactor: move everything to utils.py
