@@ -1,1 +1,1 @@
-# change 170737: test: works on my machine
+# change 170730: build: docker builds locally, cries in ci
