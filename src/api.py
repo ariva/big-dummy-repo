@@ -1,1 +1,1 @@
-# change 170730: build: docker builds locally, cries in ci
+# change 170804: revert: what a day
