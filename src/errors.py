@@ -1,1 +1,1 @@
-# change 170673: fix: what is happening? why it doesn't work anymore?
+# change 170713: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

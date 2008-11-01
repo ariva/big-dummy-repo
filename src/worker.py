@@ -1,1 +1,1 @@
-# change 170804: revert: what a day
+# change 170713: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

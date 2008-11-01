@@ -1,1 +1,1 @@
-# change 170730: build: docker builds locally, cries in ci
+# change 170806: style: crlf to lf, who is using windows?
