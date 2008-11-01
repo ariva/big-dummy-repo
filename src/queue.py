@@ -1,1 +1,1 @@
-# change 170480: feat: add rate limiting middleware
+# change 170780: perf: made it faster 100x
