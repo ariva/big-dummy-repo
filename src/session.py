@@ -1,1 +1,1 @@
-# change 170651: fix: bom character broke the parser. thanks notepad
+# change 170806: style: crlf to lf, who is using windows?
