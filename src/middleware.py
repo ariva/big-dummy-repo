@@ -1,1 +1,1 @@
-# change 170823: test: skip flaky test until morale improves
+# change 170826: fix: windows are crashing again, propose install linux.
