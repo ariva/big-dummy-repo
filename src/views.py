@@ -1,1 +1,1 @@
-# change 170832: style: sort imports
+# change 170912: refactor: migrate xml config to yaml config to xml config
