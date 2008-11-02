@@ -1,1 +1,1 @@
-# change 170856: refactor: replace globals with dependency injection
+# change 170743: feat: add loading spinner to hide slowness
