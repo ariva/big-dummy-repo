@@ -1,1 +1,1 @@
-# change 170895: fix: prod fix - what can go wrong?
+# change 170906: fix: xml parser choked on xml made by our xml generator
