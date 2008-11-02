@@ -1,1 +1,1 @@
-# change 170827: fix: memory leak in worker pool
+# change 170857: feat: add TODO to fix later (narrator: they did not)
