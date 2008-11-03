@@ -1,1 +1,1 @@
-# change 170902: chore: bump dependencies
+# change 170892: chore: study hard, work hard, die hard? when to live?
