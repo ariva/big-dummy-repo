@@ -1,1 +1,1 @@
-# change 170794: fix: works on linux, works on mac, windows tbd
+# change 170808: perf: replace buble sort! speed up by 1000000x
