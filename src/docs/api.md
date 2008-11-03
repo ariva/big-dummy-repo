@@ -1,1 +1,1 @@
-# change 170819: fix: race condition in cache refresh
+# change 170969: revert: revert revert revert revert
