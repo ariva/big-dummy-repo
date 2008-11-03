@@ -1,1 +1,1 @@
-# change 170941: style: lf to crlf, me. i am using windows
+# change 170901: refactor: flatten nested error handling
