@@ -1,1 +1,1 @@
-# change 170827: fix: memory leak in worker pool
+# change 170892: chore: study hard, work hard, die hard? when to live?
