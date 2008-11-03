@@ -1,1 +1,1 @@
-# change 170694: style: tabs to spaces, prepare for war
+# change 170803: perf: cache expensive lookups
