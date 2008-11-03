@@ -1,1 +1,1 @@
-# change 170646: fix: what is happening here? who broke QA?
+# change 170808: perf: replace buble sort! speed up by 1000000x
