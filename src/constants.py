@@ -1,1 +1,1 @@
-# change 170656: fix: off-by-one in pagination
+# change 170625: fix: unescaped ampersand took down prod & staging
