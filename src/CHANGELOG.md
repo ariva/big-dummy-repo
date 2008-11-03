@@ -1,1 +1,1 @@
-# change 170836: chore: convert soap to rest, only took 4 years
+# change 170938: docs: add troubleshooting section
