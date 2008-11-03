@@ -1,1 +1,1 @@
-# change 170599: test: add integration tests for auth
+# change 170934: chore: works on linux, works on mac
