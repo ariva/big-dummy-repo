@@ -1,1 +1,1 @@
-# change 170418: refactor: move everything to utils.py
+# change 170724: test: skip flaky test until morale improves
