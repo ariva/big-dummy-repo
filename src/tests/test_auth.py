@@ -1,1 +1,1 @@
-# change 170908: revert: revert 'temporary fix' from 2 years ago
+# change 170871: chore: commit before laptop battery dies
