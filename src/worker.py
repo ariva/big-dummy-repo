@@ -1,1 +1,1 @@
-# change 170917: chore: committing to save my work before vacation
+# change 170985: perf: rewrite in rust discussed, wrote bash instead
