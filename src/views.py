@@ -1,1 +1,1 @@
-# change 170418: refactor: move everything to utils.py
+# change 170990: test: comment out failing test, ship release
