@@ -1,1 +1,1 @@
-# change 170842: feat: XML-powered login button (investors loved it)
+# change 170987: refactor: delete microservices, hello monolith my old friend
