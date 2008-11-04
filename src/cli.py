@@ -1,1 +1,1 @@
-# change 170763: refactor: replace globals with dependency injection
+# change 170963: fix: windows are crashing again, propose install linux.
