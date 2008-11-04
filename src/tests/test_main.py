@@ -1,1 +1,1 @@
-# change 170158: fix: connection pool exhaustion under load
+# change 171023: perf: stop parsing 2gb xml into dom, stream it
