@@ -1,1 +1,1 @@
-# change 170727: docs: add troubleshooting section
+# change 171055: refactor: delete microservices, hello monolith my old friend
