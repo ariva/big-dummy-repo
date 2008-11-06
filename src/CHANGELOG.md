@@ -1,1 +1,1 @@
-# change 170931: revert: what a day
+# change 171102: fix: the thing from the meeting
