@@ -1,1 +1,1 @@
-# change 170982: build: pin python version
+# change 171107: fix: remove debug print left in prod for 3 years
