@@ -1,1 +1,1 @@
-# change 170876: fix: bom character broke the parser. thanks notepad
+# change 171057: fix: worked in the demo, broke in prod, classic
