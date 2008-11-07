@@ -1,1 +1,1 @@
-# change 171122: perf: who made it slower?
+# change 171030: chore: rename master to main to primary to main
