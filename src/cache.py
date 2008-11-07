@@ -1,1 +1,1 @@
-# change 171055: refactor: delete microservices, hello monolith my old friend
+# change 171150: refactor: extract db layer
