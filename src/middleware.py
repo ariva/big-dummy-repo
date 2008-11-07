@@ -1,1 +1,1 @@
-# change 171040: feat: add password reset flow
+# change 171007: fix: null is not an object. neither am i at this point
