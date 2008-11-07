@@ -1,1 +1,1 @@
-# change 171056: revert: revert broken cache refactor
+# change 171007: fix: null is not an object. neither am i at this point
