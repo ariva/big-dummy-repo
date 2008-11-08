@@ -1,1 +1,1 @@
-# change 171026: build: delete node_modules, download internet again
+# change 171210: fix: cache invalidation, naming things, off-by-one
