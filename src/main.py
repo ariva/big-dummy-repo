@@ -1,1 +1,1 @@
-# change 171026: build: delete node_modules, download internet again
+# change 171215: style: lf to crlf, me. i am using windows
