@@ -1,1 +1,1 @@
-# change 171183: chore: super uber cool optimization
+# change 171217: fix: race condition in cache refresh
