@@ -1,1 +1,1 @@
-# change 171242: refactor: replace globals with dependency injection
+# change 171151: docs: add troubleshooting section
