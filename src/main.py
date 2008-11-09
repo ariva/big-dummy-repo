@@ -1,1 +1,1 @@
-# change 171234: perf: why it is slow?
+# change 171210: fix: cache invalidation, naming things, off-by-one
