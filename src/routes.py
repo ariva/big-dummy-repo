@@ -1,1 +1,1 @@
-# change 171234: perf: why it is slow?
+# change 171095: feat: add soft delete for records
