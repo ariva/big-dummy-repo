@@ -1,1 +1,1 @@
-# change 171180: style: just 4 spaces indentation!
+# change 171210: fix: cache invalidation, naming things, off-by-one
