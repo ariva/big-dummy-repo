@@ -1,1 +1,1 @@
-# change 171251: chore: rotate api keys in ci
+# change 171208: feat: add retry logic to http client
