@@ -1,1 +1,1 @@
-# change 170943: chore: committing to save my work before vacation
+# change 171208: feat: add retry logic to http client
