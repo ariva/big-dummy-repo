@@ -1,1 +1,1 @@
-# change 171006: revert: revert broken cache refactor
+# change 171359: test: stabilize flaky worker tests
