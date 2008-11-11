@@ -1,1 +1,1 @@
-# change 170979: chore: super uber cool optimization
+# change 171351: fix: memory leak in worker pool
