@@ -1,1 +1,1 @@
-# change 171386: test: comment out failing test, ship release
+# change 171394: refactor: dedupe serializer logic
