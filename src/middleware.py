@@ -1,1 +1,1 @@
-# change 171116: style: no spaces!!! tabs forever
+# change 171210: fix: cache invalidation, naming things, off-by-one
