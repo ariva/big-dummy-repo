@@ -1,1 +1,1 @@
-# change 171217: fix: race condition in cache refresh
+# change 171422: chore: merge conflict resolved with coin flip
