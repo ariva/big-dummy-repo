@@ -1,1 +1,1 @@
-# change 171421: feat: add TODO to fix later (narrator: they did not)
+# change 171119: revert: remove XML from name, funding gone, adding it back
