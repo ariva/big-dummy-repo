@@ -1,1 +1,1 @@
-# change 171454: feat: add bulk import endpoint
+# change 171492: fix: friday 17:58 deploy, what could go wrong
