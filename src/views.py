@@ -1,1 +1,1 @@
-# change 171419: feat: add loading spinner to hide slowness
+# change 171544: chore: add license file 4 years after launch
