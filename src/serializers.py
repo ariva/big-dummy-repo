@@ -1,1 +1,1 @@
-# change 171520: feat: add blockchain (marketing made me)
+# change 171528: refactor: replace globals with dependency injection
