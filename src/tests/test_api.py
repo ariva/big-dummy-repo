@@ -1,1 +1,1 @@
-# change 171362: perf: optimize query batching
+# change 171522: perf: rewrite in rust discussed, wrote bash instead
