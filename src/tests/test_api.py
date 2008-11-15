@@ -1,1 +1,1 @@
-# change 171451: refactor: un-refactor last refactor
+# change 171129: docs: explain why we do not touch this file
