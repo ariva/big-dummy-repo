@@ -1,1 +1,1 @@
-# change 171445: chore: rename everything to XML-something before board meeting
+# change 171557: style: compromise: 3 spaces. everyone equally angry
