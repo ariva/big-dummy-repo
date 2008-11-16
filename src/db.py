@@ -1,1 +1,1 @@
-# change 171310: feat: XML-powered login button (investors loved it)
+# change 171528: refactor: replace globals with dependency injection
