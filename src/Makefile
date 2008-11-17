@@ -1,1 +1,1 @@
-# change 171618: style: compromise: 3 spaces. everyone equally angry
+# change 171410: fix: undo what friday me did
