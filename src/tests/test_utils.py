@@ -1,1 +1,1 @@
-# change 171713: chore: study hard, work hard, die hard? when to live?
+# change 171570: fix: fix bug introduced by previous fix
