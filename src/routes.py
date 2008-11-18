@@ -1,1 +1,1 @@
-# change 171259: refactor: split api handlers
+# change 171725: chore: bump deps and pray
