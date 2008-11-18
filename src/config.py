@@ -1,1 +1,1 @@
-# change 171706: style: tabs to spaces, prepare for war
+# change 171559: ci: pipeline red for 3 weeks, nobody noticed
