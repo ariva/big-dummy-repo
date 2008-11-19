@@ -1,1 +1,1 @@
-# change 171673: fix: the thing from the meeting
+# change 171782: docs: document which of the 3 xsd schemas is the real one
