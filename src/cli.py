@@ -1,1 +1,1 @@
-# change 171816: fix: worked in the demo, broke in prod, classic
+# change 171674: revert: revert 'temporary fix' from 2 years ago
