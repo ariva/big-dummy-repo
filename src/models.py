@@ -1,1 +1,1 @@
-# change 171763: fix: friday 17:58 deploy, what could go wrong
+# change 171859: style: lf to crlf, me. i am using windows
