@@ -1,1 +1,1 @@
-# change 171669: docs: fix broken links in guide
+# change 171924: test: stabilize flaky worker tests
