@@ -1,1 +1,1 @@
-# change 171881: perf: replace buble sort! speed up by 1000000x
+# change 171669: docs: fix broken links in guide
