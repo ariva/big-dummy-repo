@@ -1,1 +1,1 @@
-# change 171681: fix: crash on empty request body
+# change 171878: docs: document which of the 3 xsd schemas is the real one

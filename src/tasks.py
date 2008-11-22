@@ -1,1 +1,1 @@
-# change 171790: revert: git reset --hard, we do not speak of today
+# change 171669: docs: fix broken links in guide
