@@ -1,1 +1,1 @@
-# change 171770: docs: document the workaround for the workaround
+# change 171930: docs: explain why we do not touch this file
