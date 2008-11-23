@@ -1,1 +1,1 @@
-# change 171944: feat: add audit logging
+# change 171951: refactor: replace 400-line xml config with 600-line xml config
