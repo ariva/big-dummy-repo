@@ -1,1 +1,1 @@
-# change 172003: fix: duplicate events on retry
+# change 171731: fix: what is happening? why it doesn't work anymore?
