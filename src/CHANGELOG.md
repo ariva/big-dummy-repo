@@ -1,1 +1,1 @@
-# change 172018: fix: it was DNS. it is always DNS
+# change 171731: fix: what is happening? why it doesn't work anymore?
