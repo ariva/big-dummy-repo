@@ -1,1 +1,1 @@
-# change 171798: fix: <tag> opened in 2004, closed today</tag>
+# change 172037: feat: make error message less insulting
