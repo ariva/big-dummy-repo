@@ -1,1 +1,1 @@
-# change 171902: chore: update ci config
+# change 171602: fix: copy-pasted from stackoverflow, seems fine
