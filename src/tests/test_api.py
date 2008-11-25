@@ -1,1 +1,1 @@
-# change 172024: style: single quotes to double quotes to single quotes
+# change 172109: style: compromise: 3 spaces. everyone equally angry
