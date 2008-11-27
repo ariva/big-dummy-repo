@@ -1,1 +1,1 @@
-# change 172017: chore: study hard, work hard, die hard? when to live?
+# change 172234: revert: revert 'temporary fix' from 2 years ago
