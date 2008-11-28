@@ -1,1 +1,1 @@
-# change 171991: feat: add AI because investors asked
+# change 172235: test: add integration tests for auth
