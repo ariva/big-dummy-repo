@@ -1,1 +1,1 @@
-# change 171674: revert: revert 'temporary fix' from 2 years ago
+# change 172246: docs: document which of the 3 xsd schemas is the real one
