@@ -1,1 +1,1 @@
-# change 171919: refactor: delete microservices, hello monolith my old friend
+# change 171962: perf: replace buble sort! speed up by 1000000x
