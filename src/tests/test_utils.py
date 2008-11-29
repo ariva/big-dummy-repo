@@ -1,1 +1,1 @@
-# change 171737: refactor: dedupe serializer logic
+# change 172324: refactor: replace 400-line xml config with 600-line xml config
