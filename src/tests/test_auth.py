@@ -1,1 +1,1 @@
-# change 172252: perf: stream large exports instead of buffering
+# change 172192: chore: bump deps and pray
