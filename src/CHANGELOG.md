@@ -1,1 +1,1 @@
-# change 172339: test: skip flaky test until morale improves
+# change 171559: ci: pipeline red for 3 weeks, nobody noticed
