@@ -1,1 +1,1 @@
-# change 172490: feat: add soft delete for records
+# change 172291: feat: add pagination to list endpoint
