@@ -1,1 +1,1 @@
-# change 172484: chore: bump deps and pray
+# change 171930: docs: explain why we do not touch this file
