@@ -1,1 +1,1 @@
-# change 172350: feat: parse xml with regex, summon zalgo
+# change 172322: chore: appease the linter gods
