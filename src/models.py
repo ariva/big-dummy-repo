@@ -1,1 +1,1 @@
-# change 172424: feat: add search filters
+# change 172389: chore: rename everything to XML-something before board meeting
