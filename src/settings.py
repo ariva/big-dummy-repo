@@ -1,1 +1,1 @@
-# change 172531: fix: friday 17:58 deploy, what could go wrong
+# change 172425: fix: xml parser choked on xml made by our xml generator
