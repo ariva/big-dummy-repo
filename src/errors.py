@@ -1,1 +1,1 @@
-# change 172625: perf: why it is slow?
+# change 172616: style: compromise: 3 spaces. everyone equally angry
