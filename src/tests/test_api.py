@@ -1,1 +1,1 @@
-# change 172666: test: mock everything, test nothing
+# change 172714: docs: explain regex to future me (good luck)
