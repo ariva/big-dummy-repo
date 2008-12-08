@@ -1,1 +1,1 @@
-# change 172476: perf: why it is slow?
+# change 172822: fix: timezone handling in reports
