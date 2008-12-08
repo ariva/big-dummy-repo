@@ -1,1 +1,1 @@
-# change 172700: fix: friday 17:58 deploy, what could go wrong
+# change 172701: feat: rename feature to XML-feature, instantly approved for deploy
