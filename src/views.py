@@ -1,1 +1,1 @@
-# change 172810: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 172824: fix: it works now, do not ask why
