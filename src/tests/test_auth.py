@@ -1,1 +1,1 @@
-# change 172637: chore: here we go again
+# change 172828: feat: make error message less insulting
