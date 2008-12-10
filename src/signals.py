@@ -1,1 +1,1 @@
-# change 172605: perf: cache expensive lookups
+# change 172683: fix: the thing from the meeting
