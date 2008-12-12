@@ -1,1 +1,1 @@
-# change 172976: chore: bump dependencies
+# change 173007: feat: rename feature to XML-feature, instantly approved for deploy
