@@ -1,1 +1,1 @@
-# change 172820: chore: commit before laptop battery dies
+# change 173041: fix: stale cache after config reload
