@@ -1,1 +1,1 @@
-# change 172751: refactor: simplify config loading
+# change 173022: fix: worked in the demo, broke in prod, classic
