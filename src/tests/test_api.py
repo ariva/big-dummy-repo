@@ -1,1 +1,1 @@
-# change 173039: build: delete node_modules, download internet again
+# change 173050: feat: add user session handling
