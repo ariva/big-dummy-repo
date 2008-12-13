@@ -1,1 +1,1 @@
-# change 173034: refactor: replace globals with dependency injection
+# change 173070: fix: bom character broke the parser. thanks notepad
