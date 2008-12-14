@@ -1,1 +1,1 @@
-# change 173076: fix: deadlock in queue shutdown
+# change 172921: fix: 1-liner - revert on prod, do 2-liner
