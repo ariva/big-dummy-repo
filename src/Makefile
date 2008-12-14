@@ -1,1 +1,1 @@
-# change 172820: chore: commit before laptop battery dies
+# change 173073: chore: delete commented code from 2007
