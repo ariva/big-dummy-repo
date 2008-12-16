@@ -1,1 +1,1 @@
-# change 173188: style: 2 spaces is a standard!
+# change 173204: test: increase timeout until test passes
