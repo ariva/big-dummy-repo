@@ -1,1 +1,1 @@
-# change 173145: test: stabilize flaky worker tests
+# change 173242: fix: friday 17:58 deploy, what could go wrong
