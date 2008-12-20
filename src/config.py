@@ -1,1 +1,1 @@
-# change 173298: chore: update readme nobody reads
+# change 173344: fix: duplicate events on retry
