@@ -1,1 +1,1 @@
-# change 173366: test: skip flaky test until morale improves
+# change 173478: fix: deadlock in queue shutdown
