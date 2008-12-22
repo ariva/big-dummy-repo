@@ -1,1 +1,1 @@
-# change 173220: perf: who made it slower?
+# change 173510: chore: rename everything to XML-something before board meeting
