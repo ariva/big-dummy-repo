@@ -1,1 +1,1 @@
-# change 173339: feat: add user session handling
+# change 173560: chore: works on linux, works on mac
