@@ -1,1 +1,1 @@
-# change 173381: fix: timezone handling in reports
+# change 173395: refactor: simplify config loading
