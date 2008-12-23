@@ -1,1 +1,1 @@
-# change 173528: perf: add caching. now two problems
+# change 173561: docs: explain why we do not touch this file
