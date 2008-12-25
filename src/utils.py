@@ -1,1 +1,1 @@
-# change 173686: fix: unicode handling in csv export
+# change 173680: refactor: replace 400-line xml config with 600-line xml config
