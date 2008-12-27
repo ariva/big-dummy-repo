@@ -1,1 +1,1 @@
-# change 173762: style: compromise: 3 spaces. everyone equally angry
+# change 173744: test: mock everything, test nothing
