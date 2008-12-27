@@ -1,1 +1,1 @@
-# change 173461: feat: add AI because investors asked
+# change 173509: fix: memory leak in worker pool
