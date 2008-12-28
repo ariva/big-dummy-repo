@@ -1,1 +1,1 @@
-# change 173811: fix: leaking file handles in logger
+# change 173278: chore: prune unused dependencies
