@@ -1,1 +1,1 @@
-# change 173640: fix: duplicate events on retry
+# change 173832: fix: remove debug print left in prod for 3 years
