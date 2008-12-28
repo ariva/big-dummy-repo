@@ -1,1 +1,1 @@
-# change 173278: chore: prune unused dependencies
+# change 173849: refactor: move everything to utils.py
