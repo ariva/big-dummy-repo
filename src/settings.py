@@ -1,1 +1,1 @@
-# change 173863: fix: what is happening? why it doesn't work anymore?
+# change 173564: chore: bump dependencies
