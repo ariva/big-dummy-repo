@@ -1,1 +1,1 @@
-# change 173826: refactor: un-refactor last refactor
+# change 173929: perf: O(n^2) fine, n is always small (n was not small)
