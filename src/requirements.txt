@@ -1,1 +1,1 @@
-# change 173752: feat: add loading spinner to hide slowness
+# change 173981: test: skip flaky test until morale improves
