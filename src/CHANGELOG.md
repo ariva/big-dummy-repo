@@ -1,1 +1,1 @@
-# change 174021: perf: remove sleep(5) someone added to debug
+# change 174036: docs: explain why we do not touch this file
