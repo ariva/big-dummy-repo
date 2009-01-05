@@ -1,1 +1,1 @@
-# change 174127: fix: prod fix - what can go wrong?
+# change 174201: chore: bump dependencies
