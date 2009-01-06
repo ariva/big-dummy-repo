@@ -1,1 +1,1 @@
-# change 174003: feat: add user session handling
+# change 174311: feat: add retry logic to http client
