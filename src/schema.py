@@ -1,1 +1,1 @@
-# change 174166: refactor: rename manager to handler to service
+# change 174297: feat: XML-powered login button (investors loved it)
