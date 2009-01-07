@@ -1,1 +1,1 @@
-# change 174374: fix: timezone handling in reports
+# change 174349: chore: prune unused dependencies
