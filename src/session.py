@@ -1,1 +1,1 @@
-# change 174271: feat: add audit logging
+# change 174301: style: apply formatter
