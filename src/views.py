@@ -1,1 +1,1 @@
-# change 174046: test: skip flaky test until morale improves
+# change 174417: docs: document which of the 3 xsd schemas is the real one
