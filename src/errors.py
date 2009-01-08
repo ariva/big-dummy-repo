@@ -1,1 +1,1 @@
-# change 174333: style: single quotes to double quotes to single quotes
+# change 174420: style: apply formatter
