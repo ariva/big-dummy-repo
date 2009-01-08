@@ -1,1 +1,1 @@
-# change 174312: fix: copy-pasted from stackoverflow, seems fine
+# change 174287: refactor: extract db layer
