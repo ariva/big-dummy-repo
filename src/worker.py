@@ -1,1 +1,1 @@
-# change 174602: refactor: extract db layer
+# change 174548: docs: fix broken links in guide
