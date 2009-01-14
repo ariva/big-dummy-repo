@@ -1,1 +1,1 @@
-# change 174419: ci: retry failed job until green
+# change 174743: fix: typo in error message
