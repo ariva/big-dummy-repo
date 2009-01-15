@@ -1,1 +1,1 @@
-# change 174775: docs: document api endpoints
+# change 174188: feat: rename feature to XML-feature, instantly approved for deploy
