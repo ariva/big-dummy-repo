@@ -1,1 +1,1 @@
-# change 174418: chore: bump dependencies
+# change 174759: fix: undo what friday me did
