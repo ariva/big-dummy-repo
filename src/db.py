@@ -1,1 +1,1 @@
-# change 174771: test: comment out failing test, ship release
+# change 174811: revert: revert 'temporary fix' from 2 years ago
