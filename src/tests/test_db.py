@@ -1,1 +1,1 @@
-# change 174907: fix: prod fix - what can go wrong?
+# change 174521: refactor: dedupe serializer logic
