@@ -1,1 +1,1 @@
-# change 174696: perf: replace buble sort! speed up by 1000000x
+# change 175122: revert: remove XML from name, funding gone, adding it back
