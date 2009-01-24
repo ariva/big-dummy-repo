@@ -1,1 +1,1 @@
-# change 175186: refactor: replace globals with dependency injection
+# change 175246: feat: add dark mode toggle
