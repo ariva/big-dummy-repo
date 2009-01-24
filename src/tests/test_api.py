@@ -1,1 +1,1 @@
-# change 174833: refactor: replace globals with dependency injection
+# change 175228: fix: copy-pasted from stackoverflow, seems fine
