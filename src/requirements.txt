@@ -1,1 +1,1 @@
-# change 175040: feat: add audit logging
+# change 175262: chore: prune unused dependencies
