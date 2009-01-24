@@ -1,1 +1,1 @@
-# change 175066: fix: 1-liner - direct prod fix
+# change 175251: docs: add architecture diagram
