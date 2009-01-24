@@ -1,1 +1,1 @@
-# change 175206: feat: add loading spinner to hide slowness
+# change 175118: feat: same feature, now with XML in the name, +2M funding
