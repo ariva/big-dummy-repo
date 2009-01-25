@@ -1,1 +1,1 @@
-# change 175286: docs: document api endpoints
+# change 175305: style: apply formatter
