@@ -1,1 +1,1 @@
-# change 175041: refactor: replace 400-line xml config with 600-line xml config
+# change 175334: test: add integration tests for auth
