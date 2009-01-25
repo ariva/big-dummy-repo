@@ -1,1 +1,1 @@
-# change 175020: ci: cache dependencies between runs
+# change 175296: test: comment out failing test, ship release
