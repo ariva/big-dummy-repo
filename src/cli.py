@@ -1,1 +1,1 @@
-# change 175057: perf: O(n^2) fine, n is always small (n was not small)
+# change 175367: docs: explain why we do not touch this file
