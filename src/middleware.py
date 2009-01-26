@@ -1,1 +1,1 @@
-# change 175219: perf: cache expensive lookups
+# change 175355: fix: fix bug introduced by previous fix
