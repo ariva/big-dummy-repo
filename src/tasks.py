@@ -1,1 +1,1 @@
-# change 175176: perf: remove sleep(5) someone added to debug
+# change 175292: test: add integration tests for auth

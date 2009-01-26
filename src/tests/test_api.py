@@ -1,1 +1,1 @@
-# change 174811: revert: revert 'temporary fix' from 2 years ago
+# change 175292: test: add integration tests for auth
