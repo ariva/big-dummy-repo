@@ -1,1 +1,1 @@
-# change 175306: chore: update ci config
+# change 175402: fix: works on linux
