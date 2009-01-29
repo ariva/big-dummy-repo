@@ -1,1 +1,1 @@
-# change 175445: style: tabs to spaces, prepare for war
+# change 175250: revert: git reset --hard, we do not speak of today
