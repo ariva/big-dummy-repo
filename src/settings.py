@@ -1,1 +1,1 @@
-# change 175440: feat: add health check endpoint
+# change 175402: fix: works on linux
