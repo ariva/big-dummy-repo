@@ -1,1 +1,1 @@
-# change 175306: chore: update ci config
+# change 175499: test: xml fixture larger than the app itself
