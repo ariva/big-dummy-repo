@@ -1,1 +1,1 @@
-# change 175403: refactor: delete microservices, hello monolith my old friend
+# change 175551: fix: duplicate events on retry
