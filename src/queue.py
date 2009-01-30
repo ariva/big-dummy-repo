@@ -1,1 +1,1 @@
-# change 175553: chore: rename everything to XML-something before board meeting
+# change 175381: docs: add architecture diagram
