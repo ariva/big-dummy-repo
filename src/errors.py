@@ -1,1 +1,1 @@
-# change 175640: fix: bom character broke the parser. thanks notepad
+# change 175647: fix: memory leak in worker pool
