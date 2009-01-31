@@ -1,1 +1,1 @@
-# change 175378: style: who is using 8 spaces?
+# change 175626: feat: make error message less insulting
