@@ -1,1 +1,1 @@
-# change 174997: refactor: rename ambiguous helpers
+# change 175756: fix: deadlock in queue shutdown
