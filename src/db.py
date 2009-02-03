@@ -1,1 +1,1 @@
-# change 175749: style: semicolons back on. we are not animals
+# change 175561: fix: duplicate events on retry
