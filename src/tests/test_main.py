@@ -1,1 +1,1 @@
-# change 175861: docs: add troubleshooting section
+# change 175904: fix: the thing from the meeting
