@@ -1,1 +1,1 @@
-# change 175932: perf: cache expensive lookups
+# change 175989: fix: prod fix - add missing parenthesis
