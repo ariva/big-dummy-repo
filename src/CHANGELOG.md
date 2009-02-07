@@ -1,1 +1,1 @@
-# change 175947: revert: revert 'temporary fix' from 2 years ago
+# change 176017: feat: add retry logic to http client
