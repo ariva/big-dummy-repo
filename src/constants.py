@@ -1,1 +1,1 @@
-# change 175776: fix: xml parser choked on xml made by our xml generator
+# change 176081: refactor: migrate xml config to yaml config to xml config
