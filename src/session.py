@@ -1,1 +1,1 @@
-# change 175862: feat: add AI because investors asked
+# change 175612: test: mock everything, test nothing
