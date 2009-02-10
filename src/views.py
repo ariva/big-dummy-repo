@@ -1,1 +1,1 @@
-# change 176014: fix: bom character broke the parser. thanks notepad
+# change 176177: docs: explain regex to future me (good luck)
