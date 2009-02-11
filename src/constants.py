@@ -1,1 +1,1 @@
-# change 176004: feat: add TODO to fix later (narrator: they did not)
+# change 176236: docs: fix broken links in guide
