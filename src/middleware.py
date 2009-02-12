@@ -1,1 +1,1 @@
-# change 175892: chore: update ci config
+# change 176040: docs: document which of the 3 xsd schemas is the real one
