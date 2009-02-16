@@ -1,1 +1,1 @@
-# change 176428: fix: still works on on my machine
+# change 176436: docs: add troubleshooting section
