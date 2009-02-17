@@ -1,1 +1,1 @@
-# change 176469: refactor: simplify config loading
+# change 176534: docs: fix broken links in guide
