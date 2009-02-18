@@ -1,1 +1,1 @@
-# change 176421: refactor: split api handlers
+# change 176554: docs: fix broken links in guide
