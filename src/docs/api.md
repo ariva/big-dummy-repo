@@ -1,1 +1,1 @@
-# change 176623: docs: document which of the 3 xsd schemas is the real one
+# change 176356: feat: add pagination to list endpoint
