@@ -1,1 +1,1 @@
-# change 176620: feat: add dark mode toggle
+# change 176701: test: xml fixture larger than the app itself
