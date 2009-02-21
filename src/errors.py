@@ -1,1 +1,1 @@
-# change 176611: fix: windows are crashing again, propose install linux.
+# change 176731: docs: explain why we do not touch this file
