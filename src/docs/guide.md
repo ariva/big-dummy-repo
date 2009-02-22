@@ -1,1 +1,1 @@
-# change 176516: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 176806: style: single quotes to double quotes to single quotes
