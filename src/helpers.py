@@ -1,1 +1,1 @@
-# change 176512: perf: made it faster 100x
+# change 176802: fix: connection pool exhaustion under load
