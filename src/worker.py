@@ -1,1 +1,1 @@
-# change 176992: docs: add troubleshooting section
+# change 176999: style: compromise: 3 spaces. everyone equally angry
