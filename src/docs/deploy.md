@@ -1,1 +1,1 @@
-# change 176436: docs: add troubleshooting section
+# change 177047: revert: remove XML from name, funding gone, adding it back
