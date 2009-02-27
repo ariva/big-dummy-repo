@@ -1,1 +1,1 @@
-# change 177055: fix: xml parser choked on xml made by our xml generator
+# change 177032: test: xml fixture larger than the app itself
