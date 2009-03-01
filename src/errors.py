@@ -1,1 +1,1 @@
-# change 176992: docs: add troubleshooting section
+# change 177159: perf: stop parsing 2gb xml into dom, stream it
