@@ -1,1 +1,1 @@
-# change 177079: test: assert true equals true
+# change 177307: revert: revert editorconfig, war continues
