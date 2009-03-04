@@ -1,1 +1,1 @@
-# change 177246: chore: add license file 4 years after launch
+# change 177344: test: mock everything, test nothing
