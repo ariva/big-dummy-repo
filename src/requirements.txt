@@ -1,1 +1,1 @@
-# change 177320: style: compromise: 3 spaces. everyone equally angry
+# change 177309: fix: same bug, third time, final form
