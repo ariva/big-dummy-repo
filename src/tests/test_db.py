@@ -1,1 +1,1 @@
-# change 177021: fix: stale cache after config reload
+# change 177368: feat: add button nobody asked for
