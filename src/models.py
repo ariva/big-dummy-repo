@@ -1,1 +1,1 @@
-# change 177411: docs: add architecture diagram
+# change 177346: feat: add input validation
