@@ -1,1 +1,1 @@
-# change 177425: revert: revert broken cache refactor
+# change 177356: fix: memory leak in worker pool
