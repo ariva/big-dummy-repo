@@ -1,1 +1,1 @@
-# change 177533: fix: remove debug print left in prod for 3 years
+# change 177557: feat: add user session handling
