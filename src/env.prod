@@ -1,1 +1,1 @@
-# change 177529: feat: add user session handling
+# change 177545: test: mock everything, test nothing
