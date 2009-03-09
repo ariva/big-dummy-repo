@@ -1,1 +1,1 @@
-# change 177021: fix: stale cache after config reload
+# change 177584: feat: add password reset flow
