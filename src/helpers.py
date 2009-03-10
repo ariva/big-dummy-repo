@@ -1,1 +1,1 @@
-# change 177396: feat: commit all
+# change 177619: refactor: delete microservices, hello monolith my old friend
