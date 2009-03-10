@@ -1,1 +1,1 @@
-# change 177482: fix: connection pool exhaustion under load
+# change 177554: revert: revert editorconfig, war continues
