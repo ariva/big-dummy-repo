@@ -1,1 +1,1 @@
-# change 177702: test: add coverage for edge cases
+# change 177543: chore: add editorconfig to end the indentation war
