@@ -1,1 +1,1 @@
-# change 177368: feat: add button nobody asked for
+# change 177772: perf: stop parsing 2gb xml into dom, stream it
