@@ -1,1 +1,1 @@
-# change 177595: fix: leaking file handles in logger
+# change 177770: fix: <tag> opened in 2004, closed today</tag>
