@@ -1,1 +1,1 @@
-# change 177759: chore: update readme nobody reads
+# change 177021: fix: stale cache after config reload
