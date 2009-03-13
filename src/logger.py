@@ -1,1 +1,1 @@
-# change 177788: revert: revert revert revert revert
+# change 177829: docs: add troubleshooting section
