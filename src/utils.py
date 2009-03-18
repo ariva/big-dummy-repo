@@ -1,1 +1,1 @@
-# change 178081: feat: add loading spinner to hide slowness
+# change 177776: fix: 1-liner - revert on prod, do 2-liner
