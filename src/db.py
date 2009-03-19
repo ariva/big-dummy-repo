@@ -1,1 +1,1 @@
-# change 177811: feat: same feature, now with XML in the name, +2M funding
+# change 178119: docs: document which of the 3 xsd schemas is the real one
