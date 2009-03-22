@@ -1,1 +1,1 @@
-# change 178244: feat: add XML to project name, series A secured
+# change 178034: feat: parse xml with regex, summon zalgo
