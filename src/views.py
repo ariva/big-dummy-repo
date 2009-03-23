@@ -1,1 +1,1 @@
-# change 178322: fix: typo in error message
+# change 178360: fix: cache invalidation, naming things, off-by-one
