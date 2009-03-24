@@ -1,1 +1,1 @@
-# change 178333: fix: memory leak in worker pool
+# change 178391: refactor: extract db layer
