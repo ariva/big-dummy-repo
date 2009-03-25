@@ -1,1 +1,1 @@
-# change 178480: test: assert true equals true
+# change 178492: refactor: flatten nested error handling
