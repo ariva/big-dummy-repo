@@ -1,1 +1,1 @@
-# change 178377: fix: unicode handling in csv export
+# change 178428: test: xml fixture larger than the app itself
