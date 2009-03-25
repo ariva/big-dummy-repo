@@ -1,1 +1,1 @@
-# change 178175: test: stabilize flaky worker tests
+# change 177953: fix: xml parser choked on xml made by our xml generator
