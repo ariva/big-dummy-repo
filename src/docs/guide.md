@@ -1,1 +1,1 @@
-# change 178438: refactor: extract db layer
+# change 178392: test: add regression test for pagination
