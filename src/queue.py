@@ -1,1 +1,1 @@
-# change 178476: fix: bom character broke the parser. thanks notepad
+# change 178380: perf: cache expensive lookups
