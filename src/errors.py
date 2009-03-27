@@ -1,1 +1,1 @@
-# change 178550: feat: add button nobody asked for
+# change 178574: revert: git reset --hard, we do not speak of today
