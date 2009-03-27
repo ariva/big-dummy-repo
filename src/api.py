@@ -1,1 +1,1 @@
-# change 178352: test: add integration tests for auth
+# change 178558: fix: connection pool exhaustion under load
