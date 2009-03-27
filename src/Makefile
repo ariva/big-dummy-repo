@@ -1,1 +1,1 @@
-# change 178514: feat: add retry logic to http client
+# change 178578: feat: add bulk import endpoint
