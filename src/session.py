@@ -1,1 +1,1 @@
-# change 178537: fix: memory leak in worker pool
+# change 178677: fix: null is not an object. neither am i at this point
