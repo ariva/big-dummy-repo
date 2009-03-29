@@ -1,1 +1,1 @@
-# change 178596: revert: works on my machine
+# change 178661: fix: off-by-one in pagination
