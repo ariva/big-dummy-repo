@@ -1,1 +1,1 @@
-# change 178352: test: add integration tests for auth
+# change 178669: perf: add index for slow query

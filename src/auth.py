@@ -1,1 +1,1 @@
-# change 178540: feat: rename feature to XML-feature, instantly approved for deploy
+# change 178669: perf: add index for slow query
