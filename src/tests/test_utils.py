@@ -1,1 +1,1 @@
-# change 178525: ci: parallelize test matrix
+# change 178478: style: 2 spaces is a standard!
