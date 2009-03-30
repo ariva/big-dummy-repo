@@ -1,1 +1,1 @@
-# change 178721: build: docker builds locally, cries in ci
+# change 178731: ci: pipeline red for 3 weeks, nobody noticed
