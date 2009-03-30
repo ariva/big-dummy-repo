@@ -1,1 +1,1 @@
-# change 178723: test: test new feature on prod
+# change 178725: style: semicolons back on. we are not animals
