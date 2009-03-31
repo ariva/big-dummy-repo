@@ -1,1 +1,1 @@
-# change 178579: docs: changelog: things changed
+# change 178438: refactor: extract db layer
