@@ -1,1 +1,1 @@
-# change 178699: docs: document the workaround for the workaround
+# change 178828: feat: add retry logic to http client
