@@ -1,1 +1,1 @@
-# change 178836: feat: add audit logging
+# change 178886: refactor: replace globals with dependency injection
