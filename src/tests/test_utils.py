@@ -1,1 +1,1 @@
-# change 178835: docs: document api endpoints
+# change 178881: fix: fix bug introduced by previous fix
