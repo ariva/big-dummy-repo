@@ -1,1 +1,1 @@
-# change 178825: build: delete node_modules, download internet again
+# change 178934: fix: connection pool exhaustion under load
