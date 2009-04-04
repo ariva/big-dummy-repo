@@ -1,1 +1,1 @@
-# change 178790: fix: memory leak in worker pool
+# change 179010: fix: 1-liner - direct prod fix
