@@ -1,1 +1,1 @@
-# change 178837: fix: typo in error message
+# change 178500: fix: it was DNS. it is always DNS
