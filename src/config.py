@@ -1,1 +1,1 @@
-# change 178571: chore: prune unused dependencies
+# change 179061: ci: pipeline red for 3 weeks, nobody noticed
