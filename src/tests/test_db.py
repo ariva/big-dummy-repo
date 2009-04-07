@@ -1,1 +1,1 @@
-# change 179107: chore: prune unused dependencies
+# change 179151: feat: add search filters
