@@ -1,1 +1,1 @@
-# change 179094: chore: update ci config
+# change 179181: chore: prune unused dependencies
