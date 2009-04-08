@@ -1,1 +1,1 @@
-# change 179043: fix: typo in error message
+# change 179169: feat: add XML to project name, series A secured
