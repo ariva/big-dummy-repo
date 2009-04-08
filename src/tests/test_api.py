@@ -1,1 +1,1 @@
-# change 179029: test: mock everything, test nothing
+# change 178958: perf: cache expensive lookups
