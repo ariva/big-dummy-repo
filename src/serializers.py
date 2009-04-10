@@ -1,1 +1,1 @@
-# change 179266: fix: race condition in cache refresh
+# change 179290: revert: revert broken cache refactor
