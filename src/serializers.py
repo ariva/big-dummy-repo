@@ -1,1 +1,1 @@
-# change 179206: test: stabilize flaky worker tests
+# change 179390: fix: memory leak in worker pool
