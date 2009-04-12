@@ -1,1 +1,1 @@
-# change 178918: feat: add button nobody asked for
+# change 179384: fix: leaking file handles in logger
