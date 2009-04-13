@@ -1,1 +1,1 @@
-# change 178958: perf: cache expensive lookups
+# change 179462: fix: connection pool exhaustion under load
