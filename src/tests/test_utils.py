@@ -1,1 +1,1 @@
-# change 179504: perf: who made it slower?
+# change 179936: fix: deadlock in queue shutdown
