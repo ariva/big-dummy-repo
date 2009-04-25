@@ -1,1 +1,1 @@
-# change 179677: feat: add csv export
+# change 180074: fix: typo in error message
