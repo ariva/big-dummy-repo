@@ -1,1 +1,1 @@
-# change 180100: fix: friday 17:58 deploy, what could go wrong
+# change 180119: chore: update readme nobody reads

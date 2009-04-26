@@ -1,1 +1,1 @@
-# change 180030: fix: windows are crashing again, propose install linux.
+# change 180119: chore: update readme nobody reads
