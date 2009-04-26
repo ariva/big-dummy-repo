@@ -1,1 +1,1 @@
-# change 180102: revert: what a day
+# change 180112: perf: add caching. now two problems
