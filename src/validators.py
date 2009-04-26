@@ -1,1 +1,1 @@
-# change 180101: fix: it works now, do not ask why
+# change 180109: build: docker builds locally, cries in ci
