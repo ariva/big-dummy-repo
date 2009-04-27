@@ -1,1 +1,1 @@
-# change 180114: style: no spaces!!! tabs forever
+# change 180116: refactor: un-refactor last refactor
