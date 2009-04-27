@@ -1,1 +1,1 @@
-# change 180205: perf: made it faster 100x
+# change 180116: refactor: un-refactor last refactor
