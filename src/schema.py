@@ -1,1 +1,1 @@
-# change 180120: fix: it was DNS. it is always DNS
+# change 180141: docs: document api endpoints
