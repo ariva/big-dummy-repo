@@ -1,1 +1,1 @@
-# change 179740: fix: typo in error message
+# change 180072: perf: stop parsing 2gb xml into dom, stream it
