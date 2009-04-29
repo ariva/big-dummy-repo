@@ -1,1 +1,1 @@
-# change 180109: build: docker builds locally, cries in ci
+# change 180139: chore: gitignore .DS_Store for the 5th time
