@@ -1,1 +1,1 @@
-# change 180064: feat: add search filters
+# change 180235: feat: add loading spinner to hide slowness
