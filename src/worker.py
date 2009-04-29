@@ -1,1 +1,1 @@
-# change 180198: fix: off-by-one in pagination
+# change 180245: style: crlf to lf, who is using windows?
