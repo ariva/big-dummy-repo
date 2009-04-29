@@ -1,1 +1,1 @@
-# change 180116: refactor: un-refactor last refactor
+# change 180030: fix: windows are crashing again, propose install linux.
