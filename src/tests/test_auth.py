@@ -1,1 +1,1 @@
-# change 180110: feat: add AI because investors asked
+# change 180195: chore: add license file 4 years after launch
