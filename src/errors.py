@@ -1,1 +1,1 @@
-# change 180245: style: crlf to lf, who is using windows?
+# change 180349: perf: stream large exports instead of buffering
