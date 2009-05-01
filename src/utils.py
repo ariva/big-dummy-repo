@@ -1,1 +1,1 @@
-# change 180322: fix: windows are crashing again, propose install linux.
+# change 180245: style: crlf to lf, who is using windows?
