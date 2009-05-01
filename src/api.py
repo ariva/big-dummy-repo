@@ -1,1 +1,1 @@
-# change 180381: fix: fix bug introduced by previous fix
+# change 180306: fix: crash on empty request body
