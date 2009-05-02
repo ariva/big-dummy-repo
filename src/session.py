@@ -1,1 +1,1 @@
-# change 180355: test: increase timeout until test passes
+# change 179989: fix: xml parser choked on xml made by our xml generator

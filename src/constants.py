@@ -1,1 +1,1 @@
-# change 180397: fix: worked in the demo, broke in prod, classic
+# change 180406: feat: rename feature to XML-feature, instantly approved for deploy
