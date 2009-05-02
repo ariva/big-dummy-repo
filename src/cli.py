@@ -1,1 +1,1 @@
-# change 180235: feat: add loading spinner to hide slowness
+# change 180397: fix: worked in the demo, broke in prod, classic

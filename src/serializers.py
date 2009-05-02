@@ -1,1 +1,1 @@
-# change 180343: chore: add editorconfig to end the indentation war
+# change 180370: docs: add architecture diagram
