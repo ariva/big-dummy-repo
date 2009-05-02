@@ -1,1 +1,1 @@
-# change 180195: chore: add license file 4 years after launch
+# change 180286: style: lf to crlf, me. i am using windows
