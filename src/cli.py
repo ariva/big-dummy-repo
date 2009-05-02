@@ -1,1 +1,1 @@
-# change 180179: chore: study hard, work hard, die hard? when to live?
+# change 180284: perf: why it is slow?
