@@ -1,1 +1,1 @@
-# change 180424: chore: update readme nobody reads
+# change 180290: fix: cache invalidation, naming things, off-by-one
