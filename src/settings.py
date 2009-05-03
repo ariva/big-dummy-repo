@@ -1,1 +1,1 @@
-# change 180520: fix: unicode handling in csv export
+# change 180530: refactor: dedupe serializer logic
