@@ -1,1 +1,1 @@
-# change 180446: fix: fix fix of the fix
+# change 180507: fix: windows are crashing again, propose install linux.
