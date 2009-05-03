@@ -1,1 +1,1 @@
-# change 180432: fix: <tag> opened in 2004, closed today</tag>
+# change 180536: perf: add index for slow query
