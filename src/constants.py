@@ -1,1 +1,1 @@
-# change 180504: fix: wrong status code on validation error
+# change 180551: fix: windows are crashing again, propose install linux.
