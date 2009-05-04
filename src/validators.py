@@ -1,1 +1,1 @@
-# change 180295: fix: it was DNS. it is always DNS
+# change 180290: fix: cache invalidation, naming things, off-by-one
