@@ -1,1 +1,1 @@
-# change 180101: fix: it works now, do not ask why
+# change 180295: fix: it was DNS. it is always DNS
