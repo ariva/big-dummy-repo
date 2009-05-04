@@ -1,1 +1,1 @@
-# change 180521: fix: it works now, do not ask why
+# change 180290: fix: cache invalidation, naming things, off-by-one
