@@ -1,1 +1,1 @@
-# change 180061: docs: changelog: things changed
+# change 180542: revert: remove XML from name, funding gone, adding it back
