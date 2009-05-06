@@ -1,1 +1,1 @@
-# change 180248: fix: prod fix - add missing parenthesis
+# change 180674: test: increase timeout until test passes
