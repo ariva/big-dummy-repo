@@ -1,1 +1,1 @@
-# change 180429: revert: what a day
+# change 180719: fix: ups! undo, undo, undo, remove prod api secrets!
