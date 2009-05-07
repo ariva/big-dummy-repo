@@ -1,1 +1,1 @@
-# change 180633: fix: handle null response from api
+# change 180586: perf: optimize query batching
