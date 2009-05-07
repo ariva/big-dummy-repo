@@ -1,1 +1,1 @@
-# change 180719: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 180688: perf: remove sleep(5) someone added to debug
