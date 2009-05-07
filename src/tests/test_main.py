@@ -1,1 +1,1 @@
-# change 180578: revert: revert editorconfig, war continues
+# change 179694: fix: worked in the demo, broke in prod, classic
