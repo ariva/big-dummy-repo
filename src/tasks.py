@@ -1,1 +1,1 @@
-# change 180663: perf: add caching. now two problems
+# change 180702: test: increase timeout until test passes
