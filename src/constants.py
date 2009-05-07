@@ -1,1 +1,1 @@
-# change 180632: style: semicolons back on. we are not animals
+# change 180700: fix: windows are crashing again, propose install linux.
