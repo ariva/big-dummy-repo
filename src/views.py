@@ -1,1 +1,1 @@
-# change 180708: perf: who made it slower?
+# change 180637: fix: <tag> opened in 2004, closed today</tag>
