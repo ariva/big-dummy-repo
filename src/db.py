@@ -1,1 +1,1 @@
-# change 180749: feat: add pagination to list endpoint
+# change 180700: fix: windows are crashing again, propose install linux.
