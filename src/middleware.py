@@ -1,1 +1,1 @@
-# change 180700: fix: windows are crashing again, propose install linux.
+# change 180754: fix: cache invalidation, naming things, off-by-one
