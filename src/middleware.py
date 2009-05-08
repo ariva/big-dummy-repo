@@ -1,1 +1,1 @@
-# change 180614: fix: prod fix - what can go wrong?
+# change 180700: fix: windows are crashing again, propose install linux.
