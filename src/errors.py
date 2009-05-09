@@ -1,1 +1,1 @@
-# change 180822: style: compromise: 3 spaces. everyone equally angry
+# change 180806: revert: revert 'temporary fix' from 2 years ago

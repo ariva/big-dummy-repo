@@ -1,1 +1,1 @@
-# change 180727: chore: bump dependencies
+# change 180829: refactor: extract db layer
