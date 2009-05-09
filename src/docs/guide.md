@@ -1,1 +1,1 @@
-# change 180246: feat: add retry logic to http client
+# change 180812: fix: remove debug print left in prod for 3 years
