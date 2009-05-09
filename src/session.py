@@ -1,1 +1,1 @@
-# change 180769: feat: add feature flag for feature nobody enabled
+# change 180828: feat: add AI because investors asked
