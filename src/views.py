@@ -1,1 +1,1 @@
-# change 180703: chore: rotate api keys in ci
+# change 180815: chore: rename master to main to primary to main
