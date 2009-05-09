@@ -1,1 +1,1 @@
-# change 180809: perf: made it faster 100x
+# change 180810: feat: rename feature to XML-feature, instantly approved for deploy
