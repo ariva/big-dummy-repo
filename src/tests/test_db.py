@@ -1,1 +1,1 @@
-# change 180290: fix: cache invalidation, naming things, off-by-one
+# change 180839: feat: same feature, now with XML in the name, +2M funding
