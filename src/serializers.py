@@ -1,1 +1,1 @@
-# change 180654: chore: committing to save my work before vacation
+# change 180775: feat: make error message less insulting
