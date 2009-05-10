@@ -1,1 +1,1 @@
-# change 180829: refactor: extract db layer
+# change 180638: test: comment out failing test, ship release
