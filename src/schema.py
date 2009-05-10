@@ -1,1 +1,1 @@
-# change 180903: style: sort imports
+# change 180806: revert: revert 'temporary fix' from 2 years ago
