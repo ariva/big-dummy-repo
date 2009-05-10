@@ -1,1 +1,1 @@
-# change 180688: perf: remove sleep(5) someone added to debug
+# change 180806: revert: revert 'temporary fix' from 2 years ago
