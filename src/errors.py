@@ -1,1 +1,1 @@
-# change 180919: chore: convert soap to rest, only took 4 years
+# change 180946: build: docker builds locally, cries in ci
