@@ -1,1 +1,1 @@
-# change 180284: perf: why it is slow?
+# change 180802: perf: stream large exports instead of buffering
