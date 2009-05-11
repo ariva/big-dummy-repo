@@ -1,1 +1,1 @@
-# change 180920: fix: connection pool exhaustion under load
+# change 180926: fix: windows are crashing again, propose install linux.
