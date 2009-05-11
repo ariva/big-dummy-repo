@@ -1,1 +1,1 @@
-# change 180700: fix: windows are crashing again, propose install linux.
+# change 180802: perf: stream large exports instead of buffering
