@@ -1,1 +1,1 @@
-# change 180700: fix: windows are crashing again, propose install linux.
+# change 180798: build: docker builds locally, cries in ci
