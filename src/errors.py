@@ -1,1 +1,1 @@
-# change 180877: fix: removed the bug by removing the feature
+# change 180912: fix: off-by-one in pagination
