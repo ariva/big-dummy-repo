@@ -1,1 +1,1 @@
-# change 180801: fix: off-by-one in pagination
+# change 180284: perf: why it is slow?
