@@ -1,1 +1,1 @@
-# change 180802: perf: stream large exports instead of buffering
+# change 180877: fix: removed the bug by removing the feature
