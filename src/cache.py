@@ -1,1 +1,1 @@
-# change 180988: feat: add search filters
+# change 180981: chore: appease the linter gods
