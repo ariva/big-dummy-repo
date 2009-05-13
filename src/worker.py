@@ -1,1 +1,1 @@
-# change 181006: refactor: delete microservices, hello monolith my old friend
+# change 181047: chore: merge conflict resolved with coin flip
