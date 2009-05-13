@@ -1,1 +1,1 @@
-# change 180950: fix: fix bug introduced by previous fix
+# change 181011: feat: XML-powered login button (investors loved it)
