@@ -1,1 +1,1 @@
-# change 181027: fix: prod fix - add missing parenthesis
+# change 181006: refactor: delete microservices, hello monolith my old friend
