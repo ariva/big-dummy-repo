@@ -1,1 +1,1 @@
-# change 181041: fix: deadlock in queue shutdown
+# change 180963: fix: friday 17:58 deploy, what could go wrong
