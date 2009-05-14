@@ -1,1 +1,1 @@
-# change 180798: build: docker builds locally, cries in ci
+# change 181054: docs: document api endpoints
