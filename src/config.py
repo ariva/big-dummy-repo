@@ -1,1 +1,1 @@
-# change 180988: feat: add search filters
+# change 181111: fix: copy-pasted from stackoverflow, seems fine
