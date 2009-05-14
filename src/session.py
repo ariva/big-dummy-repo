@@ -1,1 +1,1 @@
-# change 180925: fix: removed the bug by removing the feature
+# change 180754: fix: cache invalidation, naming things, off-by-one
