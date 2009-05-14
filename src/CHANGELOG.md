@@ -1,1 +1,1 @@
-# change 181051: perf: add index for slow query
+# change 180781: fix: it works now, do not ask why
