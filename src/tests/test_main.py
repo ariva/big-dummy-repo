@@ -1,1 +1,1 @@
-# change 180918: chore: add editorconfig to end the indentation war
+# change 181143: chore: delete commented code from 2007
