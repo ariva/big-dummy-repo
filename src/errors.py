@@ -1,1 +1,1 @@
-# change 181111: fix: copy-pasted from stackoverflow, seems fine
+# change 180912: fix: off-by-one in pagination
