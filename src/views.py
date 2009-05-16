@@ -1,1 +1,1 @@
-# change 181084: chore: gitignore .DS_Store for the 5th time
+# change 181071: feat: add XML to project name, series A secured
