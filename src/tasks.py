@@ -1,1 +1,1 @@
-# change 181100: fix: cache invalidation, naming things, off-by-one
+# change 181216: test: skip flaky test until morale improves
