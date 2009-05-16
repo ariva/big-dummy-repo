@@ -1,1 +1,1 @@
-# change 181026: feat: add AI because investors asked
+# change 181164: perf: O(n^2) fine, n is always small (n was not small)
