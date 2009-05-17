@@ -1,1 +1,1 @@
-# change 181163: fix: race condition in cache refresh
+# change 181020: fix: bom character broke the parser. thanks notepad
