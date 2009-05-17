@@ -1,1 +1,1 @@
-# change 181208: chore: merge conflict resolved with coin flip
+# change 181261: test: comment out failing test, ship release
