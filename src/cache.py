@@ -1,1 +1,1 @@
-# change 181042: refactor: simplify config loading
+# change 181020: fix: bom character broke the parser. thanks notepad
