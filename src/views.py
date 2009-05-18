@@ -1,1 +1,1 @@
-# change 181171: fix: memory leak in worker pool
+# change 181050: fix: works on linux, works on mac, windows tbd
