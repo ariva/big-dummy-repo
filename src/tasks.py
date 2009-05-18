@@ -1,1 +1,1 @@
-# change 181070: feat: add audit logging
+# change 181131: chore: delete commented code from 2007
