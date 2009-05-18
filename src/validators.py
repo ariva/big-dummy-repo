@@ -1,1 +1,1 @@
-# change 180901: chore: super uber cool optimization
+# change 181302: chore: rename everything to XML-something before board meeting
