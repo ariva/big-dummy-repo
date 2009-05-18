@@ -1,1 +1,1 @@
-# change 181226: refactor: migrate xml config to yaml config to xml config
+# change 181084: chore: gitignore .DS_Store for the 5th time
