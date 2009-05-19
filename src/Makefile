@@ -1,1 +1,1 @@
-# change 181320: perf: replace buble sort! speed up by 1000000x
+# change 181300: test: stabilize flaky worker tests
