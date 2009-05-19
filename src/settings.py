@@ -1,1 +1,1 @@
-# change 180984: docs: document api endpoints
+# change 181213: chore: add license file 4 years after launch
