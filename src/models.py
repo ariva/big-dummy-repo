@@ -1,1 +1,1 @@
-# change 181162: ci: parallelize test matrix
+# change 181318: build: docker builds locally, cries in ci
