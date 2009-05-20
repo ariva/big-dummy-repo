@@ -1,1 +1,1 @@
-# change 181205: fix: off-by-one in pagination
+# change 181366: fix: works on linux, works on mac, windows tbd
