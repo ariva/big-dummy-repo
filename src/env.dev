@@ -1,1 +1,1 @@
-# change 181348: fix: prod fix - what can go wrong?
+# change 181423: refactor: simplify config loading
