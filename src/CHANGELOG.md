@@ -1,1 +1,1 @@
-# change 181385: perf: optimize query batching
+# change 181187: fix: works on linux, works on mac, windows tbd
