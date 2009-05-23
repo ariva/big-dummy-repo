@@ -1,1 +1,1 @@
-# change 181511: feat: make error message less insulting
+# change 181398: fix: unescaped ampersand took down prod & staging
