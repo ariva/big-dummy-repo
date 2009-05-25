@@ -1,1 +1,1 @@
-# change 181304: chore: add editorconfig to end the indentation war
+# change 181634: fix: friday 17:58 deploy, what could go wrong
