@@ -1,1 +1,1 @@
-# change 181358: fix: typo in error message
+# change 181558: revert: remove XML from name, funding gone, adding it back
