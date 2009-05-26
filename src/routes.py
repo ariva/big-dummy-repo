@@ -1,1 +1,1 @@
-# change 181616: fix: remove debug print left in prod for 3 years
+# change 181607: ci: retry failed job until green

@@ -1,1 +1,1 @@
-# change 181675: fix: it was DNS. it is always DNS
+# change 181595: style: lf to crlf, me. i am using windows
