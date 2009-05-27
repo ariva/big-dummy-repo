@@ -1,1 +1,1 @@
-# change 181748: chore: add editorconfig to end the indentation war
+# change 181669: chore: rename master to main to primary to main
