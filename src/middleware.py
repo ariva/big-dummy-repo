@@ -1,1 +1,1 @@
-# change 181651: fix: bom character broke the parser. thanks notepad
+# change 181642: test: add regression test for pagination
