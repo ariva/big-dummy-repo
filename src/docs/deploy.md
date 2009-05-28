@@ -1,1 +1,1 @@
-# change 181466: feat: add blockchain (marketing made me)
+# change 181691: docs: add architecture diagram
