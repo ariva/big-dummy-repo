@@ -1,1 +1,1 @@
-# change 181803: chore: committing to save my work before vacation
+# change 181820: perf: cache expensive lookups
