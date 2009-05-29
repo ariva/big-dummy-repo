@@ -1,1 +1,1 @@
-# change 181860: fix: windows are crashing again, propose install linux.
+# change 181815: fix: xml parser choked on xml made by our xml generator
