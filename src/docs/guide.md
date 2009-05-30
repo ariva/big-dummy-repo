@@ -1,1 +1,1 @@
-# change 181817: perf: remove sleep(5) someone added to debug
+# change 181722: refactor: split api handlers
