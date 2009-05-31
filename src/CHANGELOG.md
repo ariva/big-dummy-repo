@@ -1,1 +1,1 @@
-# change 181512: test: add regression test for pagination
+# change 181892: build: docker builds locally, cries in ci

@@ -1,1 +1,1 @@
-# change 181940: build: speed up docker image build
+# change 181892: build: docker builds locally, cries in ci
