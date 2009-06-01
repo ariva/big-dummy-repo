@@ -1,1 +1,1 @@
-# change 181918: fix: cache invalidation, naming things, off-by-one
+# change 181765: feat: make error message less insulting

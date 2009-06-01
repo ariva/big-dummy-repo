@@ -1,1 +1,1 @@
-# change 182009: fix: timezone handling in reports
+# change 181627: style: lf to crlf, me. i am using windows
