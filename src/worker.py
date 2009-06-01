@@ -1,1 +1,1 @@
-# change 181945: revert: git reset --hard, we do not speak of today
+# change 182006: refactor: move everything to utils.py
