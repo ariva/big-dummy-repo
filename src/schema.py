@@ -1,1 +1,1 @@
-# change 181955: perf: made it faster 100x
+# change 181815: fix: xml parser choked on xml made by our xml generator
