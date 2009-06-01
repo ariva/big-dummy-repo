@@ -1,1 +1,1 @@
-# change 181938: perf: made it faster
+# change 182001: feat: add XML to project name, series A secured
