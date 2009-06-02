@@ -1,1 +1,1 @@
-# change 181512: test: add regression test for pagination
+# change 182050: docs: add troubleshooting section
