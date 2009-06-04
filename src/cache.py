@@ -1,1 +1,1 @@
-# change 181938: perf: made it faster
+# change 181945: revert: git reset --hard, we do not speak of today
