@@ -1,1 +1,1 @@
-# change 182122: fix: unicode handling in csv export
+# change 182217: chore: delete commented code from 2007
