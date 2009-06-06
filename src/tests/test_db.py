@@ -1,1 +1,1 @@
-# change 182285: fix: bom character broke the parser. thanks notepad
+# change 182309: feat: add pagination to list endpoint
