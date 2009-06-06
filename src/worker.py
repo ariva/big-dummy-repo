@@ -1,1 +1,1 @@
-# change 182095: perf: rewrite in rust discussed, wrote bash instead
+# change 182286: fix: memory leak in worker pool
