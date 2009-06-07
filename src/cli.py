@@ -1,1 +1,1 @@
-# change 182218: fix: leaking file handles in logger
+# change 182025: perf: stop parsing 2gb xml into dom, stream it
