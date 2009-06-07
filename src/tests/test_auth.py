@@ -1,1 +1,1 @@
-# change 182147: revert: git reset --hard, we do not speak of today
+# change 182331: refactor: extract db layer
