@@ -1,1 +1,1 @@
-# change 182074: feat: add user session handling
+# change 182338: feat: add pagination to list endpoint
