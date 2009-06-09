@@ -1,1 +1,1 @@
-# change 182010: perf: add caching. now two problems
+# change 182410: ci: pipeline red for 3 weeks, nobody noticed
