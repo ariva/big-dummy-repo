@@ -1,1 +1,1 @@
-# change 182282: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 182601: perf: made it faster 100x

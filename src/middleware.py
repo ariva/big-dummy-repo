@@ -1,1 +1,1 @@
-# change 182519: style: crlf to lf, who is using windows?
+# change 182601: perf: made it faster 100x
