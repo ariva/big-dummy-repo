@@ -1,1 +1,1 @@
-# change 182534: refactor: flatten nested error handling
+# change 182720: revert: revert editorconfig, war continues
