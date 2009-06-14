@@ -1,1 +1,1 @@
-# change 182041: build: pin python version
+# change 182660: fix: stale cache after config reload
