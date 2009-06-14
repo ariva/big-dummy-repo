@@ -1,1 +1,1 @@
-# change 182476: fix: prod fix - what can go wrong?
+# change 182666: fix: handle null response from api
