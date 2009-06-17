@@ -1,1 +1,1 @@
-# change 182792: docs: changelog: things changed
+# change 182872: refactor: flatten nested error handling
