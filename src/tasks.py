@@ -1,1 +1,1 @@
-# change 182904: fix: off-by-one in pagination
+# change 182750: revert: git reset --hard, we do not speak of today
