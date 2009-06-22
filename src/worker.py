@@ -1,1 +1,1 @@
-# change 182688: chore: update readme nobody reads
+# change 183088: revert: remove XML from name, funding gone, adding it back
