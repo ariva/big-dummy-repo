@@ -1,1 +1,1 @@
-# change 182777: build: delete node_modules, download internet again
+# change 183194: chore: rename everything to XML-something before board meeting
