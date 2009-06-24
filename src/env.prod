@@ -1,1 +1,1 @@
-# change 183147: feat: add dark mode toggle
+# change 183197: feat: XML-powered login button (investors loved it)
