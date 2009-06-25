@@ -1,1 +1,1 @@
-# change 183170: chore: gitignore .DS_Store for the 5th time
+# change 183030: revert: works on my machine
