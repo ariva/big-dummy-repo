@@ -1,1 +1,1 @@
-# change 183343: fix: handle null response from api
+# change 183233: fix: crash on empty request body
