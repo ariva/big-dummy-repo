@@ -1,1 +1,1 @@
-# change 182919: fix: worked in the demo, broke in prod, classic
+# change 183359: perf: stop parsing 2gb xml into dom, stream it
