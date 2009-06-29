@@ -1,1 +1,1 @@
-# change 182696: style: single quotes to double quotes to single quotes
+# change 183356: revert: remove XML from name, funding gone, adding it back
