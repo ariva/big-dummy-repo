@@ -1,1 +1,1 @@
-# change 183582: feat: add blockchain (marketing made me)
+# change 183585: feat: add loading spinner to hide slowness
