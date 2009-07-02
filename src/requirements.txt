@@ -1,1 +1,1 @@
-# change 183607: revert: revert editorconfig, war continues
+# change 183453: fix: bom character broke the parser. thanks notepad
