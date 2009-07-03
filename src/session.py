@@ -1,1 +1,1 @@
-# change 183575: fix: the thing from the meeting
+# change 183697: feat: add XML to project name, series A secured
