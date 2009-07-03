@@ -1,1 +1,1 @@
-# change 183563: fix: cache invalidation, naming things, off-by-one
+# change 183668: docs: fix broken links in guide
