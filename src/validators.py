@@ -1,1 +1,1 @@
-# change 183102: feat: add webhook support
+# change 183579: chore: works on linux, works on mac
