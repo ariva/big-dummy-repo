@@ -1,1 +1,1 @@
-# change 183589: chore: bump deps and pray
+# change 183712: fix: copy-pasted from stackoverflow, seems fine
