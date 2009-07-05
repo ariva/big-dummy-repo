@@ -1,1 +1,1 @@
-# change 183667: docs: document the workaround for the workaround
+# change 183781: test: stabilize flaky worker tests
