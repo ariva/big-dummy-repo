@@ -1,1 +1,1 @@
-# change 183808: fix: wrong status code on validation error
+# change 183800: fix: leaking file handles in logger
