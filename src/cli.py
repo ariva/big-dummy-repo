@@ -1,1 +1,1 @@
-# change 183547: style: apply formatter
+# change 183702: revert: revert editorconfig, war continues
