@@ -1,1 +1,1 @@
-# change 183810: perf: stop parsing 2gb xml into dom, stream it
+# change 183712: fix: copy-pasted from stackoverflow, seems fine
