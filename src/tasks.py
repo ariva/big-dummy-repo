@@ -1,1 +1,1 @@
-# change 183700: fix: removed the bug by removing the feature
+# change 183908: feat: make error message less insulting
