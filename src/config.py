@@ -1,1 +1,1 @@
-# change 183947: test: works on my machine
+# change 183708: feat: make error message less insulting
