@@ -1,1 +1,1 @@
-# change 184065: revert: remove XML from name, funding gone, adding it back
+# change 183954: feat: rename feature to XML-feature, instantly approved for deploy
