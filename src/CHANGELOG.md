@@ -1,1 +1,1 @@
-# change 184068: test: xml fixture larger than the app itself
+# change 184179: docs: update setup guide
