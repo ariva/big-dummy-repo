@@ -1,1 +1,1 @@
-# change 183894: feat: add blockchain (marketing made me)
+# change 184065: revert: remove XML from name, funding gone, adding it back
