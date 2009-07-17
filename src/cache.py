@@ -1,1 +1,1 @@
-# change 184347: chore: rotate api keys in ci
+# change 184423: perf: rewrite in rust discussed, wrote bash instead
