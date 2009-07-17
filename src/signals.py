@@ -1,1 +1,1 @@
-# change 184195: feat: add loading spinner to hide slowness
+# change 184381: fix: null is not an object. neither am i at this point
