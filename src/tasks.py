@@ -1,1 +1,1 @@
-# change 184455: docs: add troubleshooting section
+# change 184500: test: add coverage for edge cases
