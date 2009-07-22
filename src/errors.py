@@ -1,1 +1,1 @@
-# change 184603: fix: bom character broke the parser. thanks notepad
+# change 184647: fix: what is happening here? who broke QA?
