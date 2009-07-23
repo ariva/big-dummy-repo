@@ -1,1 +1,1 @@
-# change 184566: test: add coverage for edge cases
+# change 184713: refactor: migrate xml config to yaml config to xml config
