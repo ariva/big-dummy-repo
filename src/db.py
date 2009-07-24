@@ -1,1 +1,1 @@
-# change 184711: feat: add button nobody asked for
+# change 184520: fix: <tag> opened in 2004, closed today</tag>
