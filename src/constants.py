@@ -1,1 +1,1 @@
-# change 184701: feat: add input validation
+# change 184520: fix: <tag> opened in 2004, closed today</tag>
