@@ -1,1 +1,1 @@
-# change 184733: fix: 1-liner - direct prod fix
+# change 184769: docs: document api endpoints
