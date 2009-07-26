@@ -1,1 +1,1 @@
-# change 184750: perf: remove sleep(5) someone added to debug
+# change 184775: fix: connection pool exhaustion under load
