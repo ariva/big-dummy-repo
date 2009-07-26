@@ -1,1 +1,1 @@
-# change 184704: feat: parse xml with regex, summon zalgo
+# change 184424: refactor: extract db layer
