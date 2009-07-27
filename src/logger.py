@@ -1,1 +1,1 @@
-# change 184793: feat: add AI because investors asked
+# change 184921: style: lf to crlf, me. i am using windows
