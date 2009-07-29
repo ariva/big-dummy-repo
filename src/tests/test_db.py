@@ -1,1 +1,1 @@
-# change 184752: feat: add retry logic to http client
+# change 185042: docs: add architecture diagram
