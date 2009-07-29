@@ -1,1 +1,1 @@
-# change 184543: chore: rename everything to XML-something before board meeting
+# change 184965: refactor: delete microservices, hello monolith my old friend
