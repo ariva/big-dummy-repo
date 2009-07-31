@@ -1,1 +1,1 @@
-# change 184592: docs: changelog: things changed
+# change 185124: feat: same feature, now with XML in the name, +2M funding
