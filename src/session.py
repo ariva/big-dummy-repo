@@ -1,1 +1,1 @@
-# change 185002: feat: add pagination to list endpoint
+# change 185262: perf: rewrite in rust discussed, wrote bash instead
