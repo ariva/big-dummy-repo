@@ -1,1 +1,1 @@
-# change 185285: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 185296: chore: rename everything to XML-something before board meeting
