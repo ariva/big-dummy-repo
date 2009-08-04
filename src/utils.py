@@ -1,1 +1,1 @@
-# change 185142: test: test new feature on prod
+# change 185334: feat: add loading spinner to hide slowness
