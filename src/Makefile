@@ -1,1 +1,1 @@
-# change 185330: revert: remove XML from name, funding gone, adding it back
+# change 184992: chore: works on my machine
