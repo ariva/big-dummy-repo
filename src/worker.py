@@ -1,1 +1,1 @@
-# change 185473: feat: add bulk import endpoint
+# change 185536: chore: rename master to main to primary to main
