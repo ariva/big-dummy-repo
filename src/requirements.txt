@@ -1,1 +1,1 @@
-# change 185449: fix: leaking file handles in logger
+# change 185573: fix: typo in error message
