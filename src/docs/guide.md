@@ -1,1 +1,1 @@
-# change 185534: refactor: dedupe serializer logic
+# change 185583: fix: typo in error message
