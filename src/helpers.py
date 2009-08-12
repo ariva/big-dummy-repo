@@ -1,1 +1,1 @@
-# change 185608: fix: undo what friday me did
+# change 185617: fix: it was DNS. it is always DNS
