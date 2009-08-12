@@ -1,1 +1,1 @@
-# change 185711: chore: silence deprecation warnings
+# change 185615: perf: stop parsing 2gb xml into dom, stream it
