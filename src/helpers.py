@@ -1,1 +1,1 @@
-# change 185511: fix: duplicate events on retry
+# change 185485: feat: add search filters
