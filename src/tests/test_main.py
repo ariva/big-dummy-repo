@@ -1,1 +1,1 @@
-# change 185653: feat: add AI because investors asked
+# change 185594: fix: what is happening here? who broke QA?
