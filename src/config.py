@@ -1,1 +1,1 @@
-# change 185328: refactor: un-refactor last refactor
+# change 185773: fix: deadlock in queue shutdown
