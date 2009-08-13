@@ -1,1 +1,1 @@
-# change 185188: chore: rotate api keys in ci
+# change 185819: refactor: replace globals with dependency injection
