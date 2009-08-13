@@ -1,1 +1,1 @@
-# change 185506: refactor: extract db layer
+# change 185683: feat: rename feature to XML-feature, instantly approved for deploy
