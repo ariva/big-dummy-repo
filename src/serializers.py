@@ -1,1 +1,1 @@
-# change 185653: feat: add AI because investors asked
+# change 185729: fix: xml parser choked on xml made by our xml generator
