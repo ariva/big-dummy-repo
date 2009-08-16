@@ -1,1 +1,1 @@
-# change 185740: docs: document api endpoints
+# change 185883: style: lf to crlf, me. i am using windows
