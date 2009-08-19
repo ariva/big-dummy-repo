@@ -1,1 +1,1 @@
-# change 186014: feat: add loading spinner to hide slowness
+# change 185643: chore: bump dependencies
