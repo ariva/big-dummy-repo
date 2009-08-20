@@ -1,1 +1,1 @@
-# change 186145: perf: stop parsing 2gb xml into dom, stream it
+# change 185749: refactor: rename manager to handler to service
