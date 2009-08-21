@@ -1,1 +1,1 @@
-# change 186212: perf: add index for slow query
+# change 185771: build: speed up docker image build
