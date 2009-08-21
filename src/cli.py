@@ -1,1 +1,1 @@
-# change 186225: feat: add button nobody asked for
+# change 186248: chore: update ci config
