@@ -1,1 +1,1 @@
-# change 186113: feat: add audit logging
+# change 186256: refactor: flatten nested error handling
