@@ -1,1 +1,1 @@
-# change 185643: chore: bump dependencies
+# change 186296: fix: typo in error message
