@@ -1,1 +1,1 @@
-# change 186280: feat: add soft delete for records
+# change 186306: fix: leaking file handles in logger
