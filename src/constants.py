@@ -1,1 +1,1 @@
-# change 186382: feat: add dark mode toggle
+# change 186401: perf: remove sleep(5) someone added to debug
