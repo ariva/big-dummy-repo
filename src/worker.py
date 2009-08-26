@@ -1,1 +1,1 @@
-# change 186449: chore: rotate api keys in ci
+# change 186322: chore: silence deprecation warnings
