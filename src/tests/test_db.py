@@ -1,1 +1,1 @@
-# change 186279: style: no spaces!!! tabs forever
+# change 186535: style: semicolons back on. we are not animals
