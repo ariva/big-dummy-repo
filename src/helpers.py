@@ -1,1 +1,1 @@
-# change 186194: feat: add dark mode toggle
+# change 186528: refactor: extract db layer
