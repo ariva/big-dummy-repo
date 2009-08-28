@@ -1,1 +1,1 @@
-# change 186513: ci: parallelize test matrix
+# change 186605: chore: works on linux, works on mac
