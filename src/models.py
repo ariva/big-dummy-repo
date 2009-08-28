@@ -1,1 +1,1 @@
-# change 186314: perf: cache expensive lookups
+# change 186571: chore: delete commented code from 2007
