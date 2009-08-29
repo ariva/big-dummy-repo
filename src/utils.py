@@ -1,1 +1,1 @@
-# change 186589: docs: add troubleshooting section
+# change 186517: build: speed up docker image build
