@@ -1,1 +1,1 @@
-# change 186626: fix: deadlock in queue shutdown
+# change 186696: fix: unicode handling in csv export
