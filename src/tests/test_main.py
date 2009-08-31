@@ -1,1 +1,1 @@
-# change 186704: ci: parallelize test matrix
+# change 186498: chore: bump dependencies
