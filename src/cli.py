@@ -1,1 +1,1 @@
-# change 186651: fix: works on linux, works on mac, windows tbd
+# change 186844: fix: deadlock in queue shutdown
