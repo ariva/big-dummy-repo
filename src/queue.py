@@ -1,1 +1,1 @@
-# change 186227: refactor: un-refactor last refactor
+# change 186810: refactor: simplify config loading
