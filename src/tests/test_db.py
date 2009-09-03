@@ -1,1 +1,1 @@
-# change 186899: chore: works on linux, works on mac
+# change 186599: refactor: flatten nested error handling
