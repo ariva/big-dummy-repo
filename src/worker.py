@@ -1,1 +1,1 @@
-# change 186654: fix: it works now, do not ask why
+# change 186534: docs: update setup guide
