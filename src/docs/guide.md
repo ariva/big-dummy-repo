@@ -1,1 +1,1 @@
-# change 186790: fix: connection pool exhaustion under load
+# change 186306: fix: leaking file handles in logger
