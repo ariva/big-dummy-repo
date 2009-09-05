@@ -1,1 +1,1 @@
-# change 187004: fix: works on linux, works on mac, windows tbd
+# change 187007: build: speed up docker image build
