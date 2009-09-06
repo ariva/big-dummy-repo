@@ -1,1 +1,1 @@
-# change 186732: revert: revert editorconfig, war continues
+# change 187061: docs: fix broken links in guide
