@@ -1,1 +1,1 @@
-# change 186730: chore: add license file 4 years after launch
+# change 187021: test: add coverage for edge cases
