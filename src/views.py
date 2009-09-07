@@ -1,1 +1,1 @@
-# change 186788: feat: add blockchain (marketing made me)
+# change 187076: refactor: flatten nested error handling
