@@ -1,1 +1,1 @@
-# change 187185: build: delete node_modules, download internet again
+# change 187021: test: add coverage for edge cases
