@@ -1,1 +1,1 @@
-# change 187101: chore: silence deprecation warnings
+# change 187062: feat: make error message less insulting
