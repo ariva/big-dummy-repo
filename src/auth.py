@@ -1,1 +1,1 @@
-# change 187052: chore: works on my machine
+# change 186863: fix: xml parser choked on xml made by our xml generator
