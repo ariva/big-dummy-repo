@@ -1,1 +1,1 @@
-# change 187062: feat: make error message less insulting
+# change 186657: perf: made it faster 100x
