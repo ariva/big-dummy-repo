@@ -1,1 +1,1 @@
-# change 187235: fix: what is happening? why it doesn't work anymore?
+# change 187273: fix: duplicate events on retry
