@@ -1,1 +1,1 @@
-# change 187121: refactor: simplify config loading
+# change 187334: revert: what a day
