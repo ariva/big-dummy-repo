@@ -1,1 +1,1 @@
-# change 187267: perf: who made it slower?
+# change 187292: feat: add bulk import endpoint
