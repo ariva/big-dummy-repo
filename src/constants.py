@@ -1,1 +1,1 @@
-# change 187287: chore: here we go again
+# change 187121: refactor: simplify config loading
