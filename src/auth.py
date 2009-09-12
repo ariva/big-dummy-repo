@@ -1,1 +1,1 @@
-# change 187321: feat: add dark mode toggle
+# change 187362: refactor: rename manager to handler to service
