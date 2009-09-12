@@ -1,1 +1,1 @@
-# change 187031: chore: study hard, work hard, die hard? when to live?
+# change 187347: fix: off-by-one in pagination
