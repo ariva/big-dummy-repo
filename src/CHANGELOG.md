@@ -1,1 +1,1 @@
-# change 187363: chore: prune unused dependencies
+# change 187292: feat: add bulk import endpoint
