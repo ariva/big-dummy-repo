@@ -1,1 +1,1 @@
-# change 187303: docs: explain regex to future me (good luck)
+# change 187384: refactor: simplify config loading
