@@ -1,1 +1,1 @@
-# change 187095: fix: leaking file handles in logger
+# change 187199: fix: bom character broke the parser. thanks notepad
