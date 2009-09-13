@@ -1,1 +1,1 @@
-# change 187400: fix: crash on empty request body
+# change 187460: perf: O(n^2) fine, n is always small (n was not small)
