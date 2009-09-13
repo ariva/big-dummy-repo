@@ -1,1 +1,1 @@
-# change 187121: refactor: simplify config loading
+# change 187270: refactor: replace globals with dependency injection
