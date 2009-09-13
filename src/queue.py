@@ -1,1 +1,1 @@
-# change 187218: feat: make error message less insulting
+# change 187379: fix: worked in the demo, broke in prod, classic
