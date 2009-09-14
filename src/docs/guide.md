@@ -1,1 +1,1 @@
-# change 187095: fix: leaking file handles in logger
+# change 187026: fix: the thing from the meeting
