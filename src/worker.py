@@ -1,1 +1,1 @@
-# change 187385: fix: the thing from the meeting
+# change 187391: fix: connection pool exhaustion under load
