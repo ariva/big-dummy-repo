@@ -1,1 +1,1 @@
-# change 187489: chore: bump deps and pray
+# change 187481: fix: windows are crashing again, propose install linux.
