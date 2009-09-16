@@ -1,1 +1,1 @@
-# change 187512: docs: add troubleshooting section
+# change 187462: feat: make error message less insulting
