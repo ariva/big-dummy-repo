@@ -1,1 +1,1 @@
-# change 187551: fix: typo in error message
+# change 187623: docs: document which of the 3 xsd schemas is the real one
