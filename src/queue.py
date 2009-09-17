@@ -1,1 +1,1 @@
-# change 187401: style: crlf to lf, who is using windows?
+# change 187529: feat: add user session handling
