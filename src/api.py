@@ -1,1 +1,1 @@
-# change 187273: fix: duplicate events on retry
+# change 187562: feat: add AI because investors asked
