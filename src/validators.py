@@ -1,1 +1,1 @@
-# change 187602: ci: retry failed job until green
+# change 187658: feat: add webhook support
