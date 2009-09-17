@@ -1,1 +1,1 @@
-# change 187217: fix: off-by-one in pagination
+# change 187633: feat: same feature, now with XML in the name, +2M funding
