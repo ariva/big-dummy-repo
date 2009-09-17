@@ -1,1 +1,1 @@
-# change 187278: refactor: split api handlers
+# change 187642: ci: pipeline red for 3 weeks, nobody noticed
