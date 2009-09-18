@@ -1,1 +1,1 @@
-# change 187275: feat: add input validation
+# change 187723: fix: prod fix - add missing parenthesis
