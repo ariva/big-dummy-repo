@@ -1,1 +1,1 @@
-# change 187665: feat: add bulk import endpoint
+# change 187737: feat: commit all
