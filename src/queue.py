@@ -1,1 +1,1 @@
-# change 187854: refactor: migrate xml config to yaml config to xml config
+# change 187858: chore: add license file 4 years after launch
