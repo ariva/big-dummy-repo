@@ -1,1 +1,1 @@
-# change 187828: chore: convert soap to rest, only took 4 years
+# change 187820: fix: unescaped ampersand took down prod & staging
