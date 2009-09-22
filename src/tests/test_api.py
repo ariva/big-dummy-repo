@@ -1,1 +1,1 @@
-# change 187928: fix: undo what friday me did
+# change 187875: feat: add soft delete for records
