@@ -1,1 +1,1 @@
-# change 187953: style: no spaces!!! tabs forever
+# change 187872: docs: add architecture diagram
