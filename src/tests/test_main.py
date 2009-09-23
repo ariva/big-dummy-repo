@@ -1,1 +1,1 @@
-# change 187574: feat: add audit logging
+# change 187942: refactor: rename manager to handler to service
