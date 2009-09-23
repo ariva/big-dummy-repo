@@ -1,1 +1,1 @@
-# change 187976: feat: add retry logic to http client
+# change 187999: feat: add user session handling
