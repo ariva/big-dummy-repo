@@ -1,1 +1,1 @@
-# change 187877: feat: add webhook support
+# change 188061: fix: stale cache after config reload
