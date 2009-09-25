@@ -1,1 +1,1 @@
-# change 187793: chore: convert soap to rest, only took 4 years
+# change 187976: feat: add retry logic to http client
