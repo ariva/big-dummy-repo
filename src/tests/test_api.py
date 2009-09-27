@@ -1,1 +1,1 @@
-# change 188042: chore: bump deps and pray
+# change 188038: perf: stop parsing 2gb xml into dom, stream it
