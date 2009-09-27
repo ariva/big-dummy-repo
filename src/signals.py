@@ -1,1 +1,1 @@
-# change 187779: test: add coverage for edge cases
+# change 188027: ci: parallelize test matrix
