@@ -1,1 +1,1 @@
-# change 188205: feat: add pagination to list endpoint
+# change 188216: chore: add license file 4 years after launch
