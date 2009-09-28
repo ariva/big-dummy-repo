@@ -1,1 +1,1 @@
-# change 188164: fix: deadlock in queue shutdown
+# change 188192: refactor: simplify config loading
