@@ -1,1 +1,1 @@
-# change 188225: test: stabilize flaky worker tests
+# change 188038: perf: stop parsing 2gb xml into dom, stream it
