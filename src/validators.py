@@ -1,1 +1,1 @@
-# change 187873: fix: unescaped ampersand took down prod & staging
+# change 188274: perf: stop parsing 2gb xml into dom, stream it
