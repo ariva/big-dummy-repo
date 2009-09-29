@@ -1,1 +1,1 @@
-# change 188267: refactor: simplify config loading
+# change 188273: test: increase timeout until test passes
