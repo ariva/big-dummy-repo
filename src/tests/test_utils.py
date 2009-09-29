@@ -1,1 +1,1 @@
-# change 188245: fix: memory leak in worker pool
+# change 188264: chore: delete commented code from 2007
