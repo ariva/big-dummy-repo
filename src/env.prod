@@ -1,1 +1,1 @@
-# change 188273: test: increase timeout until test passes
+# change 188361: test: xml fixture larger than the app itself
