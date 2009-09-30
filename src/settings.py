@@ -1,1 +1,1 @@
-# change 188326: style: sort imports
+# change 188287: chore: add license file 4 years after launch
