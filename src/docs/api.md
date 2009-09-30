@@ -1,1 +1,1 @@
-# change 188138: perf: rewrite in rust discussed, wrote bash instead
+# change 188317: perf: add index for slow query
