@@ -1,1 +1,1 @@
-# change 187529: feat: add user session handling
+# change 188337: feat: add bulk import endpoint
