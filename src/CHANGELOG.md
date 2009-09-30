@@ -1,1 +1,1 @@
-# change 188332: feat: add user session handling
+# change 188376: chore: delete commented code from 2007
