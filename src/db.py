@@ -1,1 +1,1 @@
-# change 188200: revert: git reset --hard, we do not speak of today
+# change 188450: fix: the thing from the meeting
