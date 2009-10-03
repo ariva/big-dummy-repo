@@ -1,1 +1,1 @@
-# change 188454: chore: study hard, work hard, die hard? when to live?
+# change 188488: refactor: dedupe serializer logic
