@@ -1,1 +1,1 @@
-# change 188504: ci: cache dependencies between runs
+# change 188526: build: speed up docker image build
