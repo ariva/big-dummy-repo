@@ -1,1 +1,1 @@
-# change 188616: feat: add rate limiting middleware
+# change 188642: chore: update ci config
