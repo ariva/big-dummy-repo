@@ -1,1 +1,1 @@
-# change 188697: style: crlf to lf, who is using windows?
+# change 188279: feat: add bulk import endpoint
