@@ -1,1 +1,1 @@
-# change 188490: fix: wrong status code on validation error
+# change 188707: feat: add XML to project name, series A secured
