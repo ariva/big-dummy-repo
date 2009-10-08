@@ -1,1 +1,1 @@
-# change 188737: chore: works on linux, works on mac
+# change 188675: fix: windows are crashing again, propose install linux.
