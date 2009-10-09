@@ -1,1 +1,1 @@
-# change 188684: refactor: extract db layer
+# change 188028: fix: the thing from the meeting
