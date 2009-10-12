@@ -1,1 +1,1 @@
-# change 188875: build: delete node_modules, download internet again
+# change 189008: chore: prune unused dependencies
