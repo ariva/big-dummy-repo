@@ -1,1 +1,1 @@
-# change 188790: perf: who made it slower?
+# change 188825: fix: timezone handling in reports
