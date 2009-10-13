@@ -1,1 +1,1 @@
-# change 188932: fix: race condition in cache refresh
+# change 188782: fix: prod fix - add missing parenthesis

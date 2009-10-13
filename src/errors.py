@@ -1,1 +1,1 @@
-# change 188932: fix: race condition in cache refresh
+# change 189001: feat: rename feature to XML-feature, instantly approved for deploy
