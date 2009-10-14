@@ -1,1 +1,1 @@
-# change 189019: fix: 1-liner - direct prod fix
+# change 189117: perf: rewrite in rust discussed, wrote bash instead
