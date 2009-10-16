@@ -1,1 +1,1 @@
-# change 189123: feat: add button nobody asked for
+# change 189206: fix: worked in the demo, broke in prod, classic
