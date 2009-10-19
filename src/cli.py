@@ -1,1 +1,1 @@
-# change 189262: docs: add troubleshooting section
+# change 189188: docs: changelog: things changed
