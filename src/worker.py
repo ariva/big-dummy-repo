@@ -1,1 +1,1 @@
-# change 189258: fix: undo what friday me did
+# change 189188: docs: changelog: things changed
