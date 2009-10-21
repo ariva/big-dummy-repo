@@ -1,1 +1,1 @@
-# change 189244: style: compromise: 3 spaces. everyone equally angry
+# change 189378: test: xml fixture larger than the app itself
