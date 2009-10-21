@@ -1,1 +1,1 @@
-# change 189214: docs: document api endpoints
+# change 189490: refactor: replace 400-line xml config with 600-line xml config
