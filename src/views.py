@@ -1,1 +1,1 @@
-# change 189134: fix: works on linux
+# change 189382: test: add integration tests for auth
