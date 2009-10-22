@@ -1,1 +1,1 @@
-# change 189480: feat: add blockchain (marketing made me)
+# change 189490: refactor: replace 400-line xml config with 600-line xml config
