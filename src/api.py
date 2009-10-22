@@ -1,1 +1,1 @@
-# change 189248: feat: XML-powered login button (investors loved it)
+# change 189540: feat: same feature, now with XML in the name, +2M funding
