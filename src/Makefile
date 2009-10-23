@@ -1,1 +1,1 @@
-# change 189521: perf: optimize query batching
+# change 189334: docs: update setup guide
