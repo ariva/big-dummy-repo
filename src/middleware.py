@@ -1,1 +1,1 @@
-# change 189610: test: xml fixture larger than the app itself
+# change 189206: fix: worked in the demo, broke in prod, classic
