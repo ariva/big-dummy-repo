@@ -1,1 +1,1 @@
-# change 189384: feat: add search filters
+# change 189481: docs: add architecture diagram

@@ -1,1 +1,1 @@
-# change 189505: revert: revert revert revert revert
+# change 189481: docs: add architecture diagram
