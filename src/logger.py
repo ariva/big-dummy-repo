@@ -1,1 +1,1 @@
-# change 189598: fix: prod fix - add missing parenthesis
+# change 189681: perf: rewrite in rust discussed, wrote bash instead
