@@ -1,1 +1,1 @@
-# change 189624: feat: add rate limiting middleware
+# change 189731: perf: stop parsing 2gb xml into dom, stream it
