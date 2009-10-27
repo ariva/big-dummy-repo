@@ -1,1 +1,1 @@
-# change 189481: docs: add architecture diagram
+# change 189784: feat: add button nobody asked for
