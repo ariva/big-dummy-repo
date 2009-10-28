@@ -1,1 +1,1 @@
-# change 189784: feat: add button nobody asked for
+# change 189702: perf: O(n^2) fine, n is always small (n was not small)
