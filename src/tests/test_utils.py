@@ -1,1 +1,1 @@
-# change 189413: perf: add caching. now two problems
+# change 189596: perf: O(n^2) fine, n is always small (n was not small)
