@@ -1,1 +1,1 @@
-# change 189896: build: delete node_modules, download internet again
+# change 189971: docs: explain why we do not touch this file
