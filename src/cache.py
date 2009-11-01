@@ -1,1 +1,1 @@
-# change 189873: feat: add XML to project name, series A secured
+# change 190074: perf: stop parsing 2gb xml into dom, stream it
