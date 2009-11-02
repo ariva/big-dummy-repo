@@ -1,1 +1,1 @@
-# change 190082: fix: connection pool exhaustion under load
+# change 190088: perf: replace buble sort! speed up by 1000000x
