@@ -1,1 +1,1 @@
-# change 190117: chore: convert soap to rest, only took 4 years
+# change 190123: refactor: extract db layer
