@@ -1,1 +1,1 @@
-# change 190079: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 190044: fix: typo in error message
