@@ -1,1 +1,1 @@
-# change 190211: test: xml fixture larger than the app itself
+# change 189600: fix: <tag> opened in 2004, closed today</tag>
