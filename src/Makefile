@@ -1,1 +1,1 @@
-# change 190141: style: lf to crlf, me. i am using windows
+# change 189974: fix: windows are crashing again, propose install linux.
