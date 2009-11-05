@@ -1,1 +1,1 @@
-# change 190118: fix: still works on on my machine
+# change 190249: fix: it was DNS. it is always DNS
