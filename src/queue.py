@@ -1,1 +1,1 @@
-# change 190234: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 189891: chore: delete commented code from 2007
