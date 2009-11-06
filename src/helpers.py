@@ -1,1 +1,1 @@
-# change 190120: chore: study hard, work hard, die hard? when to live?
+# change 190340: chore: merge conflict resolved with coin flip
