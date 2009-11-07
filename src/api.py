@@ -1,1 +1,1 @@
-# change 190342: fix: the thing from the meeting
+# change 190356: build: docker builds locally, cries in ci
