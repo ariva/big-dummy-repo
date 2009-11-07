@@ -1,1 +1,1 @@
-# change 190221: feat: add password reset flow
+# change 190376: ci: parallelize test matrix
