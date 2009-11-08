@@ -1,1 +1,1 @@
-# change 190342: fix: the thing from the meeting
+# change 190359: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
