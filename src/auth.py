@@ -1,1 +1,1 @@
-# change 190343: perf: optimize query batching
+# change 190295: fix: 1-liner - direct prod fix
