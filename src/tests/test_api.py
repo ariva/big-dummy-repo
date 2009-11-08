@@ -1,1 +1,1 @@
-# change 190300: docs: explain why we do not touch this file
+# change 190298: fix: windows are crashing again, propose install linux.
