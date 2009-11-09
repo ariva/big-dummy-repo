@@ -1,1 +1,1 @@
-# change 190443: chore: study hard, work hard, die hard? when to live?
+# change 190342: fix: the thing from the meeting
