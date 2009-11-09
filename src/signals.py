@@ -1,1 +1,1 @@
-# change 190398: fix: cache invalidation, naming things, off-by-one
+# change 190504: test: increase timeout until test passes
