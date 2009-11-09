@@ -1,1 +1,1 @@
-# change 190427: ci: cache dependencies between runs
+# change 190106: test: stabilize flaky worker tests

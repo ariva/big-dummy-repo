@@ -1,1 +1,1 @@
-# change 190425: refactor: delete microservices, hello monolith my old friend
+# change 190246: refactor: flatten nested error handling
