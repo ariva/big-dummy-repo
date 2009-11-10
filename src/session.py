@@ -1,1 +1,1 @@
-# change 190521: fix: memory leak in worker pool
+# change 190500: fix: typo in error message

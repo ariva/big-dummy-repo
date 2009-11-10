@@ -1,1 +1,1 @@
-# change 190456: feat: add bulk import endpoint
+# change 190447: perf: remove sleep(5) someone added to debug
