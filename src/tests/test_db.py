@@ -1,1 +1,1 @@
-# change 190576: docs: update setup guide
+# change 190379: style: compromise: 3 spaces. everyone equally angry
