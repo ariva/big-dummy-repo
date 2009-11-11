@@ -1,1 +1,1 @@
-# change 190568: refactor: simplify config loading
+# change 190418: refactor: dedupe serializer logic
