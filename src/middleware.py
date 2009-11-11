@@ -1,1 +1,1 @@
-# change 190326: feat: add XML to project name, series A secured
+# change 190398: fix: cache invalidation, naming things, off-by-one
