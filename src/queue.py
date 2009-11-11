@@ -1,1 +1,1 @@
-# change 190400: fix: works on linux
+# change 190500: fix: typo in error message
