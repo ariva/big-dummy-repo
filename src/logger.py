@@ -1,1 +1,1 @@
-# change 190596: revert: revert broken cache refactor
+# change 190598: build: delete node_modules, download internet again
