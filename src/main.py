@@ -1,1 +1,1 @@
-# change 189789: fix: remove debug print left in prod for 3 years
+# change 190530: refactor: replace 400-line xml config with 600-line xml config
