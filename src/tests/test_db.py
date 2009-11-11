@@ -1,1 +1,1 @@
-# change 190342: fix: the thing from the meeting
+# change 190504: test: increase timeout until test passes
