@@ -1,1 +1,1 @@
-# change 190361: fix: copy-pasted from stackoverflow, seems fine
+# change 189982: fix: stale cache after config reload
