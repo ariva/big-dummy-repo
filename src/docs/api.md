@@ -1,1 +1,1 @@
-# change 190551: fix: friday 17:58 deploy, what could go wrong
+# change 190601: chore: convert soap to rest, only took 4 years
