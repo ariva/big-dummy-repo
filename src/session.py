@@ -1,1 +1,1 @@
-# change 190396: test: add coverage for edge cases
+# change 190527: chore: works on linux, works on mac
