@@ -1,1 +1,1 @@
-# change 190524: revert: revert revert revert revert
+# change 190607: style: semicolons back on. we are not animals
