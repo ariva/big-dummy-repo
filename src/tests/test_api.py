@@ -1,1 +1,1 @@
-# change 190631: fix: memory leak in worker pool
+# change 190659: refactor: un-refactor last refactor
