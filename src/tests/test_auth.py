@@ -1,1 +1,1 @@
-# change 190492: refactor: split api handlers
+# change 190631: fix: memory leak in worker pool
