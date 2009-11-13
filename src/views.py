@@ -1,1 +1,1 @@
-# change 190634: docs: changelog: things changed
+# change 190675: test: xml fixture larger than the app itself
