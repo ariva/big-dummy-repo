@@ -1,1 +1,1 @@
-# change 190650: style: sort imports
+# change 190683: refactor: extract db layer
