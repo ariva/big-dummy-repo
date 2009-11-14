@@ -1,1 +1,1 @@
-# change 190627: docs: explain regex to future me (good luck)
+# change 190747: fix: works on linux
