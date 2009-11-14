@@ -1,1 +1,1 @@
-# change 190498: feat: add blockchain (marketing made me)
+# change 190396: test: add coverage for edge cases
