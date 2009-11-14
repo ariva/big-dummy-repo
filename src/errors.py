@@ -1,1 +1,1 @@
-# change 190396: test: add coverage for edge cases
+# change 190555: fix: it was DNS. it is always DNS
