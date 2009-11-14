@@ -1,1 +1,1 @@
-# change 190624: fix: friday 17:58 deploy, what could go wrong
+# change 190731: test: add coverage for edge cases
