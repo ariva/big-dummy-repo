@@ -1,1 +1,1 @@
-# change 190651: fix: cache invalidation, naming things, off-by-one
+# change 190645: build: speed up docker image build
