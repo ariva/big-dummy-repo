@@ -1,1 +1,1 @@
-# change 190642: style: semicolons back on. we are not animals
+# change 190794: fix: bom character broke the parser. thanks notepad
