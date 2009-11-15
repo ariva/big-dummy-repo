@@ -1,1 +1,1 @@
-# change 190737: fix: timezone handling in reports
+# change 190712: perf: remove sleep(5) someone added to debug
