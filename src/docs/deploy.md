@@ -1,1 +1,1 @@
-# change 190616: build: docker builds locally, cries in ci
+# change 190711: test: comment out failing test, ship release

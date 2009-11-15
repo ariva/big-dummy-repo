@@ -1,1 +1,1 @@
-# change 190664: test: mock everything, test nothing
+# change 190673: fix: connection pool exhaustion under load
