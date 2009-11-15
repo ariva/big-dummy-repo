@@ -1,1 +1,1 @@
-# change 190727: fix: unicode handling in csv export
+# change 190793: test: assert true equals true
