@@ -1,1 +1,1 @@
-# change 190760: chore: silence deprecation warnings
+# change 190712: perf: remove sleep(5) someone added to debug
