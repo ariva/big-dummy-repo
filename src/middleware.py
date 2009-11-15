@@ -1,1 +1,1 @@
-# change 190670: feat: add pagination to list endpoint
+# change 190770: feat: XML-powered login button (investors loved it)
