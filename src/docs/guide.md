@@ -1,1 +1,1 @@
-# change 190657: fix: works on linux, works on mac, windows tbd
+# change 190808: test: mock everything, test nothing
