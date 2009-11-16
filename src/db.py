@@ -1,1 +1,1 @@
-# change 190825: fix: duplicate events on retry
+# change 190827: perf: cache expensive lookups
