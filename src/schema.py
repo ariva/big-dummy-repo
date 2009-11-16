@@ -1,1 +1,1 @@
-# change 190711: test: comment out failing test, ship release
+# change 190818: chore: gitignore .DS_Store for the 5th time
