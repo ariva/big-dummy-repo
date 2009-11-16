@@ -1,1 +1,1 @@
-# change 190726: feat: add button nobody asked for
+# change 190712: perf: remove sleep(5) someone added to debug
