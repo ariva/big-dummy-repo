@@ -1,1 +1,1 @@
-# change 190762: chore: bump deps and pray
+# change 190819: build: delete node_modules, download internet again
