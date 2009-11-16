@@ -1,1 +1,1 @@
-# change 190711: test: comment out failing test, ship release
+# change 190806: chore: appease the linter gods
