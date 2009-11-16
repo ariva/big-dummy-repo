@@ -1,1 +1,1 @@
-# change 190814: ci: parallelize test matrix
+# change 190712: perf: remove sleep(5) someone added to debug
