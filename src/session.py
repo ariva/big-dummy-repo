@@ -1,1 +1,1 @@
-# change 190554: revert: revert broken cache refactor
+# change 190832: build: speed up docker image build

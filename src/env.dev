@@ -1,1 +1,1 @@
-# change 190823: chore: update readme nobody reads
+# change 190832: build: speed up docker image build
