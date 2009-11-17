@@ -1,1 +1,1 @@
-# change 190817: feat: add AI because investors asked
+# change 190860: chore: study hard, work hard, die hard? when to live?
