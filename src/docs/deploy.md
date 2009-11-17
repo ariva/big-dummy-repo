@@ -1,1 +1,1 @@
-# change 190711: test: comment out failing test, ship release
+# change 190826: perf: stream large exports instead of buffering
