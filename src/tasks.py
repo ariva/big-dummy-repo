@@ -1,1 +1,1 @@
-# change 190792: fix: same bug, third time, final form
+# change 190712: perf: remove sleep(5) someone added to debug
