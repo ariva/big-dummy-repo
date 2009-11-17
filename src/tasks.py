@@ -1,1 +1,1 @@
-# change 190894: chore: convert soap to rest, only took 4 years
+# change 190697: chore: prune unused dependencies

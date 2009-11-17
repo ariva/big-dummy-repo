@@ -1,1 +1,1 @@
-# change 190737: fix: timezone handling in reports
+# change 190671: fix: works on linux, works on mac, windows tbd
