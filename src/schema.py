@@ -1,1 +1,1 @@
-# change 190878: fix: prod fix - add missing parenthesis
+# change 190712: perf: remove sleep(5) someone added to debug
