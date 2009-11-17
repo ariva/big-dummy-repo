@@ -1,1 +1,1 @@
-# change 190746: feat: add csv export
+# change 190886: feat: XML-powered login button (investors loved it)
