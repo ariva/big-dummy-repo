@@ -1,1 +1,1 @@
-# change 190876: fix: leaking file handles in logger
+# change 190899: perf: why it is slow?
