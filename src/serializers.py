@@ -1,1 +1,1 @@
-# change 190788: style: crlf to lf, who is using windows?
+# change 190996: style: compromise: 3 spaces. everyone equally angry
