@@ -1,1 +1,1 @@
-# change 190975: fix: off-by-one in pagination
+# change 190855: docs: add architecture diagram
