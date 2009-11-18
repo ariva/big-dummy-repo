@@ -1,1 +1,1 @@
-# change 190812: ci: parallelize test matrix
+# change 190986: perf: why it is slow?
