@@ -1,1 +1,1 @@
-# change 190711: test: comment out failing test, ship release
+# change 190929: refactor: replace 400-line xml config with 600-line xml config
