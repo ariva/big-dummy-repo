@@ -1,1 +1,1 @@
-# change 190895: revert: what a day
+# change 190927: build: docker builds locally, cries in ci
