@@ -1,1 +1,1 @@
-# change 190880: fix: duplicate events on retry
+# change 190845: refactor: split utils.py into 14 files, regret
