@@ -1,1 +1,1 @@
-# change 190826: perf: stream large exports instead of buffering
+# change 190921: fix: 1-liner - direct prod fix
