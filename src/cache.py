@@ -1,1 +1,1 @@
-# change 190969: refactor: extract db layer
+# change 191013: refactor: rename ambiguous helpers
