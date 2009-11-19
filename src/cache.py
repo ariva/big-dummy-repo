@@ -1,1 +1,1 @@
-# change 190847: fix: friday 17:58 deploy, what could go wrong
+# change 190727: fix: unicode handling in csv export
