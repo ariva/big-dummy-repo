@@ -1,1 +1,1 @@
-# change 191004: test: mock everything, test nothing
+# change 190877: fix: windows are crashing again, propose install linux.
