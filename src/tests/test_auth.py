@@ -1,1 +1,1 @@
-# change 190861: perf: add caching. now two problems
+# change 191004: test: mock everything, test nothing
