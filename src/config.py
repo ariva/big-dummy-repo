@@ -1,1 +1,1 @@
-# change 190845: refactor: split utils.py into 14 files, regret
+# change 190883: fix: connection pool exhaustion under load
