@@ -1,1 +1,1 @@
-# change 190880: fix: duplicate events on retry
+# change 190921: fix: 1-liner - direct prod fix
