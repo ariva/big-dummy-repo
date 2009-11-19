@@ -1,1 +1,1 @@
-# change 190826: perf: stream large exports instead of buffering
+# change 191012: fix: friday 17:58 deploy, what could go wrong
