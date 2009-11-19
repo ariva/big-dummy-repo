@@ -1,1 +1,1 @@
-# change 190984: fix: xml parser choked on xml made by our xml generator
+# change 191019: feat: add password reset flow
