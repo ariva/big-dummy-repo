@@ -1,1 +1,1 @@
-# change 190915: style: tabs to spaces, prepare for war
+# change 191011: build: docker builds locally, cries in ci
