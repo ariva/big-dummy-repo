@@ -1,1 +1,1 @@
-# change 190979: fix: the thing from the meeting
+# change 191067: chore: rename master to main to primary to main
