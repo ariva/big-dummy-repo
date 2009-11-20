@@ -1,1 +1,1 @@
-# change 190959: docs: document which of the 3 xsd schemas is the real one
+# change 191036: perf: add index for slow query
