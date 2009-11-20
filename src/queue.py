@@ -1,1 +1,1 @@
-# change 190724: feat: add rate limiting middleware
+# change 191054: test: comment out failing test, ship release
