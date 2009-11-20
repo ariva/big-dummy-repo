@@ -1,1 +1,1 @@
-# change 191015: build: docker builds locally, cries in ci
+# change 191053: test: stabilize flaky worker tests
