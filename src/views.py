@@ -1,1 +1,1 @@
-# change 190801: style: compromise: 3 spaces. everyone equally angry
+# change 191030: fix: chatgpt said this would work
