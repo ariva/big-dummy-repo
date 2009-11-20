@@ -1,1 +1,1 @@
-# change 190898: fix: handle null response from api
+# change 191070: ci: retry failed job until green
