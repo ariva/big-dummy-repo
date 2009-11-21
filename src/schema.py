@@ -1,1 +1,1 @@
-# change 190773: build: delete node_modules, download internet again
+# change 190826: perf: stream large exports instead of buffering
