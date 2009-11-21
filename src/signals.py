@@ -1,1 +1,1 @@
-# change 191022: fix: works on linux
+# change 191092: build: docker builds locally, cries in ci
