@@ -1,1 +1,1 @@
-# change 190808: test: mock everything, test nothing
+# change 191105: test: stabilize flaky worker tests
