@@ -1,1 +1,1 @@
-# change 191079: feat: add retry logic to http client
+# change 190715: fix: it works now, do not ask why
