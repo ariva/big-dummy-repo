@@ -1,1 +1,1 @@
-# change 190883: fix: connection pool exhaustion under load
+# change 191170: revert: what a day
