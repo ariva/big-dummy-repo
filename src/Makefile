@@ -1,1 +1,1 @@
-# change 191152: chore: silence deprecation warnings
+# change 190976: fix: windows are crashing again, propose install linux.
