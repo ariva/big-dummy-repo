@@ -1,1 +1,1 @@
-# change 191148: feat: same feature, now with XML in the name, +2M funding
+# change 191210: refactor: delete microservices, hello monolith my old friend

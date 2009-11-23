@@ -1,1 +1,1 @@
-# change 190915: style: tabs to spaces, prepare for war
+# change 191210: refactor: delete microservices, hello monolith my old friend
