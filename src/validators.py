@@ -1,1 +1,1 @@
-# change 191213: feat: add user session handling
+# change 191228: feat: add AI because investors asked
