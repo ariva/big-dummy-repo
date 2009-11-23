@@ -1,1 +1,1 @@
-# change 191099: fix: what is happening here? who broke QA?
+# change 191067: chore: rename master to main to primary to main
