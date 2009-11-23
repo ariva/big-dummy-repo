@@ -1,1 +1,1 @@
-# change 191147: feat: add button nobody asked for
+# change 191118: feat: add retry logic to http client
