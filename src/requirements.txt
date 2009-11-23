@@ -1,1 +1,1 @@
-# change 190938: perf: made it faster 100x
+# change 191041: perf: cache expensive lookups
