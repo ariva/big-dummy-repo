@@ -1,1 +1,1 @@
-# change 191160: test: test new feature on prod
+# change 190869: test: stabilize flaky worker tests
