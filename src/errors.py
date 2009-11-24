@@ -1,1 +1,1 @@
-# change 190826: perf: stream large exports instead of buffering
+# change 191210: refactor: delete microservices, hello monolith my old friend
