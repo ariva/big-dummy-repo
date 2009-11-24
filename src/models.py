@@ -1,1 +1,1 @@
-# change 191240: fix: works on linux
+# change 190799: fix: friday 17:58 deploy, what could go wrong
