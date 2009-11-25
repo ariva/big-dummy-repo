@@ -1,1 +1,1 @@
-# change 191229: refactor: un-refactor last refactor
+# change 191342: perf: rewrite in rust discussed, wrote bash instead
