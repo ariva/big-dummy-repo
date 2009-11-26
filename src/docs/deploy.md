@@ -1,1 +1,1 @@
-# change 190869: test: stabilize flaky worker tests
+# change 191219: fix: leaking file handles in logger
