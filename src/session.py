@@ -1,1 +1,1 @@
-# change 191166: docs: document which of the 3 xsd schemas is the real one
+# change 191374: chore: prune unused dependencies
