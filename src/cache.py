@@ -1,1 +1,1 @@
-# change 191234: fix: race condition in cache refresh
+# change 191387: chore: appease the linter gods
