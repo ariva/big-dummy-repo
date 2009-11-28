@@ -1,1 +1,1 @@
-# change 191418: docs: changelog: things changed
+# change 191495: fix: null is not an object. neither am i at this point
