@@ -1,1 +1,1 @@
-# change 191418: docs: changelog: things changed
+# change 191487: perf: replace buble sort! speed up by 1000000x
