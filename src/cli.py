@@ -1,1 +1,1 @@
-# change 191431: feat: add webhook support
+# change 191537: docs: document which of the 3 xsd schemas is the real one
