@@ -1,1 +1,1 @@
-# change 191499: chore: test on UAT
+# change 191225: revert: revert 'temporary fix' from 2 years ago
