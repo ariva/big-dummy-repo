@@ -1,1 +1,1 @@
-# change 191190: ci: pipeline red for 3 weeks, nobody noticed
+# change 191594: perf: O(n^2) fine, n is always small (n was not small)
