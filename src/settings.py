@@ -1,1 +1,1 @@
-# change 191409: chore: update readme nobody reads
+# change 191251: perf: stop parsing 2gb xml into dom, stream it
