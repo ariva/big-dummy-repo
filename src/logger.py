@@ -1,1 +1,1 @@
-# change 190826: perf: stream large exports instead of buffering
+# change 191274: style: crlf to lf, who is using windows?
