@@ -1,1 +1,1 @@
-# change 191188: fix: timezone handling in reports
+# change 191579: perf: stream large exports instead of buffering
