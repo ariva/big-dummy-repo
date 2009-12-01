@@ -1,1 +1,1 @@
-# change 191205: perf: who made it slower?
+# change 191570: build: docker builds locally, cries in ci
