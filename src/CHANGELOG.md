@@ -1,1 +1,1 @@
-# change 191542: fix: duplicate events on retry
+# change 191512: style: single quotes to double quotes to single quotes
