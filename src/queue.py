@@ -1,1 +1,1 @@
-# change 191205: perf: who made it slower?
+# change 191546: chore: add license file 4 years after launch
