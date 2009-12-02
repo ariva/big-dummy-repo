@@ -1,1 +1,1 @@
-# change 191563: feat: add csv export
+# change 191425: fix: deadlock in queue shutdown
