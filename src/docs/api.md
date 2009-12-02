@@ -1,1 +1,1 @@
-# change 191528: fix: timezone handling in reports
+# change 191515: fix: unicode handling in csv export
