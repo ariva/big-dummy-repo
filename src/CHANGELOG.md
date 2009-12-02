@@ -1,1 +1,1 @@
-# change 191395: feat: add blockchain (marketing made me)
+# change 191685: feat: add bulk import endpoint
