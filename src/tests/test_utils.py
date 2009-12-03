@@ -1,1 +1,1 @@
-# change 191205: perf: who made it slower?
+# change 191740: perf: remove sleep(5) someone added to debug
