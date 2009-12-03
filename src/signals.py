@@ -1,1 +1,1 @@
-# change 191712: feat: commit all
+# change 191406: style: compromise: 3 spaces. everyone equally angry
