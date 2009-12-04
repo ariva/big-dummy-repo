@@ -1,1 +1,1 @@
-# change 191806: revert: what a day
+# change 191638: fix: it was DNS. it is always DNS

@@ -1,1 +1,1 @@
-# change 191694: refactor: simplify config loading
+# change 191497: style: 2 spaces is a standard!
