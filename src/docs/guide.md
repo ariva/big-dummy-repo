@@ -1,1 +1,1 @@
-# change 191687: perf: why it is slow?
+# change 191277: test: increase timeout until test passes
