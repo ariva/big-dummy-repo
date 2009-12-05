@@ -1,1 +1,1 @@
-# change 191783: build: pin python version
+# change 191444: docs: add architecture diagram

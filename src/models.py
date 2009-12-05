@@ -1,1 +1,1 @@
-# change 191702: fix: friday 17:58 deploy, what could go wrong
+# change 191775: refactor: delete microservices, hello monolith my old friend

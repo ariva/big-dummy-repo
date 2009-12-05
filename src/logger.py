@@ -1,1 +1,1 @@
-# change 191702: fix: friday 17:58 deploy, what could go wrong
+# change 191626: fix: remove debug print left in prod for 3 years
