@@ -1,1 +1,1 @@
-# change 191588: fix: memory leak in worker pool
+# change 191904: fix: off-by-one in pagination
