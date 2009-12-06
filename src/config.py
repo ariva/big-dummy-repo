@@ -1,1 +1,1 @@
-# change 191588: fix: memory leak in worker pool
+# change 191880: feat: XML-powered login button (investors loved it)
