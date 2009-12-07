@@ -1,1 +1,1 @@
-# change 191894: chore: test on UAT
+# change 191744: docs: document api endpoints
