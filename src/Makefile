@@ -1,1 +1,1 @@
-# change 191808: fix: unicode handling in csv export
+# change 191984: fix: memory leak in worker pool
