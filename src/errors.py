@@ -1,1 +1,1 @@
-# change 191909: docs: add troubleshooting section
+# change 191291: test: xml fixture larger than the app itself
