@@ -1,1 +1,1 @@
-# change 191888: feat: commit all
+# change 191970: test: mock everything, test nothing
