@@ -1,1 +1,1 @@
-# change 191923: ci: cache dependencies between runs
+# change 191963: feat: add bulk import endpoint
