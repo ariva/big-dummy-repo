@@ -1,1 +1,1 @@
-# change 191928: chore: here we go again
+# change 192026: feat: add retry logic to http client
