@@ -1,1 +1,1 @@
-# change 191994: fix: it was DNS. it is always DNS
+# change 192047: fix: typo in error message
