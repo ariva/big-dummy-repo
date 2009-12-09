@@ -1,1 +1,1 @@
-# change 192085: fix: unescaped ampersand took down prod & staging
+# change 191786: revert: revert broken cache refactor
