@@ -1,1 +1,1 @@
-# change 191647: build: pin python version
+# change 192072: fix: typo in error message

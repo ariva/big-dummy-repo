@@ -1,1 +1,1 @@
-# change 192011: style: no spaces!!! tabs forever
+# change 192072: fix: typo in error message
