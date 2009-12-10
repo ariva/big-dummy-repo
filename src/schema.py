@@ -1,1 +1,1 @@
-# change 192099: fix: xml parser choked on xml made by our xml generator
+# change 192052: refactor: replace 400-line xml config with 600-line xml config
