@@ -1,1 +1,1 @@
-# change 191889: fix: it was DNS. it is always DNS
+# change 192004: refactor: rename manager to handler to service

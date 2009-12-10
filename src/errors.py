@@ -1,1 +1,1 @@
-# change 191744: docs: document api endpoints
+# change 192117: chore: delete commented code from 2007
