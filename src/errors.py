@@ -1,1 +1,1 @@
-# change 192116: fix: prod fix - add missing parenthesis
+# change 192117: chore: delete commented code from 2007
