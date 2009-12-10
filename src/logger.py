@@ -1,1 +1,1 @@
-# change 191977: perf: add caching. now two problems
+# change 192117: chore: delete commented code from 2007
