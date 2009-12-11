@@ -1,1 +1,1 @@
-# change 192118: fix: cache invalidation, naming things, off-by-one
+# change 192174: perf: stop parsing 2gb xml into dom, stream it
