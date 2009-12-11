@@ -1,1 +1,1 @@
-# change 192096: docs: update setup guide
+# change 192181: fix: works on linux
