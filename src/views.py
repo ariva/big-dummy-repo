@@ -1,1 +1,1 @@
-# change 192091: chore: convert soap to rest, only took 4 years
+# change 192206: test: comment out failing test, ship release
