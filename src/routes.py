@@ -1,1 +1,1 @@
-# change 192173: fix: fix fix of the fix
+# change 191425: fix: deadlock in queue shutdown
