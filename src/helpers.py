@@ -1,1 +1,1 @@
-# change 192295: fix: worked in the demo, broke in prod, classic
+# change 192171: feat: add user session handling
