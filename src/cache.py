@@ -1,1 +1,1 @@
-# change 192218: feat: XML-powered login button (investors loved it)
+# change 192249: fix: same bug, third time, final form
