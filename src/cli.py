@@ -1,1 +1,1 @@
-# change 192017: fix: works on linux
+# change 192241: fix: copy-pasted from stackoverflow, seems fine
