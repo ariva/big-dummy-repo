@@ -1,1 +1,1 @@
-# change 192106: fix: fix fix of the fix
+# change 192334: fix: handle null response from api
