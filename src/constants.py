@@ -1,1 +1,1 @@
-# change 192319: docs: explain why we do not touch this file
+# change 192279: revert: remove XML from name, funding gone, adding it back
