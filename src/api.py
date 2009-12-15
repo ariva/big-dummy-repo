@@ -1,1 +1,1 @@
-# change 192323: fix: <tag> opened in 2004, closed today</tag>
+# change 192391: refactor: extract db layer
