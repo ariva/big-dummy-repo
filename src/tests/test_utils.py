@@ -1,1 +1,1 @@
-# change 192269: fix: worked in the demo, broke in prod, classic
+# change 192367: ci: retry failed job until green
