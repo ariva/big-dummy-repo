@@ -1,1 +1,1 @@
-# change 192347: feat: add search filters
+# change 192310: chore: update ci config
