@@ -1,1 +1,1 @@
-# change 192356: fix: typo in error message
+# change 192434: docs: add architecture diagram
