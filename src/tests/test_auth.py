@@ -1,1 +1,1 @@
-# change 192358: fix: unicode handling in csv export
+# change 192439: refactor: delete microservices, hello monolith my old friend
