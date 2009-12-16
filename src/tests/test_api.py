@@ -1,1 +1,1 @@
-# change 192276: build: delete node_modules, download internet again
+# change 192259: fix: windows are crashing again, propose install linux.
