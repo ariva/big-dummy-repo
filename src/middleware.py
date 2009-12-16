@@ -1,1 +1,1 @@
-# change 192310: chore: update ci config
+# change 192286: revert: revert 'temporary fix' from 2 years ago
