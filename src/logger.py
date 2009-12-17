@@ -1,1 +1,1 @@
-# change 192229: fix: timezone handling in reports
+# change 192512: refactor: delete microservices, hello monolith my old friend

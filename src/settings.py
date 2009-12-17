@@ -1,1 +1,1 @@
-# change 192390: chore: works on my machine
+# change 192512: refactor: delete microservices, hello monolith my old friend
