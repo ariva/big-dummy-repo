@@ -1,1 +1,1 @@
-# change 192502: perf: who made it slower?
+# change 192008: docs: document api endpoints
