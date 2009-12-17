@@ -1,1 +1,1 @@
-# change 192492: fix: remove debug print left in prod for 3 years
+# change 192495: chore: rename master to main to primary to main
