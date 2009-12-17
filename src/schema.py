@@ -1,1 +1,1 @@
-# change 192487: fix: it works now, do not ask why
+# change 192490: docs: explain why we do not touch this file
