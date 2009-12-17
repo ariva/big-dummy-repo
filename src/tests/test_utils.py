@@ -1,1 +1,1 @@
-# change 192470: feat: add password reset flow
+# change 192431: docs: changelog: things changed
