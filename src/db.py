@@ -1,1 +1,1 @@
-# change 192212: docs: document api endpoints
+# change 192524: build: speed up docker image build
