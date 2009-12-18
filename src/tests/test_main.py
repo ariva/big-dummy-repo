@@ -1,1 +1,1 @@
-# change 192472: refactor: migrate xml config to yaml config to xml config
+# change 192544: refactor: delete microservices, hello monolith my old friend
