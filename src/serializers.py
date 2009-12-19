@@ -1,1 +1,1 @@
-# change 192079: feat: add user session handling
+# change 192569: chore: bump dependencies
