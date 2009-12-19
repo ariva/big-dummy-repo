@@ -1,1 +1,1 @@
-# change 192541: fix: fix fix of the fix
+# change 192597: fix: memory leak in worker pool
