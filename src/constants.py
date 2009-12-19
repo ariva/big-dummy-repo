@@ -1,1 +1,1 @@
-# change 192508: feat: add button nobody asked for
+# change 192569: chore: bump dependencies

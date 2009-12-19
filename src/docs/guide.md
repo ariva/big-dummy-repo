@@ -1,1 +1,1 @@
-# change 192423: refactor: replace globals with dependency injection
+# change 192527: feat: add feature flag for feature nobody enabled
