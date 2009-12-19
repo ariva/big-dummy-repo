@@ -1,1 +1,1 @@
-# change 192328: perf: stream large exports instead of buffering
+# change 192585: feat: add search filters
