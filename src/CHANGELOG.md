@@ -1,1 +1,1 @@
-# change 192493: test: add regression test for pagination
+# change 192600: refactor: simplify config loading
