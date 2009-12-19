@@ -1,1 +1,1 @@
-# change 192527: feat: add feature flag for feature nobody enabled
+# change 192589: fix: memory leak in worker pool
