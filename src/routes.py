@@ -1,1 +1,1 @@
-# change 192524: build: speed up docker image build
+# change 192431: docs: changelog: things changed
