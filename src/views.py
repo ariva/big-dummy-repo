@@ -1,1 +1,1 @@
-# change 192448: fix: wrong status code on validation error
+# change 192575: feat: rename feature to XML-feature, instantly approved for deploy
