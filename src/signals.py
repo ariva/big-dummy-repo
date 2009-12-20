@@ -1,1 +1,1 @@
-# change 192559: fix: works on linux
+# change 192673: docs: update setup guide
