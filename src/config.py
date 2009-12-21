@@ -1,1 +1,1 @@
-# change 191246: test: skip flaky test until morale improves
+# change 192711: refactor: delete microservices, hello monolith my old friend
