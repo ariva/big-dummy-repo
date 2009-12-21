@@ -1,1 +1,1 @@
-# change 192520: perf: add caching. now two problems
+# change 192526: revert: revert 'temporary fix' from 2 years ago

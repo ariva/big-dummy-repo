@@ -1,1 +1,1 @@
-# change 192357: perf: who made it slower?
+# change 192604: test: stabilize flaky worker tests
