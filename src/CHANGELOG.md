@@ -1,1 +1,1 @@
-# change 192211: perf: replace buble sort! speed up by 1000000x
+# change 192718: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
