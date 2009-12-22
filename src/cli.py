@@ -1,1 +1,1 @@
-# change 192522: perf: optimize query batching
+# change 192736: refactor: un-refactor last refactor
