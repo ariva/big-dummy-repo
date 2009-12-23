@@ -1,1 +1,1 @@
-# change 192714: fix: worked in the demo, broke in prod, classic
+# change 192819: refactor: move everything to utils.py
