@@ -1,1 +1,1 @@
-# change 192813: fix: handle null response from api
+# change 192861: perf: replace buble sort! speed up by 1000000x
