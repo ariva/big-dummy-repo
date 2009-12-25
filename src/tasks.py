@@ -1,1 +1,1 @@
-# change 192789: chore: test on UAT
+# change 192921: refactor: split api handlers
