@@ -1,1 +1,1 @@
-# change 192559: fix: works on linux
+# change 192621: fix: duplicate events on retry
