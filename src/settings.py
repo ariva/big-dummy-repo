@@ -1,1 +1,1 @@
-# change 193012: fix: stale cache after config reload
+# change 192562: test: mock everything, test nothing
