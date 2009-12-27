@@ -1,1 +1,1 @@
-# change 192917: docs: add troubleshooting section
+# change 192562: test: mock everything, test nothing
