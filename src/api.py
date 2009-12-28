@@ -1,1 +1,1 @@
-# change 192925: chore: convert soap to rest, only took 4 years
+# change 192965: fix: off-by-one in pagination

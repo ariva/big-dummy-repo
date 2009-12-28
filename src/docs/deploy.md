@@ -1,1 +1,1 @@
-# change 193059: fix: null is not an object. neither am i at this point
+# change 193010: chore: add editorconfig to end the indentation war
