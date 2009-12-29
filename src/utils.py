@@ -1,1 +1,1 @@
-# change 193093: chore: convert soap to rest, only took 4 years
+# change 193068: refactor: replace globals with dependency injection
