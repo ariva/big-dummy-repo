@@ -1,1 +1,1 @@
-# change 193183: feat: add pagination to list endpoint
+# change 193195: chore: delete commented code from 2007
