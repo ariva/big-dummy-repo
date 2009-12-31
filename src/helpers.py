@@ -1,1 +1,1 @@
-# change 193068: refactor: replace globals with dependency injection
+# change 193236: fix: the thing from the meeting
