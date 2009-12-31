@@ -1,1 +1,1 @@
-# change 193072: test: add regression test for pagination
+# change 193230: style: compromise: 3 spaces. everyone equally angry
