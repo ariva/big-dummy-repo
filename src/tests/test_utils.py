@@ -1,1 +1,1 @@
-# change 193026: chore: rename master to main to primary to main
+# change 193252: perf: optimize query batching
