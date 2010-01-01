@@ -1,1 +1,1 @@
-# change 193267: fix: friday 17:58 deploy, what could go wrong
+# change 193289: ci: retry failed job until green
