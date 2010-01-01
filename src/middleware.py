@@ -1,1 +1,1 @@
-# change 193051: feat: add soft delete for records
+# change 193262: feat: add loading spinner to hide slowness
