@@ -1,1 +1,1 @@
-# change 193227: style: compromise: 3 spaces. everyone equally angry
+# change 193241: chore: update ci config
