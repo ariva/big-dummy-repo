@@ -1,1 +1,1 @@
-# change 193044: test: comment out failing test, ship release
+# change 193241: chore: update ci config
