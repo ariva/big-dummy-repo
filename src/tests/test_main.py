@@ -1,1 +1,1 @@
-# change 193169: fix: it was DNS. it is always DNS
+# change 193136: refactor: replace 400-line xml config with 600-line xml config
