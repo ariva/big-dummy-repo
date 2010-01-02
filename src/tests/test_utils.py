@@ -1,1 +1,1 @@
-# change 193331: chore: convert soap to rest, only took 4 years
+# change 193369: feat: add soft delete for records
