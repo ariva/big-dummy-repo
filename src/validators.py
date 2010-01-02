@@ -1,1 +1,1 @@
-# change 193146: fix: chatgpt said this would work
+# change 193361: fix: deadlock in queue shutdown
