@@ -1,1 +1,1 @@
-# change 193164: chore: works on my machine
+# change 193028: feat: add retry logic to http client
