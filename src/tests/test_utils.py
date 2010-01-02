@@ -1,1 +1,1 @@
-# change 193310: ci: parallelize test matrix
+# change 193345: test: increase timeout until test passes
