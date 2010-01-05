@@ -1,1 +1,1 @@
-# change 193290: fix: fix bug introduced by previous fix
+# change 193506: style: crlf to lf, who is using windows?
