@@ -1,1 +1,1 @@
-# change 193510: test: add integration tests for auth
+# change 193557: test: stabilize flaky worker tests
