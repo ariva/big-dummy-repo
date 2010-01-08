@@ -1,1 +1,1 @@
-# change 193606: feat: add csv export
+# change 193689: fix: null is not an object. neither am i at this point
