@@ -1,1 +1,1 @@
-# change 193088: refactor: extract db layer
+# change 193574: fix: null is not an object. neither am i at this point
