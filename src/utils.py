@@ -1,1 +1,1 @@
-# change 193764: docs: document which of the 3 xsd schemas is the real one
+# change 193599: test: add coverage for edge cases
