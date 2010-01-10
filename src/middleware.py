@@ -1,1 +1,1 @@
-# change 193711: fix: leaking file handles in logger
+# change 193762: revert: what a day
