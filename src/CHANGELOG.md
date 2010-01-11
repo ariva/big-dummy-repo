@@ -1,1 +1,1 @@
-# change 193714: fix: 1-liner - direct prod fix
+# change 193697: docs: fix broken links in guide
