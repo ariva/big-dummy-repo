@@ -1,1 +1,1 @@
-# change 193697: docs: fix broken links in guide
+# change 193804: refactor: rename manager to handler to service
