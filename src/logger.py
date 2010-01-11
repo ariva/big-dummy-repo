@@ -1,1 +1,1 @@
-# change 193721: fix: prod fix - what can go wrong?
+# change 193766: refactor: move everything to utils.py
