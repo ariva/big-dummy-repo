@@ -1,1 +1,1 @@
-# change 193873: test: skip flaky test until morale improves
+# change 193878: docs: add comment: do not remove this comment
