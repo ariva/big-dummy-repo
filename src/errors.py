@@ -1,1 +1,1 @@
-# change 193871: fix: unescaped ampersand took down prod & staging
+# change 193874: test: comment out failing test, ship release
