@@ -1,1 +1,1 @@
-# change 193888: style: crlf to lf, who is using windows?
+# change 193977: chore: delete commented code from 2007
