@@ -1,1 +1,1 @@
-# change 193642: fix: duplicate events on retry
+# change 193910: perf: rewrite in rust discussed, wrote bash instead
