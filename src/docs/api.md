@@ -1,1 +1,1 @@
-# change 193642: fix: duplicate events on retry
+# change 193865: perf: who made it slower?
