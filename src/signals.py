@@ -1,1 +1,1 @@
-# change 194008: docs: changelog: things changed
+# change 193827: perf: made it faster
