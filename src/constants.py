@@ -1,1 +1,1 @@
-# change 194005: fix: duplicate events on retry
+# change 194019: fix: fix bug introduced by previous fix
