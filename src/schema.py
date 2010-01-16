@@ -1,1 +1,1 @@
-# change 194091: chore: appease the linter gods
+# change 194009: fix: deadlock in queue shutdown
