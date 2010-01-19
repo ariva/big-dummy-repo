@@ -1,1 +1,1 @@
-# change 194246: feat: add AI because investors asked
+# change 193892: refactor: move everything to utils.py
