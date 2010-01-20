@@ -1,1 +1,1 @@
-# change 193824: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 194304: test: increase timeout until test passes
