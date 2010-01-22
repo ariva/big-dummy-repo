@@ -1,1 +1,1 @@
-# change 194332: test: add integration tests for auth
+# change 194342: refactor: migrate xml config to yaml config to xml config
