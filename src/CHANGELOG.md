@@ -1,1 +1,1 @@
-# change 194255: fix: deadlock in queue shutdown
+# change 194347: feat: XML-powered login button (investors loved it)
