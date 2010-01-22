@@ -1,1 +1,1 @@
-# change 194319: feat: XML-powered login button (investors loved it)
+# change 194414: fix: fix bug introduced by previous fix
