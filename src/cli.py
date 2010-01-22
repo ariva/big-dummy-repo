@@ -1,1 +1,1 @@
-# change 194366: feat: add webhook support
+# change 194304: test: increase timeout until test passes
