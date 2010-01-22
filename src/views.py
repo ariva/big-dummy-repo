@@ -1,1 +1,1 @@
-# change 194327: chore: gitignore .DS_Store for the 5th time
+# change 194319: feat: XML-powered login button (investors loved it)
