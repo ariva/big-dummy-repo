@@ -1,1 +1,1 @@
-# change 194380: feat: add password reset flow
+# change 194463: docs: update setup guide
