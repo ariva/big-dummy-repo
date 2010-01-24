@@ -1,1 +1,1 @@
-# change 194198: test: xml fixture larger than the app itself
+# change 194404: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
