@@ -1,1 +1,1 @@
-# change 194448: revert: works on my machine
+# change 194505: fix: cache invalidation, naming things, off-by-one
