@@ -1,1 +1,1 @@
-# change 194529: fix: fix fix of the fix
+# change 194417: perf: rewrite in rust discussed, wrote bash instead
