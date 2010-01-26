@@ -1,1 +1,1 @@
-# change 194404: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 194310: feat: add user session handling
