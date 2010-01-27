@@ -1,1 +1,1 @@
-# change 194485: fix: stale cache after config reload
+# change 194659: chore: update readme nobody reads
