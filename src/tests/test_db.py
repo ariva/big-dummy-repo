@@ -1,1 +1,1 @@
-# change 194664: fix: stale cache after config reload
+# change 194746: test: add coverage for edge cases
