@@ -1,1 +1,1 @@
-# change 194766: chore: test on UAT
+# change 194606: test: comment out failing test, ship release
