@@ -1,1 +1,1 @@
-# change 194588: test: test new feature on prod
+# change 194911: fix: crash on empty request body
