@@ -1,1 +1,1 @@
-# change 194927: feat: add audit logging
+# change 194974: chore: bump deps and pray
