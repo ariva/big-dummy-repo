@@ -1,1 +1,1 @@
-# change 195006: refactor: rename manager to handler to service
+# change 195020: fix: null is not an object. neither am i at this point
