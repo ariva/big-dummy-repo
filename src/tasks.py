@@ -1,1 +1,1 @@
-# change 195031: style: lf to crlf, me. i am using windows
+# change 195006: refactor: rename manager to handler to service
