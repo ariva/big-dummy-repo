@@ -1,1 +1,1 @@
-# change 195002: fix: windows are crashing again, propose install linux.
+# change 195091: chore: works on linux, works on mac
