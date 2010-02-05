@@ -1,1 +1,1 @@
-# change 195027: fix: 1-liner - revert on prod, do 2-liner
+# change 195039: build: speed up docker image build
