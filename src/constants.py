@@ -1,1 +1,1 @@
-# change 195126: chore: works on my machine
+# change 195141: docs: update setup guide
