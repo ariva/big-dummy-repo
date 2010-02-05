@@ -1,1 +1,1 @@
-# change 195039: build: speed up docker image build
+# change 195049: refactor: rename manager to handler to service
