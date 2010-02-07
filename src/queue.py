@@ -1,1 +1,1 @@
-# change 195055: refactor: dedupe serializer logic
+# change 194899: revert: git reset --hard, we do not speak of today
