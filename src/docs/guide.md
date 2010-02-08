@@ -1,1 +1,1 @@
-# change 195302: perf: made it faster
+# change 195278: feat: add health check endpoint
