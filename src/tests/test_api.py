@@ -1,1 +1,1 @@
-# change 195141: docs: update setup guide
+# change 195234: perf: cache expensive lookups
