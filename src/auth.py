@@ -1,1 +1,1 @@
-# change 195241: feat: same feature, now with XML in the name, +2M funding
+# change 195381: test: xml fixture larger than the app itself
