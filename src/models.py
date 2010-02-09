@@ -1,1 +1,1 @@
-# change 195345: feat: add XML to project name, series A secured
+# change 195359: fix: still works on on my machine
