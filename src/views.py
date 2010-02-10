@@ -1,1 +1,1 @@
-# change 195287: feat: make error message less insulting
+# change 195146: fix: leaking file handles in logger
