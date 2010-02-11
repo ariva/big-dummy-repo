@@ -1,1 +1,1 @@
-# change 195158: perf: add index for slow query
+# change 195473: feat: add loading spinner to hide slowness
