@@ -1,1 +1,1 @@
-# change 195442: docs: add architecture diagram
+# change 195462: feat: add pagination to list endpoint
