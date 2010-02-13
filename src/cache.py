@@ -1,1 +1,1 @@
-# change 195333: refactor: extract db layer
+# change 195371: chore: appease the linter gods
