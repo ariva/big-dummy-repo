@@ -1,1 +1,1 @@
-# change 195485: perf: who made it slower?
+# change 195571: fix: windows are crashing again, propose install linux.
