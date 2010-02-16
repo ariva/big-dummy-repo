@@ -1,1 +1,1 @@
-# change 195676: ci: pipeline red for 3 weeks, nobody noticed
+# change 195730: revert: what a day
