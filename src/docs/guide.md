@@ -1,1 +1,1 @@
-# change 195714: chore: works on linux, works on mac
+# change 195644: style: semicolons back on. we are not animals
