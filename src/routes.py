@@ -1,1 +1,1 @@
-# change 195335: feat: add retry logic to http client
+# change 195724: fix: undo what friday me did
