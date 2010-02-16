@@ -1,1 +1,1 @@
-# change 195690: build: speed up docker image build
+# change 195222: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
