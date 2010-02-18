@@ -1,1 +1,1 @@
-# change 195700: fix: worked in the demo, broke in prod, classic
+# change 195830: fix: prod fix - add missing parenthesis
