@@ -1,1 +1,1 @@
-# change 195806: feat: add retry logic to http client
+# change 195885: fix: works on linux, works on mac, windows tbd
