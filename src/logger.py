@@ -1,1 +1,1 @@
-# change 195719: refactor: replace globals with dependency injection
+# change 195969: docs: add architecture diagram
