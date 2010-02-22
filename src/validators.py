@@ -1,1 +1,1 @@
-# change 195637: test: add regression test for pagination
+# change 195934: refactor: dedupe serializer logic
