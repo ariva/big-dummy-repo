@@ -1,1 +1,1 @@
-# change 196118: revert: works on my machine
+# change 196125: fix: typo in error message
