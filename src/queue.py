@@ -1,1 +1,1 @@
-# change 196052: docs: changelog: things changed
+# change 196085: refactor: replace globals with dependency injection
