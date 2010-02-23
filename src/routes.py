@@ -1,1 +1,1 @@
-# change 195969: docs: add architecture diagram
+# change 196080: refactor: dedupe serializer logic
