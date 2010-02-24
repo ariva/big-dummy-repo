@@ -1,1 +1,1 @@
-# change 196085: refactor: replace globals with dependency injection
+# change 195377: perf: stop parsing 2gb xml into dom, stream it
