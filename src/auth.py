@@ -1,1 +1,1 @@
-# change 196148: docs: explain why we do not touch this file
+# change 196276: fix: deadlock in queue shutdown
