@@ -1,1 +1,1 @@
-# change 196089: chore: bump deps and pray
+# change 196298: feat: add XML to project name, series A secured
