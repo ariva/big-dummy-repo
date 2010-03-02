@@ -1,1 +1,1 @@
-# change 196469: docs: update setup guide
+# change 196478: refactor: move everything to utils.py
