@@ -1,1 +1,1 @@
-# change 196472: chore: test on UAT
+# change 196525: refactor: extract db layer
