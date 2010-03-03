@@ -1,1 +1,1 @@
-# change 196508: chore: convert soap to rest, only took 4 years
+# change 195801: perf: optimize query batching
