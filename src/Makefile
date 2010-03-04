@@ -1,1 +1,1 @@
-# change 196407: fix: wrong status code on validation error
+# change 196589: chore: bump deps and pray
