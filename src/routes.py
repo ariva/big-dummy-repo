@@ -1,1 +1,1 @@
-# change 196451: perf: why it is slow?
+# change 196620: docs: explain why we do not touch this file

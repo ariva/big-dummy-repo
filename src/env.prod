@@ -1,1 +1,1 @@
-# change 196291: fix: wrong status code on validation error
+# change 196620: docs: explain why we do not touch this file
