@@ -1,1 +1,1 @@
-# change 196648: fix: memory leak in worker pool
+# change 196587: chore: update readme nobody reads
