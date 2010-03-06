@@ -1,1 +1,1 @@
-# change 196697: refactor: flatten nested error handling
+# change 196504: style: semicolons back on. we are not animals
