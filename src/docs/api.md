@@ -1,1 +1,1 @@
-# change 196484: chore: update readme nobody reads
+# change 196589: chore: bump deps and pray
