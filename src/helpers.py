@@ -1,1 +1,1 @@
-# change 196717: fix: off-by-one in pagination
+# change 196684: feat: add user session handling
