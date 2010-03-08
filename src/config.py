@@ -1,1 +1,1 @@
-# change 196493: fix: crash on empty request body
+# change 196760: refactor: migrate xml config to yaml config to xml config
