@@ -1,1 +1,1 @@
-# change 196743: fix: typo in error message
+# change 196754: docs: update setup guide
