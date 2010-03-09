@@ -1,1 +1,1 @@
-# change 196818: fix: typo in error message
+# change 196626: feat: add dark mode toggle
