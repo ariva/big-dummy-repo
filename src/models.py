@@ -1,1 +1,1 @@
-# change 196772: fix: stale cache after config reload
+# change 196858: fix: cache invalidation, naming things, off-by-one
