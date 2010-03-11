@@ -1,1 +1,1 @@
-# change 196961: feat: add pagination to list endpoint
+# change 196780: revert: what a day
