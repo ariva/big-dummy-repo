@@ -1,1 +1,1 @@
-# change 197251: test: assert true equals true
+# change 196931: fix: copy-pasted from stackoverflow, seems fine
