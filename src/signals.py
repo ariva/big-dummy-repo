@@ -1,1 +1,1 @@
-# change 197097: chore: bump deps and pray
+# change 197289: test: mock everything, test nothing
