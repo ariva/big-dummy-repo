@@ -1,1 +1,1 @@
-# change 197057: style: just 4 spaces indentation!
+# change 197104: feat: add loading spinner to hide slowness
