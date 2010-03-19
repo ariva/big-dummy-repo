@@ -1,1 +1,1 @@
-# change 196962: feat: add AI because investors asked
+# change 197371: fix: windows are crashing again, propose install linux.
