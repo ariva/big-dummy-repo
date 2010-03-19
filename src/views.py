@@ -1,1 +1,1 @@
-# change 197178: style: tabs to spaces, prepare for war
+# change 197177: refactor: simplify config loading
