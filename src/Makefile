@@ -1,1 +1,1 @@
-# change 197259: fix: bom character broke the parser. thanks notepad
+# change 197340: test: mock everything, test nothing
