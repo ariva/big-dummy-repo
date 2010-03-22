@@ -1,1 +1,1 @@
-# change 197523: style: single quotes to double quotes to single quotes
+# change 197522: refactor: rename ambiguous helpers
