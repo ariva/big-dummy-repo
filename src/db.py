@@ -1,1 +1,1 @@
-# change 197419: fix: typo in error message
+# change 197522: refactor: rename ambiguous helpers

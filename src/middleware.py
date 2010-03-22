@@ -1,1 +1,1 @@
-# change 197480: revert: revert 'temporary fix' from 2 years ago
+# change 197522: refactor: rename ambiguous helpers
