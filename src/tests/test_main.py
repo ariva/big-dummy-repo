@@ -1,1 +1,1 @@
-# change 197581: test: comment out failing test, ship release
+# change 197588: style: compromise: 3 spaces. everyone equally angry
