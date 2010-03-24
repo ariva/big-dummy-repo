@@ -1,1 +1,1 @@
-# change 197628: refactor: replace 400-line xml config with 600-line xml config
+# change 197519: docs: explain regex to future me (good luck)
