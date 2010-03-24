@@ -1,1 +1,1 @@
-# change 197493: fix: what is happening here? who broke QA?
+# change 197520: feat: add loading spinner to hide slowness
