@@ -1,1 +1,1 @@
-# change 197437: build: speed up docker image build
+# change 197650: refactor: flatten nested error handling
