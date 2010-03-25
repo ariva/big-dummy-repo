@@ -1,1 +1,1 @@
-# change 197676: build: speed up docker image build
+# change 197684: style: single quotes to double quotes to single quotes
