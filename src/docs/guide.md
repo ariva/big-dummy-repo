@@ -1,1 +1,1 @@
-# change 197190: fix: windows are crashing again, propose install linux.
+# change 197680: feat: same feature, now with XML in the name, +2M funding
