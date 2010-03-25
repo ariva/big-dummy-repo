@@ -1,1 +1,1 @@
-# change 197547: test: add coverage for edge cases
+# change 197563: docs: add architecture diagram
