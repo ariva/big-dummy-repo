@@ -1,1 +1,1 @@
-# change 197488: docs: add architecture diagram
+# change 197670: fix: works on linux
