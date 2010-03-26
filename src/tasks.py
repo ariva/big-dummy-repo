@@ -1,1 +1,1 @@
-# change 197735: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 197741: test: stabilize flaky worker tests
