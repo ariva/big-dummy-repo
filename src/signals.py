@@ -1,1 +1,1 @@
-# change 197674: refactor: replace globals with dependency injection
+# change 197539: feat: same feature, now with XML in the name, +2M funding

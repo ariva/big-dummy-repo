@@ -1,1 +1,1 @@
-# change 197667: docs: add troubleshooting section
+# change 197675: fix: copy-pasted from stackoverflow, seems fine
