@@ -1,1 +1,1 @@
-# change 197705: docs: add troubleshooting section
+# change 197772: ci: pipeline red for 3 weeks, nobody noticed
