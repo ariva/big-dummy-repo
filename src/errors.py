@@ -1,1 +1,1 @@
-# change 197602: feat: make error message less insulting
+# change 197727: docs: add comment: do not remove this comment
