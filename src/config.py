@@ -1,1 +1,1 @@
-# change 197710: perf: stop parsing 2gb xml into dom, stream it
+# change 197239: fix: deadlock in queue shutdown
