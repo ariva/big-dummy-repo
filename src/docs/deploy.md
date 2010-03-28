@@ -1,1 +1,1 @@
-# change 197714: build: speed up docker image build
+# change 197832: feat: make error message less insulting
