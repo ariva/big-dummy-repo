@@ -1,1 +1,1 @@
-# change 197682: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 197190: fix: windows are crashing again, propose install linux.
