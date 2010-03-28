@@ -1,1 +1,1 @@
-# change 197591: refactor: replace globals with dependency injection
+# change 197825: fix: unicode handling in csv export
