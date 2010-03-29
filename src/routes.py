@@ -1,1 +1,1 @@
-# change 197776: feat: add rate limiting middleware
+# change 197736: docs: document api endpoints
