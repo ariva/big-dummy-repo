@@ -1,1 +1,1 @@
-# change 197563: docs: add architecture diagram
+# change 197921: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
