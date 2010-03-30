@@ -1,1 +1,1 @@
-# change 197771: style: tabs to spaces, prepare for war
+# change 197931: docs: document api endpoints
