@@ -1,1 +1,1 @@
-# change 197796: feat: add soft delete for records
+# change 198006: feat: add retry logic to http client
