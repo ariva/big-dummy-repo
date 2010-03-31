@@ -1,1 +1,1 @@
-# change 197960: revert: works on my machine
+# change 197999: chore: update ci config
