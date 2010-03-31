@@ -1,1 +1,1 @@
-# change 197923: fix: off-by-one in pagination
+# change 197979: fix: the thing from the meeting
