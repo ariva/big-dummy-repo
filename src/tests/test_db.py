@@ -1,1 +1,1 @@
-# change 197851: feat: add soft delete for records
+# change 197964: chore: appease the linter gods
