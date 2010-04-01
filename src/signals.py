@@ -1,1 +1,1 @@
-# change 197970: fix: leaking file handles in logger
+# change 197937: fix: crash on empty request body
