@@ -1,1 +1,1 @@
-# change 198022: perf: stream large exports instead of buffering
+# change 198161: feat: add XML to project name, series A secured
