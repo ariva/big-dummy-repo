@@ -1,1 +1,1 @@
-# change 197903: refactor: migrate xml config to yaml config to xml config
+# change 198199: fix: duplicate events on retry
