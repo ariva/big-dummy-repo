@@ -1,1 +1,1 @@
-# change 198183: feat: add user session handling
+# change 198261: style: semicolons back on. we are not animals
