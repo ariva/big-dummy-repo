@@ -1,1 +1,1 @@
-# change 198183: feat: add user session handling
+# change 198336: fix: deadlock in queue shutdown
