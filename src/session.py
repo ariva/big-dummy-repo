@@ -1,1 +1,1 @@
-# change 198321: revert: works on my machine
+# change 198215: test: xml fixture larger than the app itself
