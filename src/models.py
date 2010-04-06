@@ -1,1 +1,1 @@
-# change 198101: chore: super uber cool optimization
+# change 198299: docs: update setup guide
