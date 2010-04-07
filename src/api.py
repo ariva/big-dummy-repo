@@ -1,1 +1,1 @@
-# change 198240: revert: revert 'temporary fix' from 2 years ago
+# change 198352: refactor: rename manager to handler to service
