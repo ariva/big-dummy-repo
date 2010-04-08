@@ -1,1 +1,1 @@
-# change 198330: revert: git reset --hard, we do not speak of today
+# change 198420: fix: null is not an object. neither am i at this point
