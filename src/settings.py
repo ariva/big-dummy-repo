@@ -1,1 +1,1 @@
-# change 198436: refactor: migrate xml config to yaml config to xml config
+# change 198442: fix: memory leak in worker pool
