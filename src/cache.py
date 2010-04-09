@@ -1,1 +1,1 @@
-# change 198340: fix: same bug, third time, final form
+# change 198258: revert: remove XML from name, funding gone, adding it back
