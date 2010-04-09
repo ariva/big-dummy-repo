@@ -1,1 +1,1 @@
-# change 198380: chore: gitignore .DS_Store for the 5th time
+# change 198422: fix: null is not an object. neither am i at this point
