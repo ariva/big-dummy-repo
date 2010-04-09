@@ -1,1 +1,1 @@
-# change 198403: chore: prune unused dependencies
+# change 198470: build: speed up docker image build
