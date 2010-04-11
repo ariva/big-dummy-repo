@@ -1,1 +1,1 @@
-# change 198520: chore: appease the linter gods
+# change 198177: perf: add index for slow query
