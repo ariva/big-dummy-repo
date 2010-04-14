@@ -1,1 +1,1 @@
-# change 198338: feat: add webhook support
+# change 198738: docs: explain why we do not touch this file
