@@ -1,1 +1,1 @@
-# change 198882: ci: pipeline red for 3 weeks, nobody noticed
+# change 198932: fix: copy-pasted from stackoverflow, seems fine
