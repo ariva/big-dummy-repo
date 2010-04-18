@@ -1,1 +1,1 @@
-# change 198907: feat: add password reset flow
+# change 198930: perf: stop parsing 2gb xml into dom, stream it
