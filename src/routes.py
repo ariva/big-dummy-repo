@@ -1,1 +1,1 @@
-# change 199035: refactor: rename manager to handler to service
+# change 199151: chore: silence deprecation warnings
