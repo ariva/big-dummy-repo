@@ -1,1 +1,1 @@
-# change 198733: fix: removed the bug by removing the feature
+# change 198965: docs: fix broken links in guide
