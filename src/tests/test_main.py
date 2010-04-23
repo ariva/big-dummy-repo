@@ -1,1 +1,1 @@
-# change 198971: feat: add button nobody asked for
+# change 198943: feat: add loading spinner to hide slowness
