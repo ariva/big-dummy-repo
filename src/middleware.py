@@ -1,1 +1,1 @@
-# change 199209: style: no spaces!!! tabs forever
+# change 199217: chore: delete commented code from 2007
