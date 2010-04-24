@@ -1,1 +1,1 @@
-# change 199022: refactor: split utils.py into 14 files, regret
+# change 199236: feat: add pagination to list endpoint
