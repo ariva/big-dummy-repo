@@ -1,1 +1,1 @@
-# change 199200: docs: document which of the 3 xsd schemas is the real one
+# change 199164: fix: what is happening? why it doesn't work anymore?
