@@ -1,1 +1,1 @@
-# change 199257: perf: made it faster 100x
+# change 199264: test: xml fixture larger than the app itself
