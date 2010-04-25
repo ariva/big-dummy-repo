@@ -1,1 +1,1 @@
-# change 199302: style: who is using 8 spaces?
+# change 199305: test: add regression test for pagination
