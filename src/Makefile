@@ -1,1 +1,1 @@
-# change 199285: chore: test on UAT
+# change 199294: chore: bump dependencies
