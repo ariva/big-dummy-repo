@@ -1,1 +1,1 @@
-# change 199367: style: semicolons back on. we are not animals
+# change 199267: fix: it was DNS. it is always DNS
