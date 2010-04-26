@@ -1,1 +1,1 @@
-# change 199024: chore: rename everything to XML-something before board meeting
+# change 199356: fix: <tag> opened in 2004, closed today</tag>
