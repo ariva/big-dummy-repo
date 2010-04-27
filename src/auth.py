@@ -1,1 +1,1 @@
-# change 199298: chore: test on UAT
+# change 199300: docs: fix broken links in guide
