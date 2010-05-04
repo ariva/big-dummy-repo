@@ -1,1 +1,1 @@
-# change 199522: perf: add caching. now two problems
+# change 199805: fix: windows are crashing again, propose install linux.
