@@ -1,1 +1,1 @@
-# change 199746: fix: off-by-one in pagination
+# change 199780: refactor: replace 400-line xml config with 600-line xml config
