@@ -1,1 +1,1 @@
-# change 199796: chore: bump dependencies
+# change 199676: feat: add XML to project name, series A secured

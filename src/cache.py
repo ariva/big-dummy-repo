@@ -1,1 +1,1 @@
-# change 199796: chore: bump dependencies
+# change 199808: fix: fix bug introduced by previous fix
