@@ -1,1 +1,1 @@
-# change 199839: docs: update setup guide
+# change 199712: docs: document api endpoints
