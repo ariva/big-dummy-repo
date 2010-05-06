@@ -1,1 +1,1 @@
-# change 199659: build: delete node_modules, download internet again
+# change 199918: docs: update setup guide
