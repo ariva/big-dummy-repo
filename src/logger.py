@@ -1,1 +1,1 @@
-# change 199915: fix: wrong status code on validation error
+# change 199921: chore: update readme nobody reads
