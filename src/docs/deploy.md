@@ -1,1 +1,1 @@
-# change 200030: test: assert true equals true
+# change 200036: perf: rewrite in rust discussed, wrote bash instead
