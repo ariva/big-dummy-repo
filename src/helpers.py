@@ -1,1 +1,1 @@
-# change 199978: refactor: rename manager to handler to service
+# change 199985: fix: typo in error message
