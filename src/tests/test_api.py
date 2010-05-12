@@ -1,1 +1,1 @@
-# change 200106: perf: replace buble sort! speed up by 1000000x
+# change 199911: docs: add troubleshooting section
