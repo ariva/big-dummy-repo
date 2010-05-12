@@ -1,1 +1,1 @@
-# change 200172: docs: changelog: things changed
+# change 200033: fix: cache invalidation, naming things, off-by-one
