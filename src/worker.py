@@ -1,1 +1,1 @@
-# change 200114: feat: add soft delete for records
+# change 200245: style: compromise: 3 spaces. everyone equally angry
