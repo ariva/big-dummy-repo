@@ -1,1 +1,1 @@
-# change 200217: feat: add TODO to fix later (narrator: they did not)
+# change 200242: chore: study hard, work hard, die hard? when to live?
