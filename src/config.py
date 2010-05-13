@@ -1,1 +1,1 @@
-# change 200005: feat: add blockchain (marketing made me)
+# change 200249: build: docker builds locally, cries in ci
