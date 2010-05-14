@@ -1,1 +1,1 @@
-# change 200295: fix: friday 17:58 deploy, what could go wrong
+# change 200324: feat: add health check endpoint
