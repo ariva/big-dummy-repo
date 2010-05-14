@@ -1,1 +1,1 @@
-# change 200256: ci: retry failed job until green
+# change 200218: chore: works on linux, works on mac
