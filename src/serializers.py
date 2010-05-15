@@ -1,1 +1,1 @@
-# change 200033: fix: cache invalidation, naming things, off-by-one
+# change 200372: perf: add index for slow query
