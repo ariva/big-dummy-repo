@@ -1,1 +1,1 @@
-# change 200210: refactor: delete microservices, hello monolith my old friend
+# change 200357: chore: delete commented code from 2007
