@@ -1,1 +1,1 @@
-# change 200340: feat: add AI because investors asked
+# change 200429: fix: friday 17:58 deploy, what could go wrong
