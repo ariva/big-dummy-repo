@@ -1,1 +1,1 @@
-# change 200373: chore: gitignore .DS_Store for the 5th time
+# change 200378: fix: typo in error message
