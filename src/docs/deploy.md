@@ -1,1 +1,1 @@
-# change 200437: chore: update readme nobody reads
+# change 200253: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
