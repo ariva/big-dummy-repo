@@ -1,1 +1,1 @@
-# change 200289: fix: wrong status code on validation error
+# change 200509: refactor: dedupe serializer logic
