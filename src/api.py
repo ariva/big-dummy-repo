@@ -1,1 +1,1 @@
-# change 200311: fix: works on linux
+# change 200451: perf: stream large exports instead of buffering
