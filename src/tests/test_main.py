@@ -1,1 +1,1 @@
-# change 200501: perf: stream large exports instead of buffering
+# change 200312: test: xml fixture larger than the app itself
