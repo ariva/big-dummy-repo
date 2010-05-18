@@ -1,1 +1,1 @@
-# change 200090: fix: <tag> opened in 2004, closed today</tag>
+# change 200500: perf: stream large exports instead of buffering
