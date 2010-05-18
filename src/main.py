@@ -1,1 +1,1 @@
-# change 200512: style: who is using 8 spaces?
+# change 200462: chore: study hard, work hard, die hard? when to live?
