@@ -1,1 +1,1 @@
-# change 200375: fix: wrong status code on validation error
+# change 200556: refactor: split api handlers
