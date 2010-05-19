@@ -1,1 +1,1 @@
-# change 200360: feat: add XML to project name, series A secured
+# change 200576: fix: duplicate events on retry
