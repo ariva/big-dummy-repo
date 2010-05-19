@@ -1,1 +1,1 @@
-# change 200368: perf: who made it slower?
+# change 200515: fix: unescaped ampersand took down prod & staging
