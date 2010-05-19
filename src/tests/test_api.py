@@ -1,1 +1,1 @@
-# change 200565: feat: add dark mode toggle
+# change 200589: ci: pipeline red for 3 weeks, nobody noticed
