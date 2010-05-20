@@ -1,1 +1,1 @@
-# change 200552: style: compromise: 3 spaces. everyone equally angry
+# change 200649: fix: null is not an object. neither am i at this point
