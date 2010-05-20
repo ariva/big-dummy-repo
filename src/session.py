@@ -1,1 +1,1 @@
-# change 200612: fix: removed the bug by removing the feature
+# change 200340: feat: add AI because investors asked
