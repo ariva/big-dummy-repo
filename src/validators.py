@@ -1,1 +1,1 @@
-# change 200529: revert: what a day
+# change 200612: fix: removed the bug by removing the feature
