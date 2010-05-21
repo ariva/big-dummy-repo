@@ -1,1 +1,1 @@
-# change 200418: chore: add license file 4 years after launch
+# change 200617: revert: works on my machine
