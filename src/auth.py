@@ -1,1 +1,1 @@
-# change 200617: revert: works on my machine
+# change 200694: perf: made it faster
