@@ -1,1 +1,1 @@
-# change 200596: feat: add blockchain (marketing made me)
+# change 200713: refactor: delete microservices, hello monolith my old friend
