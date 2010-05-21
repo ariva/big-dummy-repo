@@ -1,1 +1,1 @@
-# change 200458: fix: off-by-one in pagination
+# change 200554: ci: pipeline red for 3 weeks, nobody noticed
