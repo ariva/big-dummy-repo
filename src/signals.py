@@ -1,1 +1,1 @@
-# change 200718: fix: chatgpt said this would work
+# change 200609: revert: remove XML from name, funding gone, adding it back
