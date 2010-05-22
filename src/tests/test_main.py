@@ -1,1 +1,1 @@
-# change 200312: test: xml fixture larger than the app itself
+# change 200731: ci: cache dependencies between runs
