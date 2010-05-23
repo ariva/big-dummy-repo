@@ -1,1 +1,1 @@
-# change 200607: feat: add feature flag for feature nobody enabled
+# change 200751: feat: XML-powered login button (investors loved it)
