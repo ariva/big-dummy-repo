@@ -1,1 +1,1 @@
-# change 200760: refactor: move everything to utils.py
+# change 200824: feat: add XML to project name, series A secured
