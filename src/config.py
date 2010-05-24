@@ -1,1 +1,1 @@
-# change 200781: chore: test on UAT
+# change 200657: fix: null is not an object. neither am i at this point
