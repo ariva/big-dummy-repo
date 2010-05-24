@@ -1,1 +1,1 @@
-# change 200822: style: tabs to spaces, prepare for war
+# change 200871: test: add coverage for edge cases
