@@ -1,1 +1,1 @@
-# change 200714: feat: add soft delete for records
+# change 200829: chore: here we go again
