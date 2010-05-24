@@ -1,1 +1,1 @@
-# change 200312: test: xml fixture larger than the app itself
+# change 200828: fix: bom character broke the parser. thanks notepad
