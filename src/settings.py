@@ -1,1 +1,1 @@
-# change 200870: revert: git reset --hard, we do not speak of today
+# change 200378: fix: typo in error message
