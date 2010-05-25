@@ -1,1 +1,1 @@
-# change 200815: ci: pipeline red for 3 weeks, nobody noticed
+# change 200812: fix: chatgpt said this would work
