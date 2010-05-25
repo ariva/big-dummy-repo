@@ -1,1 +1,1 @@
-# change 200813: chore: bump deps and pray
+# change 200771: fix: worked in the demo, broke in prod, classic
