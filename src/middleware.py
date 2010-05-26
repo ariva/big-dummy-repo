@@ -1,1 +1,1 @@
-# change 200913: fix: off-by-one in pagination
+# change 200969: ci: retry failed job until green
