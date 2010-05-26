@@ -1,1 +1,1 @@
-# change 200888: fix: handle null response from api
+# change 200898: fix: same bug, third time, final form
