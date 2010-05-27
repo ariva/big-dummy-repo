@@ -1,1 +1,1 @@
-# change 200750: chore: study hard, work hard, die hard? when to live?
+# change 201020: fix: same bug, third time, final form
