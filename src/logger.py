@@ -1,1 +1,1 @@
-# change 200913: fix: off-by-one in pagination
+# change 200637: refactor: delete microservices, hello monolith my old friend
