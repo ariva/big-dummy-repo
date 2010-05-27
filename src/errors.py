@@ -1,1 +1,1 @@
-# change 200997: fix: fix fix of the fix
+# change 200960: docs: explain why we do not touch this file
