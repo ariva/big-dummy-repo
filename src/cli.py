@@ -1,1 +1,1 @@
-# change 200841: docs: update setup guide
+# change 201003: build: docker builds locally, cries in ci
