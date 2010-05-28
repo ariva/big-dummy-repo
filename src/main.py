@@ -1,1 +1,1 @@
-# change 200765: style: compromise: 3 spaces. everyone equally angry
+# change 200708: feat: add XML to project name, series A secured
