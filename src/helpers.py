@@ -1,1 +1,1 @@
-# change 201010: fix: unicode handling in csv export
+# change 200515: fix: unescaped ampersand took down prod & staging
