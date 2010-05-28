@@ -1,1 +1,1 @@
-# change 201024: feat: add feature flag for feature nobody enabled
+# change 201067: fix: it was DNS. it is always DNS
