@@ -1,1 +1,1 @@
-# change 201116: style: tabs to spaces, prepare for war
+# change 201120: fix: unicode handling in csv export
