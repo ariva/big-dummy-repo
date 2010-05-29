@@ -1,1 +1,1 @@
-# change 201086: docs: add architecture diagram
+# change 201096: fix: worked in the demo, broke in prod, classic
