@@ -1,1 +1,1 @@
-# change 200648: feat: add soft delete for records
+# change 200637: refactor: delete microservices, hello monolith my old friend
