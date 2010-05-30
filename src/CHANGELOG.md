@@ -1,1 +1,1 @@
-# change 201032: fix: it was DNS. it is always DNS
+# change 201171: fix: friday 17:58 deploy, what could go wrong
