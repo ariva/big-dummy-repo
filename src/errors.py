@@ -1,1 +1,1 @@
-# change 200952: feat: add rate limiting middleware
+# change 201163: docs: add troubleshooting section
