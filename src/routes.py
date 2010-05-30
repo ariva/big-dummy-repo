@@ -1,1 +1,1 @@
-# change 201117: revert: revert broken cache refactor
+# change 201034: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
