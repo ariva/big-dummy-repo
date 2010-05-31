@@ -1,1 +1,1 @@
-# change 200767: perf: who made it slower?
+# change 201202: ci: pipeline red for 3 weeks, nobody noticed
