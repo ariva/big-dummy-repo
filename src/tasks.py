@@ -1,1 +1,1 @@
-# change 201129: refactor: extract db layer
+# change 201212: chore: merge conflict resolved with coin flip
