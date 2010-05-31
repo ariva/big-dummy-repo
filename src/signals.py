@@ -1,1 +1,1 @@
-# change 201222: refactor: replace globals with dependency injection
+# change 201232: style: just 4 spaces indentation!
