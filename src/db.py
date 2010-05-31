@@ -1,1 +1,1 @@
-# change 201204: feat: add input validation
+# change 201109: chore: delete commented code from 2007
