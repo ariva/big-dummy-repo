@@ -1,1 +1,1 @@
-# change 201203: fix: handle null response from api
+# change 201216: test: skip flaky test until morale improves
