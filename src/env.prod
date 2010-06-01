@@ -1,1 +1,1 @@
-# change 201221: fix: undo what friday me did
+# change 201259: chore: rename everything to XML-something before board meeting
