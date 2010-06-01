@@ -1,1 +1,1 @@
-# change 201151: chore: update ci config
+# change 201212: chore: merge conflict resolved with coin flip
