@@ -1,1 +1,1 @@
-# change 201007: refactor: migrate xml config to yaml config to xml config
+# change 201265: fix: works on linux
