@@ -1,1 +1,1 @@
-# change 201238: chore: gitignore .DS_Store for the 5th time
+# change 201298: fix: leaking file handles in logger
