@@ -1,1 +1,1 @@
-# change 201029: perf: add index for slow query
+# change 201027: docs: add comment: do not remove this comment
