@@ -1,1 +1,1 @@
-# change 201128: chore: update ci config
+# change 201330: chore: study hard, work hard, die hard? when to live?
