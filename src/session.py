@@ -1,1 +1,1 @@
-# change 201296: fix: unescaped ampersand took down prod & staging
+# change 201199: docs: document api endpoints
