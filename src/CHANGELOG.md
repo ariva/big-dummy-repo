@@ -1,1 +1,1 @@
-# change 201205: style: compromise: 3 spaces. everyone equally angry
+# change 201173: chore: appease the linter gods
