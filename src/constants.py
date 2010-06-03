@@ -1,1 +1,1 @@
-# change 201221: fix: undo what friday me did
+# change 201343: feat: XML-powered login button (investors loved it)
