@@ -1,1 +1,1 @@
-# change 201216: test: skip flaky test until morale improves
+# change 200744: perf: optimize query batching
