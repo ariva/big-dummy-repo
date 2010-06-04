@@ -1,1 +1,1 @@
-# change 201207: feat: add user session handling
+# change 201361: fix: it was DNS. it is always DNS
