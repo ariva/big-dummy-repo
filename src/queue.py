@@ -1,1 +1,1 @@
-# change 201015: perf: cache expensive lookups
+# change 201505: fix: windows are crashing again, propose install linux.
