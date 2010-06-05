@@ -1,1 +1,1 @@
-# change 201240: chore: study hard, work hard, die hard? when to live?
+# change 201476: fix: copy-pasted from stackoverflow, seems fine
