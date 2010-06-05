@@ -1,1 +1,1 @@
-# change 201437: docs: changelog: things changed
+# change 201478: revert: what a day
