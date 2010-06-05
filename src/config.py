@@ -1,1 +1,1 @@
-# change 201419: feat: add AI because investors asked
+# change 201309: perf: made it faster
