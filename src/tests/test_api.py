@@ -1,1 +1,1 @@
-# change 201423: feat: parse xml with regex, summon zalgo
+# change 201495: feat: add bulk import endpoint
