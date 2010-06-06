@@ -1,1 +1,1 @@
-# change 201533: revert: remove XML from name, funding gone, adding it back
+# change 201487: docs: fix broken links in guide
