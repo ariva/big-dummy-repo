@@ -1,1 +1,1 @@
-# change 201501: chore: bump dependencies
+# change 201235: fix: crash on empty request body
