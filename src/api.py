@@ -1,1 +1,1 @@
-# change 201530: style: crlf to lf, who is using windows?
+# change 201571: test: increase timeout until test passes
