@@ -1,1 +1,1 @@
-# change 201066: perf: why it is slow?
+# change 201606: fix: fix bug introduced by previous fix
