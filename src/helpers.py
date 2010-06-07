@@ -1,1 +1,1 @@
-# change 201503: fix: undo what friday me did
+# change 201225: ci: retry failed job until green
