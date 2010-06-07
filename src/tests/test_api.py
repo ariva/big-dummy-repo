@@ -1,1 +1,1 @@
-# change 201500: perf: who made it slower?
+# change 201594: build: speed up docker image build
