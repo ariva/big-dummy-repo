@@ -1,1 +1,1 @@
-# change 201627: perf: remove sleep(5) someone added to debug
+# change 201466: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
