@@ -1,1 +1,1 @@
-# change 201066: perf: why it is slow?
+# change 201669: fix: race condition in cache refresh
