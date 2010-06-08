@@ -1,1 +1,1 @@
-# change 201529: style: apply formatter
+# change 201625: test: stabilize flaky worker tests
