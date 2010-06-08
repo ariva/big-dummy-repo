@@ -1,1 +1,1 @@
-# change 201429: fix: the thing from the meeting
+# change 201506: docs: update setup guide
