@@ -1,1 +1,1 @@
-# change 201572: revert: revert broken cache refactor
+# change 201688: refactor: move everything to utils.py
