@@ -1,1 +1,1 @@
-# change 201645: chore: committing to save my work before vacation
+# change 201647: fix: xml parser choked on xml made by our xml generator
