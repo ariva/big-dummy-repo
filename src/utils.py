@@ -1,1 +1,1 @@
-# change 201669: fix: race condition in cache refresh
+# change 201722: chore: works on linux, works on mac
