@@ -1,1 +1,1 @@
-# change 201723: chore: bump dependencies
+# change 201712: chore: gitignore .DS_Store for the 5th time
