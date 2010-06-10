@@ -1,1 +1,1 @@
-# change 201690: revert: what a day
+# change 201664: test: stabilize flaky worker tests
