@@ -1,1 +1,1 @@
-# change 201719: fix: deadlock in queue shutdown
+# change 201694: fix: worked in the demo, broke in prod, classic
