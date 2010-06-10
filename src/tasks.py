@@ -1,1 +1,1 @@
-# change 201395: test: stabilize flaky worker tests
+# change 201723: chore: bump dependencies
