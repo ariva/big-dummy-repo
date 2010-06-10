@@ -1,1 +1,1 @@
-# change 201723: chore: bump dependencies
+# change 201747: build: delete node_modules, download internet again
