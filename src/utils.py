@@ -1,1 +1,1 @@
-# change 201769: perf: add caching. now two problems
+# change 201795: refactor: rename ambiguous helpers
