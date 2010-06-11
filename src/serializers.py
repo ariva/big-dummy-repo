@@ -1,1 +1,1 @@
-# change 201708: style: no spaces!!! tabs forever
+# change 201772: chore: silence deprecation warnings

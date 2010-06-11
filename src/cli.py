@@ -1,1 +1,1 @@
-# change 201508: style: crlf to lf, who is using windows?
+# change 201772: chore: silence deprecation warnings
