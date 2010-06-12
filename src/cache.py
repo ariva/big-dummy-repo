@@ -1,1 +1,1 @@
-# change 201309: perf: made it faster
+# change 201834: perf: remove sleep(5) someone added to debug
