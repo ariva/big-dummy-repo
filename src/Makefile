@@ -1,1 +1,1 @@
-# change 201714: feat: add TODO to fix later (narrator: they did not)
+# change 201696: docs: document which of the 3 xsd schemas is the real one
