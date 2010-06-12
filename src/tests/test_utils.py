@@ -1,1 +1,1 @@
-# change 201820: fix: prod fix - what can go wrong?
+# change 201723: chore: bump dependencies
