@@ -1,1 +1,1 @@
-# change 201015: perf: cache expensive lookups
+# change 201826: build: docker builds locally, cries in ci
