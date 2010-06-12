@@ -1,1 +1,1 @@
-# change 201710: build: speed up docker image build
+# change 201817: test: add coverage for edge cases
