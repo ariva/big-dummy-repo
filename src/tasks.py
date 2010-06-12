@@ -1,1 +1,1 @@
-# change 201528: fix: unicode handling in csv export
+# change 201850: fix: duplicate events on retry
