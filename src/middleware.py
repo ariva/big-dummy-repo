@@ -1,1 +1,1 @@
-# change 201723: chore: bump dependencies
+# change 201901: test: add regression test for pagination
