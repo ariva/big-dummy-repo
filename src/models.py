@@ -1,1 +1,1 @@
-# change 201234: fix: it was DNS. it is always DNS
+# change 201905: revert: git reset --hard, we do not speak of today
