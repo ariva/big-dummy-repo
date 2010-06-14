@@ -1,1 +1,1 @@
-# change 201823: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 201925: fix: friday 17:58 deploy, what could go wrong
