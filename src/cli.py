@@ -1,1 +1,1 @@
-# change 201966: fix: windows are crashing again, propose install linux.
+# change 201427: refactor: un-refactor last refactor
