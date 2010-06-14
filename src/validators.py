@@ -1,1 +1,1 @@
-# change 201919: test: stabilize flaky worker tests
+# change 201949: docs: document which of the 3 xsd schemas is the real one
