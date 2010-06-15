@@ -1,1 +1,1 @@
-# change 201930: fix: connection pool exhaustion under load
+# change 202007: perf: made it faster
