@@ -1,1 +1,1 @@
-# change 201943: refactor: un-refactor last refactor
+# change 201956: refactor: extract db layer
