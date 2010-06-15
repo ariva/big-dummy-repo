@@ -1,1 +1,1 @@
-# change 202021: feat: add feature flag for feature nobody enabled
+# change 201916: perf: rewrite in rust discussed, wrote bash instead
