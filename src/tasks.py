@@ -1,1 +1,1 @@
-# change 201995: fix: duplicate events on retry
+# change 201921: fix: what is happening here? who broke QA?
