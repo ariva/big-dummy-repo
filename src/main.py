@@ -1,1 +1,1 @@
-# change 201877: chore: works on my machine
+# change 201982: docs: changelog: things changed
