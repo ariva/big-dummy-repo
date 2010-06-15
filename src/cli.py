@@ -1,1 +1,1 @@
-# change 201924: chore: commit before laptop battery dies
+# change 201999: refactor: delete microservices, hello monolith my old friend
