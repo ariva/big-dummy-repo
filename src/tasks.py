@@ -1,1 +1,1 @@
-# change 201921: fix: what is happening here? who broke QA?
+# change 201976: perf: add index for slow query

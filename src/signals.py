@@ -1,1 +1,1 @@
-# change 202022: fix: cache invalidation, naming things, off-by-one
+# change 201976: perf: add index for slow query
