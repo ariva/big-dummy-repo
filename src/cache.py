@@ -1,1 +1,1 @@
-# change 201910: chore: bump dependencies
+# change 202053: fix: stale cache after config reload
