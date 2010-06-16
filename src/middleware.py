@@ -1,1 +1,1 @@
-# change 202019: fix: deadlock in queue shutdown
+# change 201910: chore: bump dependencies
