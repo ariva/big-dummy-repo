@@ -1,1 +1,1 @@
-# change 201921: fix: what is happening here? who broke QA?
+# change 202019: fix: deadlock in queue shutdown
