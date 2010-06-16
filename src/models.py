@@ -1,1 +1,1 @@
-# change 202034: docs: update setup guide
+# change 202075: chore: study hard, work hard, die hard? when to live?
