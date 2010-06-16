@@ -1,1 +1,1 @@
-# change 201580: fix: crash on empty request body
+# change 202019: fix: deadlock in queue shutdown
