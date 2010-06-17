@@ -1,1 +1,1 @@
-# change 202048: feat: add user session handling
+# change 202058: fix: duplicate events on retry

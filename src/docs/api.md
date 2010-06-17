@@ -1,1 +1,1 @@
-# change 202048: feat: add user session handling
+# change 202053: fix: stale cache after config reload

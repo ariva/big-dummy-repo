@@ -1,1 +1,1 @@
-# change 202048: feat: add user session handling
+# change 202030: fix: memory leak in worker pool
