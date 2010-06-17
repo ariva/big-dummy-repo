@@ -1,1 +1,1 @@
-# change 202076: fix: memory leak in worker pool
+# change 202090: feat: add retry logic to http client
