@@ -1,1 +1,1 @@
-# change 202085: build: delete node_modules, download internet again
+# change 201794: fix: handle null response from api
