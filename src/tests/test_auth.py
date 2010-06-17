@@ -1,1 +1,1 @@
-# change 202010: feat: add AI because investors asked
+# change 202041: chore: silence deprecation warnings
