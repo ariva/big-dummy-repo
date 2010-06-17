@@ -1,1 +1,1 @@
-# change 202076: fix: memory leak in worker pool
+# change 202059: fix: same bug, third time, final form
