@@ -1,1 +1,1 @@
-# change 202010: feat: add AI because investors asked
+# change 202124: fix: friday 17:58 deploy, what could go wrong
