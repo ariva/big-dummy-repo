@@ -1,1 +1,1 @@
-# change 202053: fix: stale cache after config reload
+# change 202122: build: delete node_modules, download internet again
