@@ -1,1 +1,1 @@
-# change 201704: fix: the thing from the meeting
+# change 202162: docs: fix broken links in guide
