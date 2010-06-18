@@ -1,1 +1,1 @@
-# change 202101: feat: parse xml with regex, summon zalgo
+# change 202053: fix: stale cache after config reload
