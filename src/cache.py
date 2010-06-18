@@ -1,1 +1,1 @@
-# change 201921: fix: what is happening here? who broke QA?
+# change 202161: fix: handle null response from api
