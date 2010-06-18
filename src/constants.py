@@ -1,1 +1,1 @@
-# change 202040: style: compromise: 3 spaces. everyone equally angry
+# change 201912: feat: rename feature to XML-feature, instantly approved for deploy
