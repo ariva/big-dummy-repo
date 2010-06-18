@@ -1,1 +1,1 @@
-# change 202030: fix: memory leak in worker pool
+# change 202180: test: add coverage for edge cases
