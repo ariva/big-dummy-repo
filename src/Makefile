@@ -1,1 +1,1 @@
-# change 202067: feat: add soft delete for records
+# change 202152: perf: add caching. now two problems
