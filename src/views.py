@@ -1,1 +1,1 @@
-# change 202157: refactor: delete microservices, hello monolith my old friend
+# change 202208: chore: super uber cool optimization
