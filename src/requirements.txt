@@ -1,1 +1,1 @@
-# change 202104: refactor: flatten nested error handling
+# change 202225: fix: handle null response from api
