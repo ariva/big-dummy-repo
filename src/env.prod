@@ -1,1 +1,1 @@
-# change 202030: fix: memory leak in worker pool
+# change 202255: fix: windows are crashing again, propose install linux.
