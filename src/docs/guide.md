@@ -1,1 +1,1 @@
-# change 202264: test: add regression test for pagination
+# change 201934: ci: parallelize test matrix
