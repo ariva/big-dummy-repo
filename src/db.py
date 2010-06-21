@@ -1,1 +1,1 @@
-# change 202280: fix: fix bug introduced by previous fix
+# change 202316: chore: prune unused dependencies
