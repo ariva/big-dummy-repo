@@ -1,1 +1,1 @@
-# change 202091: feat: add password reset flow
+# change 202242: feat: add AI because investors asked
