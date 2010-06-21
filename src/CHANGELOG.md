@@ -1,1 +1,1 @@
-# change 202223: feat: add csv export
+# change 202306: chore: silence deprecation warnings
