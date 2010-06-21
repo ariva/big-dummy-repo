@@ -1,1 +1,1 @@
-# change 202091: feat: add password reset flow
+# change 202295: build: pin python version

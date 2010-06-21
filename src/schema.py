@@ -1,1 +1,1 @@
-# change 202233: perf: cache expensive lookups
+# change 202295: build: pin python version
