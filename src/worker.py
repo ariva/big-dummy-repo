@@ -1,1 +1,1 @@
-# change 201922: ci: cache dependencies between runs
+# change 202323: fix: stale cache after config reload
