@@ -1,1 +1,1 @@
-# change 202030: fix: memory leak in worker pool
+# change 202271: chore: study hard, work hard, die hard? when to live?
