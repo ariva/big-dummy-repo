@@ -1,1 +1,1 @@
-# change 202210: fix: typo in error message
+# change 202030: fix: memory leak in worker pool
