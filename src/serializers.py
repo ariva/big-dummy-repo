@@ -1,1 +1,1 @@
-# change 202260: feat: XML-powered login button (investors loved it)
+# change 202128: fix: removed the bug by removing the feature
