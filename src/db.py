@@ -1,1 +1,1 @@
-# change 202249: fix: connection pool exhaustion under load
+# change 202386: perf: O(n^2) fine, n is always small (n was not small)
