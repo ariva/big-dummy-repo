@@ -1,1 +1,1 @@
-# change 202032: chore: update readme nobody reads
+# change 202030: fix: memory leak in worker pool
