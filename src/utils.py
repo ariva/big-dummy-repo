@@ -1,1 +1,1 @@
-# change 201856: chore: delete commented code from 2007
+# change 202459: fix: it was DNS. it is always DNS
