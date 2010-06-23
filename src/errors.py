@@ -1,1 +1,1 @@
-# change 202030: fix: memory leak in worker pool
+# change 202414: chore: appease the linter gods
