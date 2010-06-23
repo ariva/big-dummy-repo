@@ -1,1 +1,1 @@
-# change 202330: test: test new feature on prod
+# change 202425: chore: silence deprecation warnings
