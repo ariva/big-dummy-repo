@@ -1,1 +1,1 @@
-# change 202172: fix: duplicate events on retry
+# change 202413: fix: typo in error message
