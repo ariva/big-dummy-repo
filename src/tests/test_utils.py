@@ -1,1 +1,1 @@
-# change 202425: chore: silence deprecation warnings
+# change 202323: fix: stale cache after config reload
