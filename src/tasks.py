@@ -1,1 +1,1 @@
-# change 202053: fix: stale cache after config reload
+# change 202418: fix: windows are crashing again, propose install linux.
