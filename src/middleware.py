@@ -1,1 +1,1 @@
-# change 201756: docs: update setup guide
+# change 202473: refactor: simplify config loading
