@@ -1,1 +1,1 @@
-# change 201810: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 202323: fix: stale cache after config reload
