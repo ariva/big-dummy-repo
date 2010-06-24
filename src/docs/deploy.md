@@ -1,1 +1,1 @@
-# change 202475: feat: add csv export
+# change 202490: chore: rename everything to XML-something before board meeting
