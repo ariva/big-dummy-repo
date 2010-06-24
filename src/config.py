@@ -1,1 +1,1 @@
-# change 202445: build: speed up docker image build
+# change 202472: chore: rename master to main to primary to main
