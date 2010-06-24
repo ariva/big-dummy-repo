@@ -1,1 +1,1 @@
-# change 202406: refactor: split api handlers
+# change 202477: test: add coverage for edge cases
