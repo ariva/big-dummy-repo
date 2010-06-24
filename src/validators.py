@@ -1,1 +1,1 @@
-# change 202187: chore: commit before laptop battery dies
+# change 202501: feat: XML-powered login button (investors loved it)
