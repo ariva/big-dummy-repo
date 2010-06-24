@@ -1,1 +1,1 @@
-# change 202084: docs: add troubleshooting section
+# change 202510: fix: off-by-one in pagination
