@@ -1,1 +1,1 @@
-# change 202380: build: delete node_modules, download internet again
+# change 202529: fix: unescaped ampersand took down prod & staging
