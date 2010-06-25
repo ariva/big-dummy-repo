@@ -1,1 +1,1 @@
-# change 202079: style: tabs to spaces, prepare for war
+# change 202562: feat: add soft delete for records
