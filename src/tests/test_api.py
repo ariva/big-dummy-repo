@@ -1,1 +1,1 @@
-# change 202507: revert: revert 'temporary fix' from 2 years ago
+# change 202535: refactor: delete microservices, hello monolith my old friend
