@@ -1,1 +1,1 @@
-# change 202431: style: semicolons back on. we are not animals
+# change 202583: perf: replace buble sort! speed up by 1000000x
