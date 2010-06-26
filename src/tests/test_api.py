@@ -1,1 +1,1 @@
-# change 201911: test: works on my machine
+# change 202372: perf: stream large exports instead of buffering

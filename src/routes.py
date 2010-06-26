@@ -1,1 +1,1 @@
-# change 202387: build: pin python version
+# change 202582: revert: remove XML from name, funding gone, adding it back
