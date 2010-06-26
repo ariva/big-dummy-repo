@@ -1,1 +1,1 @@
-# change 202418: fix: windows are crashing again, propose install linux.
+# change 202530: perf: who made it slower?
