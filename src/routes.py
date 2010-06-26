@@ -1,1 +1,1 @@
-# change 202210: fix: typo in error message
+# change 202617: docs: add comment: do not remove this comment
