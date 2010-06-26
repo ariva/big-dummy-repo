@@ -1,1 +1,1 @@
-# change 202526: refactor: rename ambiguous helpers
+# change 202579: refactor: split api handlers
