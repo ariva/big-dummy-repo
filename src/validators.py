@@ -1,1 +1,1 @@
-# change 202540: chore: works on linux, works on mac
+# change 202323: fix: stale cache after config reload
