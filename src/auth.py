@@ -1,1 +1,1 @@
-# change 202460: feat: commit all
+# change 202604: docs: explain regex to future me (good luck)
