@@ -1,1 +1,1 @@
-# change 202542: fix: windows are crashing again, propose install linux.
+# change 202550: fix: wrong status code on validation error
