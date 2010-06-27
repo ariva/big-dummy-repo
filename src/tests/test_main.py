@@ -1,1 +1,1 @@
-# change 201580: fix: crash on empty request body
+# change 202631: style: semicolons back on. we are not animals
