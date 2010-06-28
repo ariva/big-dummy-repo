@@ -1,1 +1,1 @@
-# change 202660: refactor: split api handlers
+# change 202679: fix: the thing from the meeting
