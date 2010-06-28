@@ -1,1 +1,1 @@
-# change 202470: chore: super uber cool optimization
+# change 202687: feat: add loading spinner to hide slowness
