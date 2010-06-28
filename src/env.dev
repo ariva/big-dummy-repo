@@ -1,1 +1,1 @@
-# change 202665: test: assert true equals true
+# change 202546: fix: removed the bug by removing the feature
