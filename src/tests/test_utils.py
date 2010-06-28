@@ -1,1 +1,1 @@
-# change 202323: fix: stale cache after config reload
+# change 202616: fix: fix bug introduced by previous fix
