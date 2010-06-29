@@ -1,1 +1,1 @@
-# change 202604: docs: explain regex to future me (good luck)
+# change 202736: perf: remove sleep(5) someone added to debug
