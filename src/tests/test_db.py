@@ -1,1 +1,1 @@
-# change 202044: test: skip flaky test until morale improves
+# change 202773: build: docker builds locally, cries in ci
