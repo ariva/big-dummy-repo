@@ -1,1 +1,1 @@
-# change 202425: chore: silence deprecation warnings
+# change 202624: chore: here we go again
