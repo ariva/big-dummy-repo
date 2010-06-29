@@ -1,1 +1,1 @@
-# change 202618: feat: add audit logging
+# change 202413: fix: typo in error message
