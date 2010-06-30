@@ -1,1 +1,1 @@
-# change 202690: fix: friday 17:58 deploy, what could go wrong
+# change 202663: fix: 1-liner - revert on prod, do 2-liner

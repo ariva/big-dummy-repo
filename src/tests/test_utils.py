@@ -1,1 +1,1 @@
-# change 202624: chore: here we go again
+# change 202803: perf: cache expensive lookups
