@@ -1,1 +1,1 @@
-# change 202660: refactor: split api handlers
+# change 202391: fix: friday 17:58 deploy, what could go wrong
