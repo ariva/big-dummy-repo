@@ -1,1 +1,1 @@
-# change 202809: revert: revert editorconfig, war continues
+# change 202620: chore: update ci config
