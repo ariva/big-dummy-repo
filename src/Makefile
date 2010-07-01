@@ -1,1 +1,1 @@
-# change 202539: test: add coverage for edge cases
+# change 202850: chore: bump deps and pray
