@@ -1,1 +1,1 @@
-# change 202706: refactor: split api handlers
+# change 202862: refactor: dedupe serializer logic
