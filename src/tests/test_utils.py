@@ -1,1 +1,1 @@
-# change 202673: docs: changelog: things changed
+# change 202871: test: skip flaky test until morale improves
