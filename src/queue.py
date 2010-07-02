@@ -1,1 +1,1 @@
-# change 202784: feat: add csv export
+# change 202907: fix: friday 17:58 deploy, what could go wrong
