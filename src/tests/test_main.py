@@ -1,1 +1,1 @@
-# change 202860: perf: made it faster
+# change 202973: perf: optimize query batching
