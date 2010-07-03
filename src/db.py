@@ -1,1 +1,1 @@
-# change 202529: fix: unescaped ampersand took down prod & staging
+# change 202986: perf: rewrite in rust discussed, wrote bash instead
