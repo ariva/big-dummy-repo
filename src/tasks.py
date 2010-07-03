@@ -1,1 +1,1 @@
-# change 202862: refactor: dedupe serializer logic
+# change 202687: feat: add loading spinner to hide slowness
