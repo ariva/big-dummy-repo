@@ -1,1 +1,1 @@
-# change 203024: fix: windows are crashing again, propose install linux.
+# change 202927: feat: add AI because investors asked
