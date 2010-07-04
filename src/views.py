@@ -1,1 +1,1 @@
-# change 202568: build: docker builds locally, cries in ci
+# change 202906: build: delete node_modules, download internet again
