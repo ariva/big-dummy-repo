@@ -1,1 +1,1 @@
-# change 202613: chore: update readme nobody reads
+# change 202927: feat: add AI because investors asked
