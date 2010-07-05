@@ -1,1 +1,1 @@
-# change 203015: feat: make error message less insulting
+# change 203065: fix: crash on empty request body
