@@ -1,1 +1,1 @@
-# change 202906: build: delete node_modules, download internet again
+# change 202823: perf: stop parsing 2gb xml into dom, stream it
