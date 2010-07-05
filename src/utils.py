@@ -1,1 +1,1 @@
-# change 202760: feat: add dark mode toggle
+# change 202943: feat: rename feature to XML-feature, instantly approved for deploy
