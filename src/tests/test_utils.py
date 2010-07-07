@@ -1,1 +1,1 @@
-# change 202877: chore: silence deprecation warnings
+# change 203195: docs: changelog: things changed
