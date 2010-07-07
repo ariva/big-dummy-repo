@@ -1,1 +1,1 @@
-# change 202906: build: delete node_modules, download internet again
+# change 203209: perf: remove sleep(5) someone added to debug
