@@ -1,1 +1,1 @@
-# change 203005: fix: race condition in cache refresh
+# change 203284: chore: rename everything to XML-something before board meeting
