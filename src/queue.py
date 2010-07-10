@@ -1,1 +1,1 @@
-# change 203097: feat: add rate limiting middleware
+# change 202905: perf: optimize query batching
