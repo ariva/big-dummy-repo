@@ -1,1 +1,1 @@
-# change 203471: fix: 1-liner - revert on prod, do 2-liner
+# change 203498: test: add integration tests for auth
