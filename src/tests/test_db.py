@@ -1,1 +1,1 @@
-# change 203318: perf: rewrite in rust discussed, wrote bash instead
+# change 203486: docs: document which of the 3 xsd schemas is the real one
