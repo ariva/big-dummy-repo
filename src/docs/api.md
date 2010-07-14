@@ -1,1 +1,1 @@
-# change 203120: fix: deadlock in queue shutdown
+# change 203508: docs: explain regex to future me (good luck)
