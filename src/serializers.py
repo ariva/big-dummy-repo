@@ -1,1 +1,1 @@
-# change 203547: ci: cache dependencies between runs
+# change 203551: docs: update setup guide
