@@ -1,1 +1,1 @@
-# change 203536: fix: it was DNS. it is always DNS
+# change 203539: chore: works on linux, works on mac
