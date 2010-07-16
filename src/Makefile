@@ -1,1 +1,1 @@
-# change 203529: test: skip flaky test until morale improves
+# change 203678: feat: add retry logic to http client
