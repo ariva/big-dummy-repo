@@ -1,1 +1,1 @@
-# change 203604: build: delete node_modules, download internet again
+# change 203627: docs: add troubleshooting section
