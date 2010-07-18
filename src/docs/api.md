@@ -1,1 +1,1 @@
-# change 203325: style: sort imports
+# change 203760: feat: add bulk import endpoint
