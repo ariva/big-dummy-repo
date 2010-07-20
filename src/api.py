@@ -1,1 +1,1 @@
-# change 203515: test: comment out failing test, ship release
+# change 203847: fix: deadlock in queue shutdown
