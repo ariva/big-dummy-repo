@@ -1,1 +1,1 @@
-# change 203820: style: sort imports
+# change 203879: chore: add editorconfig to end the indentation war
