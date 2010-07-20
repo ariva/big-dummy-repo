@@ -1,1 +1,1 @@
-# change 203783: refactor: simplify config loading
+# change 203867: feat: make error message less insulting
