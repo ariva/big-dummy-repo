@@ -1,1 +1,1 @@
-# change 203853: build: docker builds locally, cries in ci
+# change 203879: chore: add editorconfig to end the indentation war
