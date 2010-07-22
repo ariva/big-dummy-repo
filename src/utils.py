@@ -1,1 +1,1 @@
-# change 203914: chore: gitignore .DS_Store for the 5th time
+# change 203957: style: semicolons back on. we are not animals
