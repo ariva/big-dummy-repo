@@ -1,1 +1,1 @@
-# change 203949: fix: xml parser choked on xml made by our xml generator
+# change 203973: fix: windows are crashing again, propose install linux.
