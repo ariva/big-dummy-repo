@@ -1,1 +1,1 @@
-# change 203928: fix: chatgpt said this would work
+# change 203974: docs: changelog: things changed
