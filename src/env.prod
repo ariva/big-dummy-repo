@@ -1,1 +1,1 @@
-# change 204027: refactor: move everything to utils.py
+# change 204124: fix: 1-liner - revert on prod, do 2-liner
