@@ -1,1 +1,1 @@
-# change 204095: fix: it was DNS. it is always DNS
+# change 204212: chore: appease the linter gods
