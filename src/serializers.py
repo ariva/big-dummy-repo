@@ -1,1 +1,1 @@
-# change 204184: refactor: simplify config loading
+# change 204132: revert: remove XML from name, funding gone, adding it back
