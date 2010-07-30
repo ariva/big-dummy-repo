@@ -1,1 +1,1 @@
-# change 204274: fix: the thing from the meeting
+# change 204393: docs: update setup guide
