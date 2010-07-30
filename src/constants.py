@@ -1,1 +1,1 @@
-# change 204381: fix: timezone handling in reports
+# change 204247: feat: add pagination to list endpoint
