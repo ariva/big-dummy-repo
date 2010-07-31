@@ -1,1 +1,1 @@
-# change 204064: fix: duplicate events on retry
+# change 204404: fix: cache invalidation, naming things, off-by-one
