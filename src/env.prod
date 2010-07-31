@@ -1,1 +1,1 @@
-# change 204327: revert: revert broken cache refactor
+# change 204434: test: add regression test for pagination
