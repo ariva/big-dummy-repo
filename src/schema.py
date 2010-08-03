@@ -1,1 +1,1 @@
-# change 204514: refactor: flatten nested error handling
+# change 204582: fix: prod fix - add missing parenthesis
