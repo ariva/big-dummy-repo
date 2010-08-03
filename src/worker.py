@@ -1,1 +1,1 @@
-# change 204467: perf: optimize query batching
+# change 204526: chore: add editorconfig to end the indentation war
