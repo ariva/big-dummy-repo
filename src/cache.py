@@ -1,1 +1,1 @@
-# change 204582: fix: prod fix - add missing parenthesis
+# change 204465: fix: bom character broke the parser. thanks notepad
