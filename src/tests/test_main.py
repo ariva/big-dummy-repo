@@ -1,1 +1,1 @@
-# change 204694: chore: here we go again
+# change 204689: fix: typo in error message
