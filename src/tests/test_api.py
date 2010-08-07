@@ -1,1 +1,1 @@
-# change 204757: feat: parse xml with regex, summon zalgo
+# change 204815: chore: rename everything to XML-something before board meeting
