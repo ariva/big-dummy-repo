@@ -1,1 +1,1 @@
-# change 204594: chore: bump deps and pray
+# change 204733: fix: handle null response from api
