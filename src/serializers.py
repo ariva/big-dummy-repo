@@ -1,1 +1,1 @@
-# change 204553: chore: delete commented code from 2007
+# change 204914: docs: fix broken links in guide
