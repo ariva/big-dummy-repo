@@ -1,1 +1,1 @@
-# change 204940: perf: who made it slower?
+# change 204934: chore: appease the linter gods
