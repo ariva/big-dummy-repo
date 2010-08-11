@@ -1,1 +1,1 @@
-# change 204821: chore: rotate api keys in ci
+# change 205033: feat: add loading spinner to hide slowness
