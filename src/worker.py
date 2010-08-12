@@ -1,1 +1,1 @@
-# change 204866: chore: appease the linter gods
+# change 205070: docs: fix broken links in guide
