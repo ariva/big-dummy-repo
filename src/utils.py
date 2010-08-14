@@ -1,1 +1,1 @@
-# change 205132: chore: rename everything to XML-something before board meeting
+# change 204922: fix: connection pool exhaustion under load
