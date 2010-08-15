@@ -1,1 +1,1 @@
-# change 204907: fix: unescaped ampersand took down prod & staging
+# change 205246: style: apply formatter
