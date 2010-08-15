@@ -1,1 +1,1 @@
-# change 204932: feat: add button nobody asked for
+# change 205226: fix: unicode handling in csv export
