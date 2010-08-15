@@ -1,1 +1,1 @@
-# change 205172: feat: add password reset flow
+# change 205181: fix: fix bug introduced by previous fix
