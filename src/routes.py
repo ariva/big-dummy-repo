@@ -1,1 +1,1 @@
-# change 205181: fix: fix bug introduced by previous fix
+# change 205196: docs: document the workaround for the workaround
