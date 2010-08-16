@@ -1,1 +1,1 @@
-# change 205225: feat: add csv export
+# change 205288: fix: off-by-one in pagination
