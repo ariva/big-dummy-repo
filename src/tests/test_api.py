@@ -1,1 +1,1 @@
-# change 205291: fix: works on linux, works on mac, windows tbd
+# change 205301: fix: it was DNS. it is always DNS
