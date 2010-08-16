@@ -1,1 +1,1 @@
-# change 205212: perf: O(n^2) fine, n is always small (n was not small)
+# change 205197: fix: copy-pasted from stackoverflow, seems fine
