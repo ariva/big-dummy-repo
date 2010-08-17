@@ -1,1 +1,1 @@
-# change 205080: chore: delete commented code from 2007
+# change 205327: chore: silence deprecation warnings
