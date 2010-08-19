@@ -1,1 +1,1 @@
-# change 205291: fix: works on linux, works on mac, windows tbd
+# change 205477: perf: add index for slow query
