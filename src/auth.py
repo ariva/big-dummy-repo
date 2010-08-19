@@ -1,1 +1,1 @@
-# change 205427: chore: commit before laptop battery dies
+# change 205205: refactor: move everything to utils.py
