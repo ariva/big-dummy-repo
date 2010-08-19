@@ -1,1 +1,1 @@
-# change 205402: fix: unescaped ampersand took down prod & staging
+# change 204883: refactor: delete microservices, hello monolith my old friend
