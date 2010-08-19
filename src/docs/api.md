@@ -1,1 +1,1 @@
-# change 205421: chore: wip wip wip do not look
+# change 205369: perf: optimize query batching
