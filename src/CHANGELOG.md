@@ -1,1 +1,1 @@
-# change 205461: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 205476: fix: worked in the demo, broke in prod, classic

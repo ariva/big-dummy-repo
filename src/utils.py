@@ -1,1 +1,1 @@
-# change 205430: docs: fix broken links in guide
+# change 205476: fix: worked in the demo, broke in prod, classic
