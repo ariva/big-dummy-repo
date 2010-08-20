@@ -1,1 +1,1 @@
-# change 205446: docs: update setup guide
+# change 205482: chore: works on linux, works on mac
