@@ -1,1 +1,1 @@
-# change 205506: fix: what is happening here? who broke QA?
+# change 205569: docs: document the workaround for the workaround
