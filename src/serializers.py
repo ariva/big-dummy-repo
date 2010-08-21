@@ -1,1 +1,1 @@
-# change 205534: fix: what is happening here? who broke QA?
+# change 205502: docs: explain regex to future me (good luck)
