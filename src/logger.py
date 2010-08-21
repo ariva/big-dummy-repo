@@ -1,1 +1,1 @@
-# change 205535: fix: chatgpt said this would work
+# change 205321: refactor: rename manager to handler to service
