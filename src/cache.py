@@ -1,1 +1,1 @@
-# change 205519: test: add coverage for edge cases
+# change 205587: fix: crash on empty request body
