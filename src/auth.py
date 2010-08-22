@@ -1,1 +1,1 @@
-# change 205505: test: test new feature on prod
+# change 205470: perf: add index for slow query
