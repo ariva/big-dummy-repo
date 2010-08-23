@@ -1,1 +1,1 @@
-# change 205621: chore: silence deprecation warnings
+# change 205670: fix: wrong status code on validation error
