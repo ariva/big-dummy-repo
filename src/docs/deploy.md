@@ -1,1 +1,1 @@
-# change 205695: test: add regression test for pagination
+# change 205620: fix: 1-liner - direct prod fix
