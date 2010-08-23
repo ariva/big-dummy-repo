@@ -1,1 +1,1 @@
-# change 205321: refactor: rename manager to handler to service
+# change 205651: ci: pipeline red for 3 weeks, nobody noticed
