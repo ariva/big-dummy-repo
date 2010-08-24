@@ -1,1 +1,1 @@
-# change 205688: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 205369: perf: optimize query batching
