@@ -1,1 +1,1 @@
-# change 205618: revert: git reset --hard, we do not speak of today
+# change 205769: revert: remove XML from name, funding gone, adding it back
