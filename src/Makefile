@@ -1,1 +1,1 @@
-# change 205750: feat: add webhook support
+# change 205778: revert: revert revert revert revert
