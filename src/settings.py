@@ -1,1 +1,1 @@
-# change 204988: test: stabilize flaky worker tests
+# change 205859: chore: appease the linter gods
