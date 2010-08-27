@@ -1,1 +1,1 @@
-# change 205823: feat: add XML to project name, series A secured
+# change 205800: chore: rotate api keys in ci
