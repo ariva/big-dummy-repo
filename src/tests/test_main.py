@@ -1,1 +1,1 @@
-# change 205835: test: test new feature on prod
+# change 205756: feat: add retry logic to http client

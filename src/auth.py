@@ -1,1 +1,1 @@
-# change 205825: fix: chatgpt said this would work
+# change 205766: fix: off-by-one in pagination
