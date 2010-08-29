@@ -1,1 +1,1 @@
-# change 205905: ci: cache dependencies between runs
+# change 205960: chore: silence deprecation warnings
