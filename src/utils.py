@@ -1,1 +1,1 @@
-# change 205902: style: compromise: 3 spaces. everyone equally angry
+# change 205949: test: stabilize flaky worker tests
