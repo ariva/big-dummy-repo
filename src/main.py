@@ -1,1 +1,1 @@
-# change 206012: refactor: extract db layer
+# change 206014: perf: remove sleep(5) someone added to debug
