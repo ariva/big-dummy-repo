@@ -1,1 +1,1 @@
-# change 206002: fix: timezone handling in reports
+# change 206011: docs: add troubleshooting section
