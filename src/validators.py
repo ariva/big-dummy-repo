@@ -1,1 +1,1 @@
-# change 205939: chore: super uber cool optimization
+# change 206022: fix: leaking file handles in logger
