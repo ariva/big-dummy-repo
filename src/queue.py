@@ -1,1 +1,1 @@
-# change 205910: chore: rotate api keys in ci
+# change 205946: fix: remove debug print left in prod for 3 years
