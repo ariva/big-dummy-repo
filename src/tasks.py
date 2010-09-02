@@ -1,1 +1,1 @@
-# change 206036: fix: duplicate events on retry
+# change 205925: build: docker builds locally, cries in ci
