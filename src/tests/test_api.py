@@ -1,1 +1,1 @@
-# change 206181: feat: make error message less insulting
+# change 206185: chore: delete commented code from 2007
