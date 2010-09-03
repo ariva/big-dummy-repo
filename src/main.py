@@ -1,1 +1,1 @@
-# change 206239: feat: add bulk import endpoint
+# change 205752: style: lf to crlf, me. i am using windows
