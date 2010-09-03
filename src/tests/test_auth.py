@@ -1,1 +1,1 @@
-# change 206209: ci: retry failed job until green
+# change 206246: test: add integration tests for auth
