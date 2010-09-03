@@ -1,1 +1,1 @@
-# change 206254: feat: same feature, now with XML in the name, +2M funding
+# change 206262: chore: appease the linter gods
