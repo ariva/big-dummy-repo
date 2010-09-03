@@ -1,1 +1,1 @@
-# change 206128: chore: convert soap to rest, only took 4 years
+# change 206212: refactor: replace 400-line xml config with 600-line xml config
