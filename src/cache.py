@@ -1,1 +1,1 @@
-# change 206193: fix: leaking file handles in logger
+# change 206126: chore: add editorconfig to end the indentation war
