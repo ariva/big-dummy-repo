@@ -1,1 +1,1 @@
-# change 206341: revert: works on my machine
+# change 206037: feat: add soft delete for records
