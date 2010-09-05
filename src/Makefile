@@ -1,1 +1,1 @@
-# change 206239: feat: add bulk import endpoint
+# change 206291: chore: silence deprecation warnings
