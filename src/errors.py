@@ -1,1 +1,1 @@
-# change 206204: build: pin python version
+# change 206325: fix: windows are crashing again, propose install linux.
