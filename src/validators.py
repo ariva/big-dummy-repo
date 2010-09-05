@@ -1,1 +1,1 @@
-# change 206288: revert: revert editorconfig, war continues
+# change 206337: fix: remove debug print left in prod for 3 years
