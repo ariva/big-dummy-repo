@@ -1,1 +1,1 @@
-# change 205946: fix: remove debug print left in prod for 3 years
+# change 206339: fix: ups! undo, undo, undo, remove prod api secrets!
