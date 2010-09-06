@@ -1,1 +1,1 @@
-# change 206333: feat: add input validation
+# change 206386: chore: rename everything to XML-something before board meeting
