@@ -1,1 +1,1 @@
-# change 206421: feat: add XML to project name, series A secured
+# change 206446: fix: undo what friday me did
