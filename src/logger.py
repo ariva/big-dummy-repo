@@ -1,1 +1,1 @@
-# change 206269: style: 2 spaces is a standard!
+# change 206523: docs: document which of the 3 xsd schemas is the real one
