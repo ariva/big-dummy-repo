@@ -1,1 +1,1 @@
-# change 206421: feat: add XML to project name, series A secured
+# change 206508: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
