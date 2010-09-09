@@ -1,1 +1,1 @@
-# change 206366: test: comment out failing test, ship release
+# change 206559: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
