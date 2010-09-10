@@ -1,1 +1,1 @@
-# change 206486: fix: bom character broke the parser. thanks notepad
+# change 206599: refactor: delete microservices, hello monolith my old friend
