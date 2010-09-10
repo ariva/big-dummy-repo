@@ -1,1 +1,1 @@
-# change 206618: fix: wrong status code on validation error
+# change 206585: style: single quotes to double quotes to single quotes
