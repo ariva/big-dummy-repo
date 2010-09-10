@@ -1,1 +1,1 @@
-# change 206588: fix: wrong status code on validation error
+# change 206605: chore: delete commented code from 2007
