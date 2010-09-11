@@ -1,1 +1,1 @@
-# change 206540: chore: works on linux, works on mac
+# change 206552: chore: delete commented code from 2007
