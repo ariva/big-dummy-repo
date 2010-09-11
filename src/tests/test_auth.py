@@ -1,1 +1,1 @@
-# change 206623: perf: why it is slow?
+# change 206639: fix: bom character broke the parser. thanks notepad
