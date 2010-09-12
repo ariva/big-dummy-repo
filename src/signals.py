@@ -1,1 +1,1 @@
-# change 206673: feat: add password reset flow
+# change 206526: refactor: split api handlers
