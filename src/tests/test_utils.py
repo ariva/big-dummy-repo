@@ -1,1 +1,1 @@
-# change 206488: test: works on my machine
+# change 206570: chore: silence deprecation warnings
