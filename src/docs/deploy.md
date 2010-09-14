@@ -1,1 +1,1 @@
-# change 206834: chore: add license file 4 years after launch
+# change 206839: test: assert true equals true
