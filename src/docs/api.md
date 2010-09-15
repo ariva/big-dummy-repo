@@ -1,1 +1,1 @@
-# change 206747: chore: rotate api keys in ci
+# change 206559: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
