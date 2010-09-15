@@ -1,1 +1,1 @@
-# change 206728: style: tabs to spaces, prepare for war
+# change 206824: chore: update ci config
