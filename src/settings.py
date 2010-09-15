@@ -1,1 +1,1 @@
-# change 206705: ci: retry failed job until green
+# change 206868: perf: replace buble sort! speed up by 1000000x
