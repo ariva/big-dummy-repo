@@ -1,1 +1,1 @@
-# change 206803: feat: add soft delete for records
+# change 206809: test: increase timeout until test passes
