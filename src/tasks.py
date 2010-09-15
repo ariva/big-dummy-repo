@@ -1,1 +1,1 @@
-# change 206709: feat: add AI because investors asked
+# change 206893: test: comment out failing test, ship release
