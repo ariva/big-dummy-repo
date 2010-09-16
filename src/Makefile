@@ -1,1 +1,1 @@
-# change 206889: feat: add blockchain (marketing made me)
+# change 206949: docs: update setup guide
