@@ -1,1 +1,1 @@
-# change 206824: chore: update ci config
+# change 206915: docs: explain regex to future me (good luck)
