@@ -1,1 +1,1 @@
-# change 206753: perf: why it is slow?
+# change 206519: chore: delete commented code from 2007
