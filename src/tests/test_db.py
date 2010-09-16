@@ -1,1 +1,1 @@
-# change 206709: feat: add AI because investors asked
+# change 206920: feat: add loading spinner to hide slowness
