@@ -1,1 +1,1 @@
-# change 206957: docs: fix broken links in guide
+# change 207038: chore: gitignore .DS_Store for the 5th time
