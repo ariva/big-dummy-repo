@@ -1,1 +1,1 @@
-# change 207002: fix: timezone handling in reports
+# change 206909: feat: make error message less insulting
