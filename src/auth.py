@@ -1,1 +1,1 @@
-# change 207025: chore: update ci config
+# change 207023: style: compromise: 3 spaces. everyone equally angry
