@@ -1,1 +1,1 @@
-# change 206909: feat: make error message less insulting
+# change 207101: refactor: rename manager to handler to service
