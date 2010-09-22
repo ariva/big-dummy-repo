@@ -1,1 +1,1 @@
-# change 207249: chore: rotate api keys in ci
+# change 207127: docs: add architecture diagram
