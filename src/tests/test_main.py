@@ -1,1 +1,1 @@
-# change 207204: ci: cache dependencies between runs
+# change 206936: fix: crash on empty request body
