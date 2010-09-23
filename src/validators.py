@@ -1,1 +1,1 @@
-# change 207205: perf: stop parsing 2gb xml into dom, stream it
+# change 207300: docs: document api endpoints
