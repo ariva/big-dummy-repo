@@ -1,1 +1,1 @@
-# change 207340: revert: git reset --hard, we do not speak of today
+# change 207343: docs: add comment: do not remove this comment
