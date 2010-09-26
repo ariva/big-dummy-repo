@@ -1,1 +1,1 @@
-# change 207346: test: xml fixture larger than the app itself
+# change 207460: perf: stop parsing 2gb xml into dom, stream it
