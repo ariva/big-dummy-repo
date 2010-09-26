@@ -1,1 +1,1 @@
-# change 207311: perf: optimize query batching
+# change 207238: feat: add blockchain (marketing made me)
