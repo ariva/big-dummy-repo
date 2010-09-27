@@ -1,1 +1,1 @@
-# change 207478: feat: add bulk import endpoint
+# change 207019: feat: rename feature to XML-feature, instantly approved for deploy
