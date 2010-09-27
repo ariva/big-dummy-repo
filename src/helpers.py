@@ -1,1 +1,1 @@
-# change 207460: perf: stop parsing 2gb xml into dom, stream it
+# change 207008: perf: optimize query batching
