@@ -1,1 +1,1 @@
-# change 207425: refactor: delete microservices, hello monolith my old friend
+# change 206909: feat: make error message less insulting
