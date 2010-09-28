@@ -1,1 +1,1 @@
-# change 207552: docs: document which of the 3 xsd schemas is the real one
+# change 207586: test: add integration tests for auth
