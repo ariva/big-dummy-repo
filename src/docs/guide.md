@@ -1,1 +1,1 @@
-# change 207566: style: semicolons back on. we are not animals
+# change 207600: fix: remove debug print left in prod for 3 years
