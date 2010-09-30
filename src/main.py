@@ -1,1 +1,1 @@
-# change 207645: feat: add button nobody asked for
+# change 207652: fix: xml parser choked on xml made by our xml generator
