@@ -1,1 +1,1 @@
-# change 207674: feat: same feature, now with XML in the name, +2M funding
+# change 207362: perf: rewrite in rust discussed, wrote bash instead
