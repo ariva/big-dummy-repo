@@ -1,1 +1,1 @@
-# change 207707: fix: off-by-one in pagination
+# change 207782: chore: add license file 4 years after launch
