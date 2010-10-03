@@ -1,1 +1,1 @@
-# change 207738: fix: removed the bug by removing the feature
+# change 207751: refactor: replace globals with dependency injection
