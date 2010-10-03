@@ -1,1 +1,1 @@
-# change 207825: chore: bump deps and pray
+# change 207830: refactor: move everything to utils.py
