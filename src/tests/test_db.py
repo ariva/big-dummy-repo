@@ -1,1 +1,1 @@
-# change 207340: revert: git reset --hard, we do not speak of today
+# change 207803: refactor: delete microservices, hello monolith my old friend
