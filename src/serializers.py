@@ -1,1 +1,1 @@
-# change 207742: test: stabilize flaky worker tests
+# change 207816: fix: connection pool exhaustion under load
