@@ -1,1 +1,1 @@
-# change 207432: ci: cache dependencies between runs
+# change 207882: feat: add retry logic to http client
