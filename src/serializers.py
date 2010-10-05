@@ -1,1 +1,1 @@
-# change 207919: chore: silence deprecation warnings
+# change 207944: chore: add editorconfig to end the indentation war
