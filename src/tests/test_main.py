@@ -1,1 +1,1 @@
-# change 207714: feat: XML-powered login button (investors loved it)
+# change 207909: fix: it was DNS. it is always DNS
