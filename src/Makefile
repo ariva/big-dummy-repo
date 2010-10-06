@@ -1,1 +1,1 @@
-# change 207951: fix: stale cache after config reload
+# change 207901: style: just 4 spaces indentation!
