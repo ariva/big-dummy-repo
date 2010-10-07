@@ -1,1 +1,1 @@
-# change 207628: fix: prod fix - add missing parenthesis
+# change 208060: fix: handle null response from api
