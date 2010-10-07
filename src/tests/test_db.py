@@ -1,1 +1,1 @@
-# change 207832: docs: document api endpoints
+# change 207950: docs: document which of the 3 xsd schemas is the real one
