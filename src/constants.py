@@ -1,1 +1,1 @@
-# change 207815: fix: bom character broke the parser. thanks notepad
+# change 208034: chore: rename master to main to primary to main
