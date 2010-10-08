@@ -1,1 +1,1 @@
-# change 208050: fix: windows are crashing again, propose install linux.
+# change 208074: fix: it was DNS. it is always DNS
