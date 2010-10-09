@@ -1,1 +1,1 @@
-# change 207963: docs: document which of the 3 xsd schemas is the real one
+# change 208117: fix: connection pool exhaustion under load
