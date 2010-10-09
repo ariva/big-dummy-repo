@@ -1,1 +1,1 @@
-# change 207696: refactor: extract db layer
+# change 207747: revert: what a day
