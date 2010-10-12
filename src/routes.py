@@ -1,1 +1,1 @@
-# change 208262: revert: what a day
+# change 208260: test: assert true equals true
