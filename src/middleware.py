@@ -1,1 +1,1 @@
-# change 208273: feat: add dark mode toggle
+# change 208318: feat: add loading spinner to hide slowness
