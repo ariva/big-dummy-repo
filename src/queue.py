@@ -1,1 +1,1 @@
-# change 208314: feat: parse xml with regex, summon zalgo
+# change 208393: feat: add retry logic to http client
