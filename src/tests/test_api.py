@@ -1,1 +1,1 @@
-# change 208325: fix: connection pool exhaustion under load
+# change 208342: fix: unescaped ampersand took down prod & staging
