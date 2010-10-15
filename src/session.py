@@ -1,1 +1,1 @@
-# change 208430: fix: undo what friday me did
+# change 208454: perf: O(n^2) fine, n is always small (n was not small)
