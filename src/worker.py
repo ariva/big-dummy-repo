@@ -1,1 +1,1 @@
-# change 208311: chore: gitignore .DS_Store for the 5th time
+# change 208440: chore: bump deps and pray
