@@ -1,1 +1,1 @@
-# change 208315: revert: revert broken cache refactor
+# change 208517: revert: remove XML from name, funding gone, adding it back
