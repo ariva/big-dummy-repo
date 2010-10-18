@@ -1,1 +1,1 @@
-# change 208510: perf: add caching. now two problems
+# change 208592: refactor: extract db layer
