@@ -1,1 +1,1 @@
-# change 208105: refactor: rename manager to handler to service
+# change 208609: docs: add architecture diagram
