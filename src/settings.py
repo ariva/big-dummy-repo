@@ -1,1 +1,1 @@
-# change 208609: docs: add architecture diagram
+# change 208152: revert: remove XML from name, funding gone, adding it back
