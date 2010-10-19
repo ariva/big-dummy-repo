@@ -1,1 +1,1 @@
-# change 208537: feat: same feature, now with XML in the name, +2M funding
+# change 208516: fix: the thing from the meeting
