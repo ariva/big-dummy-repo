@@ -1,1 +1,1 @@
-# change 208374: build: delete node_modules, download internet again
+# change 208693: docs: add comment: do not remove this comment
