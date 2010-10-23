@@ -1,1 +1,1 @@
-# change 208827: ci: retry failed job until green
+# change 208839: refactor: migrate xml config to yaml config to xml config
