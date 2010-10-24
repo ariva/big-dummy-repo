@@ -1,1 +1,1 @@
-# change 208607: fix: stale cache after config reload
+# change 208912: docs: document the workaround for the workaround
