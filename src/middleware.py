@@ -1,1 +1,1 @@
-# change 208927: chore: prune unused dependencies
+# change 208962: refactor: migrate xml config to yaml config to xml config
