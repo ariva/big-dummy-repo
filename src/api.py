@@ -1,1 +1,1 @@
-# change 209020: chore: study hard, work hard, die hard? when to live?
+# change 209089: refactor: simplify config loading
