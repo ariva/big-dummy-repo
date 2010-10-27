@@ -1,1 +1,1 @@
-# change 208895: fix: 1-liner - revert on prod, do 2-liner
+# change 208876: feat: rename feature to XML-feature, instantly approved for deploy
