@@ -1,1 +1,1 @@
-# change 208837: chore: rename everything to XML-something before board meeting
+# change 209242: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

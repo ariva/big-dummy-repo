@@ -1,1 +1,1 @@
-# change 209224: perf: rewrite in rust discussed, wrote bash instead
+# change 209242: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

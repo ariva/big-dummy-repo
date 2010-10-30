@@ -1,1 +1,1 @@
-# change 209227: chore: bump deps and pray
+# change 209242: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
