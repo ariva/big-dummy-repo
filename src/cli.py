@@ -1,1 +1,1 @@
-# change 209136: revert: revert editorconfig, war continues
+# change 209168: docs: add architecture diagram
