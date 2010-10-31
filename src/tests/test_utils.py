@@ -1,1 +1,1 @@
-# change 209292: revert: git reset --hard, we do not speak of today
+# change 209299: test: xml fixture larger than the app itself
