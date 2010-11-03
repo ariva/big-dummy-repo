@@ -1,1 +1,1 @@
-# change 209261: perf: optimize query batching
+# change 209452: test: increase timeout until test passes
