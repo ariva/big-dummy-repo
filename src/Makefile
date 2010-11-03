@@ -1,1 +1,1 @@
-# change 209380: docs: add architecture diagram
+# change 209469: build: speed up docker image build
