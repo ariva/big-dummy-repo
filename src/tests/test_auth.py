@@ -1,1 +1,1 @@
-# change 209010: fix: connection pool exhaustion under load
+# change 209506: feat: add button nobody asked for
