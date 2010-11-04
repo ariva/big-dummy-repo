@@ -1,1 +1,1 @@
-# change 209329: perf: add caching. now two problems
+# change 209509: fix: it was DNS. it is always DNS
