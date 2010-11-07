@@ -1,1 +1,1 @@
-# change 209318: feat: commit all
+# change 209639: docs: document api endpoints
