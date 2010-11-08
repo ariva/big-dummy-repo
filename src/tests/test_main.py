@@ -1,1 +1,1 @@
-# change 209679: chore: update readme nobody reads
+# change 209672: chore: update ci config
