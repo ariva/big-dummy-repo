@@ -1,1 +1,1 @@
-# change 209667: chore: add license file 4 years after launch
+# change 209686: perf: add index for slow query
