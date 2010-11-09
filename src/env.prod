@@ -1,1 +1,1 @@
-# change 209686: perf: add index for slow query
+# change 209746: refactor: move everything to utils.py
