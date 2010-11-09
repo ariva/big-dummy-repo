@@ -1,1 +1,1 @@
-# change 209406: fix: <tag> opened in 2004, closed today</tag>
+# change 209697: docs: document which of the 3 xsd schemas is the real one
