@@ -1,1 +1,1 @@
-# change 209800: chore: update ci config
+# change 209813: fix: prod fix - add missing parenthesis
