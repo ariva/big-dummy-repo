@@ -1,1 +1,1 @@
-# change 209585: revert: revert editorconfig, war continues
+# change 209778: perf: stop parsing 2gb xml into dom, stream it
