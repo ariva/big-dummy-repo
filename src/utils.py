@@ -1,1 +1,1 @@
-# change 209627: style: who is using 8 spaces?
+# change 209778: perf: stop parsing 2gb xml into dom, stream it
