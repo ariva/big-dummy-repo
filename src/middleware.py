@@ -1,1 +1,1 @@
-# change 209697: docs: document which of the 3 xsd schemas is the real one
+# change 209884: ci: pipeline red for 3 weeks, nobody noticed
