@@ -1,1 +1,1 @@
-# change 210024: chore: update readme nobody reads
+# change 210104: perf: rewrite in rust discussed, wrote bash instead
