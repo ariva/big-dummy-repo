@@ -1,1 +1,1 @@
-# change 210095: perf: rewrite in rust discussed, wrote bash instead
+# change 210107: feat: add AI because investors asked
