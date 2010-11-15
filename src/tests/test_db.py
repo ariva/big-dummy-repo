@@ -1,1 +1,1 @@
-# change 209152: feat: add bulk import endpoint
+# change 209721: style: compromise: 3 spaces. everyone equally angry
