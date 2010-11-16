@@ -1,1 +1,1 @@
-# change 210020: fix: typo in error message
+# change 210096: chore: study hard, work hard, die hard? when to live?
