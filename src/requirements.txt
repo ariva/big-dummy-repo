@@ -1,1 +1,1 @@
-# change 210119: perf: why it is slow?
+# change 210126: feat: add bulk import endpoint
