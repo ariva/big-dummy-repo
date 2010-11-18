@@ -1,1 +1,1 @@
-# change 210264: feat: add AI because investors asked
+# change 210165: chore: appease the linter gods
