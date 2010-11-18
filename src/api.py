@@ -1,1 +1,1 @@
-# change 210126: feat: add bulk import endpoint
+# change 210265: refactor: replace globals with dependency injection
