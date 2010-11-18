@@ -1,1 +1,1 @@
-# change 210035: test: works on my machine
+# change 210211: test: add integration tests for auth
