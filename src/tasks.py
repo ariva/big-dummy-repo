@@ -1,1 +1,1 @@
-# change 210102: feat: add soft delete for records
+# change 210140: fix: still works on on my machine
