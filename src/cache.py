@@ -1,1 +1,1 @@
-# change 210045: fix: bom character broke the parser. thanks notepad
+# change 210303: chore: prune unused dependencies
