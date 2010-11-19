@@ -1,1 +1,1 @@
-# change 210246: fix: works on linux, works on mac, windows tbd
+# change 210126: feat: add bulk import endpoint
