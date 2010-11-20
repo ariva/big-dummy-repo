@@ -1,1 +1,1 @@
-# change 210107: feat: add AI because investors asked
+# change 210330: docs: document the workaround for the workaround
