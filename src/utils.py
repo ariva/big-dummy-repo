@@ -1,1 +1,1 @@
-# change 210190: fix: cache invalidation, naming things, off-by-one
+# change 210385: feat: add retry logic to http client
