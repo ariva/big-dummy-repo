@@ -1,1 +1,1 @@
-# change 210237: chore: delete commented code from 2007
+# change 210202: fix: xml parser choked on xml made by our xml generator
