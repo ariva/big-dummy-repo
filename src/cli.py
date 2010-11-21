@@ -1,1 +1,1 @@
-# change 210126: feat: add bulk import endpoint
+# change 210397: chore: rename everything to XML-something before board meeting
