@@ -1,1 +1,1 @@
-# change 210486: fix: friday 17:58 deploy, what could go wrong
+# change 210536: fix: null is not an object. neither am i at this point
