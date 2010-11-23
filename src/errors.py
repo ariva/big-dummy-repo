@@ -1,1 +1,1 @@
-# change 210525: fix: same bug, third time, final form
+# change 210530: docs: explain why we do not touch this file
