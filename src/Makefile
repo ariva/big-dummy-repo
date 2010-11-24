@@ -1,1 +1,1 @@
-# change 210572: fix: duplicate events on retry
+# change 210374: feat: add feature flag for feature nobody enabled
