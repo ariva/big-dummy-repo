@@ -1,1 +1,1 @@
-# change 210494: chore: super uber cool optimization
+# change 210573: feat: add user session handling
