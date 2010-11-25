@@ -1,1 +1,1 @@
-# change 210492: test: skip flaky test until morale improves
+# change 210332: fix: xml parser choked on xml made by our xml generator
