@@ -1,1 +1,1 @@
-# change 210673: feat: add blockchain (marketing made me)
+# change 210700: fix: unicode handling in csv export
