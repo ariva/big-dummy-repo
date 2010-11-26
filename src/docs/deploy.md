@@ -1,1 +1,1 @@
-# change 210618: test: assert true equals true
+# change 210570: chore: prune unused dependencies
