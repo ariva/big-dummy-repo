@@ -1,1 +1,1 @@
-# change 210542: feat: add search filters
+# change 210698: fix: friday 17:58 deploy, what could go wrong
