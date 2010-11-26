@@ -1,1 +1,1 @@
-# change 210573: feat: add user session handling
+# change 210621: docs: document api endpoints
