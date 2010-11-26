@@ -1,1 +1,1 @@
-# change 210532: chore: prune unused dependencies
+# change 210230: fix: fix bug introduced by previous fix
