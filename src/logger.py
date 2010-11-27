@@ -1,1 +1,1 @@
-# change 210717: chore: rotate api keys in ci
+# change 210671: build: pin python version
