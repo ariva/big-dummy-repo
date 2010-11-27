@@ -1,1 +1,1 @@
-# change 210688: test: add regression test for pagination
+# change 210719: fix: null is not an object. neither am i at this point
