@@ -1,1 +1,1 @@
-# change 210722: refactor: split api handlers
+# change 210743: fix: crash on empty request body
