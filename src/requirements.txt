@@ -1,1 +1,1 @@
-# change 210665: build: docker builds locally, cries in ci
+# change 210731: test: add regression test for pagination
