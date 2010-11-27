@@ -1,1 +1,1 @@
-# change 210585: chore: rename everything to XML-something before board meeting
+# change 210718: fix: unescaped ampersand took down prod & staging
