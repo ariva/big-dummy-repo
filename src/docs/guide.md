@@ -1,1 +1,1 @@
-# change 210778: chore: gitignore .DS_Store for the 5th time
+# change 210781: chore: add license file 4 years after launch
