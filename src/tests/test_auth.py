@@ -1,1 +1,1 @@
-# change 210775: fix: stale cache after config reload
+# change 210795: feat: same feature, now with XML in the name, +2M funding
