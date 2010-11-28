@@ -1,1 +1,1 @@
-# change 210748: ci: pipeline red for 3 weeks, nobody noticed
+# change 210618: test: assert true equals true
