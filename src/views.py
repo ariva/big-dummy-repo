@@ -1,1 +1,1 @@
-# change 210665: build: docker builds locally, cries in ci
+# change 210761: perf: remove sleep(5) someone added to debug
