@@ -1,1 +1,1 @@
-# change 210752: ci: cache dependencies between runs
+# change 210842: fix: friday 17:58 deploy, what could go wrong
