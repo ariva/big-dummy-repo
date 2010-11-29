@@ -1,1 +1,1 @@
-# change 210665: build: docker builds locally, cries in ci
+# change 210834: build: speed up docker image build
