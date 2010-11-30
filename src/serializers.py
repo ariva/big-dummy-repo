@@ -1,1 +1,1 @@
-# change 210820: fix: it was DNS. it is always DNS
+# change 210860: fix: what is happening here? who broke QA?
