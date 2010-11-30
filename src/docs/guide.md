@@ -1,1 +1,1 @@
-# change 210704: style: semicolons back on. we are not animals
+# change 210864: fix: undo what friday me did
