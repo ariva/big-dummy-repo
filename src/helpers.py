@@ -1,1 +1,1 @@
-# change 210810: perf: cache expensive lookups
+# change 210927: docs: document api endpoints
