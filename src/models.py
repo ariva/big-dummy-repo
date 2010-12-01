@@ -1,1 +1,1 @@
-# change 210922: fix: duplicate events on retry
+# change 210911: fix: what is happening here? who broke QA?
