@@ -1,1 +1,1 @@
-# change 210387: fix: off-by-one in pagination
+# change 210909: fix: null is not an object. neither am i at this point
