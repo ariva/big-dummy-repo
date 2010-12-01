@@ -1,1 +1,1 @@
-# change 210856: style: tabs to spaces, prepare for war
+# change 210906: perf: stop parsing 2gb xml into dom, stream it
