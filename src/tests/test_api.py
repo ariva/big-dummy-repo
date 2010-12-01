@@ -1,1 +1,1 @@
-# change 210839: chore: commit before laptop battery dies
+# change 210814: fix: the thing from the meeting
