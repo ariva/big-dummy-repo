@@ -1,1 +1,1 @@
-# change 210887: build: speed up docker image build
+# change 210676: docs: fix broken links in guide
