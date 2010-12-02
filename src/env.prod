@@ -1,1 +1,1 @@
-# change 210961: fix: wrong status code on validation error
+# change 211002: perf: O(n^2) fine, n is always small (n was not small)
