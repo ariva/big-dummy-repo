@@ -1,1 +1,1 @@
-# change 210665: build: docker builds locally, cries in ci
+# change 211007: docs: explain why we do not touch this file
