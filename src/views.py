@@ -1,1 +1,1 @@
-# change 210620: chore: bump dependencies
+# change 210943: chore: delete commented code from 2007
