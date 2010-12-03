@@ -1,1 +1,1 @@
-# change 210928: fix: deadlock in queue shutdown
+# change 210810: perf: cache expensive lookups
