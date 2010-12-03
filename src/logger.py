@@ -1,1 +1,1 @@
-# change 210547: revert: what a day
+# change 211000: docs: add troubleshooting section
