@@ -1,1 +1,1 @@
-# change 210981: chore: update ci config
+# change 211125: fix: friday 17:58 deploy, what could go wrong
