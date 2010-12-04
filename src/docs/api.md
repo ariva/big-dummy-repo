@@ -1,1 +1,1 @@
-# change 210917: revert: what a day
+# change 211087: perf: rewrite in rust discussed, wrote bash instead
