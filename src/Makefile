@@ -1,1 +1,1 @@
-# change 210983: feat: add csv export
+# change 211000: docs: add troubleshooting section
