@@ -1,1 +1,1 @@
-# change 211045: feat: add csv export
+# change 211151: refactor: dedupe serializer logic
