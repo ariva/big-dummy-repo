@@ -1,1 +1,1 @@
-# change 211201: fix: cache invalidation, naming things, off-by-one
+# change 211144: refactor: simplify config loading
