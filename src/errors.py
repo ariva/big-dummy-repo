@@ -1,1 +1,1 @@
-# change 211210: test: stabilize flaky worker tests
+# change 211272: docs: explain regex to future me (good luck)
