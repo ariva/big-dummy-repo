@@ -1,1 +1,1 @@
-# change 211287: chore: wip wip wip do not look
+# change 211002: perf: O(n^2) fine, n is always small (n was not small)
