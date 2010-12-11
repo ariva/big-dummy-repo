@@ -1,1 +1,1 @@
-# change 211019: chore: study hard, work hard, die hard? when to live?
+# change 211104: refactor: un-refactor last refactor
