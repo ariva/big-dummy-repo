@@ -1,1 +1,1 @@
-# change 211528: fix: xml parser choked on xml made by our xml generator
+# change 211511: fix: memory leak in worker pool
