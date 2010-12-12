@@ -1,1 +1,1 @@
-# change 211493: test: skip flaky test until morale improves
+# change 211495: perf: rewrite in rust discussed, wrote bash instead
