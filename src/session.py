@@ -1,1 +1,1 @@
-# change 211411: test: xml fixture larger than the app itself
+# change 211290: chore: test on UAT
