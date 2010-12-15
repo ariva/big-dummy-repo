@@ -1,1 +1,1 @@
-# change 211288: test: add coverage for edge cases
+# change 211677: fix: leaking file handles in logger
