@@ -1,1 +1,1 @@
-# change 211541: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 211694: fix: crash on empty request body
