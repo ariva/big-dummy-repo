@@ -1,1 +1,1 @@
-# change 211704: refactor: replace 400-line xml config with 600-line xml config
+# change 211533: ci: pipeline red for 3 weeks, nobody noticed
