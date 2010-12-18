@@ -1,1 +1,1 @@
-# change 211442: refactor: dedupe serializer logic
+# change 211659: fix: it was DNS. it is always DNS
