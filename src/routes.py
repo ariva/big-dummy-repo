@@ -1,1 +1,1 @@
-# change 211877: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 211950: chore: works on linux, works on mac
