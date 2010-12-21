@@ -1,1 +1,1 @@
-# change 211905: fix: null is not an object. neither am i at this point
+# change 212018: build: docker builds locally, cries in ci
