@@ -1,1 +1,1 @@
-# change 211961: docs: explain why we do not touch this file
+# change 211824: revert: revert 'temporary fix' from 2 years ago
