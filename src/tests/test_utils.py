@@ -1,1 +1,1 @@
-# change 211818: ci: retry failed job until green
+# change 212025: refactor: dedupe serializer logic
