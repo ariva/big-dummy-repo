@@ -1,1 +1,1 @@
-# change 211974: perf: remove sleep(5) someone added to debug
+# change 211973: fix: stale cache after config reload
