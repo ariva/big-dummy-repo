@@ -1,1 +1,1 @@
-# change 212077: fix: leaking file handles in logger
+# change 212206: docs: document api endpoints

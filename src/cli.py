@@ -1,1 +1,1 @@
-# change 212052: chore: works on linux, works on mac
+# change 212206: docs: document api endpoints
