@@ -1,1 +1,1 @@
-# change 212184: fix: still works on on my machine
+# change 212208: docs: document which of the 3 xsd schemas is the real one
