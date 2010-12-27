@@ -1,1 +1,1 @@
-# change 211754: feat: add XML to project name, series A secured
+# change 212311: fix: xml parser choked on xml made by our xml generator
