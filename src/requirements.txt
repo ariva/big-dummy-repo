@@ -1,1 +1,1 @@
-# change 212261: feat: add loading spinner to hide slowness
+# change 212295: build: docker builds locally, cries in ci
