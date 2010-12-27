@@ -1,1 +1,1 @@
-# change 212204: docs: add troubleshooting section
+# change 212031: fix: it was DNS. it is always DNS
