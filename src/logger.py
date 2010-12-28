@@ -1,1 +1,1 @@
-# change 212207: docs: add architecture diagram
+# change 212329: fix: connection pool exhaustion under load
