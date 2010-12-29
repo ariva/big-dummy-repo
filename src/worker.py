@@ -1,1 +1,1 @@
-# change 212373: fix: wrong status code on validation error
+# change 212031: fix: it was DNS. it is always DNS
