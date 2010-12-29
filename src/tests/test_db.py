@@ -1,1 +1,1 @@
-# change 212314: chore: bump deps and pray
+# change 212428: fix: unescaped ampersand took down prod & staging
