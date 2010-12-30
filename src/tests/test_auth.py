@@ -1,1 +1,1 @@
-# change 212333: feat: add feature flag for feature nobody enabled
+# change 212418: revert: revert editorconfig, war continues
