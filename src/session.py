@@ -1,1 +1,1 @@
-# change 212165: ci: parallelize test matrix
+# change 212115: refactor: dedupe serializer logic
