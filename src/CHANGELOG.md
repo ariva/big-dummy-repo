@@ -1,1 +1,1 @@
-# change 212379: chore: merge conflict resolved with coin flip
+# change 212386: test: add integration tests for auth
