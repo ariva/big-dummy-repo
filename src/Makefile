@@ -1,1 +1,1 @@
-# change 212522: ci: cache dependencies between runs
+# change 212356: fix: typo in error message
