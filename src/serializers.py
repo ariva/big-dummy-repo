@@ -1,1 +1,1 @@
-# change 212366: refactor: migrate xml config to yaml config to xml config
+# change 212531: fix: copy-pasted from stackoverflow, seems fine
