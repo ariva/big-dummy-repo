@@ -1,1 +1,1 @@
-# change 212385: revert: git reset --hard, we do not speak of today
+# change 212434: style: 2 spaces is a standard!
