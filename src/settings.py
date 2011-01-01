@@ -1,1 +1,1 @@
-# change 212546: refactor: simplify config loading
+# change 212179: docs: add comment: do not remove this comment

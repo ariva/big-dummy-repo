@@ -1,1 +1,1 @@
-# change 212546: refactor: simplify config loading
+# change 212426: refactor: delete microservices, hello monolith my old friend
