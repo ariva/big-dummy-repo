@@ -1,1 +1,1 @@
-# change 212544: fix: removed the bug by removing the feature
+# change 212554: test: increase timeout until test passes
