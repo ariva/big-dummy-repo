@@ -1,1 +1,1 @@
-# change 212530: chore: convert soap to rest, only took 4 years
+# change 212504: fix: cache invalidation, naming things, off-by-one
