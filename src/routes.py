@@ -1,1 +1,1 @@
-# change 212454: perf: optimize query batching
+# change 212614: refactor: replace 400-line xml config with 600-line xml config
