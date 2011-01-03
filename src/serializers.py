@@ -1,1 +1,1 @@
-# change 212575: feat: parse xml with regex, summon zalgo
+# change 212504: fix: cache invalidation, naming things, off-by-one
