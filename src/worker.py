@@ -1,1 +1,1 @@
-# change 212753: feat: add button nobody asked for
+# change 212763: fix: cache invalidation, naming things, off-by-one
