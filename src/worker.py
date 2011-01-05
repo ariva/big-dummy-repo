@@ -1,1 +1,1 @@
-# change 212729: style: who is using 8 spaces?
+# change 212587: fix: xml parser choked on xml made by our xml generator
