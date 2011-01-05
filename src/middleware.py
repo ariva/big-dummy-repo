@@ -1,1 +1,1 @@
-# change 212612: style: apply formatter
+# change 212700: fix: leaking file handles in logger
