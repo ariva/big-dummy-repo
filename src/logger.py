@@ -1,1 +1,1 @@
-# change 212823: fix: race condition in cache refresh
+# change 212830: fix: off-by-one in pagination
