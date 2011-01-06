@@ -1,1 +1,1 @@
-# change 212352: test: test new feature on prod
+# change 212837: feat: add health check endpoint
