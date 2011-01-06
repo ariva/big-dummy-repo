@@ -1,1 +1,1 @@
-# change 212524: perf: O(n^2) fine, n is always small (n was not small)
+# change 212819: feat: parse xml with regex, summon zalgo
