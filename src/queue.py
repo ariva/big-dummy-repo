@@ -1,1 +1,1 @@
-# change 212825: build: speed up docker image build
+# change 212772: fix: 1-liner - direct prod fix
