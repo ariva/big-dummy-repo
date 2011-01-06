@@ -1,1 +1,1 @@
-# change 212807: fix: it works now, do not ask why
+# change 212847: fix: leaking file handles in logger
