@@ -1,1 +1,1 @@
-# change 212710: refactor: un-refactor last refactor
+# change 212626: docs: document which of the 3 xsd schemas is the real one
