@@ -1,1 +1,1 @@
-# change 212768: perf: rewrite in rust discussed, wrote bash instead
+# change 212910: revert: revert 'temporary fix' from 2 years ago
