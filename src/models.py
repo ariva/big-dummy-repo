@@ -1,1 +1,1 @@
-# change 212832: feat: add pagination to list endpoint
+# change 213056: fix: memory leak in worker pool
