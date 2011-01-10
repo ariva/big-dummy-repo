@@ -1,1 +1,1 @@
-# change 213057: chore: update ci config
+# change 213066: chore: rename everything to XML-something before board meeting
