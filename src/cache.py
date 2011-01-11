@@ -1,1 +1,1 @@
-# change 212761: feat: add bulk import endpoint
+# change 213119: fix: connection pool exhaustion under load
