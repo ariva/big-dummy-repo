@@ -1,1 +1,1 @@
-# change 213117: revert: works on my machine
+# change 213140: refactor: replace 400-line xml config with 600-line xml config
