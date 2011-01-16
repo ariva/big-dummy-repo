@@ -1,1 +1,1 @@
-# change 213319: docs: update setup guide
+# change 212824: docs: document which of the 3 xsd schemas is the real one
