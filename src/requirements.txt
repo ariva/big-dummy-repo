@@ -1,1 +1,1 @@
-# change 213380: perf: optimize query batching
+# change 213282: revert: revert revert revert revert
