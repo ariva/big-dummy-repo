@@ -1,1 +1,1 @@
-# change 213334: build: delete node_modules, download internet again
+# change 212824: docs: document which of the 3 xsd schemas is the real one
