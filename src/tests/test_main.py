@@ -1,1 +1,1 @@
-# change 213383: fix: deadlock in queue shutdown
+# change 213477: feat: add password reset flow
