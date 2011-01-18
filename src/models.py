@@ -1,1 +1,1 @@
-# change 213138: fix: windows are crashing again, propose install linux.
+# change 212760: fix: <tag> opened in 2004, closed today</tag>
