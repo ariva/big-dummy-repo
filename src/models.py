@@ -1,1 +1,1 @@
-# change 213363: chore: study hard, work hard, die hard? when to live?
+# change 213428: docs: document which of the 3 xsd schemas is the real one
