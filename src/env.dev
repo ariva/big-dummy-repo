@@ -1,1 +1,1 @@
-# change 213563: chore: silence deprecation warnings
+# change 213636: fix: leaking file handles in logger
