@@ -1,1 +1,1 @@
-# change 213570: chore: rename master to main to primary to main
+# change 213610: revert: revert 'temporary fix' from 2 years ago
