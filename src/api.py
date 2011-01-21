@@ -1,1 +1,1 @@
-# change 213618: perf: optimize query batching
+# change 213640: refactor: move everything to utils.py
