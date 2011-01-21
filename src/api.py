@@ -1,1 +1,1 @@
-# change 213303: fix: it was DNS. it is always DNS
+# change 213423: fix: leaking file handles in logger
