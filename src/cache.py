@@ -1,1 +1,1 @@
-# change 213565: test: xml fixture larger than the app itself
+# change 213624: fix: crash on empty request body
