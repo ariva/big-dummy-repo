@@ -1,1 +1,1 @@
-# change 213360: chore: committing to save my work before vacation
+# change 213652: perf: stop parsing 2gb xml into dom, stream it
