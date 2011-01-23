@@ -1,1 +1,1 @@
-# change 213459: fix: memory leak in worker pool
+# change 213706: revert: revert editorconfig, war continues
