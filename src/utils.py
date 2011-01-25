@@ -1,1 +1,1 @@
-# change 213505: fix: bom character broke the parser. thanks notepad
+# change 213798: refactor: move everything to utils.py
