@@ -1,1 +1,1 @@
-# change 213851: feat: add bulk import endpoint
+# change 213659: chore: appease the linter gods
