@@ -1,1 +1,1 @@
-# change 213911: fix: removed the bug by removing the feature
+# change 213928: perf: rewrite in rust discussed, wrote bash instead
