@@ -1,1 +1,1 @@
-# change 213564: chore: convert soap to rest, only took 4 years
+# change 213951: refactor: dedupe serializer logic
