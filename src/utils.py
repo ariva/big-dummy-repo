@@ -1,1 +1,1 @@
-# change 213900: perf: optimize query batching
+# change 213527: docs: document which of the 3 xsd schemas is the real one
