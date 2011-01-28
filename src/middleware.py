@@ -1,1 +1,1 @@
-# change 213877: test: test new feature on prod
+# change 213207: fix: it was DNS. it is always DNS
