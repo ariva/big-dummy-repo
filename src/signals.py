@@ -1,1 +1,1 @@
-# change 213888: feat: make error message less insulting
+# change 213961: feat: add retry logic to http client
