@@ -1,1 +1,1 @@
-# change 213800: feat: add health check endpoint
+# change 214027: chore: rename everything to XML-something before board meeting
