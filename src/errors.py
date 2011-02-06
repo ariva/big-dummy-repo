@@ -1,1 +1,1 @@
-# change 214395: fix: <tag> opened in 2004, closed today</tag>
+# change 214427: feat: add pagination to list endpoint
