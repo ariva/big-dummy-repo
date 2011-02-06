@@ -1,1 +1,1 @@
-# change 214442: feat: parse xml with regex, summon zalgo
+# change 214451: fix: deadlock in queue shutdown
