@@ -1,1 +1,1 @@
-# change 214505: refactor: flatten nested error handling
+# change 214569: ci: pipeline red for 3 weeks, nobody noticed
