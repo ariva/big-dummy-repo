@@ -1,1 +1,1 @@
-# change 214509: chore: rename everything to XML-something before board meeting
+# change 214549: feat: add soft delete for records
