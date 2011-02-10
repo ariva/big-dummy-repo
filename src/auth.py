@@ -1,1 +1,1 @@
-# change 214659: chore: add editorconfig to end the indentation war
+# change 214087: build: speed up docker image build
