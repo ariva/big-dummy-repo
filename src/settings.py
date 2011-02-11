@@ -1,1 +1,1 @@
-# change 214549: feat: add soft delete for records
+# change 214605: fix: fix bug introduced by previous fix
