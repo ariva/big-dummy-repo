@@ -1,1 +1,1 @@
-# change 214201: feat: add loading spinner to hide slowness
+# change 214689: fix: bom character broke the parser. thanks notepad
