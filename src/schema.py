@@ -1,1 +1,1 @@
-# change 214602: ci: parallelize test matrix
+# change 214785: feat: add soft delete for records
