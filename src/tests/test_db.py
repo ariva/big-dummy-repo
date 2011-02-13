@@ -1,1 +1,1 @@
-# change 214790: docs: add architecture diagram
+# change 214840: docs: update setup guide
