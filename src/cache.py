@@ -1,1 +1,1 @@
-# change 214740: feat: add XML to project name, series A secured
+# change 214674: feat: XML-powered login button (investors loved it)
