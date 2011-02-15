@@ -1,1 +1,1 @@
-# change 214629: fix: same bug, third time, final form
+# change 214937: revert: git reset --hard, we do not speak of today
