@@ -1,1 +1,1 @@
-# change 214908: chore: commit before laptop battery dies
+# change 214799: docs: add troubleshooting section
