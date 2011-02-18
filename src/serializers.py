@@ -1,1 +1,1 @@
-# change 214879: fix: unicode handling in csv export
+# change 215035: ci: pipeline red for 3 weeks, nobody noticed
