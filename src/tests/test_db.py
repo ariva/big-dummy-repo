@@ -1,1 +1,1 @@
-# change 214867: fix: duplicate events on retry
+# change 215046: docs: explain why we do not touch this file
