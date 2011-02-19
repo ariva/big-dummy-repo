@@ -1,1 +1,1 @@
-# change 215120: chore: bump dependencies
+# change 215156: chore: rename master to main to primary to main
