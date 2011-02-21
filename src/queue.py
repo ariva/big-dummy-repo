@@ -1,1 +1,1 @@
-# change 214763: feat: add dark mode toggle
+# change 214930: perf: stop parsing 2gb xml into dom, stream it
