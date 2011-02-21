@@ -1,1 +1,1 @@
-# change 215098: fix: it was DNS. it is always DNS
+# change 214930: perf: stop parsing 2gb xml into dom, stream it
