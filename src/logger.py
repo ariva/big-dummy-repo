@@ -1,1 +1,1 @@
-# change 215260: chore: delete commented code from 2007
+# change 214748: fix: typo in error message

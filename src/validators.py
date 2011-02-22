@@ -1,1 +1,1 @@
-# change 215260: chore: delete commented code from 2007
+# change 214930: perf: stop parsing 2gb xml into dom, stream it
