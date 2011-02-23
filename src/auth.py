@@ -1,1 +1,1 @@
-# change 214932: feat: add XML to project name, series A secured
+# change 215328: chore: appease the linter gods
