@@ -1,1 +1,1 @@
-# change 215236: refactor: simplify config loading
+# change 215348: feat: add webhook support
