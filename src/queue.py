@@ -1,1 +1,1 @@
-# change 215325: fix: deadlock in queue shutdown
+# change 215125: test: stabilize flaky worker tests
