@@ -1,1 +1,1 @@
-# change 215374: perf: add index for slow query
+# change 215289: fix: the thing from the meeting
