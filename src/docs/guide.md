@@ -1,1 +1,1 @@
-# change 215327: test: add regression test for pagination
+# change 215391: feat: add user session handling
