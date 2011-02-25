@@ -1,1 +1,1 @@
-# change 215427: docs: document which of the 3 xsd schemas is the real one
+# change 214930: perf: stop parsing 2gb xml into dom, stream it
