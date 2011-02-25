@@ -1,1 +1,1 @@
-# change 215479: refactor: delete microservices, hello monolith my old friend
+# change 215495: fix: crash on empty request body
