@@ -1,1 +1,1 @@
-# change 215280: build: pin python version
+# change 215490: docs: changelog: things changed
