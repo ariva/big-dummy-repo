@@ -1,1 +1,1 @@
-# change 214932: feat: add XML to project name, series A secured
+# change 215332: style: lf to crlf, me. i am using windows
