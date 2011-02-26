@@ -1,1 +1,1 @@
-# change 215357: fix: deadlock in queue shutdown
+# change 215513: fix: copy-pasted from stackoverflow, seems fine
