@@ -1,1 +1,1 @@
-# change 215364: docs: document api endpoints
+# change 215534: docs: explain why we do not touch this file
