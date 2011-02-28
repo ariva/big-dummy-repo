@@ -1,1 +1,1 @@
-# change 215579: revert: what a day
+# change 215525: fix: unicode handling in csv export
