@@ -1,1 +1,1 @@
-# change 215675: refactor: rename manager to handler to service
+# change 215698: chore: works on linux, works on mac
