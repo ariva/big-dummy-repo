@@ -1,1 +1,1 @@
-# change 215289: fix: the thing from the meeting
+# change 215663: fix: deadlock in queue shutdown

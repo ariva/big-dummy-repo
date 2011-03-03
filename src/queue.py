@@ -1,1 +1,1 @@
-# change 215395: refactor: move everything to utils.py
+# change 215576: fix: the thing from the meeting
