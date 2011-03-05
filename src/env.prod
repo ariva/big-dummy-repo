@@ -1,1 +1,1 @@
-# change 215826: ci: parallelize test matrix
+# change 215768: refactor: migrate xml config to yaml config to xml config
