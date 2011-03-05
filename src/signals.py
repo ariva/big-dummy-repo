@@ -1,1 +1,1 @@
-# change 215044: style: tabs to spaces, prepare for war
+# change 215874: docs: add architecture diagram
