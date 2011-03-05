@@ -1,1 +1,1 @@
-# change 215733: fix: memory leak in worker pool
+# change 215874: docs: add architecture diagram
