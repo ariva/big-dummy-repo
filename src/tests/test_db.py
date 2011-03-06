@@ -1,1 +1,1 @@
-# change 215825: feat: add XML to project name, series A secured
+# change 215566: docs: document api endpoints
