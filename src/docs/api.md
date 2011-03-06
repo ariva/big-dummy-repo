@@ -1,1 +1,1 @@
-# change 215946: feat: add AI because investors asked
+# change 215978: fix: connection pool exhaustion under load
