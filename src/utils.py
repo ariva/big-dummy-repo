@@ -1,1 +1,1 @@
-# change 215781: ci: retry failed job until green
+# change 215929: fix: windows are crashing again, propose install linux.
