@@ -1,1 +1,1 @@
-# change 215917: refactor: simplify config loading
+# change 215914: docs: add architecture diagram

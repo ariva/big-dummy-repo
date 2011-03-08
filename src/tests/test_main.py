@@ -1,1 +1,1 @@
-# change 215917: refactor: simplify config loading
+# change 215640: feat: same feature, now with XML in the name, +2M funding
