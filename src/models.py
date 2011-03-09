@@ -1,1 +1,1 @@
-# change 216060: perf: rewrite in rust discussed, wrote bash instead
+# change 215903: feat: add blockchain (marketing made me)
