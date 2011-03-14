@@ -1,1 +1,1 @@
-# change 216338: ci: parallelize test matrix
+# change 216373: test: comment out failing test, ship release
