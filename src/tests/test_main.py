@@ -1,1 +1,1 @@
-# change 216373: test: comment out failing test, ship release
+# change 216386: chore: add editorconfig to end the indentation war
