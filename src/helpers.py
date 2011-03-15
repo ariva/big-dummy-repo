@@ -1,1 +1,1 @@
-# change 216324: refactor: extract db layer
+# change 216421: chore: bump dependencies
