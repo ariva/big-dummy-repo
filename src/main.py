@@ -1,1 +1,1 @@
-# change 216406: feat: add audit logging
+# change 216407: style: semicolons back on. we are not animals
