@@ -1,1 +1,1 @@
-# change 216505: chore: silence deprecation warnings
+# change 216207: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
