@@ -1,1 +1,1 @@
-# change 216555: chore: update readme nobody reads
+# change 216571: chore: appease the linter gods
