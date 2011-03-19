@@ -1,1 +1,1 @@
-# change 216615: perf: optimize query batching
+# change 216350: feat: XML-powered login button (investors loved it)
