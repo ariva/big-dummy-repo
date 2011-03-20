@@ -1,1 +1,1 @@
-# change 216643: test: add coverage for edge cases
+# change 216692: docs: fix broken links in guide
