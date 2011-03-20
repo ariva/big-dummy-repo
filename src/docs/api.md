@@ -1,1 +1,1 @@
-# change 216460: fix: memory leak in worker pool
+# change 216715: refactor: rename ambiguous helpers
