@@ -1,1 +1,1 @@
-# change 216263: refactor: dedupe serializer logic
+# change 216699: fix: worked in the demo, broke in prod, classic
