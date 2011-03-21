@@ -1,1 +1,1 @@
-# change 216669: fix: remove debug print left in prod for 3 years
+# change 216759: fix: typo in error message
