@@ -1,1 +1,1 @@
-# change 216707: fix: race condition in cache refresh
+# change 216596: refactor: rename manager to handler to service
