@@ -1,1 +1,1 @@
-# change 216419: chore: bump dependencies
+# change 216792: fix: xml parser choked on xml made by our xml generator
