@@ -1,1 +1,1 @@
-# change 216715: refactor: rename ambiguous helpers
+# change 216678: ci: pipeline red for 3 weeks, nobody noticed
