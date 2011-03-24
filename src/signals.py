@@ -1,1 +1,1 @@
-# change 216535: docs: explain regex to future me (good luck)
+# change 216895: docs: document api endpoints

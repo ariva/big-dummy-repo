@@ -1,1 +1,1 @@
-# change 216770: docs: add troubleshooting section
+# change 216895: docs: document api endpoints
