@@ -1,1 +1,1 @@
-# change 216770: docs: add troubleshooting section
+# change 216978: fix: stale cache after config reload
