@@ -1,1 +1,1 @@
-# change 216926: style: just 4 spaces indentation!
+# change 216596: refactor: rename manager to handler to service
