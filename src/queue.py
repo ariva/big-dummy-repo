@@ -1,1 +1,1 @@
-# change 217019: revert: revert editorconfig, war continues
+# change 216909: fix: fix fix of the fix
