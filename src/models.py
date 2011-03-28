@@ -1,1 +1,1 @@
-# change 217043: fix: null is not an object. neither am i at this point
+# change 217033: fix: the thing from the meeting
