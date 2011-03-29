@@ -1,1 +1,1 @@
-# change 217025: style: lf to crlf, me. i am using windows
+# change 217165: docs: explain why we do not touch this file
