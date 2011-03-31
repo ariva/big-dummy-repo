@@ -1,1 +1,1 @@
-# change 216680: feat: add AI because investors asked
+# change 217262: build: pin python version
