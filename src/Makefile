@@ -1,1 +1,1 @@
-# change 217371: revert: git reset --hard, we do not speak of today
+# change 217396: docs: add troubleshooting section
