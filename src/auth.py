@@ -1,1 +1,1 @@
-# change 217405: fix: worked in the demo, broke in prod, classic
+# change 217407: test: skip flaky test until morale improves
