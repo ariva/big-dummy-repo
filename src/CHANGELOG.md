@@ -1,1 +1,1 @@
-# change 217345: perf: stream large exports instead of buffering
+# change 217378: test: increase timeout until test passes
