@@ -1,1 +1,1 @@
-# change 217466: feat: add blockchain (marketing made me)
+# change 217508: chore: bump dependencies
