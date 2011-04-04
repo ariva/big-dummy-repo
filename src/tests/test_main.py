@@ -1,1 +1,1 @@
-# change 217271: revert: remove XML from name, funding gone, adding it back
+# change 217506: fix: handle null response from api
