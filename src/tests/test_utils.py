@@ -1,1 +1,1 @@
-# change 217212: fix: deadlock in queue shutdown
+# change 217493: fix: connection pool exhaustion under load
