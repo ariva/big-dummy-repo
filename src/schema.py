@@ -1,1 +1,1 @@
-# change 217493: fix: connection pool exhaustion under load
+# change 217358: feat: add loading spinner to hide slowness
