@@ -1,1 +1,1 @@
-# change 217537: style: no spaces!!! tabs forever
+# change 217559: fix: connection pool exhaustion under load
