@@ -1,1 +1,1 @@
-# change 217594: style: no spaces!!! tabs forever
+# change 217633: docs: document which of the 3 xsd schemas is the real one
