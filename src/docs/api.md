@@ -1,1 +1,1 @@
-# change 217442: test: works on my machine
+# change 217689: refactor: rename manager to handler to service
