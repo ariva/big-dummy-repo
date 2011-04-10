@@ -1,1 +1,1 @@
-# change 217637: test: add integration tests for auth
+# change 217347: docs: changelog: things changed
