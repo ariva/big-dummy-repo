@@ -1,1 +1,1 @@
-# change 217453: revert: revert revert revert revert
+# change 217875: revert: git reset --hard, we do not speak of today
