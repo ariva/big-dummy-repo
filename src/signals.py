@@ -1,1 +1,1 @@
-# change 217834: fix: duplicate events on retry
+# change 217734: fix: stale cache after config reload
