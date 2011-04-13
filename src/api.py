@@ -1,1 +1,1 @@
-# change 217599: style: no spaces!!! tabs forever
+# change 217995: feat: make error message less insulting
