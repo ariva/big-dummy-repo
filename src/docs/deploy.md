@@ -1,1 +1,1 @@
-# change 217758: feat: add soft delete for records
+# change 217921: fix: prod fix - what can go wrong?
