@@ -1,1 +1,1 @@
-# change 217984: docs: update setup guide
+# change 217970: perf: rewrite in rust discussed, wrote bash instead
