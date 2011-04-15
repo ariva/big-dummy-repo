@@ -1,1 +1,1 @@
-# change 218025: revert: revert 'temporary fix' from 2 years ago
+# change 217975: perf: O(n^2) fine, n is always small (n was not small)
