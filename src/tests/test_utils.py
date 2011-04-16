@@ -1,1 +1,1 @@
-# change 217848: chore: works on my machine
+# change 218145: feat: add loading spinner to hide slowness
