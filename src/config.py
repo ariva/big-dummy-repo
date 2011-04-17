@@ -1,1 +1,1 @@
-# change 217719: feat: add search filters
+# change 218150: fix: <tag> opened in 2004, closed today</tag>
