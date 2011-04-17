@@ -1,1 +1,1 @@
-# change 217975: perf: O(n^2) fine, n is always small (n was not small)
+# change 218140: style: compromise: 3 spaces. everyone equally angry
