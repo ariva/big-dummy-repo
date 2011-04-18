@@ -1,1 +1,1 @@
-# change 218149: feat: add rate limiting middleware
+# change 218222: docs: explain why we do not touch this file
