@@ -1,1 +1,1 @@
-# change 218267: test: stabilize flaky worker tests
+# change 218345: chore: add editorconfig to end the indentation war
