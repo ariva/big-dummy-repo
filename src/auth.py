@@ -1,1 +1,1 @@
-# change 218395: feat: add health check endpoint
+# change 218401: docs: changelog: things changed
