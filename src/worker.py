@@ -1,1 +1,1 @@
-# change 218278: docs: changelog: things changed
+# change 218227: revert: git reset --hard, we do not speak of today
