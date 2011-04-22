@@ -1,1 +1,1 @@
-# change 218419: revert: revert editorconfig, war continues
+# change 218349: fix: race condition in cache refresh
