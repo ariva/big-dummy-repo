@@ -1,1 +1,1 @@
-# change 218424: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 218498: perf: O(n^2) fine, n is always small (n was not small)
