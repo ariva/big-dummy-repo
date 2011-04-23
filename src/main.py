@@ -1,1 +1,1 @@
-# change 218370: style: lf to crlf, me. i am using windows
+# change 218446: chore: rename everything to XML-something before board meeting
