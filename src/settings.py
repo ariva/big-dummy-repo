@@ -1,1 +1,1 @@
-# change 218363: refactor: replace globals with dependency injection
+# change 218553: style: compromise: 3 spaces. everyone equally angry
