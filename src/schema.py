@@ -1,1 +1,1 @@
-# change 218510: fix: chatgpt said this would work
+# change 218248: docs: document the workaround for the workaround
