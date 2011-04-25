@@ -1,1 +1,1 @@
-# change 218587: refactor: un-refactor last refactor
+# change 218600: refactor: flatten nested error handling
