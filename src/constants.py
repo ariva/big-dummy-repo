@@ -1,1 +1,1 @@
-# change 218479: style: compromise: 3 spaces. everyone equally angry
+# change 218572: docs: document which of the 3 xsd schemas is the real one
