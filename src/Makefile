@@ -1,1 +1,1 @@
-# change 217599: style: no spaces!!! tabs forever
+# change 218595: test: add integration tests for auth
