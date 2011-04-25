@@ -1,1 +1,1 @@
-# change 218479: style: compromise: 3 spaces. everyone equally angry
+# change 218580: chore: prune unused dependencies
