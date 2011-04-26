@@ -1,1 +1,1 @@
-# change 218625: fix: stale cache after config reload
+# change 218597: refactor: extract db layer
