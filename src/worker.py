@@ -1,1 +1,1 @@
-# change 218705: feat: add pagination to list endpoint
+# change 218488: style: just 4 spaces indentation!
