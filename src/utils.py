@@ -1,1 +1,1 @@
-# change 218521: refactor: split api handlers
+# change 218774: docs: document the workaround for the workaround
