@@ -1,1 +1,1 @@
-# change 218460: feat: make error message less insulting
+# change 218800: feat: add user session handling
