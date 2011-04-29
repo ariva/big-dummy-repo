@@ -1,1 +1,1 @@
-# change 218806: chore: silence deprecation warnings
+# change 218854: revert: git reset --hard, we do not speak of today
