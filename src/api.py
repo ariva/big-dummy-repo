@@ -1,1 +1,1 @@
-# change 218830: docs: document which of the 3 xsd schemas is the real one
+# change 218724: chore: rotate api keys in ci
