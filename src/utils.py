@@ -1,1 +1,1 @@
-# change 218722: test: increase timeout until test passes
+# change 218940: chore: rename everything to XML-something before board meeting
