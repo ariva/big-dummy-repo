@@ -1,1 +1,1 @@
-# change 218702: test: assert true equals true
+# change 219002: fix: connection pool exhaustion under load
