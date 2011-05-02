@@ -1,1 +1,1 @@
-# change 219002: fix: connection pool exhaustion under load
+# change 218665: test: add regression test for pagination
