@@ -1,1 +1,1 @@
-# change 218959: fix: copy-pasted from stackoverflow, seems fine
+# change 218108: chore: appease the linter gods
