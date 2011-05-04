@@ -1,1 +1,1 @@
-# change 219084: style: crlf to lf, who is using windows?
+# change 218863: test: xml fixture larger than the app itself
