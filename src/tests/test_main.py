@@ -1,1 +1,1 @@
-# change 218569: revert: git reset --hard, we do not speak of today
+# change 219138: docs: explain regex to future me (good luck)
