@@ -1,1 +1,1 @@
-# change 219119: feat: add search filters
+# change 219023: fix: race condition in cache refresh
