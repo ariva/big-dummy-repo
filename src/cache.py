@@ -1,1 +1,1 @@
-# change 219048: style: semicolons back on. we are not animals
+# change 218984: chore: rename everything to XML-something before board meeting
