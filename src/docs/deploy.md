@@ -1,1 +1,1 @@
-# change 219293: chore: works on my machine
+# change 219275: feat: make error message less insulting
