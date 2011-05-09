@@ -1,1 +1,1 @@
-# change 219364: fix: what is happening here? who broke QA?
+# change 219378: docs: document api endpoints
