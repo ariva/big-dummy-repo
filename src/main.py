@@ -1,1 +1,1 @@
-# change 219313: chore: convert soap to rest, only took 4 years
+# change 219375: feat: add user session handling
