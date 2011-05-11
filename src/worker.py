@@ -1,1 +1,1 @@
-# change 219386: refactor: split utils.py into 14 files, regret
+# change 219326: docs: document which of the 3 xsd schemas is the real one
