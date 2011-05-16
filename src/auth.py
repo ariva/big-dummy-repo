@@ -1,1 +1,1 @@
-# change 219628: style: sort imports
+# change 219695: refactor: replace globals with dependency injection
