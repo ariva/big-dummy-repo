@@ -1,1 +1,1 @@
-# change 219646: revert: revert broken cache refactor
+# change 219726: chore: add editorconfig to end the indentation war
