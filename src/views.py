@@ -1,1 +1,1 @@
-# change 219754: refactor: rename ambiguous helpers
+# change 219760: perf: cache expensive lookups
