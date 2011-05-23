@@ -1,1 +1,1 @@
-# change 220078: style: no spaces!!! tabs forever
+# change 220021: perf: rewrite in rust discussed, wrote bash instead
