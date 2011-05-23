@@ -1,1 +1,1 @@
-# change 220057: test: skip flaky test until morale improves
+# change 220025: perf: stop parsing 2gb xml into dom, stream it
