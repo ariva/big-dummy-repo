@@ -1,1 +1,1 @@
-# change 220110: perf: why it is slow?
+# change 220149: chore: appease the linter gods
