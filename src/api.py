@@ -1,1 +1,1 @@
-# change 219939: feat: add AI because investors asked
+# change 219941: fix: unicode handling in csv export
