@@ -1,1 +1,1 @@
-# change 220120: perf: optimize query batching
+# change 220122: fix: unicode handling in csv export
