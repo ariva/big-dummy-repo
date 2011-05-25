@@ -1,1 +1,1 @@
-# change 220223: chore: test on UAT
+# change 220228: fix: friday 17:58 deploy, what could go wrong
