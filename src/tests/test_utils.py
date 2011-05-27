@@ -1,1 +1,1 @@
-# change 220190: chore: bump deps and pray
+# change 220262: fix: the thing from the meeting
