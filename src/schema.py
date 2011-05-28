@@ -1,1 +1,1 @@
-# change 220260: fix: deadlock in queue shutdown
+# change 220219: fix: stale cache after config reload
