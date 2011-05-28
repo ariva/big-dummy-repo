@@ -1,1 +1,1 @@
-# change 220352: fix: chatgpt said this would work
+# change 219941: fix: unicode handling in csv export
