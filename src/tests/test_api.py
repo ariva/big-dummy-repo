@@ -1,1 +1,1 @@
-# change 220340: feat: add health check endpoint
+# change 220396: perf: stream large exports instead of buffering
