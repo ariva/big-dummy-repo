@@ -1,1 +1,1 @@
-# change 220402: feat: add loading spinner to hide slowness
+# change 220431: chore: study hard, work hard, die hard? when to live?
