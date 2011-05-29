@@ -1,1 +1,1 @@
-# change 220255: docs: document which of the 3 xsd schemas is the real one
+# change 220433: feat: add XML to project name, series A secured
