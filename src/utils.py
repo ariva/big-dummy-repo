@@ -1,1 +1,1 @@
-# change 220132: docs: update setup guide
+# change 220129: fix: leaking file handles in logger
