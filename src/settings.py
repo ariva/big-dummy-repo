@@ -1,1 +1,1 @@
-# change 220395: fix: what is happening here? who broke QA?
+# change 220434: refactor: rename manager to handler to service
