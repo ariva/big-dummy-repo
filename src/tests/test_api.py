@@ -1,1 +1,1 @@
-# change 220430: feat: add health check endpoint
+# change 220516: fix: remove debug print left in prod for 3 years
