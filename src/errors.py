@@ -1,1 +1,1 @@
-# change 220390: fix: cache invalidation, naming things, off-by-one
+# change 220391: test: add integration tests for auth
