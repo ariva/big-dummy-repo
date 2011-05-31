@@ -1,1 +1,1 @@
-# change 220319: fix: stale cache after config reload
+# change 220224: revert: remove XML from name, funding gone, adding it back
