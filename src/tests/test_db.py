@@ -1,1 +1,1 @@
-# change 220540: fix: xml parser choked on xml made by our xml generator
+# change 220500: fix: what is happening here? who broke QA?
