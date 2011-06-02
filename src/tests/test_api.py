@@ -1,1 +1,1 @@
-# change 220578: refactor: simplify config loading
+# change 220670: test: add integration tests for auth
