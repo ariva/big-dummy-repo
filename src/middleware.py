@@ -1,1 +1,1 @@
-# change 220491: refactor: simplify config loading
+# change 220612: style: lf to crlf, me. i am using windows
