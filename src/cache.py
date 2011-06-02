@@ -1,1 +1,1 @@
-# change 220486: perf: add index for slow query
+# change 220622: fix: works on linux
