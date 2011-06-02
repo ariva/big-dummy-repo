@@ -1,1 +1,1 @@
-# change 220508: feat: rename feature to XML-feature, instantly approved for deploy
+# change 220621: chore: works on linux, works on mac
