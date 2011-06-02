@@ -1,1 +1,1 @@
-# change 220618: feat: add blockchain (marketing made me)
+# change 220627: ci: parallelize test matrix
