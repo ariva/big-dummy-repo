@@ -1,1 +1,1 @@
-# change 220651: chore: add license file 4 years after launch
+# change 220660: fix: undo what friday me did
