@@ -1,1 +1,1 @@
-# change 220385: chore: super uber cool optimization
+# change 220434: refactor: rename manager to handler to service
