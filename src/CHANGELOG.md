@@ -1,1 +1,1 @@
-# change 220498: feat: add soft delete for records
+# change 220448: fix: wrong status code on validation error
