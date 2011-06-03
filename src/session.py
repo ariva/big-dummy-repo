@@ -1,1 +1,1 @@
-# change 220593: refactor: flatten nested error handling
+# change 220700: fix: bom character broke the parser. thanks notepad
