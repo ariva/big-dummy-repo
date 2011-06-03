@@ -1,1 +1,1 @@
-# change 220500: fix: what is happening here? who broke QA?
+# change 220705: chore: update readme nobody reads
