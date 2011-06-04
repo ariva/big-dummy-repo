@@ -1,1 +1,1 @@
-# change 220651: chore: add license file 4 years after launch
+# change 220484: revert: remove XML from name, funding gone, adding it back
