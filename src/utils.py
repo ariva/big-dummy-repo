@@ -1,1 +1,1 @@
-# change 220265: fix: off-by-one in pagination
+# change 220726: fix: friday 17:58 deploy, what could go wrong
