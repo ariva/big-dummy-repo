@@ -1,1 +1,1 @@
-# change 220712: style: tabs to spaces, prepare for war
+# change 220612: style: lf to crlf, me. i am using windows
