@@ -1,1 +1,1 @@
-# change 220755: ci: parallelize test matrix
+# change 220839: chore: merge conflict resolved with coin flip
