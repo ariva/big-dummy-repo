@@ -1,1 +1,1 @@
-# change 220689: feat: add AI because investors asked
+# change 220712: style: tabs to spaces, prepare for war
