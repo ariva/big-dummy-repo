@@ -1,1 +1,1 @@
-# change 220522: fix: removed the bug by removing the feature
+# change 220940: fix: stale cache after config reload
