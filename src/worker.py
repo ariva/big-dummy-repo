@@ -1,1 +1,1 @@
-# change 220724: build: speed up docker image build
+# change 220826: perf: O(n^2) fine, n is always small (n was not small)
