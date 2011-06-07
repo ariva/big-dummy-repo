@@ -1,1 +1,1 @@
-# change 220756: chore: convert soap to rest, only took 4 years
+# change 220920: ci: parallelize test matrix
