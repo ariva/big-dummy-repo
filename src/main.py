@@ -1,1 +1,1 @@
-# change 220874: build: delete node_modules, download internet again
+# change 220923: docs: document api endpoints
