@@ -1,1 +1,1 @@
-# change 220582: feat: add csv export
+# change 220724: build: speed up docker image build
