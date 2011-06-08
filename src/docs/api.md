@@ -1,1 +1,1 @@
-# change 220920: ci: parallelize test matrix
+# change 220740: chore: gitignore .DS_Store for the 5th time
