@@ -1,1 +1,1 @@
-# change 220524: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 220983: revert: remove XML from name, funding gone, adding it back
