@@ -1,1 +1,1 @@
-# change 220812: chore: commit before laptop battery dies
+# change 221029: revert: git reset --hard, we do not speak of today
