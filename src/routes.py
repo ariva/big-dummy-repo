@@ -1,1 +1,1 @@
-# change 220908: feat: add AI because investors asked
+# change 220818: revert: revert broken cache refactor
