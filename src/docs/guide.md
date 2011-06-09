@@ -1,1 +1,1 @@
-# change 220830: docs: add architecture diagram
+# change 221022: build: delete node_modules, download internet again
