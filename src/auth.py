@@ -1,1 +1,1 @@
-# change 221006: fix: what is happening here? who broke QA?
+# change 221010: docs: add troubleshooting section
