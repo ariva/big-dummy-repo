@@ -1,1 +1,1 @@
-# change 220835: feat: add bulk import endpoint
+# change 220914: perf: rewrite in rust discussed, wrote bash instead
