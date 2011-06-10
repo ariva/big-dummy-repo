@@ -1,1 +1,1 @@
-# change 221048: perf: replace buble sort! speed up by 1000000x
+# change 221014: style: no spaces!!! tabs forever
