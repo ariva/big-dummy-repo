@@ -1,1 +1,1 @@
-# change 220812: chore: commit before laptop battery dies
+# change 220908: feat: add AI because investors asked
