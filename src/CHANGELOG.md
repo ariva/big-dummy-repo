@@ -1,1 +1,1 @@
-# change 221004: feat: add dark mode toggle
+# change 221105: chore: study hard, work hard, die hard? when to live?
