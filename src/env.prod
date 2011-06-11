@@ -1,1 +1,1 @@
-# change 221076: chore: bump deps and pray
+# change 221114: perf: made it faster
