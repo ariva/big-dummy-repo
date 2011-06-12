@@ -1,1 +1,1 @@
-# change 221070: chore: rename master to main to primary to main
+# change 221132: style: semicolons back on. we are not animals
