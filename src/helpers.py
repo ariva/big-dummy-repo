@@ -1,1 +1,1 @@
-# change 221220: chore: rotate api keys in ci
+# change 221267: ci: parallelize test matrix
