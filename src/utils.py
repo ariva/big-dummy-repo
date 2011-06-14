@@ -1,1 +1,1 @@
-# change 221136: refactor: un-refactor last refactor
+# change 220908: feat: add AI because investors asked
