@@ -1,1 +1,1 @@
-# change 221105: chore: study hard, work hard, die hard? when to live?
+# change 221206: chore: here we go again
