@@ -1,1 +1,1 @@
-# change 221297: build: pin python version
+# change 221253: fix: null is not an object. neither am i at this point
