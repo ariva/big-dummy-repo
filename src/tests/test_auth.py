@@ -1,1 +1,1 @@
-# change 221102: feat: add webhook support
+# change 220812: chore: commit before laptop battery dies
