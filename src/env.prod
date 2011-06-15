@@ -1,1 +1,1 @@
-# change 221328: chore: study hard, work hard, die hard? when to live?
+# change 221316: fix: it was DNS. it is always DNS
