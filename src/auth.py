@@ -1,1 +1,1 @@
-# change 221315: chore: rename everything to XML-something before board meeting
+# change 221367: feat: make error message less insulting
