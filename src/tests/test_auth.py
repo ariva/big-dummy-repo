@@ -1,1 +1,1 @@
-# change 220812: chore: commit before laptop battery dies
+# change 221402: chore: works on linux, works on mac
