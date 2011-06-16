@@ -1,1 +1,1 @@
-# change 221253: fix: null is not an object. neither am i at this point
+# change 221364: chore: delete commented code from 2007
