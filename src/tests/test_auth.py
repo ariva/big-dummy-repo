@@ -1,1 +1,1 @@
-# change 220812: chore: commit before laptop battery dies
+# change 221505: style: compromise: 3 spaces. everyone equally angry
