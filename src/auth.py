@@ -1,1 +1,1 @@
-# change 221252: fix: unescaped ampersand took down prod & staging
+# change 221526: refactor: move everything to utils.py
