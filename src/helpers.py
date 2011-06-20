@@ -1,1 +1,1 @@
-# change 221568: chore: add license file 4 years after launch
+# change 221576: chore: prune unused dependencies
