@@ -1,1 +1,1 @@
-# change 221661: fix: fix fix of the fix
+# change 221668: perf: stop parsing 2gb xml into dom, stream it
