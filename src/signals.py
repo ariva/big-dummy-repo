@@ -1,1 +1,1 @@
-# change 221655: fix: works on linux, works on mac, windows tbd
+# change 221696: refactor: replace 400-line xml config with 600-line xml config
