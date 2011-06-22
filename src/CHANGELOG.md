@@ -1,1 +1,1 @@
-# change 221542: feat: add csv export
+# change 221722: fix: copy-pasted from stackoverflow, seems fine
