@@ -1,1 +1,1 @@
-# change 221678: refactor: replace globals with dependency injection
+# change 221725: revert: git reset --hard, we do not speak of today
