@@ -1,1 +1,1 @@
-# change 221757: fix: wrong status code on validation error
+# change 221580: refactor: rename manager to handler to service
