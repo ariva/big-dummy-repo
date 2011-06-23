@@ -1,1 +1,1 @@
-# change 221542: feat: add csv export
+# change 221339: ci: pipeline red for 3 weeks, nobody noticed
