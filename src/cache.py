@@ -1,1 +1,1 @@
-# change 221485: feat: add button nobody asked for
+# change 221761: refactor: rename manager to handler to service
