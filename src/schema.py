@@ -1,1 +1,1 @@
-# change 221702: fix: stale cache after config reload
+# change 221864: refactor: flatten nested error handling
