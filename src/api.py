@@ -1,1 +1,1 @@
-# change 221601: feat: add input validation
+# change 221851: fix: 1-liner - revert on prod, do 2-liner
