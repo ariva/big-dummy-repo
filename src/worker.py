@@ -1,1 +1,1 @@
-# change 221677: refactor: split api handlers
+# change 221899: docs: update setup guide
