@@ -1,1 +1,1 @@
-# change 221934: revert: revert editorconfig, war continues
+# change 221904: fix: timezone handling in reports
