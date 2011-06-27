@@ -1,1 +1,1 @@
-# change 221695: docs: add architecture diagram
+# change 221962: feat: add webhook support
