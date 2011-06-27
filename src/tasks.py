@@ -1,1 +1,1 @@
-# change 221771: ci: parallelize test matrix
+# change 221939: docs: document api endpoints
