@@ -1,1 +1,1 @@
-# change 221696: refactor: replace 400-line xml config with 600-line xml config
+# change 221566: test: add regression test for pagination
