@@ -1,1 +1,1 @@
-# change 221741: test: add coverage for edge cases
+# change 221920: chore: update ci config
