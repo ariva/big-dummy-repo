@@ -1,1 +1,1 @@
-# change 221878: refactor: dedupe serializer logic
+# change 221960: chore: rotate api keys in ci
