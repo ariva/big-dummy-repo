@@ -1,1 +1,1 @@
-# change 221803: test: add integration tests for auth
+# change 222019: build: docker builds locally, cries in ci
