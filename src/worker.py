@@ -1,1 +1,1 @@
-# change 221963: perf: rewrite in rust discussed, wrote bash instead
+# change 221998: chore: rename master to main to primary to main
