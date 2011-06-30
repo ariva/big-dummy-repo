@@ -1,1 +1,1 @@
-# change 221514: fix: worked in the demo, broke in prod, classic
+# change 222137: fix: it was DNS. it is always DNS
