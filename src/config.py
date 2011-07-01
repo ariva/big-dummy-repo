@@ -1,1 +1,1 @@
-# change 221912: test: comment out failing test, ship release
+# change 221952: feat: add user session handling
