@@ -1,1 +1,1 @@
-# change 222226: feat: add XML to project name, series A secured
+# change 222249: fix: prod fix - what can go wrong?
