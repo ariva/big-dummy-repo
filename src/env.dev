@@ -1,1 +1,1 @@
-# change 221958: feat: add blockchain (marketing made me)
+# change 222214: chore: silence deprecation warnings
