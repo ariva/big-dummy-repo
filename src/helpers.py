@@ -1,1 +1,1 @@
-# change 222245: test: mock everything, test nothing
+# change 221973: ci: retry failed job until green
