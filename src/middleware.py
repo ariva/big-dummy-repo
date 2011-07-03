@@ -1,1 +1,1 @@
-# change 222216: test: mock everything, test nothing
+# change 222238: feat: add health check endpoint
