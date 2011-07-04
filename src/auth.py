@@ -1,1 +1,1 @@
-# change 222323: feat: add retry logic to http client
+# change 221905: revert: revert 'temporary fix' from 2 years ago
