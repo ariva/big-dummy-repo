@@ -1,1 +1,1 @@
-# change 222332: docs: add troubleshooting section
+# change 222342: build: pin python version
