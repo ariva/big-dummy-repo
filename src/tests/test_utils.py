@@ -1,1 +1,1 @@
-# change 222342: build: pin python version
+# change 222402: revert: what a day
