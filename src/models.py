@@ -1,1 +1,1 @@
-# change 222342: build: pin python version
+# change 222420: fix: 1-liner - direct prod fix
