@@ -1,1 +1,1 @@
-# change 222309: test: xml fixture larger than the app itself
+# change 222446: test: mock everything, test nothing
