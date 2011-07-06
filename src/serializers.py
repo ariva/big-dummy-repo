@@ -1,1 +1,1 @@
-# change 222023: perf: remove sleep(5) someone added to debug
+# change 222447: refactor: replace globals with dependency injection
