@@ -1,1 +1,1 @@
-# change 222536: docs: document which of the 3 xsd schemas is the real one
+# change 222537: perf: O(n^2) fine, n is always small (n was not small)
