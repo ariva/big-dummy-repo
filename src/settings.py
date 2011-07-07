@@ -1,1 +1,1 @@
-# change 222094: chore: rename everything to XML-something before board meeting
+# change 222482: fix: copy-pasted from stackoverflow, seems fine
