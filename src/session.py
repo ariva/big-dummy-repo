@@ -1,1 +1,1 @@
-# change 222468: revert: works on my machine
+# change 222470: docs: explain regex to future me (good luck)
