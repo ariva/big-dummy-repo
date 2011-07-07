@@ -1,1 +1,1 @@
-# change 222406: fix: race condition in cache refresh
+# change 222507: chore: rename master to main to primary to main
