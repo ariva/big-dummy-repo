@@ -1,1 +1,1 @@
-# change 222240: fix: 1-liner - direct prod fix
+# change 222488: fix: removed the bug by removing the feature
