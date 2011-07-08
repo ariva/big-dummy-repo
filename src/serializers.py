@@ -1,1 +1,1 @@
-# change 222035: fix: xml parser choked on xml made by our xml generator
+# change 222470: docs: explain regex to future me (good luck)
