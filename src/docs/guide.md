@@ -1,1 +1,1 @@
-# change 222342: build: pin python version
+# change 222564: docs: document api endpoints
