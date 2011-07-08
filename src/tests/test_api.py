@@ -1,1 +1,1 @@
-# change 222410: fix: windows are crashing again, propose install linux.
+# change 222538: fix: typo in error message
