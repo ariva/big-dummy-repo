@@ -1,1 +1,1 @@
-# change 222241: fix: fix bug introduced by previous fix
+# change 222555: build: pin python version
