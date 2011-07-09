@@ -1,1 +1,1 @@
-# change 222586: chore: merge conflict resolved with coin flip
+# change 222405: style: crlf to lf, who is using windows?
