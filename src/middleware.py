@@ -1,1 +1,1 @@
-# change 222407: build: speed up docker image build
+# change 222591: test: comment out failing test, ship release
