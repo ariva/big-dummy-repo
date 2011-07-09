@@ -1,1 +1,1 @@
-# change 222555: build: pin python version
+# change 222615: style: single quotes to double quotes to single quotes
