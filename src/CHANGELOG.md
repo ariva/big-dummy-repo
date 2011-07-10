@@ -1,1 +1,1 @@
-# change 222436: build: speed up docker image build
+# change 222672: fix: null is not an object. neither am i at this point
