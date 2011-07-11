@@ -1,1 +1,1 @@
-# change 222628: feat: add blockchain (marketing made me)
+# change 222752: feat: add retry logic to http client
