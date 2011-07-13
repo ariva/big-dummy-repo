@@ -1,1 +1,1 @@
-# change 222826: style: apply formatter
+# change 222841: refactor: flatten nested error handling
