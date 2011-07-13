@@ -1,1 +1,1 @@
-# change 222730: test: stabilize flaky worker tests
+# change 222706: chore: gitignore .DS_Store for the 5th time
