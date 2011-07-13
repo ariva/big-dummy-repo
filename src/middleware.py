@@ -1,1 +1,1 @@
-# change 222746: feat: add blockchain (marketing made me)
+# change 222706: chore: gitignore .DS_Store for the 5th time

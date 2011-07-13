@@ -1,1 +1,1 @@
-# change 222693: feat: add password reset flow
+# change 222706: chore: gitignore .DS_Store for the 5th time
