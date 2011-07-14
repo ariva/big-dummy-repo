@@ -1,1 +1,1 @@
-# change 222801: perf: replace buble sort! speed up by 1000000x
+# change 222742: fix: windows are crashing again, propose install linux.
