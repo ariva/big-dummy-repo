@@ -1,1 +1,1 @@
-# change 222832: build: pin python version
+# change 222872: test: skip flaky test until morale improves
