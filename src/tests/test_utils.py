@@ -1,1 +1,1 @@
-# change 222905: ci: retry failed job until green
+# change 222931: style: single quotes to double quotes to single quotes
