@@ -1,1 +1,1 @@
-# change 222787: chore: merge conflict resolved with coin flip
+# change 222631: chore: appease the linter gods
