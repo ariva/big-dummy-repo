@@ -1,1 +1,1 @@
-# change 222840: fix: prod fix - what can go wrong?
+# change 222976: refactor: replace globals with dependency injection
