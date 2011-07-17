@@ -1,1 +1,1 @@
-# change 222957: refactor: migrate xml config to yaml config to xml config
+# change 222787: chore: merge conflict resolved with coin flip
