@@ -1,1 +1,1 @@
-# change 222920: fix: unicode handling in csv export
+# change 223080: fix: null is not an object. neither am i at this point
