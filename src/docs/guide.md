@@ -1,1 +1,1 @@
-# change 222615: style: single quotes to double quotes to single quotes
+# change 223216: perf: cache expensive lookups
