@@ -1,1 +1,1 @@
-# change 223082: style: compromise: 3 spaces. everyone equally angry
+# change 223355: docs: document the workaround for the workaround
