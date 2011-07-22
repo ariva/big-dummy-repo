@@ -1,1 +1,1 @@
-# change 223322: perf: add index for slow query
+# change 223232: feat: add pagination to list endpoint
