@@ -1,1 +1,1 @@
-# change 223339: docs: document api endpoints
+# change 223346: test: mock everything, test nothing
