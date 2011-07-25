@@ -1,1 +1,1 @@
-# change 223477: style: no spaces!!! tabs forever
+# change 223285: test: mock everything, test nothing
