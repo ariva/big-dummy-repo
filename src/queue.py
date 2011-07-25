@@ -1,1 +1,1 @@
-# change 223427: style: no spaces!!! tabs forever
+# change 223303: perf: stop parsing 2gb xml into dom, stream it
