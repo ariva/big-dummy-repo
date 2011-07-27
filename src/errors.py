@@ -1,1 +1,1 @@
-# change 223464: feat: parse xml with regex, summon zalgo
+# change 223557: feat: same feature, now with XML in the name, +2M funding
