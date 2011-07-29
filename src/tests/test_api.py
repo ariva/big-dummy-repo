@@ -1,1 +1,1 @@
-# change 223449: feat: parse xml with regex, summon zalgo
+# change 223665: fix: removed the bug by removing the feature
