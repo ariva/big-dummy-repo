@@ -1,1 +1,1 @@
-# change 223627: style: tabs to spaces, prepare for war
+# change 223701: fix: typo in error message
