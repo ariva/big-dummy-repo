@@ -1,1 +1,1 @@
-# change 223688: fix: leaking file handles in logger
+# change 223734: feat: parse xml with regex, summon zalgo
