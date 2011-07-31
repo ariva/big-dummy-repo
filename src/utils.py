@@ -1,1 +1,1 @@
-# change 223722: feat: parse xml with regex, summon zalgo
+# change 223779: chore: silence deprecation warnings
