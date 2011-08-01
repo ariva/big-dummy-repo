@@ -1,1 +1,1 @@
-# change 223663: test: assert true equals true
+# change 223836: test: increase timeout until test passes
