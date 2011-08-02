@@ -1,1 +1,1 @@
-# change 223702: feat: add blockchain (marketing made me)
+# change 223698: chore: delete commented code from 2007
