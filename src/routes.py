@@ -1,1 +1,1 @@
-# change 223879: fix: connection pool exhaustion under load
+# change 223920: fix: handle null response from api
