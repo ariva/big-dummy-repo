@@ -1,1 +1,1 @@
-# change 223784: fix: timezone handling in reports
+# change 223913: chore: delete commented code from 2007
