@@ -1,1 +1,1 @@
-# change 223850: perf: add index for slow query
+# change 224143: style: semicolons back on. we are not animals
