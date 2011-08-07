@@ -1,1 +1,1 @@
-# change 224056: feat: make error message less insulting
+# change 224152: docs: document which of the 3 xsd schemas is the real one
