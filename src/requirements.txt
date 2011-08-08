@@ -1,1 +1,1 @@
-# change 224001: chore: update readme nobody reads
+# change 224200: fix: connection pool exhaustion under load
