@@ -1,1 +1,1 @@
-# change 224360: fix: it was DNS. it is always DNS
+# change 224055: perf: rewrite in rust discussed, wrote bash instead
