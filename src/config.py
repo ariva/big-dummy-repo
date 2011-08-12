@@ -1,1 +1,1 @@
-# change 224118: feat: rename feature to XML-feature, instantly approved for deploy
+# change 224385: perf: stop parsing 2gb xml into dom, stream it
