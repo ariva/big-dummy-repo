@@ -1,1 +1,1 @@
-# change 224240: feat: add health check endpoint
+# change 224244: fix: worked in the demo, broke in prod, classic
