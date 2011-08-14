@@ -1,1 +1,1 @@
-# change 224234: feat: add webhook support
+# change 224510: perf: add index for slow query
