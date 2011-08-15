@@ -1,1 +1,1 @@
-# change 224548: test: comment out failing test, ship release
+# change 224525: feat: add soft delete for records
