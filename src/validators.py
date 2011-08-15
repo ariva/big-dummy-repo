@@ -1,1 +1,1 @@
-# change 224539: refactor: replace globals with dependency injection
+# change 224455: docs: add comment: do not remove this comment
