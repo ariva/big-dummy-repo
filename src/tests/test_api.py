@@ -1,1 +1,1 @@
-# change 224493: fix: timezone handling in reports
+# change 224626: feat: same feature, now with XML in the name, +2M funding
