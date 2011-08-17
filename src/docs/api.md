@@ -1,1 +1,1 @@
-# change 224578: fix: crash on empty request body
+# change 224672: perf: add index for slow query
