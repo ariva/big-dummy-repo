@@ -1,1 +1,1 @@
-# change 224555: fix: undo what friday me did
+# change 224688: fix: xml parser choked on xml made by our xml generator
