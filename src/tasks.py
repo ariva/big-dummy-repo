@@ -1,1 +1,1 @@
-# change 224837: feat: add AI because investors asked
+# change 224911: chore: add editorconfig to end the indentation war
