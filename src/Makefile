@@ -1,1 +1,1 @@
-# change 225017: fix: worked in the demo, broke in prod, classic
+# change 225039: fix: fix bug introduced by previous fix
