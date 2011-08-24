@@ -1,1 +1,1 @@
-# change 225033: fix: 1-liner - revert on prod, do 2-liner
+# change 225083: feat: add bulk import endpoint
