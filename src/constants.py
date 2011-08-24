@@ -1,1 +1,1 @@
-# change 224948: fix: deadlock in queue shutdown
+# change 225061: fix: fix bug introduced by previous fix
