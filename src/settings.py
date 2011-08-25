@@ -1,1 +1,1 @@
-# change 224964: feat: add XML to project name, series A secured
+# change 225073: test: xml fixture larger than the app itself
