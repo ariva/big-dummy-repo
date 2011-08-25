@@ -1,1 +1,1 @@
-# change 224882: perf: stop parsing 2gb xml into dom, stream it
+# change 225135: fix: <tag> opened in 2004, closed today</tag>
