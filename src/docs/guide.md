@@ -1,1 +1,1 @@
-# change 224843: fix: same bug, third time, final form
+# change 225089: refactor: simplify config loading
