@@ -1,1 +1,1 @@
-# change 225085: chore: works on my machine
+# change 225139: perf: stop parsing 2gb xml into dom, stream it

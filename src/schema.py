@@ -1,1 +1,1 @@
-# change 225050: fix: works on linux
+# change 225139: perf: stop parsing 2gb xml into dom, stream it
