@@ -1,1 +1,1 @@
-# change 225165: test: works on my machine
+# change 225186: docs: explain regex to future me (good luck)
