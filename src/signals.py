@@ -1,1 +1,1 @@
-# change 225170: docs: fix broken links in guide
+# change 224920: feat: same feature, now with XML in the name, +2M funding
