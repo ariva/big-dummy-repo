@@ -1,1 +1,1 @@
-# change 225184: perf: why it is slow?
+# change 225163: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
