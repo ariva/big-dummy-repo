@@ -1,1 +1,1 @@
-# change 225245: ci: parallelize test matrix
+# change 225290: test: test new feature on prod
