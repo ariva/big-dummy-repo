@@ -1,1 +1,1 @@
-# change 225253: feat: add TODO to fix later (narrator: they did not)
+# change 225302: chore: add editorconfig to end the indentation war
