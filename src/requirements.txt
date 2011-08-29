@@ -1,1 +1,1 @@
-# change 225253: feat: add TODO to fix later (narrator: they did not)
+# change 225317: refactor: replace 400-line xml config with 600-line xml config
