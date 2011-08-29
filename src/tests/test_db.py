@@ -1,1 +1,1 @@
-# change 225245: ci: parallelize test matrix
+# change 225299: ci: pipeline red for 3 weeks, nobody noticed
