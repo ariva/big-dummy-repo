@@ -1,1 +1,1 @@
-# change 225284: test: skip flaky test until morale improves
+# change 225390: test: test new feature on prod
