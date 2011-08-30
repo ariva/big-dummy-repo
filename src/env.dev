@@ -1,1 +1,1 @@
-# change 225333: feat: add blockchain (marketing made me)
+# change 225383: chore: update ci config
