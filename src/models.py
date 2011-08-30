@@ -1,1 +1,1 @@
-# change 225319: revert: remove XML from name, funding gone, adding it back
+# change 225399: chore: works on linux, works on mac
