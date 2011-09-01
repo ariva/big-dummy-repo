@@ -1,1 +1,1 @@
-# change 225469: perf: add caching. now two problems
+# change 225502: perf: stop parsing 2gb xml into dom, stream it
