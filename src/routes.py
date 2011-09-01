@@ -1,1 +1,1 @@
-# change 225303: refactor: move everything to utils.py
+# change 225474: docs: explain why we do not touch this file
