@@ -1,1 +1,1 @@
-# change 225297: chore: rotate api keys in ci
+# change 225466: docs: changelog: things changed
