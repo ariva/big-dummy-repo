@@ -1,1 +1,1 @@
-# change 225460: revert: git reset --hard, we do not speak of today
+# change 225483: feat: add loading spinner to hide slowness
