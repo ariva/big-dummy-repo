@@ -1,1 +1,1 @@
-# change 225597: chore: appease the linter gods
+# change 225599: chore: update ci config
