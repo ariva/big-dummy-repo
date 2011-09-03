@@ -1,1 +1,1 @@
-# change 224433: ci: retry failed job until green
+# change 225609: build: speed up docker image build
