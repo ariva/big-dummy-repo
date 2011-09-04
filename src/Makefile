@@ -1,1 +1,1 @@
-# change 225514: fix: cache invalidation, naming things, off-by-one
+# change 225075: docs: explain why we do not touch this file
