@@ -1,1 +1,1 @@
-# change 225649: test: add regression test for pagination
+# change 225471: fix: cache invalidation, naming things, off-by-one
