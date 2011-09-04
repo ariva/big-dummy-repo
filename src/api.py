@@ -1,1 +1,1 @@
-# change 225571: feat: add feature flag for feature nobody enabled
+# change 225472: docs: update setup guide
