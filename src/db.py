@@ -1,1 +1,1 @@
-# change 225501: chore: silence deprecation warnings
+# change 225624: style: 2 spaces is a standard!
