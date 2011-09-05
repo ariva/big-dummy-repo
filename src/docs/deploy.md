@@ -1,1 +1,1 @@
-# change 225536: chore: here we go again
+# change 225472: docs: update setup guide
