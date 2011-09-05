@@ -1,1 +1,1 @@
-# change 225669: revert: revert revert revert revert
+# change 225239: docs: document the workaround for the workaround
