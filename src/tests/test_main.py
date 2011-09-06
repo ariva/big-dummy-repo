@@ -1,1 +1,1 @@
-# change 225701: fix: stale cache after config reload
+# change 225712: style: single quotes to double quotes to single quotes
