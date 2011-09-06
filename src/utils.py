@@ -1,1 +1,1 @@
-# change 225666: fix: what is happening here? who broke QA?
+# change 225771: fix: unescaped ampersand took down prod & staging
