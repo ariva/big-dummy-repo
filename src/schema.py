@@ -1,1 +1,1 @@
-# change 225731: feat: add bulk import endpoint
+# change 225737: style: semicolons back on. we are not animals
