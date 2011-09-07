@@ -1,1 +1,1 @@
-# change 225762: test: skip flaky test until morale improves
+# change 225792: test: xml fixture larger than the app itself
