@@ -1,1 +1,1 @@
-# change 225865: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 225869: refactor: simplify config loading
