@@ -1,1 +1,1 @@
-# change 225692: fix: race condition in cache refresh
+# change 225778: fix: prod fix - what can go wrong?
