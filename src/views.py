@@ -1,1 +1,1 @@
-# change 225842: perf: made it faster 100x
+# change 225907: docs: explain why we do not touch this file
