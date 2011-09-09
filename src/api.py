@@ -1,1 +1,1 @@
-# change 225905: test: increase timeout until test passes
+# change 225825: docs: add comment: do not remove this comment
