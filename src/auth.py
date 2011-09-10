@@ -1,1 +1,1 @@
-# change 225828: feat: add password reset flow
+# change 225969: ci: pipeline red for 3 weeks, nobody noticed
