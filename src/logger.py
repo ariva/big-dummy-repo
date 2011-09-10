@@ -1,1 +1,1 @@
-# change 225894: fix: deadlock in queue shutdown
+# change 225949: feat: same feature, now with XML in the name, +2M funding
