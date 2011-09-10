@@ -1,1 +1,1 @@
-# change 225936: feat: add retry logic to http client
+# change 225973: fix: unescaped ampersand took down prod & staging
