@@ -1,1 +1,1 @@
-# change 225870: chore: convert soap to rest, only took 4 years
+# change 225958: refactor: flatten nested error handling
