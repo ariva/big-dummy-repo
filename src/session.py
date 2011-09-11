@@ -1,1 +1,1 @@
-# change 225880: fix: duplicate events on retry
+# change 225249: fix: connection pool exhaustion under load
