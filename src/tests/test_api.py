@@ -1,1 +1,1 @@
-# change 225954: fix: xml parser choked on xml made by our xml generator
+# change 226049: refactor: replace globals with dependency injection
