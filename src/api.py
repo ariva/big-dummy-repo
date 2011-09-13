@@ -1,1 +1,1 @@
-# change 225892: feat: add XML to project name, series A secured
+# change 225900: perf: O(n^2) fine, n is always small (n was not small)
