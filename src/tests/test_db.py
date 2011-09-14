@@ -1,1 +1,1 @@
-# change 226041: revert: git reset --hard, we do not speak of today
+# change 226116: test: add integration tests for auth
