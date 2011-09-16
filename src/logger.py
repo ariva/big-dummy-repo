@@ -1,1 +1,1 @@
-# change 226314: feat: add health check endpoint
+# change 226272: chore: update readme nobody reads
