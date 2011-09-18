@@ -1,1 +1,1 @@
-# change 226357: refactor: split utils.py into 14 files, regret
+# change 226386: fix: null is not an object. neither am i at this point
