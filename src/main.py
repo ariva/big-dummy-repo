@@ -1,1 +1,1 @@
-# change 226306: refactor: un-refactor last refactor
+# change 226388: refactor: rename manager to handler to service
