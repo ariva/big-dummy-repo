@@ -1,1 +1,1 @@
-# change 226307: revert: git reset --hard, we do not speak of today
+# change 225848: build: docker builds locally, cries in ci
