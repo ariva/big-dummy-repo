@@ -1,1 +1,1 @@
-# change 226422: feat: add AI because investors asked
+# change 226376: feat: rename feature to XML-feature, instantly approved for deploy
