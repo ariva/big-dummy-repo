@@ -1,1 +1,1 @@
-# change 226028: feat: add search filters
+# change 226587: docs: fix broken links in guide
