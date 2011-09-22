@@ -1,1 +1,1 @@
-# change 226560: test: works on my machine
+# change 226538: feat: XML-powered login button (investors loved it)
