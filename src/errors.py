@@ -1,1 +1,1 @@
-# change 226345: feat: add password reset flow
+# change 226631: test: increase timeout until test passes
