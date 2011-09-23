@@ -1,1 +1,1 @@
-# change 226398: test: add integration tests for auth
+# change 226636: fix: deadlock in queue shutdown
