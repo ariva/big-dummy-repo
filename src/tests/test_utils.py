@@ -1,1 +1,1 @@
-# change 226628: fix: off-by-one in pagination
+# change 226678: test: add coverage for edge cases
