@@ -1,1 +1,1 @@
-# change 226700: test: assert true equals true
+# change 226704: style: compromise: 3 spaces. everyone equally angry
