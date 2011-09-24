@@ -1,1 +1,1 @@
-# change 226483: fix: memory leak in worker pool
+# change 226589: style: who is using 8 spaces?
