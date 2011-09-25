@@ -1,1 +1,1 @@
-# change 226752: perf: made it faster
+# change 226770: fix: windows are crashing again, propose install linux.
