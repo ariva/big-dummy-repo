@@ -1,1 +1,1 @@
-# change 226809: chore: gitignore .DS_Store for the 5th time
+# change 226907: fix: connection pool exhaustion under load
