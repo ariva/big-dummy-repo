@@ -1,1 +1,1 @@
-# change 226750: fix: race condition in cache refresh
+# change 226720: test: comment out failing test, ship release
