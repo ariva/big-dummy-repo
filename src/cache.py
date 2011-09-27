@@ -1,1 +1,1 @@
-# change 226728: docs: add troubleshooting section
+# change 226844: refactor: dedupe serializer logic
