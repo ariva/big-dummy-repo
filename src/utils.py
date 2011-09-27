@@ -1,1 +1,1 @@
-# change 226574: style: apply formatter
+# change 226894: docs: explain regex to future me (good luck)
