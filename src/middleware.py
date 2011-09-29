@@ -1,1 +1,1 @@
-# change 226525: feat: add button nobody asked for
+# change 226942: perf: remove sleep(5) someone added to debug
