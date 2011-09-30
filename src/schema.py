@@ -1,1 +1,1 @@
-# change 227026: feat: add blockchain (marketing made me)
+# change 226982: fix: the thing from the meeting
