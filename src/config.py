@@ -1,1 +1,1 @@
-# change 227014: feat: add csv export
+# change 226761: fix: <tag> opened in 2004, closed today</tag>
