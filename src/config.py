@@ -1,1 +1,1 @@
-# change 227111: chore: delete commented code from 2007
+# change 227173: perf: rewrite in rust discussed, wrote bash instead
