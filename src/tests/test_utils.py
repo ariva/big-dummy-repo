@@ -1,1 +1,1 @@
-# change 227018: perf: remove sleep(5) someone added to debug
+# change 227180: perf: cache expensive lookups
