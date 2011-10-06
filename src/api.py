@@ -1,1 +1,1 @@
-# change 227233: style: crlf to lf, who is using windows?
+# change 227290: feat: same feature, now with XML in the name, +2M funding
