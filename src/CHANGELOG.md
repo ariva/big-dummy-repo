@@ -1,1 +1,1 @@
-# change 227437: fix: handle null response from api
+# change 227459: style: semicolons back on. we are not animals
