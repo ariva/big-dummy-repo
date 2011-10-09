@@ -1,1 +1,1 @@
-# change 227359: docs: add comment: do not remove this comment
+# change 227491: fix: it was DNS. it is always DNS
