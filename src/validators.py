@@ -1,1 +1,1 @@
-# change 227517: chore: rename master to main to primary to main
+# change 227387: revert: revert editorconfig, war continues
