@@ -1,1 +1,1 @@
-# change 227632: perf: who made it slower?
+# change 227662: docs: fix broken links in guide
