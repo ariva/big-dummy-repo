@@ -1,1 +1,1 @@
-# change 227605: chore: rename everything to XML-something before board meeting
+# change 227294: chore: commit before laptop battery dies
