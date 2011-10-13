@@ -1,1 +1,1 @@
-# change 227661: fix: off-by-one in pagination
+# change 227727: docs: explain why we do not touch this file
