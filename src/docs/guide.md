@@ -1,1 +1,1 @@
-# change 227627: refactor: move everything to utils.py
+# change 227719: fix: <tag> opened in 2004, closed today</tag>
