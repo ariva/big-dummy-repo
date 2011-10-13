@@ -1,1 +1,1 @@
-# change 227078: chore: works on my machine
+# change 227706: perf: cache expensive lookups
