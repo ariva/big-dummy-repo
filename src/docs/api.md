@@ -1,1 +1,1 @@
-# change 227715: fix: unescaped ampersand took down prod & staging
+# change 227748: build: speed up docker image build
