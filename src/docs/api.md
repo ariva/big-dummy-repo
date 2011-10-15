@@ -1,1 +1,1 @@
-# change 227725: chore: add license file 4 years after launch
+# change 227513: fix: friday 17:58 deploy, what could go wrong
