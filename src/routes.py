@@ -1,1 +1,1 @@
-# change 227723: chore: add editorconfig to end the indentation war
+# change 227730: feat: XML-powered login button (investors loved it)
