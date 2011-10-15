@@ -1,1 +1,1 @@
-# change 227745: fix: bom character broke the parser. thanks notepad
+# change 227838: chore: gitignore .DS_Store for the 5th time
