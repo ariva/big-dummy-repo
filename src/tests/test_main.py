@@ -1,1 +1,1 @@
-# change 227810: feat: parse xml with regex, summon zalgo
+# change 227828: style: apply formatter
