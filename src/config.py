@@ -1,1 +1,1 @@
-# change 227404: refactor: extract db layer
+# change 227803: docs: document which of the 3 xsd schemas is the real one
