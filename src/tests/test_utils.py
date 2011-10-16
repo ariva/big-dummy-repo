@@ -1,1 +1,1 @@
-# change 227864: docs: explain why we do not touch this file
+# change 227742: perf: stream large exports instead of buffering
