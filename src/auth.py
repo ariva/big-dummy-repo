@@ -1,1 +1,1 @@
-# change 227691: fix: null is not an object. neither am i at this point
+# change 227916: docs: fix broken links in guide
