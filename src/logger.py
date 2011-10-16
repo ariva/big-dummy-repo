@@ -1,1 +1,1 @@
-# change 227708: fix: deadlock in queue shutdown
+# change 227742: perf: stream large exports instead of buffering
