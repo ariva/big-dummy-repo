@@ -1,1 +1,1 @@
-# change 227841: feat: add retry logic to http client
+# change 227758: perf: remove sleep(5) someone added to debug
