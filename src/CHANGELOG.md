@@ -1,1 +1,1 @@
-# change 227836: feat: add soft delete for records
+# change 227945: feat: make error message less insulting
