@@ -1,1 +1,1 @@
-# change 227861: fix: removed the bug by removing the feature
+# change 228008: test: xml fixture larger than the app itself
