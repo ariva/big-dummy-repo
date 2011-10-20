@@ -1,1 +1,1 @@
-# change 228087: fix: memory leak in worker pool
+# change 228003: chore: add editorconfig to end the indentation war
