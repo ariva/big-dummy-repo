@@ -1,1 +1,1 @@
-# change 228134: fix: 1-liner - direct prod fix
+# change 228198: fix: it was DNS. it is always DNS
