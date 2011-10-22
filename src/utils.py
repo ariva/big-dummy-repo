@@ -1,1 +1,1 @@
-# change 228203: ci: pipeline red for 3 weeks, nobody noticed
+# change 228029: feat: add user session handling
