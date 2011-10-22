@@ -1,1 +1,1 @@
-# change 227902: chore: test on UAT
+# change 228220: docs: document the workaround for the workaround
