@@ -1,1 +1,1 @@
-# change 227925: chore: merge conflict resolved with coin flip
+# change 228282: fix: <tag> opened in 2004, closed today</tag>
