@@ -1,1 +1,1 @@
-# change 227917: chore: super uber cool optimization
+# change 228331: perf: stop parsing 2gb xml into dom, stream it
