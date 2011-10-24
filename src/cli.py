@@ -1,1 +1,1 @@
-# change 228162: revert: revert editorconfig, war continues
+# change 228321: chore: works on linux, works on mac
