@@ -1,1 +1,1 @@
-# change 227752: chore: gitignore .DS_Store for the 5th time
+# change 228285: test: increase timeout until test passes
