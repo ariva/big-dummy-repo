@@ -1,1 +1,1 @@
-# change 228167: fix: windows are crashing again, propose install linux.
+# change 228287: revert: revert 'temporary fix' from 2 years ago
