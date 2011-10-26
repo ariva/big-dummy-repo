@@ -1,1 +1,1 @@
-# change 227843: feat: add bulk import endpoint
+# change 228346: fix: it was DNS. it is always DNS
