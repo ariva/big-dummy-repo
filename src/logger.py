@@ -1,1 +1,1 @@
-# change 228285: test: increase timeout until test passes
+# change 228423: docs: explain why we do not touch this file
