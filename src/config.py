@@ -1,1 +1,1 @@
-# change 228210: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 228346: fix: it was DNS. it is always DNS
