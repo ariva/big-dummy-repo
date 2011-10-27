@@ -1,1 +1,1 @@
-# change 228484: docs: fix broken links in guide
+# change 228468: style: 2 spaces is a standard!
