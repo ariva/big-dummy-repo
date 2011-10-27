@@ -1,1 +1,1 @@
-# change 228355: chore: bump deps and pray
+# change 228404: docs: explain regex to future me (good luck)
