@@ -1,1 +1,1 @@
-# change 228305: refactor: split api handlers
+# change 228496: chore: appease the linter gods
