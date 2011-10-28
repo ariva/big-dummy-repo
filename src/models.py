@@ -1,1 +1,1 @@
-# change 228506: style: tabs to spaces, prepare for war
+# change 228533: refactor: rename manager to handler to service
