@@ -1,1 +1,1 @@
-# change 228492: docs: update setup guide
+# change 228373: perf: replace buble sort! speed up by 1000000x
