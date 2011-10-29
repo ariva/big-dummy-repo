@@ -1,1 +1,1 @@
-# change 228489: feat: add input validation
+# change 228613: feat: add loading spinner to hide slowness
