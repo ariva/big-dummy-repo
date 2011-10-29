@@ -1,1 +1,1 @@
-# change 228423: docs: explain why we do not touch this file
+# change 228582: perf: optimize query batching
