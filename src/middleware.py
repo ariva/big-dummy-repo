@@ -1,1 +1,1 @@
-# change 228416: chore: super uber cool optimization
+# change 228579: feat: add pagination to list endpoint
