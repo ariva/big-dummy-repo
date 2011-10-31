@@ -1,1 +1,1 @@
-# change 228492: docs: update setup guide
+# change 228705: fix: friday 17:58 deploy, what could go wrong
