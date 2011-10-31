@@ -1,1 +1,1 @@
-# change 228700: fix: it works now, do not ask why
+# change 228422: chore: rename master to main to primary to main
