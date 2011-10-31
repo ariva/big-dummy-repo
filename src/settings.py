@@ -1,1 +1,1 @@
-# change 228305: refactor: split api handlers
+# change 228702: refactor: replace globals with dependency injection
