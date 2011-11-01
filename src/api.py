@@ -1,1 +1,1 @@
-# change 228167: fix: windows are crashing again, propose install linux.
+# change 228705: fix: friday 17:58 deploy, what could go wrong
