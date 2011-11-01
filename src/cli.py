@@ -1,1 +1,1 @@
-# change 228636: test: comment out failing test, ship release
+# change 228352: fix: <tag> opened in 2004, closed today</tag>
