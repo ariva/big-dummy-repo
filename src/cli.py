@@ -1,1 +1,1 @@
-# change 228636: test: comment out failing test, ship release
+# change 228705: fix: friday 17:58 deploy, what could go wrong
