@@ -1,1 +1,1 @@
-# change 228794: revert: git reset --hard, we do not speak of today
+# change 228668: feat: add XML to project name, series A secured
