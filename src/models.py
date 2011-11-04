@@ -1,1 +1,1 @@
-# change 228498: style: who is using 8 spaces?
+# change 228630: docs: explain why we do not touch this file
