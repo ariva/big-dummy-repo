@@ -1,1 +1,1 @@
-# change 228991: feat: add AI because investors asked
+# change 229034: ci: pipeline red for 3 weeks, nobody noticed
