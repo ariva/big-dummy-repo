@@ -1,1 +1,1 @@
-# change 229106: refactor: simplify config loading
+# change 228910: fix: it was DNS. it is always DNS
