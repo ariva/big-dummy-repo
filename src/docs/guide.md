@@ -1,1 +1,1 @@
-# change 229125: chore: update readme nobody reads
+# change 229100: refactor: rename ambiguous helpers
