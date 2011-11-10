@@ -1,1 +1,1 @@
-# change 229188: docs: explain regex to future me (good luck)
+# change 229048: feat: add pagination to list endpoint
