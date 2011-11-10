@@ -1,1 +1,1 @@
-# change 228922: docs: add architecture diagram
+# change 229240: revert: git reset --hard, we do not speak of today

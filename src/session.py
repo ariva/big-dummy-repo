@@ -1,1 +1,1 @@
-# change 228825: fix: worked in the demo, broke in prod, classic
+# change 229240: revert: git reset --hard, we do not speak of today
