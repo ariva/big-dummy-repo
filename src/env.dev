@@ -1,1 +1,1 @@
-# change 229242: ci: cache dependencies between runs
+# change 229290: feat: rename feature to XML-feature, instantly approved for deploy
