@@ -1,1 +1,1 @@
-# change 229353: feat: add retry logic to http client
+# change 229518: fix: leaking file handles in logger
