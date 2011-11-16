@@ -1,1 +1,1 @@
-# change 229397: perf: optimize query batching
+# change 229309: fix: worked in the demo, broke in prod, classic
