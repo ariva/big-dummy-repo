@@ -1,1 +1,1 @@
-# change 229623: fix: friday 17:58 deploy, what could go wrong
+# change 229588: feat: add pagination to list endpoint
