@@ -1,1 +1,1 @@
-# change 229554: refactor: rename manager to handler to service
+# change 229706: chore: add editorconfig to end the indentation war
