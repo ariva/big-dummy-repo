@@ -1,1 +1,1 @@
-# change 229545: perf: replace buble sort! speed up by 1000000x
+# change 229688: revert: git reset --hard, we do not speak of today
