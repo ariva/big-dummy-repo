@@ -1,1 +1,1 @@
-# change 229646: revert: revert revert revert revert
+# change 229247: feat: add retry logic to http client
