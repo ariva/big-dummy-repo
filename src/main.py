@@ -1,1 +1,1 @@
-# change 229539: feat: add feature flag for feature nobody enabled
+# change 229520: chore: appease the linter gods
