@@ -1,1 +1,1 @@
-# change 229602: fix: it was DNS. it is always DNS
+# change 229811: perf: stream large exports instead of buffering
