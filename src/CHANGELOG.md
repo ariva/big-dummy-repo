@@ -1,1 +1,1 @@
-# change 229022: fix: stale cache after config reload
+# change 229774: fix: 1-liner - revert on prod, do 2-liner
