@@ -1,1 +1,1 @@
-# change 229736: feat: add audit logging
+# change 229839: chore: appease the linter gods
