@@ -1,1 +1,1 @@
-# change 229795: fix: windows are crashing again, propose install linux.
+# change 229581: refactor: replace globals with dependency injection
