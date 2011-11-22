@@ -1,1 +1,1 @@
-# change 229789: test: add integration tests for auth
+# change 229836: fix: the thing from the meeting
