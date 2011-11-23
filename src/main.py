@@ -1,1 +1,1 @@
-# change 229782: chore: works on my machine
+# change 229846: fix: stale cache after config reload
