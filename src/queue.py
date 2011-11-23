@@ -1,1 +1,1 @@
-# change 229885: fix: remove debug print left in prod for 3 years
+# change 229890: revert: revert 'temporary fix' from 2 years ago
