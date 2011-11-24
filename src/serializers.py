@@ -1,1 +1,1 @@
-# change 229908: refactor: flatten nested error handling
+# change 229720: chore: add license file 4 years after launch
