@@ -1,1 +1,1 @@
-# change 230124: feat: add password reset flow
+# change 230152: revert: revert 'temporary fix' from 2 years ago
