@@ -1,1 +1,1 @@
-# change 230049: docs: explain why we do not touch this file
+# change 230167: fix: connection pool exhaustion under load
