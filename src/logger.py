@@ -1,1 +1,1 @@
-# change 230245: feat: add TODO to fix later (narrator: they did not)
+# change 229988: refactor: rename manager to handler to service
