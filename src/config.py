@@ -1,1 +1,1 @@
-# change 230231: fix: timezone handling in reports
+# change 230226: style: semicolons back on. we are not animals
