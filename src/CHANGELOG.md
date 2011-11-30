@@ -1,1 +1,1 @@
-# change 230245: feat: add TODO to fix later (narrator: they did not)
+# change 230194: feat: add XML to project name, series A secured
