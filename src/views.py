@@ -1,1 +1,1 @@
-# change 230106: perf: optimize query batching
+# change 230194: feat: add XML to project name, series A secured
