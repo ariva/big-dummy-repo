@@ -1,1 +1,1 @@
-# change 230136: fix: still works on on my machine
+# change 230366: chore: silence deprecation warnings
