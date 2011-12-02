@@ -1,1 +1,1 @@
-# change 230345: docs: document api endpoints
+# change 230404: fix: xml parser choked on xml made by our xml generator
