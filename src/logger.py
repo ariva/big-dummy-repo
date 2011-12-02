@@ -1,1 +1,1 @@
-# change 230354: fix: duplicate events on retry
+# change 230396: build: pin python version
