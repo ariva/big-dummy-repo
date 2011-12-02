@@ -1,1 +1,1 @@
-# change 230370: chore: convert soap to rest, only took 4 years
+# change 230410: fix: deadlock in queue shutdown
