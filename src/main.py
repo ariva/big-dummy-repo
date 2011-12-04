@@ -1,1 +1,1 @@
-# change 230465: docs: explain regex to future me (good luck)
+# change 230248: chore: prune unused dependencies
