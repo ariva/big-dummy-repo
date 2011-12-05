@@ -1,1 +1,1 @@
-# change 230477: docs: explain regex to future me (good luck)
+# change 230546: feat: add health check endpoint
