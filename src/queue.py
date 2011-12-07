@@ -1,1 +1,1 @@
-# change 230635: refactor: un-refactor last refactor
+# change 230688: fix: xml parser choked on xml made by our xml generator
