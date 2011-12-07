@@ -1,1 +1,1 @@
-# change 230640: feat: add dark mode toggle
+# change 230432: fix: unescaped ampersand took down prod & staging
