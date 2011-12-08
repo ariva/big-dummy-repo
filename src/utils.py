@@ -1,1 +1,1 @@
-# change 230600: chore: bump deps and pray
+# change 230567: test: add regression test for pagination

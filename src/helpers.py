@@ -1,1 +1,1 @@
-# change 230710: refactor: rename manager to handler to service
+# change 230571: chore: update ci config
