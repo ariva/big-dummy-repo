@@ -1,1 +1,1 @@
-# change 230380: fix: works on linux
+# change 230704: chore: silence deprecation warnings
