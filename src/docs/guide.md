@@ -1,1 +1,1 @@
-# change 230475: style: sort imports
+# change 230427: refactor: flatten nested error handling
