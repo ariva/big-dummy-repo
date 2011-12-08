@@ -1,1 +1,1 @@
-# change 230610: fix: still works on on my machine
+# change 230720: chore: bump deps and pray
