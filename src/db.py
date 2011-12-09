@@ -1,1 +1,1 @@
-# change 230729: fix: timezone handling in reports
+# change 230719: ci: pipeline red for 3 weeks, nobody noticed
