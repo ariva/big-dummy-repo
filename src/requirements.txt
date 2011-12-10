@@ -1,1 +1,1 @@
-# change 230687: feat: add search filters
+# change 230818: chore: delete commented code from 2007
