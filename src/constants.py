@@ -1,1 +1,1 @@
-# change 230714: feat: add input validation
+# change 230830: fix: unicode handling in csv export
