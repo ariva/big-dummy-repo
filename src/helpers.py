@@ -1,1 +1,1 @@
-# change 230589: style: tabs to spaces, prepare for war
+# change 230821: ci: retry failed job until green
