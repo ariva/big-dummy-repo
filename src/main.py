@@ -1,1 +1,1 @@
-# change 230575: build: delete node_modules, download internet again
+# change 230772: fix: off-by-one in pagination
