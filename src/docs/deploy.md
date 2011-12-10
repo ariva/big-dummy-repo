@@ -1,1 +1,1 @@
-# change 230700: fix: off-by-one in pagination
+# change 230777: fix: 1-liner - revert on prod, do 2-liner
