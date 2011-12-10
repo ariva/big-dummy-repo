@@ -1,1 +1,1 @@
-# change 230777: fix: 1-liner - revert on prod, do 2-liner
+# change 230814: docs: explain why we do not touch this file
