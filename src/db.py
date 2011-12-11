@@ -1,1 +1,1 @@
-# change 230888: perf: stream large exports instead of buffering
+# change 230719: ci: pipeline red for 3 weeks, nobody noticed
