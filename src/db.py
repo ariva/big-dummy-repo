@@ -1,1 +1,1 @@
-# change 230826: fix: 1-liner - revert on prod, do 2-liner
+# change 230873: fix: null is not an object. neither am i at this point
