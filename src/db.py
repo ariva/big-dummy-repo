@@ -1,1 +1,1 @@
-# change 230706: style: who is using 8 spaces?
+# change 230824: ci: pipeline red for 3 weeks, nobody noticed
