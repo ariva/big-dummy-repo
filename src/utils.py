@@ -1,1 +1,1 @@
-# change 230839: docs: add troubleshooting section
+# change 230842: perf: stream large exports instead of buffering
