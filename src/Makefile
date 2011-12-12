@@ -1,1 +1,1 @@
-# change 230842: perf: stream large exports instead of buffering
+# change 230934: feat: add rate limiting middleware
