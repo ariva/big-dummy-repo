@@ -1,1 +1,1 @@
-# change 230622: refactor: extract db layer
+# change 230958: refactor: move everything to utils.py
