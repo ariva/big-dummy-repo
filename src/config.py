@@ -1,1 +1,1 @@
-# change 230687: feat: add search filters
+# change 230719: ci: pipeline red for 3 weeks, nobody noticed
