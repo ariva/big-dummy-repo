@@ -1,1 +1,1 @@
-# change 230567: test: add regression test for pagination
+# change 231005: feat: add loading spinner to hide slowness
