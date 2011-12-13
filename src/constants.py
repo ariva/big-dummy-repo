@@ -1,1 +1,1 @@
-# change 230714: feat: add input validation
+# change 230985: build: docker builds locally, cries in ci
