@@ -1,1 +1,1 @@
-# change 230909: style: compromise: 3 spaces. everyone equally angry
+# change 230929: test: add integration tests for auth
