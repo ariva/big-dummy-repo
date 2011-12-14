@@ -1,1 +1,1 @@
-# change 231025: fix: cache invalidation, naming things, off-by-one
+# change 231037: feat: add soft delete for records
