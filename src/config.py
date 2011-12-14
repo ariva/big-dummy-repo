@@ -1,1 +1,1 @@
-# change 230659: test: skip flaky test until morale improves
+# change 230929: test: add integration tests for auth
