@@ -1,1 +1,1 @@
-# change 230885: fix: off-by-one in pagination
+# change 231112: fix: undo what friday me did

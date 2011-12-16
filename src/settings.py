@@ -1,1 +1,1 @@
-# change 230881: feat: add audit logging
+# change 231031: chore: gitignore .DS_Store for the 5th time
