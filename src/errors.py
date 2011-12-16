@@ -1,1 +1,1 @@
-# change 231113: chore: committing to save my work before vacation
+# change 230719: ci: pipeline red for 3 weeks, nobody noticed
