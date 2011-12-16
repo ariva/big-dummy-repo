@@ -1,1 +1,1 @@
-# change 230846: fix: the thing from the meeting
+# change 231116: test: mock everything, test nothing
