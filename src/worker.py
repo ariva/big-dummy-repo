@@ -1,1 +1,1 @@
-# change 230984: fix: windows are crashing again, propose install linux.
+# change 231136: fix: crash on empty request body
