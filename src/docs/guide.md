@@ -1,1 +1,1 @@
-# change 230719: ci: pipeline red for 3 weeks, nobody noticed
+# change 231112: fix: undo what friday me did
