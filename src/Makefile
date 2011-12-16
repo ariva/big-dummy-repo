@@ -1,1 +1,1 @@
-# change 231029: fix: unicode handling in csv export
+# change 231132: chore: silence deprecation warnings
