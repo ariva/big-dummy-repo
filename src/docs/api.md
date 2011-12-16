@@ -1,1 +1,1 @@
-# change 230912: test: skip flaky test until morale improves
+# change 231167: fix: cache invalidation, naming things, off-by-one
