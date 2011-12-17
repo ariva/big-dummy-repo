@@ -1,1 +1,1 @@
-# change 231034: fix: off-by-one in pagination
+# change 231076: style: apply formatter
