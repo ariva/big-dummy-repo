@@ -1,1 +1,1 @@
-# change 231112: fix: undo what friday me did
+# change 231124: perf: replace buble sort! speed up by 1000000x
