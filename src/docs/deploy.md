@@ -1,1 +1,1 @@
-# change 231116: test: mock everything, test nothing
+# change 231097: build: docker builds locally, cries in ci
