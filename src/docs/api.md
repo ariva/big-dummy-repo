@@ -1,1 +1,1 @@
-# change 231174: revert: remove XML from name, funding gone, adding it back
+# change 231072: docs: update setup guide
