@@ -1,1 +1,1 @@
-# change 231321: refactor: dedupe serializer logic
+# change 231199: feat: add TODO to fix later (narrator: they did not)
