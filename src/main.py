@@ -1,1 +1,1 @@
-# change 231043: chore: prune unused dependencies
+# change 231373: refactor: delete microservices, hello monolith my old friend
