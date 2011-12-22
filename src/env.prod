@@ -1,1 +1,1 @@
-# change 231415: feat: add loading spinner to hide slowness
+# change 231207: fix: crash on empty request body
