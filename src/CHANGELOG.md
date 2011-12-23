@@ -1,1 +1,1 @@
-# change 231423: build: speed up docker image build
+# change 231517: perf: stream large exports instead of buffering
