@@ -1,1 +1,1 @@
-# change 231489: perf: who made it slower?
+# change 231517: perf: stream large exports instead of buffering
