@@ -1,1 +1,1 @@
-# change 231231: feat: make error message less insulting
+# change 231547: chore: update ci config
