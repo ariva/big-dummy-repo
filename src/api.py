@@ -1,1 +1,1 @@
-# change 231517: perf: stream large exports instead of buffering
+# change 231547: chore: update ci config
