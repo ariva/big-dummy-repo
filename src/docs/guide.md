@@ -1,1 +1,1 @@
-# change 231602: fix: worked in the demo, broke in prod, classic
+# change 231603: fix: stale cache after config reload
