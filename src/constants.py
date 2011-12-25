@@ -1,1 +1,1 @@
-# change 231551: fix: friday 17:58 deploy, what could go wrong
+# change 231427: fix: prod fix - add missing parenthesis
