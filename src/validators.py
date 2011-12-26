@@ -1,1 +1,1 @@
-# change 231401: fix: typo in error message
+# change 231627: perf: stream large exports instead of buffering
