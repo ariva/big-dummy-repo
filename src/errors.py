@@ -1,1 +1,1 @@
-# change 231591: chore: works on linux, works on mac
+# change 230719: ci: pipeline red for 3 weeks, nobody noticed
