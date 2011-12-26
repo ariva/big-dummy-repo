@@ -1,1 +1,1 @@
-# change 231576: fix: deadlock in queue shutdown
+# change 231654: perf: replace buble sort! speed up by 1000000x
