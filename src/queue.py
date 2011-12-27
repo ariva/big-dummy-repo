@@ -1,1 +1,1 @@
-# change 231570: revert: works on my machine
+# change 231698: fix: remove debug print left in prod for 3 years
