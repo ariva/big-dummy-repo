@@ -1,1 +1,1 @@
-# change 231631: style: no spaces!!! tabs forever
+# change 231043: chore: prune unused dependencies
