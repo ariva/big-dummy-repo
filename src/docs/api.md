@@ -1,1 +1,1 @@
-# change 231427: fix: prod fix - add missing parenthesis
+# change 231705: fix: fix bug introduced by previous fix
