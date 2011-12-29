@@ -1,1 +1,1 @@
-# change 231780: docs: document api endpoints
+# change 231692: fix: typo in error message
