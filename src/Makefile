@@ -1,1 +1,1 @@
-# change 231773: fix: works on linux, works on mac, windows tbd
+# change 231207: fix: crash on empty request body
