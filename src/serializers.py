@@ -1,1 +1,1 @@
-# change 231896: feat: add feature flag for feature nobody enabled
+# change 231932: chore: bump dependencies
