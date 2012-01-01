@@ -1,1 +1,1 @@
-# change 231756: docs: add architecture diagram
+# change 231981: perf: stream large exports instead of buffering
