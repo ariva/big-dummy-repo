@@ -1,1 +1,1 @@
-# change 231875: fix: off-by-one in pagination
+# change 232022: refactor: simplify config loading
