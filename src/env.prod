@@ -1,1 +1,1 @@
-# change 232051: refactor: simplify config loading
+# change 232055: perf: made it faster 100x
