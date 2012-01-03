@@ -1,1 +1,1 @@
-# change 231653: docs: changelog: things changed
+# change 232025: ci: retry failed job until green
