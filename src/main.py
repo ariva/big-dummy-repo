@@ -1,1 +1,1 @@
-# change 232100: feat: add dark mode toggle
+# change 232122: test: skip flaky test until morale improves
