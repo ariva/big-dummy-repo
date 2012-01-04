@@ -1,1 +1,1 @@
-# change 232126: ci: cache dependencies between runs
+# change 232131: fix: cache invalidation, naming things, off-by-one
