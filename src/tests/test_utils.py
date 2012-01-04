@@ -1,1 +1,1 @@
-# change 232023: fix: memory leak in worker pool
+# change 232112: feat: commit all
