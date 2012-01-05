@@ -1,1 +1,1 @@
-# change 232004: feat: add health check endpoint
+# change 232171: style: 2 spaces is a standard!
