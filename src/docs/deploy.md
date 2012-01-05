@@ -1,1 +1,1 @@
-# change 232187: style: crlf to lf, who is using windows?
+# change 232106: feat: add soft delete for records
