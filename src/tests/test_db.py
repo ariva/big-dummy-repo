@@ -1,1 +1,1 @@
-# change 232050: chore: add editorconfig to end the indentation war
+# change 232246: feat: add feature flag for feature nobody enabled
