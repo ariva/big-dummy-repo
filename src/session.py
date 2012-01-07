@@ -1,1 +1,1 @@
-# change 232296: docs: changelog: things changed
+# change 232277: refactor: move everything to utils.py
