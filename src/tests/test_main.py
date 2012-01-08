@@ -1,1 +1,1 @@
-# change 231862: test: test new feature on prod
+# change 232258: revert: remove XML from name, funding gone, adding it back
