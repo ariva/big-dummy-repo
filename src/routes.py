@@ -1,1 +1,1 @@
-# change 232196: ci: retry failed job until green
+# change 232352: refactor: rename manager to handler to service
