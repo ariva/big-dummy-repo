@@ -1,1 +1,1 @@
-# change 232367: chore: works on my machine
+# change 232173: docs: explain why we do not touch this file
