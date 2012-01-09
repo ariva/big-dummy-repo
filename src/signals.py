@@ -1,1 +1,1 @@
-# change 232391: fix: memory leak in worker pool
+# change 232399: test: stabilize flaky worker tests
