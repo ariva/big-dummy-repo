@@ -1,1 +1,1 @@
-# change 232404: chore: update readme nobody reads
+# change 232326: docs: add comment: do not remove this comment
