@@ -1,1 +1,1 @@
-# change 232412: fix: remove debug print left in prod for 3 years
+# change 232440: refactor: flatten nested error handling
