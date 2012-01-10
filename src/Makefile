@@ -1,1 +1,1 @@
-# change 232196: ci: retry failed job until green
+# change 232437: fix: 1-liner - revert on prod, do 2-liner
