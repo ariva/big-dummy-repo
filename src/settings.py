@@ -1,1 +1,1 @@
-# change 232422: build: speed up docker image build
+# change 232342: feat: parse xml with regex, summon zalgo
