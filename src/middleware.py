@@ -1,1 +1,1 @@
-# change 232475: fix: cache invalidation, naming things, off-by-one
+# change 232477: test: comment out failing test, ship release
