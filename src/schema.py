@@ -1,1 +1,1 @@
-# change 232483: feat: add bulk import endpoint
+# change 232495: fix: prod fix - what can go wrong?

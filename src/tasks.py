@@ -1,1 +1,1 @@
-# change 232505: feat: add soft delete for records
+# change 232301: feat: add user session handling
