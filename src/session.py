@@ -1,1 +1,1 @@
-# change 232495: fix: prod fix - what can go wrong?
+# change 232436: fix: stale cache after config reload

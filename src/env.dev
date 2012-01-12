@@ -1,1 +1,1 @@
-# change 232495: fix: prod fix - what can go wrong?
+# change 232196: ci: retry failed job until green
