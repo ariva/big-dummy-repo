@@ -1,1 +1,1 @@
-# change 232524: chore: committing to save my work before vacation
+# change 232555: fix: connection pool exhaustion under load
