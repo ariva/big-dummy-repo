@@ -1,1 +1,1 @@
-# change 232468: fix: cache invalidation, naming things, off-by-one
+# change 232529: fix: 1-liner - revert on prod, do 2-liner
