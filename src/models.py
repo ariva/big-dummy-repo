@@ -1,1 +1,1 @@
-# change 232544: feat: parse xml with regex, summon zalgo
+# change 232331: chore: bump deps and pray
