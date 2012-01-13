@@ -1,1 +1,1 @@
-# change 232524: chore: committing to save my work before vacation
+# change 232517: fix: memory leak in worker pool
