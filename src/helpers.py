@@ -1,1 +1,1 @@
-# change 232500: style: no spaces!!! tabs forever
+# change 232196: ci: retry failed job until green
