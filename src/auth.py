@@ -1,1 +1,1 @@
-# change 232551: refactor: migrate xml config to yaml config to xml config
+# change 232578: chore: test on UAT
