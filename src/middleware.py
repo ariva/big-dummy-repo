@@ -1,1 +1,1 @@
-# change 232537: feat: add AI because investors asked
+# change 232495: fix: prod fix - what can go wrong?
