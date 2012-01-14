@@ -1,1 +1,1 @@
-# change 232368: feat: add csv export
+# change 232378: fix: xml parser choked on xml made by our xml generator
