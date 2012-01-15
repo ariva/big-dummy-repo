@@ -1,1 +1,1 @@
-# change 232650: feat: add blockchain (marketing made me)
+# change 232410: docs: fix broken links in guide
