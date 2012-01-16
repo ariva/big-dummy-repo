@@ -1,1 +1,1 @@
-# change 232589: feat: add feature flag for feature nobody enabled
+# change 232773: fix: leaking file handles in logger
