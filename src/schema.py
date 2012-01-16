@@ -1,1 +1,1 @@
-# change 232678: chore: silence deprecation warnings
+# change 232771: fix: memory leak in worker pool
