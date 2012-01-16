@@ -1,1 +1,1 @@
-# change 232776: chore: silence deprecation warnings
+# change 232794: fix: works on linux
