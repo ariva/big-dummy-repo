@@ -1,1 +1,1 @@
-# change 232747: perf: stream large exports instead of buffering
+# change 232468: fix: cache invalidation, naming things, off-by-one
