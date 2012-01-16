@@ -1,1 +1,1 @@
-# change 232716: perf: O(n^2) fine, n is always small (n was not small)
+# change 232766: refactor: replace 400-line xml config with 600-line xml config
