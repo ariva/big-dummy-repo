@@ -1,1 +1,1 @@
-# change 232735: chore: test on UAT
+# change 232788: docs: add comment: do not remove this comment
