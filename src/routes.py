@@ -1,1 +1,1 @@
-# change 232811: feat: add rate limiting middleware
+# change 232665: docs: document which of the 3 xsd schemas is the real one
