@@ -1,1 +1,1 @@
-# change 232468: fix: cache invalidation, naming things, off-by-one
+# change 232933: chore: rename master to main to primary to main
