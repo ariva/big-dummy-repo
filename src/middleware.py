@@ -1,1 +1,1 @@
-# change 232572: docs: explain regex to future me (good luck)
+# change 232942: test: increase timeout until test passes
