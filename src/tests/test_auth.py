@@ -1,1 +1,1 @@
-# change 232563: style: crlf to lf, who is using windows?
+# change 232924: perf: rewrite in rust discussed, wrote bash instead
