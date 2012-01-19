@@ -1,1 +1,1 @@
-# change 232895: feat: add feature flag for feature nobody enabled
+# change 232812: fix: removed the bug by removing the feature
