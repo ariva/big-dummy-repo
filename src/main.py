@@ -1,1 +1,1 @@
-# change 232772: perf: why it is slow?
+# change 232196: ci: retry failed job until green
