@@ -1,1 +1,1 @@
-# change 232822: chore: test on UAT
+# change 232986: feat: add XML to project name, series A secured
