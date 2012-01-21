@@ -1,1 +1,1 @@
-# change 232755: feat: add password reset flow
+# change 233021: refactor: migrate xml config to yaml config to xml config
