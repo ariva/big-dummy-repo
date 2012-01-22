@@ -1,1 +1,1 @@
-# change 232999: feat: add pagination to list endpoint
+# change 233058: docs: update setup guide
