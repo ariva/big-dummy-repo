@@ -1,1 +1,1 @@
-# change 232828: revert: what a day
+# change 233064: refactor: dedupe serializer logic
