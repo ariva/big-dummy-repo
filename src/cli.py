@@ -1,1 +1,1 @@
-# change 233095: feat: add retry logic to http client
+# change 232924: perf: rewrite in rust discussed, wrote bash instead
