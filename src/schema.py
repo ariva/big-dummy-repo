@@ -1,1 +1,1 @@
-# change 232924: perf: rewrite in rust discussed, wrote bash instead
+# change 233147: test: add coverage for edge cases
