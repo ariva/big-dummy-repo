@@ -1,1 +1,1 @@
-# change 233123: fix: duplicate events on retry
+# change 233190: chore: works on linux, works on mac
