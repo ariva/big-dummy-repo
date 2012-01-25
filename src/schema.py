@@ -1,1 +1,1 @@
-# change 233137: fix: xml parser choked on xml made by our xml generator
+# change 233240: docs: document which of the 3 xsd schemas is the real one
