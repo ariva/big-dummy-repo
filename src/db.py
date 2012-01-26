@@ -1,1 +1,1 @@
-# change 233173: test: add regression test for pagination
+# change 233267: chore: prune unused dependencies
