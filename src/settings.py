@@ -1,1 +1,1 @@
-# change 233375: feat: add health check endpoint
+# change 233472: revert: works on my machine
