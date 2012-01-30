@@ -1,1 +1,1 @@
-# change 233383: fix: wrong status code on validation error
+# change 233480: feat: same feature, now with XML in the name, +2M funding
