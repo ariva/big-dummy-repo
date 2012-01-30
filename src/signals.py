@@ -1,1 +1,1 @@
-# change 233326: refactor: split api handlers
+# change 233479: test: increase timeout until test passes
