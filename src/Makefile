@@ -1,1 +1,1 @@
-# change 233440: test: skip flaky test until morale improves
+# change 233476: docs: explain regex to future me (good luck)
