@@ -1,1 +1,1 @@
-# change 233439: docs: add troubleshooting section
+# change 233628: chore: merge conflict resolved with coin flip
