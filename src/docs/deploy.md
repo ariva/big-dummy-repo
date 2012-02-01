@@ -1,1 +1,1 @@
-# change 233568: test: comment out failing test, ship release
+# change 233479: test: increase timeout until test passes
