@@ -1,1 +1,1 @@
-# change 233680: fix: leaking file handles in logger
+# change 233700: fix: 1-liner - direct prod fix
