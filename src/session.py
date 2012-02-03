@@ -1,1 +1,1 @@
-# change 233273: chore: add editorconfig to end the indentation war
+# change 233710: chore: gitignore .DS_Store for the 5th time
