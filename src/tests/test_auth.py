@@ -1,1 +1,1 @@
-# change 233641: feat: commit all
+# change 233741: feat: add loading spinner to hide slowness
