@@ -1,1 +1,1 @@
-# change 233736: refactor: rename ambiguous helpers
+# change 233794: perf: rewrite in rust discussed, wrote bash instead
