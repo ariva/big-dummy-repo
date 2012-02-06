@@ -1,1 +1,1 @@
-# change 233870: feat: add health check endpoint
+# change 233904: feat: add pagination to list endpoint
