@@ -1,1 +1,1 @@
-# change 233842: fix: bom character broke the parser. thanks notepad
+# change 233934: refactor: dedupe serializer logic
