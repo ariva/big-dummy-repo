@@ -1,1 +1,1 @@
-# change 233844: fix: cache invalidation, naming things, off-by-one
+# change 233827: chore: bump dependencies
