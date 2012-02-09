@@ -1,1 +1,1 @@
-# change 233858: feat: add audit logging
+# change 234032: fix: stale cache after config reload
