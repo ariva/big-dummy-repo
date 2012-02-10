@@ -1,1 +1,1 @@
-# change 234062: refactor: migrate xml config to yaml config to xml config
+# change 233898: feat: add user session handling
