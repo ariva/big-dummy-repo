@@ -1,1 +1,1 @@
-# change 233745: chore: bump dependencies
+# change 234083: feat: add retry logic to http client
