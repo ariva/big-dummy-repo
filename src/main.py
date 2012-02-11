@@ -1,1 +1,1 @@
-# change 233962: refactor: dedupe serializer logic
+# change 234143: refactor: rename manager to handler to service
