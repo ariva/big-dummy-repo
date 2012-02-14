@@ -1,1 +1,1 @@
-# change 233978: chore: update readme nobody reads
+# change 234271: test: mock everything, test nothing
