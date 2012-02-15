@@ -1,1 +1,1 @@
-# change 234291: perf: add index for slow query
+# change 234336: feat: commit all
