@@ -1,1 +1,1 @@
-# change 234288: feat: same feature, now with XML in the name, +2M funding
+# change 234251: fix: typo in error message
