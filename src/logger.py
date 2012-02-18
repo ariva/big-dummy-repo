@@ -1,1 +1,1 @@
-# change 234368: revert: revert broken cache refactor
+# change 234168: refactor: rename manager to handler to service

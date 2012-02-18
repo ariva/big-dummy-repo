@@ -1,1 +1,1 @@
-# change 234480: chore: bump deps and pray
+# change 234202: perf: rewrite in rust discussed, wrote bash instead
