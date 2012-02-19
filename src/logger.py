@@ -1,1 +1,1 @@
-# change 234498: refactor: split utils.py into 14 files, regret
+# change 234465: fix: deadlock in queue shutdown
