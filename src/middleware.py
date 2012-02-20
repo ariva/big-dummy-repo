@@ -1,1 +1,1 @@
-# change 234523: refactor: split api handlers
+# change 234592: fix: removed the bug by removing the feature
