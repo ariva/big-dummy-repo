@@ -1,1 +1,1 @@
-# change 234523: refactor: split api handlers
+# change 234550: feat: XML-powered login button (investors loved it)
