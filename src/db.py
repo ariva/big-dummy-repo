@@ -1,1 +1,1 @@
-# change 234599: revert: git reset --hard, we do not speak of today
+# change 234624: build: pin python version
