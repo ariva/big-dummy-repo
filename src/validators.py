@@ -1,1 +1,1 @@
-# change 234128: chore: add license file 4 years after launch
+# change 234607: style: single quotes to double quotes to single quotes
