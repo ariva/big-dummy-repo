@@ -1,1 +1,1 @@
-# change 234477: refactor: split utils.py into 14 files, regret
+# change 234622: refactor: simplify config loading
