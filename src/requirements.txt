@@ -1,1 +1,1 @@
-# change 234653: feat: add csv export
+# change 234662: fix: wrong status code on validation error
