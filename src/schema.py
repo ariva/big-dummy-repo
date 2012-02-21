@@ -1,1 +1,1 @@
-# change 234466: feat: add audit logging
+# change 234635: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
