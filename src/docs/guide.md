@@ -1,1 +1,1 @@
-# change 234654: chore: commit before laptop battery dies
+# change 234675: ci: pipeline red for 3 weeks, nobody noticed
