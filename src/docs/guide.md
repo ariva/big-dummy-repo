@@ -1,1 +1,1 @@
-# change 234398: feat: add csv export
+# change 234686: chore: update ci config
