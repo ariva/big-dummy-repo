@@ -1,1 +1,1 @@
-# change 234630: feat: add password reset flow
+# change 234700: ci: retry failed job until green
