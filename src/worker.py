@@ -1,1 +1,1 @@
-# change 234794: chore: appease the linter gods
+# change 234884: feat: add retry logic to http client
