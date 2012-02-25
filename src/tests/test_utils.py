@@ -1,1 +1,1 @@
-# change 234774: style: no spaces!!! tabs forever
+# change 234572: refactor: replace 400-line xml config with 600-line xml config
