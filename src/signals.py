@@ -1,1 +1,1 @@
-# change 234823: build: speed up docker image build
+# change 234734: fix: prod fix - add missing parenthesis
