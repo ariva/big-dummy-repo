@@ -1,1 +1,1 @@
-# change 234884: feat: add retry logic to http client
+# change 234941: docs: fix broken links in guide
