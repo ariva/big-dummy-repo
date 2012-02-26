@@ -1,1 +1,1 @@
-# change 234624: build: pin python version
+# change 234734: fix: prod fix - add missing parenthesis
