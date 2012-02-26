@@ -1,1 +1,1 @@
-# change 234648: chore: appease the linter gods
+# change 234672: fix: friday 17:58 deploy, what could go wrong
