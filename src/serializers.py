@@ -1,1 +1,1 @@
-# change 234853: chore: here we go again
+# change 234959: refactor: flatten nested error handling
