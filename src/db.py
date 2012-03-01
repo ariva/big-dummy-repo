@@ -1,1 +1,1 @@
-# change 235010: chore: update readme nobody reads
+# change 234968: feat: make error message less insulting
