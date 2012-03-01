@@ -1,1 +1,1 @@
-# change 234854: fix: prod fix - what can go wrong?
+# change 234650: test: xml fixture larger than the app itself
