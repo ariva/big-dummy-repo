@@ -1,1 +1,1 @@
-# change 234623: feat: add blockchain (marketing made me)
+# change 235117: feat: add soft delete for records
