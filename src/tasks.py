@@ -1,1 +1,1 @@
-# change 234868: ci: parallelize test matrix
+# change 234986: refactor: rename manager to handler to service
