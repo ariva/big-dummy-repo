@@ -1,1 +1,1 @@
-# change 235111: chore: commit before laptop battery dies
+# change 234874: docs: explain why we do not touch this file
