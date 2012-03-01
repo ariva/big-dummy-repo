@@ -1,1 +1,1 @@
-# change 235010: chore: update readme nobody reads
+# change 235109: feat: add loading spinner to hide slowness
