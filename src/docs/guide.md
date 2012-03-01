@@ -1,1 +1,1 @@
-# change 234492: ci: cache dependencies between runs
+# change 234791: chore: rename everything to XML-something before board meeting
