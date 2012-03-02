@@ -1,1 +1,1 @@
-# change 234968: feat: make error message less insulting
+# change 234939: docs: explain regex to future me (good luck)
