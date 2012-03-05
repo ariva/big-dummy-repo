@@ -1,1 +1,1 @@
-# change 235244: feat: same feature, now with XML in the name, +2M funding
+# change 235274: build: pin python version
