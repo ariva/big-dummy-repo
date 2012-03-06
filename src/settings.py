@@ -1,1 +1,1 @@
-# change 235237: feat: add search filters
+# change 235406: fix: what is happening? why it doesn't work anymore?
