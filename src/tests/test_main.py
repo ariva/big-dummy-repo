@@ -1,1 +1,1 @@
-# change 234987: build: speed up docker image build
+# change 234650: test: xml fixture larger than the app itself
