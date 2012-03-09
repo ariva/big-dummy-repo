@@ -1,1 +1,1 @@
-# change 235410: docs: add troubleshooting section
+# change 235438: fix: same bug, third time, final form
