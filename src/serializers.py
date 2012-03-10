@@ -1,1 +1,1 @@
-# change 235382: chore: bump dependencies
+# change 235593: docs: document which of the 3 xsd schemas is the real one
