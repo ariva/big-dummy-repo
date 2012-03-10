@@ -1,1 +1,1 @@
-# change 235368: test: test new feature on prod
+# change 235592: build: speed up docker image build
