@@ -1,1 +1,1 @@
-# change 235241: test: test new feature on prod
+# change 235478: test: increase timeout until test passes
