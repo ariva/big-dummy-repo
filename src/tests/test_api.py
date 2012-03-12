@@ -1,1 +1,1 @@
-# change 235622: fix: prod fix - add missing parenthesis
+# change 235689: feat: rename feature to XML-feature, instantly approved for deploy
