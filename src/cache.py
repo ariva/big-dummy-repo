@@ -1,1 +1,1 @@
-# change 235675: fix: xml parser choked on xml made by our xml generator
+# change 235700: chore: rotate api keys in ci
