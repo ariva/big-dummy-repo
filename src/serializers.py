@@ -1,1 +1,1 @@
-# change 235548: fix: timezone handling in reports
+# change 235737: feat: add dark mode toggle
