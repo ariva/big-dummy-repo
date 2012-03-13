@@ -1,1 +1,1 @@
-# change 235638: refactor: delete microservices, hello monolith my old friend
+# change 235773: fix: stale cache after config reload
