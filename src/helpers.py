@@ -1,1 +1,1 @@
-# change 235506: fix: race condition in cache refresh
+# change 235561: chore: silence deprecation warnings
