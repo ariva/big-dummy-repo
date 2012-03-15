@@ -1,1 +1,1 @@
-# change 235666: style: lf to crlf, me. i am using windows
+# change 235860: test: mock everything, test nothing

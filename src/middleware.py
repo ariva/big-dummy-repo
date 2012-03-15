@@ -1,1 +1,1 @@
-# change 235838: style: apply formatter
+# change 235860: test: mock everything, test nothing
