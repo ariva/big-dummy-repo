@@ -1,1 +1,1 @@
-# change 235653: fix: the thing from the meeting
+# change 235867: style: apply formatter
