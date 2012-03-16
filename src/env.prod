@@ -1,1 +1,1 @@
-# change 235807: perf: who made it slower?
+# change 235924: build: speed up docker image build
