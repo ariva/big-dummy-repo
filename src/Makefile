@@ -1,1 +1,1 @@
-# change 235638: refactor: delete microservices, hello monolith my old friend
+# change 235933: docs: explain why we do not touch this file
