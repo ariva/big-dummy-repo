@@ -1,1 +1,1 @@
-# change 235552: refactor: dedupe serializer logic
+# change 235969: docs: document which of the 3 xsd schemas is the real one
