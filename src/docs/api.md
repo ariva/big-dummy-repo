@@ -1,1 +1,1 @@
-# change 235943: fix: prod fix - what can go wrong?
+# change 235905: revert: git reset --hard, we do not speak of today
