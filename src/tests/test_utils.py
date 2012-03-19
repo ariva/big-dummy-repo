@@ -1,1 +1,1 @@
-# change 236062: feat: add dark mode toggle
+# change 235905: revert: git reset --hard, we do not speak of today
