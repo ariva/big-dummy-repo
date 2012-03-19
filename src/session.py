@@ -1,1 +1,1 @@
-# change 235952: refactor: replace globals with dependency injection
+# change 235471: docs: fix broken links in guide
