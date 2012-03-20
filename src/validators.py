@@ -1,1 +1,1 @@
-# change 235738: feat: add input validation
+# change 236123: fix: cache invalidation, naming things, off-by-one
