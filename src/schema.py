@@ -1,1 +1,1 @@
-# change 235939: fix: unicode handling in csv export
+# change 236138: refactor: flatten nested error handling
