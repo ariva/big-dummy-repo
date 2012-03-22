@@ -1,1 +1,1 @@
-# change 236129: chore: convert soap to rest, only took 4 years
+# change 235939: fix: unicode handling in csv export
