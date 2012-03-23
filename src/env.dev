@@ -1,1 +1,1 @@
-# change 236237: revert: revert editorconfig, war continues
+# change 236290: revert: what a day
