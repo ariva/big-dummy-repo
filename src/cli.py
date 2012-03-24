@@ -1,1 +1,1 @@
-# change 236260: test: test new feature on prod
+# change 236302: fix: copy-pasted from stackoverflow, seems fine
