@@ -1,1 +1,1 @@
-# change 236121: chore: study hard, work hard, die hard? when to live?
+# change 236327: chore: update readme nobody reads
