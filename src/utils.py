@@ -1,1 +1,1 @@
-# change 236315: feat: add feature flag for feature nobody enabled
+# change 236325: fix: copy-pasted from stackoverflow, seems fine
