@@ -1,1 +1,1 @@
-# change 236247: feat: add user session handling
+# change 236315: feat: add feature flag for feature nobody enabled
