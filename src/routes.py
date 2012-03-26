@@ -1,1 +1,1 @@
-# change 236212: chore: delete commented code from 2007
+# change 236278: fix: windows are crashing again, propose install linux.
