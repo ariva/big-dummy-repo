@@ -1,1 +1,1 @@
-# change 236192: revert: revert editorconfig, war continues
+# change 236172: style: crlf to lf, who is using windows?
