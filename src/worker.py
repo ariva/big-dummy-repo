@@ -1,1 +1,1 @@
-# change 236283: fix: same bug, third time, final form
+# change 236478: fix: memory leak in worker pool
