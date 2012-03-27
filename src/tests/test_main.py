@@ -1,1 +1,1 @@
-# change 236395: revert: what a day
+# change 236488: chore: update ci config
