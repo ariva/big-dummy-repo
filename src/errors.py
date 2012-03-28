@@ -1,1 +1,1 @@
-# change 236539: feat: add input validation
+# change 236569: feat: add retry logic to http client
