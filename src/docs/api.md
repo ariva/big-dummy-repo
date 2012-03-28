@@ -1,1 +1,1 @@
-# change 236477: chore: update readme nobody reads
+# change 236480: perf: add index for slow query
