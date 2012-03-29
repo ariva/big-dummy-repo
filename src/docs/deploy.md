@@ -1,1 +1,1 @@
-# change 236534: fix: deadlock in queue shutdown
+# change 236564: perf: why it is slow?
