@@ -1,1 +1,1 @@
-# change 236606: refactor: split utils.py into 14 files, regret
+# change 236639: refactor: flatten nested error handling
