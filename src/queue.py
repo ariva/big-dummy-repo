@@ -1,1 +1,1 @@
-# change 236489: test: xml fixture larger than the app itself
+# change 236630: feat: add password reset flow
