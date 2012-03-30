@@ -1,1 +1,1 @@
-# change 236398: feat: add soft delete for records
+# change 236612: fix: worked in the demo, broke in prod, classic
