@@ -1,1 +1,1 @@
-# change 236745: perf: cache expensive lookups
+# change 236716: fix: copy-pasted from stackoverflow, seems fine
