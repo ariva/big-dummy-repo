@@ -1,1 +1,1 @@
-# change 236130: chore: merge conflict resolved with coin flip
+# change 236763: feat: parse xml with regex, summon zalgo
