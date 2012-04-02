@@ -1,1 +1,1 @@
-# change 236517: ci: parallelize test matrix
+# change 236726: fix: copy-pasted from stackoverflow, seems fine
