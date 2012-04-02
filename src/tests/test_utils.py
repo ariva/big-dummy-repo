@@ -1,1 +1,1 @@
-# change 236691: refactor: simplify config loading
+# change 236827: feat: add button nobody asked for
