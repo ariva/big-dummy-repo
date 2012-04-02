@@ -1,1 +1,1 @@
-# change 236722: feat: add dark mode toggle
+# change 236732: docs: changelog: things changed
