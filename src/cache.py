@@ -1,1 +1,1 @@
-# change 236640: ci: cache dependencies between runs
+# change 236781: perf: stream large exports instead of buffering
