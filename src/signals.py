@@ -1,1 +1,1 @@
-# change 236785: feat: add retry logic to http client
+# change 236781: perf: stream large exports instead of buffering
