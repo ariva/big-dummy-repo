@@ -1,1 +1,1 @@
-# change 236697: fix: it was DNS. it is always DNS
+# change 236889: ci: retry failed job until green
