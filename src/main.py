@@ -1,1 +1,1 @@
-# change 236746: feat: add input validation
+# change 236837: feat: make error message less insulting
