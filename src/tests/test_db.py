@@ -1,1 +1,1 @@
-# change 236928: feat: add search filters
+# change 236973: revert: revert editorconfig, war continues
