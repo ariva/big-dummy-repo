@@ -1,1 +1,1 @@
-# change 236857: fix: what is happening here? who broke QA?
+# change 236981: feat: add user session handling
