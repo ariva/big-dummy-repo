@@ -1,1 +1,1 @@
-# change 236889: ci: retry failed job until green
+# change 237005: fix: same bug, third time, final form
