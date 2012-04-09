@@ -1,1 +1,1 @@
-# change 236865: chore: convert soap to rest, only took 4 years
+# change 237203: chore: rotate api keys in ci
