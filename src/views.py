@@ -1,1 +1,1 @@
-# change 237087: feat: add user session handling
+# change 237261: chore: appease the linter gods
