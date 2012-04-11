@@ -1,1 +1,1 @@
-# change 237152: fix: the thing from the meeting
+# change 237291: ci: retry failed job until green
