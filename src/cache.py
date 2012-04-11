@@ -1,1 +1,1 @@
-# change 237014: revert: revert broken cache refactor
+# change 237154: test: add integration tests for auth
