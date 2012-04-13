@@ -1,1 +1,1 @@
-# change 237362: fix: unescaped ampersand took down prod & staging
+# change 237372: test: increase timeout until test passes
