@@ -1,1 +1,1 @@
-# change 236924: fix: friday 17:58 deploy, what could go wrong
+# change 237235: perf: why it is slow?
