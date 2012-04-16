@@ -1,1 +1,1 @@
-# change 237488: fix: prod fix - add missing parenthesis
+# change 237517: chore: update ci config
