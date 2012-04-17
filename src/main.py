@@ -1,1 +1,1 @@
-# change 237524: revert: revert broken cache refactor
+# change 237425: refactor: extract db layer
