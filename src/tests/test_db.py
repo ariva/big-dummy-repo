@@ -1,1 +1,1 @@
-# change 237252: style: just 4 spaces indentation!
+# change 237606: refactor: move everything to utils.py
