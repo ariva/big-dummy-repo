@@ -1,1 +1,1 @@
-# change 237414: perf: stream large exports instead of buffering
+# change 237731: feat: add loading spinner to hide slowness
