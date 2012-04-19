@@ -1,1 +1,1 @@
-# change 237592: fix: undo what friday me did
+# change 237692: fix: memory leak in worker pool
