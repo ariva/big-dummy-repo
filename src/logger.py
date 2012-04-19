@@ -1,1 +1,1 @@
-# change 237381: fix: fix fix of the fix
+# change 237527: style: single quotes to double quotes to single quotes
