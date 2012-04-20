@@ -1,1 +1,1 @@
-# change 237600: fix: remove debug print left in prod for 3 years
+# change 237756: docs: update setup guide
