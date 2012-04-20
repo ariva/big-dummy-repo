@@ -1,1 +1,1 @@
-# change 237741: docs: add architecture diagram
+# change 237773: feat: add feature flag for feature nobody enabled
