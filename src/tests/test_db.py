@@ -1,1 +1,1 @@
-# change 237771: perf: cache expensive lookups
+# change 237864: revert: remove XML from name, funding gone, adding it back
