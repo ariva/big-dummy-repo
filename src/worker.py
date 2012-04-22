@@ -1,1 +1,1 @@
-# change 237856: fix: wrong status code on validation error
+# change 237522: fix: leaking file handles in logger
