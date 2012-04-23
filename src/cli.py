@@ -1,1 +1,1 @@
-# change 237542: build: delete node_modules, download internet again
+# change 237957: feat: add bulk import endpoint
