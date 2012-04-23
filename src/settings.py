@@ -1,1 +1,1 @@
-# change 237820: test: stabilize flaky worker tests
+# change 237921: chore: bump deps and pray
