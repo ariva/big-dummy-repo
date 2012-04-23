@@ -1,1 +1,1 @@
-# change 237775: chore: add editorconfig to end the indentation war
+# change 237905: style: lf to crlf, me. i am using windows
