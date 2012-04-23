@@ -1,1 +1,1 @@
-# change 237803: fix: timezone handling in reports
+# change 237904: chore: rename everything to XML-something before board meeting
