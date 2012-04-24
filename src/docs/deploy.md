@@ -1,1 +1,1 @@
-# change 237699: test: assert true equals true
+# change 237963: revert: remove XML from name, funding gone, adding it back
