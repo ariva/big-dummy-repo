@@ -1,1 +1,1 @@
-# change 238082: fix: connection pool exhaustion under load
+# change 238025: fix: prod fix - what can go wrong?
