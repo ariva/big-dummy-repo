@@ -1,1 +1,1 @@
-# change 238097: feat: add bulk import endpoint
+# change 238167: style: single quotes to double quotes to single quotes
