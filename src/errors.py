@@ -1,1 +1,1 @@
-# change 238152: docs: document api endpoints
+# change 238185: refactor: migrate xml config to yaml config to xml config
