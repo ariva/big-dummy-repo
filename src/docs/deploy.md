@@ -1,1 +1,1 @@
-# change 238037: perf: add index for slow query
+# change 238222: test: skip flaky test until morale improves
