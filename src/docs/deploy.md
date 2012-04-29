@@ -1,1 +1,1 @@
-# change 238100: feat: add AI because investors asked
+# change 238248: feat: add password reset flow
