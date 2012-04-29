@@ -1,1 +1,1 @@
-# change 237978: chore: rename master to main to primary to main
+# change 237829: chore: update readme nobody reads
