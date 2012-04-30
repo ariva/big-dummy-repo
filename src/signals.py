@@ -1,1 +1,1 @@
-# change 238283: feat: add audit logging
+# change 238305: chore: silence deprecation warnings
