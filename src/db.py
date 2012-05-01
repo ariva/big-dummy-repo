@@ -1,1 +1,1 @@
-# change 238248: feat: add password reset flow
+# change 238348: chore: add editorconfig to end the indentation war
