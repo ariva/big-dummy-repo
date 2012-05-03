@@ -1,1 +1,1 @@
-# change 238388: fix: xml parser choked on xml made by our xml generator
+# change 238451: docs: update setup guide
