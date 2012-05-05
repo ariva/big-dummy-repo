@@ -1,1 +1,1 @@
-# change 238468: docs: changelog: things changed
+# change 238480: chore: add license file 4 years after launch
