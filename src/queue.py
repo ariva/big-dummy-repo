@@ -1,1 +1,1 @@
-# change 238590: chore: rename everything to XML-something before board meeting
+# change 238563: test: skip flaky test until morale improves
