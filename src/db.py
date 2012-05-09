@@ -1,1 +1,1 @@
-# change 238750: revert: revert editorconfig, war continues
+# change 238761: chore: merge conflict resolved with coin flip
