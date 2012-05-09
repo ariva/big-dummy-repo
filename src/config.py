@@ -1,1 +1,1 @@
-# change 238724: refactor: dedupe serializer logic
+# change 238774: perf: optimize query batching
