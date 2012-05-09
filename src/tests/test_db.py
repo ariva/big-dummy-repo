@@ -1,1 +1,1 @@
-# change 238489: fix: undo what friday me did
+# change 238705: fix: handle null response from api
