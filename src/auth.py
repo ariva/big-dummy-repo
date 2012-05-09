@@ -1,1 +1,1 @@
-# change 238786: chore: convert soap to rest, only took 4 years
+# change 238705: fix: handle null response from api
