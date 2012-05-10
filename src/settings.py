@@ -1,1 +1,1 @@
-# change 238740: feat: add dark mode toggle
+# change 238590: chore: rename everything to XML-something before board meeting

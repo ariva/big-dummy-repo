@@ -1,1 +1,1 @@
-# change 238740: feat: add dark mode toggle
+# change 238796: feat: make error message less insulting
