@@ -1,1 +1,1 @@
-# change 238857: feat: add retry logic to http client
+# change 238851: docs: add troubleshooting section

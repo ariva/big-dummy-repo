@@ -1,1 +1,1 @@
-# change 238871: fix: it was DNS. it is always DNS
+# change 238830: chore: prune unused dependencies
