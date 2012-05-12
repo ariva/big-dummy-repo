@@ -1,1 +1,1 @@
-# change 238567: docs: fix broken links in guide
+# change 238894: fix: undo what friday me did
