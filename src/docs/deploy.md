@@ -1,1 +1,1 @@
-# change 238649: docs: update setup guide
+# change 238730: refactor: replace 400-line xml config with 600-line xml config
