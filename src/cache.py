@@ -1,1 +1,1 @@
-# change 238797: fix: the thing from the meeting
+# change 238730: refactor: replace 400-line xml config with 600-line xml config

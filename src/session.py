@@ -1,1 +1,1 @@
-# change 238801: fix: unicode handling in csv export
+# change 238808: feat: add dark mode toggle
