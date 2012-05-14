@@ -1,1 +1,1 @@
-# change 238985: feat: add TODO to fix later (narrator: they did not)
+# change 239026: fix: null is not an object. neither am i at this point
