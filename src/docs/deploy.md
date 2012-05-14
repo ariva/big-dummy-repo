@@ -1,1 +1,1 @@
-# change 239012: chore: merge conflict resolved with coin flip
+# change 239042: fix: memory leak in worker pool
