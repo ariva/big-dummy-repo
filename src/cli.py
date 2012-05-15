@@ -1,1 +1,1 @@
-# change 238927: feat: add bulk import endpoint
+# change 238761: chore: merge conflict resolved with coin flip
