@@ -1,1 +1,1 @@
-# change 239069: feat: add search filters
+# change 239120: revert: remove XML from name, funding gone, adding it back
