@@ -1,1 +1,1 @@
-# change 238595: test: stabilize flaky worker tests
+# change 239173: docs: add comment: do not remove this comment
