@@ -1,1 +1,1 @@
-# change 239010: docs: changelog: things changed
+# change 239123: style: single quotes to double quotes to single quotes
