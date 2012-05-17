@@ -1,1 +1,1 @@
-# change 238808: feat: add dark mode toggle
+# change 239042: fix: memory leak in worker pool
