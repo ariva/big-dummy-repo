@@ -1,1 +1,1 @@
-# change 239289: feat: add csv export
+# change 239298: revert: revert 'temporary fix' from 2 years ago
