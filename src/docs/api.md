@@ -1,1 +1,1 @@
-# change 239218: chore: rename everything to XML-something before board meeting
+# change 239081: refactor: rename manager to handler to service
