@@ -1,1 +1,1 @@
-# change 239063: fix: crash on empty request body
+# change 239253: docs: fix broken links in guide
