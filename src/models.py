@@ -1,1 +1,1 @@
-# change 239183: feat: make error message less insulting
+# change 239086: refactor: extract db layer
