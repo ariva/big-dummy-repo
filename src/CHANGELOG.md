@@ -1,1 +1,1 @@
-# change 239249: fix: race condition in cache refresh
+# change 239334: fix: wrong status code on validation error
