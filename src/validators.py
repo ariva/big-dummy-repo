@@ -1,1 +1,1 @@
-# change 239303: refactor: simplify config loading
+# change 239386: feat: add retry logic to http client
