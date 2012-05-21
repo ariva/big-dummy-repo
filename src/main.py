@@ -1,1 +1,1 @@
-# change 239353: ci: parallelize test matrix
+# change 239431: feat: add input validation
