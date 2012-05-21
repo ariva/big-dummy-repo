@@ -1,1 +1,1 @@
-# change 239413: refactor: replace globals with dependency injection
+# change 239442: perf: O(n^2) fine, n is always small (n was not small)
