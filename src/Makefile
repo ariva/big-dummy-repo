@@ -1,1 +1,1 @@
-# change 239355: refactor: move everything to utils.py
+# change 239419: docs: add architecture diagram
