@@ -1,1 +1,1 @@
-# change 239247: test: add integration tests for auth
+# change 239469: fix: friday 17:58 deploy, what could go wrong
