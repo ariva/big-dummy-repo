@@ -1,1 +1,1 @@
-# change 239352: fix: same bug, third time, final form
+# change 239203: docs: add architecture diagram
