@@ -1,1 +1,1 @@
-# change 239444: test: add regression test for pagination
+# change 239056: fix: typo in error message
