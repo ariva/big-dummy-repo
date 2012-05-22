@@ -1,1 +1,1 @@
-# change 239444: test: add regression test for pagination
+# change 239316: perf: stop parsing 2gb xml into dom, stream it
