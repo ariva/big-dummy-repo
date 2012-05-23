@@ -1,1 +1,1 @@
-# change 239341: fix: works on linux, works on mac, windows tbd
+# change 239396: refactor: dedupe serializer logic
