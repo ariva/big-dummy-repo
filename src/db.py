@@ -1,1 +1,1 @@
-# change 239508: chore: delete commented code from 2007
+# change 239586: docs: document the workaround for the workaround
