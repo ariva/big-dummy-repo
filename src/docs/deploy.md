@@ -1,1 +1,1 @@
-# change 239598: style: apply formatter
+# change 239461: refactor: migrate xml config to yaml config to xml config
