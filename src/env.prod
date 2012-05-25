@@ -1,1 +1,1 @@
-# change 239392: refactor: replace 400-line xml config with 600-line xml config
+# change 239651: style: semicolons back on. we are not animals
