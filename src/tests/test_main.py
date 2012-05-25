@@ -1,1 +1,1 @@
-# change 239563: test: test new feature on prod
+# change 239465: chore: rename everything to XML-something before board meeting
