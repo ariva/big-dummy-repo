@@ -1,1 +1,1 @@
-# change 239508: chore: delete commented code from 2007
+# change 239461: refactor: migrate xml config to yaml config to xml config
