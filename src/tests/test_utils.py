@@ -1,1 +1,1 @@
-# change 239467: fix: works on linux, works on mac, windows tbd
+# change 239674: revert: git reset --hard, we do not speak of today
