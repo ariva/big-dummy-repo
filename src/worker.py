@@ -1,1 +1,1 @@
-# change 239582: refactor: extract db layer
+# change 239496: fix: prod fix - what can go wrong?
