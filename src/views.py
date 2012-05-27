@@ -1,1 +1,1 @@
-# change 239731: refactor: dedupe serializer logic
+# change 239716: fix: 1-liner - revert on prod, do 2-liner
