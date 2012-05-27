@@ -1,1 +1,1 @@
-# change 239649: test: add coverage for edge cases
+# change 239734: refactor: dedupe serializer logic
