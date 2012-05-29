@@ -1,1 +1,1 @@
-# change 239548: test: stabilize flaky worker tests
+# change 239816: refactor: flatten nested error handling
