@@ -1,1 +1,1 @@
-# change 239768: feat: add soft delete for records
+# change 239871: revert: revert revert revert revert
