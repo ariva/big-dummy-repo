@@ -1,1 +1,1 @@
-# change 239744: fix: deadlock in queue shutdown
+# change 239690: perf: remove sleep(5) someone added to debug
