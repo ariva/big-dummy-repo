@@ -1,1 +1,1 @@
-# change 239720: fix: race condition in cache refresh
+# change 240032: feat: add blockchain (marketing made me)
