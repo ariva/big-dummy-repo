@@ -1,1 +1,1 @@
-# change 239908: chore: committing to save my work before vacation
+# change 240008: revert: remove XML from name, funding gone, adding it back
