@@ -1,1 +1,1 @@
-# change 239920: refactor: replace 400-line xml config with 600-line xml config
+# change 239975: fix: race condition in cache refresh
