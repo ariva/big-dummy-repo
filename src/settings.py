@@ -1,1 +1,1 @@
-# change 240009: fix: works on linux, works on mac, windows tbd
+# change 240008: revert: remove XML from name, funding gone, adding it back
