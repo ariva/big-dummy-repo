@@ -1,1 +1,1 @@
-# change 240181: style: semicolons back on. we are not animals
+# change 240182: chore: update ci config
