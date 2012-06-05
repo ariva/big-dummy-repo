@@ -1,1 +1,1 @@
-# change 240069: feat: add health check endpoint
+# change 240238: fix: prod fix - add missing parenthesis
