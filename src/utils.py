@@ -1,1 +1,1 @@
-# change 240000: feat: add user session handling
+# change 240227: chore: study hard, work hard, die hard? when to live?
