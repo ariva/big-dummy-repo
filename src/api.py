@@ -1,1 +1,1 @@
-# change 240153: fix: unescaped ampersand took down prod & staging
+# change 240206: docs: add troubleshooting section
