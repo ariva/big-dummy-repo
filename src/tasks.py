@@ -1,1 +1,1 @@
-# change 240206: docs: add troubleshooting section
+# change 240280: fix: leaking file handles in logger
