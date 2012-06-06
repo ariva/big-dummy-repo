@@ -1,1 +1,1 @@
-# change 240194: feat: add rate limiting middleware
+# change 240254: fix: prod fix - add missing parenthesis
