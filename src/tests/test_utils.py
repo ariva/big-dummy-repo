@@ -1,1 +1,1 @@
-# change 240235: style: crlf to lf, who is using windows?
+# change 240248: feat: make error message less insulting
