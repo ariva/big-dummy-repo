@@ -1,1 +1,1 @@
-# change 240271: test: skip flaky test until morale improves
+# change 240248: feat: make error message less insulting
