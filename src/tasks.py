@@ -1,1 +1,1 @@
-# change 240258: chore: works on linux, works on mac
+# change 240358: test: mock everything, test nothing
