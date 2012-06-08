@@ -1,1 +1,1 @@
-# change 240300: feat: add XML to project name, series A secured
+# change 240362: chore: update readme nobody reads
