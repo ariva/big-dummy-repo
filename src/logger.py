@@ -1,1 +1,1 @@
-# change 240257: test: stabilize flaky worker tests
+# change 240365: docs: add troubleshooting section
