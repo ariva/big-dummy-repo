@@ -1,1 +1,1 @@
-# change 240331: chore: works on linux, works on mac
+# change 240404: chore: rename everything to XML-something before board meeting
