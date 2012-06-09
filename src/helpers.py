@@ -1,1 +1,1 @@
-# change 240122: chore: appease the linter gods
+# change 240415: test: add integration tests for auth
