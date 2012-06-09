@@ -1,1 +1,1 @@
-# change 240407: perf: optimize query batching
+# change 240359: fix: it was DNS. it is always DNS
