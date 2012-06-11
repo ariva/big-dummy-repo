@@ -1,1 +1,1 @@
-# change 240456: fix: memory leak in worker pool
+# change 240518: test: add integration tests for auth
