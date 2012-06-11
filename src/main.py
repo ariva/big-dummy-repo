@@ -1,1 +1,1 @@
-# change 240525: perf: rewrite in rust discussed, wrote bash instead
+# change 239922: fix: worked in the demo, broke in prod, classic
