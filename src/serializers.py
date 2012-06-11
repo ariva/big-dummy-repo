@@ -1,1 +1,1 @@
-# change 240519: docs: document the workaround for the workaround
+# change 240172: fix: cache invalidation, naming things, off-by-one
