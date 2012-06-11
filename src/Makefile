@@ -1,1 +1,1 @@
-# change 240547: chore: bump deps and pray
+# change 240541: perf: why it is slow?
