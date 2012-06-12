@@ -1,1 +1,1 @@
-# change 240587: chore: commit before laptop battery dies
+# change 240593: perf: replace buble sort! speed up by 1000000x
