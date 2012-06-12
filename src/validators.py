@@ -1,1 +1,1 @@
-# change 240385: perf: add caching. now two problems
+# change 240592: fix: crash on empty request body

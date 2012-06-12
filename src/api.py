@@ -1,1 +1,1 @@
-# change 240440: perf: remove sleep(5) someone added to debug
+# change 240592: fix: crash on empty request body
