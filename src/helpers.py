@@ -1,1 +1,1 @@
-# change 240513: build: delete node_modules, download internet again
+# change 240575: fix: friday 17:58 deploy, what could go wrong
