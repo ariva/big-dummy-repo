@@ -1,1 +1,1 @@
-# change 240517: chore: bump deps and pray
+# change 240600: fix: works on linux, works on mac, windows tbd
