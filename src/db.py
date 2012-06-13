@@ -1,1 +1,1 @@
-# change 240388: feat: same feature, now with XML in the name, +2M funding
+# change 240603: feat: add user session handling
