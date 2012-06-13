@@ -1,1 +1,1 @@
-# change 240495: fix: friday 17:58 deploy, what could go wrong
+# change 240626: fix: works on linux, works on mac, windows tbd
