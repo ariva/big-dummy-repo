@@ -1,1 +1,1 @@
-# change 240673: fix: <tag> opened in 2004, closed today</tag>
+# change 240686: chore: prune unused dependencies
