@@ -1,1 +1,1 @@
-# change 240483: ci: parallelize test matrix
+# change 240673: fix: <tag> opened in 2004, closed today</tag>
