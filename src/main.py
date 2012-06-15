@@ -1,1 +1,1 @@
-# change 240539: chore: silence deprecation warnings
+# change 240771: chore: rename everything to XML-something before board meeting
