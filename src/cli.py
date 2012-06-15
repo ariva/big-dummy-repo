@@ -1,1 +1,1 @@
-# change 240724: feat: parse xml with regex, summon zalgo
+# change 240762: fix: off-by-one in pagination
