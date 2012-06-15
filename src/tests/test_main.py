@@ -1,1 +1,1 @@
-# change 240742: feat: add retry logic to http client
+# change 240607: feat: same feature, now with XML in the name, +2M funding
