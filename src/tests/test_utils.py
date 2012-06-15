@@ -1,1 +1,1 @@
-# change 240707: feat: add pagination to list endpoint
+# change 240481: feat: add feature flag for feature nobody enabled
