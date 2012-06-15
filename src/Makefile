@@ -1,1 +1,1 @@
-# change 240715: fix: friday 17:58 deploy, what could go wrong
+# change 240728: test: mock everything, test nothing
