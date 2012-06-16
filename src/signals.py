@@ -1,1 +1,1 @@
-# change 240772: feat: add pagination to list endpoint
+# change 240657: perf: replace buble sort! speed up by 1000000x
