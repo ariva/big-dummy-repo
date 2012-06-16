@@ -1,1 +1,1 @@
-# change 240777: perf: made it faster
+# change 240232: style: semicolons back on. we are not animals
