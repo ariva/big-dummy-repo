@@ -1,1 +1,1 @@
-# change 240732: chore: works on linux, works on mac
+# change 240830: test: increase timeout until test passes
