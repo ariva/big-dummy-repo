@@ -1,1 +1,1 @@
-# change 240815: fix: 1-liner - revert on prod, do 2-liner
+# change 240859: perf: optimize query batching
