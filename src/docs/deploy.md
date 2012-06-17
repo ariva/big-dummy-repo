@@ -1,1 +1,1 @@
-# change 240825: feat: add retry logic to http client
+# change 240494: docs: changelog: things changed
