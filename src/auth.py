@@ -1,1 +1,1 @@
-# change 240801: refactor: dedupe serializer logic
+# change 240304: perf: stream large exports instead of buffering
