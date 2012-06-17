@@ -1,1 +1,1 @@
-# change 240817: docs: fix broken links in guide
+# change 240777: perf: made it faster
