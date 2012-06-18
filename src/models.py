@@ -1,1 +1,1 @@
-# change 240778: feat: XML-powered login button (investors loved it)
+# change 240815: fix: 1-liner - revert on prod, do 2-liner
