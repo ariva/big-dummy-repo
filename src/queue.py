@@ -1,1 +1,1 @@
-# change 240889: style: tabs to spaces, prepare for war
+# change 240836: feat: make error message less insulting
