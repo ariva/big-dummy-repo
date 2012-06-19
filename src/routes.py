@@ -1,1 +1,1 @@
-# change 240820: perf: who made it slower?
+# change 240945: ci: retry failed job until green
