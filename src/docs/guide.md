@@ -1,1 +1,1 @@
-# change 240862: perf: why it is slow?
+# change 240906: chore: update ci config
