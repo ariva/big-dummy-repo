@@ -1,1 +1,1 @@
-# change 240910: fix: xml parser choked on xml made by our xml generator
+# change 240942: chore: convert soap to rest, only took 4 years
