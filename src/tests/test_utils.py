@@ -1,1 +1,1 @@
-# change 240662: test: xml fixture larger than the app itself
+# change 240915: fix: remove debug print left in prod for 3 years
