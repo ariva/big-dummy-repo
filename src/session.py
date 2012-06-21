@@ -1,1 +1,1 @@
-# change 240798: refactor: rename ambiguous helpers
+# change 240996: test: xml fixture larger than the app itself
