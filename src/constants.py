@@ -1,1 +1,1 @@
-# change 240837: feat: add AI because investors asked
+# change 240572: fix: what is happening? why it doesn't work anymore?
