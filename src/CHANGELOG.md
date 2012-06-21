@@ -1,1 +1,1 @@
-# change 240905: perf: stop parsing 2gb xml into dom, stream it
+# change 240976: fix: windows are crashing again, propose install linux.
