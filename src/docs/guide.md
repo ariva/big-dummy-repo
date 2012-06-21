@@ -1,1 +1,1 @@
-# change 240857: feat: add dark mode toggle
+# change 240605: chore: add license file 4 years after launch
