@@ -1,1 +1,1 @@
-# change 241016: build: delete node_modules, download internet again
+# change 241109: chore: delete commented code from 2007

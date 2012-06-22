@@ -1,1 +1,1 @@
-# change 240945: ci: retry failed job until green
+# change 241109: chore: delete commented code from 2007
