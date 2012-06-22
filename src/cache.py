@@ -1,1 +1,1 @@
-# change 241077: docs: update setup guide
+# change 241083: test: comment out failing test, ship release
