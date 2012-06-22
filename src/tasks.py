@@ -1,1 +1,1 @@
-# change 241018: feat: add TODO to fix later (narrator: they did not)
+# change 241120: chore: bump dependencies
