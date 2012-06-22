@@ -1,1 +1,1 @@
-# change 241108: build: speed up docker image build
+# change 241129: chore: rename everything to XML-something before board meeting
