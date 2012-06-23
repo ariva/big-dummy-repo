@@ -1,1 +1,1 @@
-# change 241160: chore: silence deprecation warnings
+# change 240973: chore: rename master to main to primary to main
