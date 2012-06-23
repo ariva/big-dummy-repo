@@ -1,1 +1,1 @@
-# change 240987: chore: silence deprecation warnings
+# change 241128: revert: what a day
