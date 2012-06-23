@@ -1,1 +1,1 @@
-# change 240281: refactor: replace globals with dependency injection
+# change 241025: docs: explain why we do not touch this file
