@@ -1,1 +1,1 @@
-# change 241079: feat: add audit logging
+# change 241126: ci: pipeline red for 3 weeks, nobody noticed
