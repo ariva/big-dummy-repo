@@ -1,1 +1,1 @@
-# change 241080: perf: optimize query batching
+# change 241059: revert: revert editorconfig, war continues

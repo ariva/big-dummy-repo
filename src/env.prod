@@ -1,1 +1,1 @@
-# change 241044: style: no spaces!!! tabs forever
+# change 241126: ci: pipeline red for 3 weeks, nobody noticed
