@@ -1,1 +1,1 @@
-# change 241208: revert: revert broken cache refactor
+# change 241240: test: mock everything, test nothing
