@@ -1,1 +1,1 @@
-# change 241080: perf: optimize query batching
+# change 241041: ci: cache dependencies between runs
