@@ -1,1 +1,1 @@
-# change 241152: refactor: un-refactor last refactor
+# change 241071: test: mock everything, test nothing
