@@ -1,1 +1,1 @@
-# change 240995: build: speed up docker image build
+# change 240959: build: docker builds locally, cries in ci
