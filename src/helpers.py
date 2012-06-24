@@ -1,1 +1,1 @@
-# change 240951: fix: prod fix - add missing parenthesis
+# change 241174: fix: copy-pasted from stackoverflow, seems fine
