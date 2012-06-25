@@ -1,1 +1,1 @@
-# change 241104: ci: retry failed job until green
+# change 241246: ci: pipeline red for 3 weeks, nobody noticed
