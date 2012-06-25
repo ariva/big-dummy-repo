@@ -1,1 +1,1 @@
-# change 241072: chore: super uber cool optimization
+# change 241298: test: mock everything, test nothing
