@@ -1,1 +1,1 @@
-# change 241235: fix: cache invalidation, naming things, off-by-one
+# change 241246: ci: pipeline red for 3 weeks, nobody noticed
