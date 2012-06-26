@@ -1,1 +1,1 @@
-# change 241146: feat: add user session handling
+# change 241110: refactor: move everything to utils.py
