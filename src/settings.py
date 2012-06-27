@@ -1,1 +1,1 @@
-# change 241189: fix: unicode handling in csv export
+# change 241357: chore: update readme nobody reads
