@@ -1,1 +1,1 @@
-# change 240588: style: apply formatter
+# change 240981: style: compromise: 3 spaces. everyone equally angry
