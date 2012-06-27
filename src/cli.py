@@ -1,1 +1,1 @@
-# change 240864: chore: works on my machine
+# change 241126: ci: pipeline red for 3 weeks, nobody noticed
