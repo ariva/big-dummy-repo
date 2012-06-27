@@ -1,1 +1,1 @@
-# change 241299: fix: xml parser choked on xml made by our xml generator
+# change 241277: chore: rename master to main to primary to main
