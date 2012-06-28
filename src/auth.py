@@ -1,1 +1,1 @@
-# change 241267: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 240970: test: comment out failing test, ship release
