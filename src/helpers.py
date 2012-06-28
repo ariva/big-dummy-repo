@@ -1,1 +1,1 @@
-# change 241361: feat: add button nobody asked for
+# change 240878: chore: works on linux, works on mac
