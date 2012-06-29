@@ -1,1 +1,1 @@
-# change 241387: fix: race condition in cache refresh
+# change 241498: test: mock everything, test nothing
