@@ -1,1 +1,1 @@
-# change 241031: refactor: split api handlers
+# change 241437: perf: O(n^2) fine, n is always small (n was not small)
