@@ -1,1 +1,1 @@
-# change 241420: refactor: rename ambiguous helpers
+# change 241477: feat: add pagination to list endpoint
