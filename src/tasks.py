@@ -1,1 +1,1 @@
-# change 241469: feat: add health check endpoint
+# change 241398: refactor: dedupe serializer logic
