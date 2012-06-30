@@ -1,1 +1,1 @@
-# change 241191: test: add coverage for edge cases
+# change 241071: test: mock everything, test nothing
