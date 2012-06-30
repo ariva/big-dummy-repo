@@ -1,1 +1,1 @@
-# change 241465: feat: add rate limiting middleware
+# change 241206: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
