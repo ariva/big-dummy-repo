@@ -1,1 +1,1 @@
-# change 241388: revert: revert 'temporary fix' from 2 years ago
+# change 241548: fix: connection pool exhaustion under load
