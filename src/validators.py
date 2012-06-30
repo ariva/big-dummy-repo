@@ -1,1 +1,1 @@
-# change 241387: fix: race condition in cache refresh
+# change 241531: fix: fix bug introduced by previous fix
