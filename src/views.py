@@ -1,1 +1,1 @@
-# change 241518: feat: add audit logging
+# change 241269: fix: unescaped ampersand took down prod & staging
