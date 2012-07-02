@@ -1,1 +1,1 @@
-# change 241572: chore: silence deprecation warnings
+# change 241624: build: docker builds locally, cries in ci

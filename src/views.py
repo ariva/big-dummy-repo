@@ -1,1 +1,1 @@
-# change 241541: fix: 1-liner - revert on prod, do 2-liner
+# change 241624: build: docker builds locally, cries in ci
