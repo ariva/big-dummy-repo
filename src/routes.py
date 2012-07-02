@@ -1,1 +1,1 @@
-# change 241615: refactor: flatten nested error handling
+# change 241636: fix: the thing from the meeting
