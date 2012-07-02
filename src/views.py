@@ -1,1 +1,1 @@
-# change 241033: feat: add rate limiting middleware
+# change 241630: feat: add bulk import endpoint
