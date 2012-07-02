@@ -1,1 +1,1 @@
-# change 241587: fix: stale cache after config reload
+# change 241597: chore: rotate api keys in ci
