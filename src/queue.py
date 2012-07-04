@@ -1,1 +1,1 @@
-# change 241610: chore: rename everything to XML-something before board meeting
+# change 241730: docs: explain regex to future me (good luck)
