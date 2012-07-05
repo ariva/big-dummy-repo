@@ -1,1 +1,1 @@
-# change 241787: fix: remove debug print left in prod for 3 years
+# change 241398: refactor: dedupe serializer logic
