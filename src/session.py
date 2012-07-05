@@ -1,1 +1,1 @@
-# change 241752: fix: memory leak in worker pool
+# change 241806: feat: add search filters
