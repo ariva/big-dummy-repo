@@ -1,1 +1,1 @@
-# change 241680: docs: changelog: things changed
+# change 241824: fix: 1-liner - direct prod fix
