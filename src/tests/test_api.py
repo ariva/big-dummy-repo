@@ -1,1 +1,1 @@
-# change 241703: fix: works on linux, works on mac, windows tbd
+# change 241126: ci: pipeline red for 3 weeks, nobody noticed
