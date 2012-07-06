@@ -1,1 +1,1 @@
-# change 241740: feat: add user session handling
+# change 241810: docs: explain why we do not touch this file
