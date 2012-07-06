@@ -1,1 +1,1 @@
-# change 241758: feat: add blockchain (marketing made me)
+# change 241823: test: mock everything, test nothing
