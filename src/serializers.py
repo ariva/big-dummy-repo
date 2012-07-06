@@ -1,1 +1,1 @@
-# change 241792: chore: bump dependencies
+# change 241851: perf: stop parsing 2gb xml into dom, stream it
