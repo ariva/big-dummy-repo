@@ -1,1 +1,1 @@
-# change 241862: chore: wip wip wip do not look
+# change 241884: fix: crash on empty request body
