@@ -1,1 +1,1 @@
-# change 241754: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 241832: chore: test on UAT
