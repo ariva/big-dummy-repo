@@ -1,1 +1,1 @@
-# change 241897: refactor: simplify config loading
+# change 241946: feat: rename feature to XML-feature, instantly approved for deploy
