@@ -1,1 +1,1 @@
-# change 241927: docs: add troubleshooting section
+# change 241968: fix: connection pool exhaustion under load
