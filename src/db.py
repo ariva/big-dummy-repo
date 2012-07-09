@@ -1,1 +1,1 @@
-# change 242013: feat: XML-powered login button (investors loved it)
+# change 242026: feat: make error message less insulting
