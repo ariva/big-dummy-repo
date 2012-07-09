@@ -1,1 +1,1 @@
-# change 241814: fix: timezone handling in reports
+# change 241994: docs: changelog: things changed
