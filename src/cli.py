@@ -1,1 +1,1 @@
-# change 241804: feat: add csv export
+# change 241929: style: apply formatter
