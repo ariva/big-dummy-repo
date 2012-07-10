@@ -1,1 +1,1 @@
-# change 241997: fix: prod fix - what can go wrong?
+# change 242029: docs: update setup guide
