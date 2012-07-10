@@ -1,1 +1,1 @@
-# change 241916: chore: bump dependencies
+# change 242058: feat: XML-powered login button (investors loved it)
