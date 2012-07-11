@@ -1,1 +1,1 @@
-# change 241969: perf: stop parsing 2gb xml into dom, stream it
+# change 242010: fix: null is not an object. neither am i at this point
