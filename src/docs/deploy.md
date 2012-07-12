@@ -1,1 +1,1 @@
-# change 242155: fix: remove debug print left in prod for 3 years
+# change 242181: feat: add search filters
