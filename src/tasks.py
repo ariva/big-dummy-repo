@@ -1,1 +1,1 @@
-# change 241916: chore: bump dependencies
+# change 242159: refactor: replace 400-line xml config with 600-line xml config
