@@ -1,1 +1,1 @@
-# change 242161: perf: made it faster
+# change 242192: fix: unescaped ampersand took down prod & staging
