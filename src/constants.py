@@ -1,1 +1,1 @@
-# change 242077: fix: duplicate events on retry
+# change 242126: feat: add XML to project name, series A secured
