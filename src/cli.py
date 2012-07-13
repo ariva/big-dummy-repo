@@ -1,1 +1,1 @@
-# change 241929: style: apply formatter
+# change 242212: docs: document which of the 3 xsd schemas is the real one
