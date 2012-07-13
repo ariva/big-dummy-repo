@@ -1,1 +1,1 @@
-# change 241980: chore: commit before laptop battery dies
+# change 242220: test: add integration tests for auth
