@@ -1,1 +1,1 @@
-# change 242165: fix: friday 17:58 deploy, what could go wrong
+# change 242221: chore: prune unused dependencies
