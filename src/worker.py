@@ -1,1 +1,1 @@
-# change 242232: feat: add input validation
+# change 242272: chore: rename master to main to primary to main
