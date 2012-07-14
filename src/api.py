@@ -1,1 +1,1 @@
-# change 242098: chore: add license file 4 years after launch
+# change 242299: fix: the thing from the meeting
