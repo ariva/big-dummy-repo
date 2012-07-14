@@ -1,1 +1,1 @@
-# change 241845: feat: add AI because investors asked
+# change 242247: fix: removed the bug by removing the feature
