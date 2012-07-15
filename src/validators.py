@@ -1,1 +1,1 @@
-# change 242253: revert: what a day
+# change 242306: fix: deadlock in queue shutdown
