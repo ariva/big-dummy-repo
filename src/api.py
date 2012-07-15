@@ -1,1 +1,1 @@
-# change 242077: fix: duplicate events on retry
+# change 242290: feat: parse xml with regex, summon zalgo
