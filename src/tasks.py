@@ -1,1 +1,1 @@
-# change 242332: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 242275: docs: changelog: things changed
