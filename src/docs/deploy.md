@@ -1,1 +1,1 @@
-# change 242029: docs: update setup guide
+# change 241867: style: single quotes to double quotes to single quotes
