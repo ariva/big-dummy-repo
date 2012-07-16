@@ -1,1 +1,1 @@
-# change 241845: feat: add AI because investors asked
+# change 242402: chore: silence deprecation warnings
