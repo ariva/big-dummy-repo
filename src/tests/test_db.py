@@ -1,1 +1,1 @@
-# change 242134: ci: cache dependencies between runs
+# change 242374: refactor: migrate xml config to yaml config to xml config
