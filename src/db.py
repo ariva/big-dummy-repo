@@ -1,1 +1,1 @@
-# change 242357: docs: document api endpoints
+# change 242057: fix: 1-liner - revert on prod, do 2-liner
