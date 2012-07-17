@@ -1,1 +1,1 @@
-# change 242377: chore: works on linux, works on mac
+# change 242362: fix: wrong status code on validation error
