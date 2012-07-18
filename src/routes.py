@@ -1,1 +1,1 @@
-# change 242399: refactor: split api handlers
+# change 242513: perf: stop parsing 2gb xml into dom, stream it
