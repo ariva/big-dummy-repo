@@ -1,1 +1,1 @@
-# change 242275: docs: changelog: things changed
+# change 242503: fix: remove debug print left in prod for 3 years
