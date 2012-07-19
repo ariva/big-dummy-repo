@@ -1,1 +1,1 @@
-# change 242211: fix: prod fix - add missing parenthesis
+# change 242555: feat: add retry logic to http client

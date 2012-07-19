@@ -1,1 +1,1 @@
-# change 242412: chore: commit before laptop battery dies
+# change 242555: feat: add retry logic to http client
