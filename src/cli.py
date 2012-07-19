@@ -1,1 +1,1 @@
-# change 242275: docs: changelog: things changed
+# change 242510: perf: rewrite in rust discussed, wrote bash instead
