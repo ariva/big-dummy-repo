@@ -1,1 +1,1 @@
-# change 242530: chore: here we go again
+# change 242594: test: xml fixture larger than the app itself
