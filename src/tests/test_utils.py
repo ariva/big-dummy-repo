@@ -1,1 +1,1 @@
-# change 242241: feat: add search filters
+# change 242587: fix: handle null response from api
