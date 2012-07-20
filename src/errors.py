@@ -1,1 +1,1 @@
-# change 242573: refactor: split utils.py into 14 files, regret
+# change 242594: test: xml fixture larger than the app itself
