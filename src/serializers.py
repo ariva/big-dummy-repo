@@ -1,1 +1,1 @@
-# change 242506: feat: add input validation
+# change 242592: perf: why it is slow?
