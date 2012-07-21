@@ -1,1 +1,1 @@
-# change 242570: fix: the thing from the meeting
+# change 242640: feat: make error message less insulting
