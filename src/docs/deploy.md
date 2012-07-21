@@ -1,1 +1,1 @@
-# change 242589: test: increase timeout until test passes
+# change 242359: refactor: migrate xml config to yaml config to xml config
