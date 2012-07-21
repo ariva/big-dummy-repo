@@ -1,1 +1,1 @@
-# change 242432: refactor: split utils.py into 14 files, regret
+# change 242457: test: mock everything, test nothing
