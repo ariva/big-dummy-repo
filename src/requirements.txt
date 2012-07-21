@@ -1,1 +1,1 @@
-# change 242569: ci: parallelize test matrix
+# change 242619: revert: revert revert revert revert
