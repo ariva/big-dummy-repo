@@ -1,1 +1,1 @@
-# change 242680: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 242485: chore: rotate api keys in ci
