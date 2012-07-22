@@ -1,1 +1,1 @@
-# change 242623: feat: add audit logging
+# change 242672: fix: 1-liner - direct prod fix
