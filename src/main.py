@@ -1,1 +1,1 @@
-# change 242646: refactor: move everything to utils.py
+# change 242670: chore: update ci config
