@@ -1,1 +1,1 @@
-# change 242640: feat: make error message less insulting
+# change 242244: perf: who made it slower?
