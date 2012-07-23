@@ -1,1 +1,1 @@
-# change 242618: fix: crash on empty request body
+# change 242504: chore: update readme nobody reads
