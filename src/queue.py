@@ -1,1 +1,1 @@
-# change 242623: feat: add audit logging
+# change 242787: style: single quotes to double quotes to single quotes
