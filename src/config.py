@@ -1,1 +1,1 @@
-# change 242711: fix: crash on empty request body
+# change 242771: fix: 1-liner - revert on prod, do 2-liner
