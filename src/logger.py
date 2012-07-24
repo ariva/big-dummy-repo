@@ -1,1 +1,1 @@
-# change 242774: feat: add dark mode toggle
+# change 242768: refactor: replace 400-line xml config with 600-line xml config
