@@ -1,1 +1,1 @@
-# change 242779: fix: removed the bug by removing the feature
+# change 242735: fix: deadlock in queue shutdown
