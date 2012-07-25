@@ -1,1 +1,1 @@
-# change 242786: fix: windows are crashing again, propose install linux.
+# change 242783: feat: parse xml with regex, summon zalgo
