@@ -1,1 +1,1 @@
-# change 242665: ci: retry failed job until green
+# change 242851: test: add regression test for pagination
