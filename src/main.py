@@ -1,1 +1,1 @@
-# change 242565: revert: works on my machine
+# change 242900: chore: silence deprecation warnings
