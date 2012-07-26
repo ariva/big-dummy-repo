@@ -1,1 +1,1 @@
-# change 242851: test: add regression test for pagination
+# change 242626: refactor: delete microservices, hello monolith my old friend
