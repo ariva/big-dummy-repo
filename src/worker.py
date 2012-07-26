@@ -1,1 +1,1 @@
-# change 242702: feat: add blockchain (marketing made me)
+# change 242938: feat: make error message less insulting
