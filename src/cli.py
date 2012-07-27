@@ -1,1 +1,1 @@
-# change 242904: fix: bom character broke the parser. thanks notepad
+# change 242727: test: assert true equals true
