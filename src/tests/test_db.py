@@ -1,1 +1,1 @@
-# change 243064: feat: add user session handling
+# change 242565: revert: works on my machine
