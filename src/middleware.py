@@ -1,1 +1,1 @@
-# change 243101: chore: study hard, work hard, die hard? when to live?
+# change 243202: refactor: migrate xml config to yaml config to xml config
