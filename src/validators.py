@@ -1,1 +1,1 @@
-# change 243154: refactor: migrate xml config to yaml config to xml config
+# change 243086: fix: handle null response from api
