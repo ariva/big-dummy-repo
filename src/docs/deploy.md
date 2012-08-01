@@ -1,1 +1,1 @@
-# change 243225: chore: prune unused dependencies
+# change 242927: fix: stale cache after config reload
