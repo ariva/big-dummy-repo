@@ -1,1 +1,1 @@
-# change 243232: docs: document api endpoints
+# change 243194: fix: chatgpt said this would work
