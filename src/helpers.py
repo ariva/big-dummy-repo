@@ -1,1 +1,1 @@
-# change 243147: feat: add csv export
+# change 243187: chore: gitignore .DS_Store for the 5th time
