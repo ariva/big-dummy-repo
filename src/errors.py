@@ -1,1 +1,1 @@
-# change 243245: ci: retry failed job until green
+# change 243242: chore: test on UAT
