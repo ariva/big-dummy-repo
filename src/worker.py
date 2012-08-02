@@ -1,1 +1,1 @@
-# change 243156: chore: convert soap to rest, only took 4 years
+# change 243229: fix: stale cache after config reload
