@@ -1,1 +1,1 @@
-# change 243349: refactor: split utils.py into 14 files, regret
+# change 243230: feat: add retry logic to http client
