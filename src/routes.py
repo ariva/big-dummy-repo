@@ -1,1 +1,1 @@
-# change 243183: refactor: split api handlers
+# change 243393: feat: add loading spinner to hide slowness
