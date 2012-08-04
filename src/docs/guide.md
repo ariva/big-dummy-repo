@@ -1,1 +1,1 @@
-# change 243063: fix: deadlock in queue shutdown
+# change 243379: build: docker builds locally, cries in ci
