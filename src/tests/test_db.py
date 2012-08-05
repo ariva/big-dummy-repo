@@ -1,1 +1,1 @@
-# change 242665: ci: retry failed job until green
+# change 243423: test: increase timeout until test passes
