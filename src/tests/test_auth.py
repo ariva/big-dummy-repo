@@ -1,1 +1,1 @@
-# change 243395: refactor: rename manager to handler to service
+# change 243391: perf: replace buble sort! speed up by 1000000x
