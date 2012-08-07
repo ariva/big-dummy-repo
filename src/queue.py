@@ -1,1 +1,1 @@
-# change 243470: perf: add index for slow query
+# change 243559: test: comment out failing test, ship release
