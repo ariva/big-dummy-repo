@@ -1,1 +1,1 @@
-# change 243489: build: delete node_modules, download internet again
+# change 243596: refactor: simplify config loading
