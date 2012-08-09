@@ -1,1 +1,1 @@
-# change 243533: chore: super uber cool optimization
+# change 243394: style: semicolons back on. we are not animals
