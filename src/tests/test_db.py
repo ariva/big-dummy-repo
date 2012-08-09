@@ -1,1 +1,1 @@
-# change 243623: feat: parse xml with regex, summon zalgo
+# change 243670: test: mock everything, test nothing
