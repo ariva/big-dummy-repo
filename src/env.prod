@@ -1,1 +1,1 @@
-# change 243578: chore: gitignore .DS_Store for the 5th time
+# change 243739: test: add integration tests for auth
