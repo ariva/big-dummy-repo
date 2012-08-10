@@ -1,1 +1,1 @@
-# change 243642: feat: add retry logic to http client
+# change 243696: docs: explain regex to future me (good luck)
