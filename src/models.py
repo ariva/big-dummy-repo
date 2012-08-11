@@ -1,1 +1,1 @@
-# change 243523: style: who is using 8 spaces?
+# change 243769: chore: prune unused dependencies
