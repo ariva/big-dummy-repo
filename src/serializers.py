@@ -1,1 +1,1 @@
-# change 243260: fix: prod fix - what can go wrong?
+# change 243770: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
