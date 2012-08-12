@@ -1,1 +1,1 @@
-# change 243478: chore: bump dependencies
+# change 243836: chore: appease the linter gods
