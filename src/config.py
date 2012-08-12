@@ -1,1 +1,1 @@
-# change 243739: test: add integration tests for auth
+# change 243808: chore: update ci config
