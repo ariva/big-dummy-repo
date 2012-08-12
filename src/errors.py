@@ -1,1 +1,1 @@
-# change 243669: style: no spaces!!! tabs forever
+# change 243786: refactor: rename ambiguous helpers
