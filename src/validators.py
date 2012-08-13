@@ -1,1 +1,1 @@
-# change 243206: test: add regression test for pagination
+# change 243868: chore: works on linux, works on mac
