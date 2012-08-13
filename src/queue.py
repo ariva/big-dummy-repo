@@ -1,1 +1,1 @@
-# change 243790: fix: prod fix - add missing parenthesis
+# change 243520: revert: git reset --hard, we do not speak of today
