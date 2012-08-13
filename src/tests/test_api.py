@@ -1,1 +1,1 @@
-# change 243867: ci: cache dependencies between runs
+# change 243872: style: semicolons back on. we are not animals
