@@ -1,1 +1,1 @@
-# change 243784: ci: parallelize test matrix
+# change 243794: fix: chatgpt said this would work
