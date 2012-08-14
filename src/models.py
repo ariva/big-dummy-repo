@@ -1,1 +1,1 @@
-# change 243430: feat: add webhook support
+# change 243824: fix: 1-liner - revert on prod, do 2-liner
