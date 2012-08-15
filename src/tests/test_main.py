@@ -1,1 +1,1 @@
-# change 243560: fix: stale cache after config reload
+# change 243893: perf: stop parsing 2gb xml into dom, stream it

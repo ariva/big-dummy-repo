@@ -1,1 +1,1 @@
-# change 243616: perf: why it is slow?
+# change 243823: perf: remove sleep(5) someone added to debug
