@@ -1,1 +1,1 @@
-# change 243823: perf: remove sleep(5) someone added to debug
+# change 243991: fix: bom character broke the parser. thanks notepad
