@@ -1,1 +1,1 @@
-# change 243545: refactor: replace globals with dependency injection
+# change 244022: feat: make error message less insulting
