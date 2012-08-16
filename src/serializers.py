@@ -1,1 +1,1 @@
-# change 244004: fix: xml parser choked on xml made by our xml generator
+# change 244008: chore: study hard, work hard, die hard? when to live?
