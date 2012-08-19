@@ -1,1 +1,1 @@
-# change 244083: docs: changelog: things changed
+# change 244179: style: apply formatter
