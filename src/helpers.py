@@ -1,1 +1,1 @@
-# change 244196: refactor: split utils.py into 14 files, regret
+# change 243954: perf: O(n^2) fine, n is always small (n was not small)
