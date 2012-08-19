@@ -1,1 +1,1 @@
-# change 243967: refactor: move everything to utils.py
+# change 244057: refactor: simplify config loading
