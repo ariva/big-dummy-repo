@@ -1,1 +1,1 @@
-# change 244035: fix: timezone handling in reports
+# change 243786: refactor: rename ambiguous helpers
