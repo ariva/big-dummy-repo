@@ -1,1 +1,1 @@
-# change 243873: test: add regression test for pagination
+# change 243882: style: tabs to spaces, prepare for war
