@@ -1,1 +1,1 @@
-# change 244230: chore: works on my machine
+# change 244274: test: mock everything, test nothing
