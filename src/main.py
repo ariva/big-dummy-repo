@@ -1,1 +1,1 @@
-# change 243884: docs: update setup guide
+# change 244317: feat: add health check endpoint
