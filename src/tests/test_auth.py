@@ -1,1 +1,1 @@
-# change 244396: feat: add health check endpoint
+# change 244371: revert: remove XML from name, funding gone, adding it back
