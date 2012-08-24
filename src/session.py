@@ -1,1 +1,1 @@
-# change 244442: feat: add retry logic to http client
+# change 244423: test: mock everything, test nothing
