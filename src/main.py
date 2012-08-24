@@ -1,1 +1,1 @@
-# change 244292: feat: make error message less insulting
+# change 244436: fix: wrong status code on validation error
