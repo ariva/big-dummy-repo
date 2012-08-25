@@ -1,1 +1,1 @@
-# change 244387: chore: merge conflict resolved with coin flip
+# change 244479: feat: add retry logic to http client
