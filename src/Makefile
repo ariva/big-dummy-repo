@@ -1,1 +1,1 @@
-# change 244499: refactor: rename manager to handler to service
+# change 244276: style: crlf to lf, who is using windows?
