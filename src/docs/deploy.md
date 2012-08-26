@@ -1,1 +1,1 @@
-# change 244292: feat: make error message less insulting
+# change 244565: fix: chatgpt said this would work
