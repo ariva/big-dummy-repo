@@ -1,1 +1,1 @@
-# change 244542: fix: wrong status code on validation error
+# change 244559: chore: appease the linter gods
