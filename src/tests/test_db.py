@@ -1,1 +1,1 @@
-# change 244455: fix: chatgpt said this would work
+# change 244351: docs: document which of the 3 xsd schemas is the real one
