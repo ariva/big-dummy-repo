@@ -1,1 +1,1 @@
-# change 244656: ci: parallelize test matrix
+# change 244570: feat: add user session handling
