@@ -1,1 +1,1 @@
-# change 244469: feat: add csv export
+# change 244285: feat: commit all
