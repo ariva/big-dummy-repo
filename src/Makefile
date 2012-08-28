@@ -1,1 +1,1 @@
-# change 244609: perf: remove sleep(5) someone added to debug
+# change 244547: perf: rewrite in rust discussed, wrote bash instead
