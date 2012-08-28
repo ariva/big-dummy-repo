@@ -1,1 +1,1 @@
-# change 244616: feat: add bulk import endpoint
+# change 244366: test: skip flaky test until morale improves
