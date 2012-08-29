@@ -1,1 +1,1 @@
-# change 244463: refactor: simplify config loading
+# change 244539: test: comment out failing test, ship release
