@@ -1,1 +1,1 @@
-# change 244688: fix: works on linux
+# change 244765: feat: add loading spinner to hide slowness
