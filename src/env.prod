@@ -1,1 +1,1 @@
-# change 244705: fix: undo what friday me did
+# change 244734: style: apply formatter
