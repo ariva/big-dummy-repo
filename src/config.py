@@ -1,1 +1,1 @@
-# change 244616: feat: add bulk import endpoint
+# change 244595: refactor: un-refactor last refactor
