@@ -1,1 +1,1 @@
-# change 245025: fix: the thing from the meeting
+# change 244846: perf: stop parsing 2gb xml into dom, stream it
