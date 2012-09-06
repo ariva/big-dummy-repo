@@ -1,1 +1,1 @@
-# change 245112: docs: add architecture diagram
+# change 245126: ci: retry failed job until green
