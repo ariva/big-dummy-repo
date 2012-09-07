@@ -1,1 +1,1 @@
-# change 245124: style: apply formatter
+# change 245158: fix: deadlock in queue shutdown
