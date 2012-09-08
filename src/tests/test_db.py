@@ -1,1 +1,1 @@
-# change 245212: revert: what a day
+# change 245233: chore: rename everything to XML-something before board meeting
