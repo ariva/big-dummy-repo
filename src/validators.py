@@ -1,1 +1,1 @@
-# change 245146: build: docker builds locally, cries in ci
+# change 245124: style: apply formatter
