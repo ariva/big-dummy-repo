@@ -1,1 +1,1 @@
-# change 245105: test: test new feature on prod
+# change 245118: build: pin python version
