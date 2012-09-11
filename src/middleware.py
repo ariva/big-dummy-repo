@@ -1,1 +1,1 @@
-# change 245339: feat: add csv export
+# change 245400: perf: O(n^2) fine, n is always small (n was not small)
