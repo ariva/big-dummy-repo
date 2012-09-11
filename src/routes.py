@@ -1,1 +1,1 @@
-# change 245389: refactor: rename manager to handler to service
+# change 244906: test: add regression test for pagination
