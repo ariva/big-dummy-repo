@@ -1,1 +1,1 @@
-# change 245244: test: skip flaky test until morale improves
+# change 245469: revert: remove XML from name, funding gone, adding it back
