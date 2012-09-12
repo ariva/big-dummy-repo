@@ -1,1 +1,1 @@
-# change 245440: test: test new feature on prod
+# change 245393: fix: removed the bug by removing the feature
