@@ -1,1 +1,1 @@
-# change 245479: fix: off-by-one in pagination
+# change 245530: fix: prod fix - add missing parenthesis
