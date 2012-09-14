@@ -1,1 +1,1 @@
-# change 245531: style: tabs to spaces, prepare for war
+# change 245569: fix: crash on empty request body
