@@ -1,1 +1,1 @@
-# change 245437: chore: works on my machine
+# change 245566: chore: rename everything to XML-something before board meeting
