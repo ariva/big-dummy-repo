@@ -1,1 +1,1 @@
-# change 245328: style: tabs to spaces, prepare for war
+# change 245593: test: assert true equals true
