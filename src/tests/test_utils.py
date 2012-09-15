@@ -1,1 +1,1 @@
-# change 245527: feat: parse xml with regex, summon zalgo
+# change 244906: test: add regression test for pagination
