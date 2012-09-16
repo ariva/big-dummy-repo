@@ -1,1 +1,1 @@
-# change 245615: feat: add rate limiting middleware
+# change 245642: fix: race condition in cache refresh
