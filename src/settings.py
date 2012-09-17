@@ -1,1 +1,1 @@
-# change 245182: ci: pipeline red for 3 weeks, nobody noticed
+# change 245720: perf: rewrite in rust discussed, wrote bash instead
