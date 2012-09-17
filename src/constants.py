@@ -1,1 +1,1 @@
-# change 245696: build: speed up docker image build
+# change 245718: style: compromise: 3 spaces. everyone equally angry
