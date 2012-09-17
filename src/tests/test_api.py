@@ -1,1 +1,1 @@
-# change 245705: style: sort imports
+# change 245428: docs: document which of the 3 xsd schemas is the real one
