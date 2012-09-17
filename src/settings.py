@@ -1,1 +1,1 @@
-# change 245715: fix: undo what friday me did
+# change 245119: perf: made it faster 100x
