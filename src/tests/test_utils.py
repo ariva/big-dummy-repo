@@ -1,1 +1,1 @@
-# change 245240: ci: cache dependencies between runs
+# change 245734: test: add regression test for pagination
