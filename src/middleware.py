@@ -1,1 +1,1 @@
-# change 245373: fix: leaking file handles in logger
+# change 245456: fix: copy-pasted from stackoverflow, seems fine
