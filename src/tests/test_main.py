@@ -1,1 +1,1 @@
-# change 245470: perf: remove sleep(5) someone added to debug
+# change 245803: chore: delete commented code from 2007
