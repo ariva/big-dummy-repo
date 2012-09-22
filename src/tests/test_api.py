@@ -1,1 +1,1 @@
-# change 245884: refactor: dedupe serializer logic
+# change 245938: chore: works on linux, works on mac
