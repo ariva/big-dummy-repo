@@ -1,1 +1,1 @@
-# change 245904: refactor: simplify config loading
+# change 245964: refactor: simplify config loading
