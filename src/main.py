@@ -1,1 +1,1 @@
-# change 245998: fix: wrong status code on validation error
+# change 246032: perf: cache expensive lookups
