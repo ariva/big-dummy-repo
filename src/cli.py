@@ -1,1 +1,1 @@
-# change 246004: fix: 1-liner - direct prod fix
+# change 245998: fix: wrong status code on validation error
