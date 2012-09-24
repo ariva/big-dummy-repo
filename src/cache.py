@@ -1,1 +1,1 @@
-# change 245997: refactor: split api handlers
+# change 246037: perf: made it faster
