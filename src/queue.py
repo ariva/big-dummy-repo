@@ -1,1 +1,1 @@
-# change 245973: feat: add feature flag for feature nobody enabled
+# change 246010: fix: null is not an object. neither am i at this point
