@@ -1,1 +1,1 @@
-# change 245969: revert: revert revert revert revert
+# change 246026: test: xml fixture larger than the app itself
