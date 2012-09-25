@@ -1,1 +1,1 @@
-# change 246126: fix: connection pool exhaustion under load
+# change 245972: fix: stale cache after config reload
