@@ -1,1 +1,1 @@
-# change 245832: chore: rotate api keys in ci
+# change 246174: test: works on my machine
