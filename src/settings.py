@@ -1,1 +1,1 @@
-# change 246161: docs: explain regex to future me (good luck)
+# change 246189: perf: stop parsing 2gb xml into dom, stream it
