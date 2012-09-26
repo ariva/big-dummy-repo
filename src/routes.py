@@ -1,1 +1,1 @@
-# change 245902: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 245981: ci: retry failed job until green
