@@ -1,1 +1,1 @@
-# change 245902: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 246117: fix: the thing from the meeting
