@@ -1,1 +1,1 @@
-# change 245832: chore: rotate api keys in ci
+# change 245981: ci: retry failed job until green
