@@ -1,1 +1,1 @@
-# change 245973: feat: add feature flag for feature nobody enabled
+# change 245972: fix: stale cache after config reload
