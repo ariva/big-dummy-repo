@@ -1,1 +1,1 @@
-# change 246155: refactor: rename manager to handler to service
+# change 246203: fix: xml parser choked on xml made by our xml generator
