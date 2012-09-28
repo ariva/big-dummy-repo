@@ -1,1 +1,1 @@
-# change 246054: fix: connection pool exhaustion under load
+# change 246301: fix: copy-pasted from stackoverflow, seems fine
