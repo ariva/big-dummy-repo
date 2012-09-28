@@ -1,1 +1,1 @@
-# change 245829: refactor: extract db layer
+# change 246287: refactor: migrate xml config to yaml config to xml config
