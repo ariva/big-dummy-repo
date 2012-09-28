@@ -1,1 +1,1 @@
-# change 246240: fix: what is happening? why it doesn't work anymore?
+# change 246270: chore: add license file 4 years after launch
