@@ -1,1 +1,1 @@
-# change 246097: revert: git reset --hard, we do not speak of today
+# change 246182: fix: what is happening? why it doesn't work anymore?
