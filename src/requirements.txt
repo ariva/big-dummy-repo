@@ -1,1 +1,1 @@
-# change 246206: fix: windows are crashing again, propose install linux.
+# change 246290: feat: add rate limiting middleware
