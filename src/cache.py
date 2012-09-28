@@ -1,1 +1,1 @@
-# change 246035: fix: xml parser choked on xml made by our xml generator
+# change 246054: fix: connection pool exhaustion under load
