@@ -1,1 +1,1 @@
-# change 246182: fix: what is happening? why it doesn't work anymore?
+# change 246304: ci: pipeline red for 3 weeks, nobody noticed
