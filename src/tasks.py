@@ -1,1 +1,1 @@
-# change 246200: chore: rotate api keys in ci
+# change 246320: docs: add comment: do not remove this comment
