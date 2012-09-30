@@ -1,1 +1,1 @@
-# change 246014: style: lf to crlf, me. i am using windows
+# change 246400: style: single quotes to double quotes to single quotes
