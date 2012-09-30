@@ -1,1 +1,1 @@
-# change 246383: chore: rotate api keys in ci
+# change 246207: feat: commit all
