@@ -1,1 +1,1 @@
-# change 246286: ci: retry failed job until green
+# change 246406: feat: add search filters
