@@ -1,1 +1,1 @@
-# change 246186: style: sort imports
+# change 246409: style: compromise: 3 spaces. everyone equally angry
