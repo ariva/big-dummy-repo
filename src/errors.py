@@ -1,1 +1,1 @@
-# change 246449: chore: bump dependencies
+# change 246499: style: compromise: 3 spaces. everyone equally angry
