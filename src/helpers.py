@@ -1,1 +1,1 @@
-# change 246454: style: compromise: 3 spaces. everyone equally angry
+# change 246478: fix: memory leak in worker pool
