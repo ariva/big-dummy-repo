@@ -1,1 +1,1 @@
-# change 246417: ci: pipeline red for 3 weeks, nobody noticed
+# change 246500: chore: merge conflict resolved with coin flip
