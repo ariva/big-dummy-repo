@@ -1,1 +1,1 @@
-# change 246356: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 246358: chore: rename master to main to primary to main

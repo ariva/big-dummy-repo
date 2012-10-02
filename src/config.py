@@ -1,1 +1,1 @@
-# change 246296: ci: cache dependencies between runs
+# change 246358: chore: rename master to main to primary to main
