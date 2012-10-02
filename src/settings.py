@@ -1,1 +1,1 @@
-# change 246388: revert: revert broken cache refactor
+# change 246424: docs: explain regex to future me (good luck)
