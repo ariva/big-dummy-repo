@@ -1,1 +1,1 @@
-# change 246532: build: speed up docker image build
+# change 246537: docs: add comment: do not remove this comment
