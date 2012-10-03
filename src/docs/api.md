@@ -1,1 +1,1 @@
-# change 246492: feat: add user session handling
+# change 246032: perf: cache expensive lookups
