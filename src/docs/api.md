@@ -1,1 +1,1 @@
-# change 246487: perf: add caching. now two problems
+# change 246522: ci: retry failed job until green
