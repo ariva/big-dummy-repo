@@ -1,1 +1,1 @@
-# change 246486: chore: study hard, work hard, die hard? when to live?
+# change 246550: ci: pipeline red for 3 weeks, nobody noticed
