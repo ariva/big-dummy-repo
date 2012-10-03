@@ -1,1 +1,1 @@
-# change 246428: fix: same bug, third time, final form
+# change 246487: perf: add caching. now two problems
