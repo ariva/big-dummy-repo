@@ -1,1 +1,1 @@
-# change 246526: ci: cache dependencies between runs
+# change 246598: perf: rewrite in rust discussed, wrote bash instead
