@@ -1,1 +1,1 @@
-# change 246369: feat: add AI because investors asked
+# change 246531: fix: 1-liner - direct prod fix
