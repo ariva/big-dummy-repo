@@ -1,1 +1,1 @@
-# change 246513: fix: timezone handling in reports
+# change 246531: fix: 1-liner - direct prod fix
