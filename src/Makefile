@@ -1,1 +1,1 @@
-# change 246587: feat: add blockchain (marketing made me)
+# change 246532: build: speed up docker image build
