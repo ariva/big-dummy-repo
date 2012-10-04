@@ -1,1 +1,1 @@
-# change 246208: test: xml fixture larger than the app itself
+# change 246589: chore: delete commented code from 2007
