@@ -1,1 +1,1 @@
-# change 246387: test: stabilize flaky worker tests
+# change 246565: fix: unescaped ampersand took down prod & staging
