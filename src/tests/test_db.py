@@ -1,1 +1,1 @@
-# change 246099: fix: off-by-one in pagination
+# change 246563: style: who is using 8 spaces?
