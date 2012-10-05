@@ -1,1 +1,1 @@
-# change 246487: perf: add caching. now two problems
+# change 246436: refactor: flatten nested error handling
