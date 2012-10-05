@@ -1,1 +1,1 @@
-# change 246628: perf: replace buble sort! speed up by 1000000x
+# change 246598: perf: rewrite in rust discussed, wrote bash instead
