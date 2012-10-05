@@ -1,1 +1,1 @@
-# change 246531: fix: 1-liner - direct prod fix
+# change 246627: build: speed up docker image build
