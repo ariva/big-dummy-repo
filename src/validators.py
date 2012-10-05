@@ -1,1 +1,1 @@
-# change 246604: fix: works on linux
+# change 246647: feat: add input validation
