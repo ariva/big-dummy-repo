@@ -1,1 +1,1 @@
-# change 246462: revert: revert broken cache refactor
+# change 246606: style: apply formatter
