@@ -1,1 +1,1 @@
-# change 246507: chore: rotate api keys in ci
+# change 246589: chore: delete commented code from 2007
