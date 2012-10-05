@@ -1,1 +1,1 @@
-# change 246511: feat: add loading spinner to hide slowness
+# change 246598: perf: rewrite in rust discussed, wrote bash instead
