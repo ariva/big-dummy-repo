@@ -1,1 +1,1 @@
-# change 246337: perf: who made it slower?
+# change 246537: docs: add comment: do not remove this comment
