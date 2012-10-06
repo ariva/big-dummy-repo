@@ -1,1 +1,1 @@
-# change 246526: ci: cache dependencies between runs
+# change 246702: chore: works on linux, works on mac

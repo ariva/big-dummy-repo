@@ -1,1 +1,1 @@
-# change 246537: docs: add comment: do not remove this comment
+# change 246702: chore: works on linux, works on mac
