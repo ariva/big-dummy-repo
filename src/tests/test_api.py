@@ -1,1 +1,1 @@
-# change 246532: build: speed up docker image build
+# change 246668: fix: 1-liner - revert on prod, do 2-liner
