@@ -1,1 +1,1 @@
-# change 246676: test: assert true equals true
+# change 246678: chore: update readme nobody reads
