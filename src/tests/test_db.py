@@ -1,1 +1,1 @@
-# change 246099: fix: off-by-one in pagination
+# change 246648: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
