@@ -1,1 +1,1 @@
-# change 246569: feat: add blockchain (marketing made me)
+# change 246697: docs: add comment: do not remove this comment
