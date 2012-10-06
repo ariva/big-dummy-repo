@@ -1,1 +1,1 @@
-# change 246665: style: no spaces!!! tabs forever
+# change 246690: fix: crash on empty request body
