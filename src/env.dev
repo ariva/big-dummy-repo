@@ -1,1 +1,1 @@
-# change 246593: refactor: migrate xml config to yaml config to xml config
+# change 246721: fix: undo what friday me did
