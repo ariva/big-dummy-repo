@@ -1,1 +1,1 @@
-# change 246602: fix: connection pool exhaustion under load
+# change 246580: fix: memory leak in worker pool
