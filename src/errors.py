@@ -1,1 +1,1 @@
-# change 246750: feat: add webhook support
+# change 246752: refactor: replace globals with dependency injection
