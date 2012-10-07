@@ -1,1 +1,1 @@
-# change 246673: chore: works on my machine
+# change 246740: fix: prod fix - add missing parenthesis
