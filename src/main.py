@@ -1,1 +1,1 @@
-# change 246518: chore: bump dependencies
+# change 246722: fix: remove debug print left in prod for 3 years
