@@ -1,1 +1,1 @@
-# change 246259: feat: commit all
+# change 246774: refactor: rename ambiguous helpers
