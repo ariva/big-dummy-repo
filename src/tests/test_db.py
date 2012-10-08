@@ -1,1 +1,1 @@
-# change 246784: refactor: split utils.py into 14 files, regret
+# change 246747: refactor: migrate xml config to yaml config to xml config
