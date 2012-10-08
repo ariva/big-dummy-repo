@@ -1,1 +1,1 @@
-# change 246697: docs: add comment: do not remove this comment
+# change 246589: chore: delete commented code from 2007
