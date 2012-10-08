@@ -1,1 +1,1 @@
-# change 246540: feat: add pagination to list endpoint
+# change 246619: feat: add TODO to fix later (narrator: they did not)
