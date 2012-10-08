@@ -1,1 +1,1 @@
-# change 246741: fix: <tag> opened in 2004, closed today</tag>
+# change 246697: docs: add comment: do not remove this comment
