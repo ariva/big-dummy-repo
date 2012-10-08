@@ -1,1 +1,1 @@
-# change 246738: test: assert true equals true
+# change 246387: test: stabilize flaky worker tests
