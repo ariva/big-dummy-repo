@@ -1,1 +1,1 @@
-# change 246724: refactor: split api handlers
+# change 246680: revert: git reset --hard, we do not speak of today
