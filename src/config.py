@@ -1,1 +1,1 @@
-# change 246797: style: single quotes to double quotes to single quotes
+# change 246842: docs: document the workaround for the workaround
