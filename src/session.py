@@ -1,1 +1,1 @@
-# change 246811: style: 2 spaces is a standard!
+# change 246825: style: semicolons back on. we are not animals
