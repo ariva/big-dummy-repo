@@ -1,1 +1,1 @@
-# change 246526: ci: cache dependencies between runs
+# change 246823: ci: retry failed job until green
