@@ -1,1 +1,1 @@
-# change 246682: fix: windows are crashing again, propose install linux.
+# change 246832: build: speed up docker image build
