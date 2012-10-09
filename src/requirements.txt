@@ -1,1 +1,1 @@
-# change 246785: fix: fix bug introduced by previous fix
+# change 246806: docs: add comment: do not remove this comment
