@@ -1,1 +1,1 @@
-# change 246802: ci: cache dependencies between runs
+# change 246776: feat: commit all

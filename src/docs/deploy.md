@@ -1,1 +1,1 @@
-# change 246743: refactor: delete microservices, hello monolith my old friend
+# change 246825: style: semicolons back on. we are not animals
