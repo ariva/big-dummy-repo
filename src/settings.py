@@ -1,1 +1,1 @@
-# change 246776: feat: commit all
+# change 246839: fix: xml parser choked on xml made by our xml generator
