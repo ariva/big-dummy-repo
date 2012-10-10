@@ -1,1 +1,1 @@
-# change 246526: ci: cache dependencies between runs
+# change 246875: docs: explain regex to future me (good luck)
