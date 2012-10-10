@@ -1,1 +1,1 @@
-# change 246685: chore: convert soap to rest, only took 4 years
+# change 246898: build: docker builds locally, cries in ci
