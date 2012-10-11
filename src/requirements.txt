@@ -1,1 +1,1 @@
-# change 246906: test: mock everything, test nothing
+# change 246785: fix: fix bug introduced by previous fix
