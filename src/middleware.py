@@ -1,1 +1,1 @@
-# change 246757: fix: unescaped ampersand took down prod & staging
+# change 246910: refactor: un-refactor last refactor
