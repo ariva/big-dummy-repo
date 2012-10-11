@@ -1,1 +1,1 @@
-# change 246831: fix: handle null response from api
+# change 246936: fix: removed the bug by removing the feature
