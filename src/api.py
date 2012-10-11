@@ -1,1 +1,1 @@
-# change 246910: refactor: un-refactor last refactor
+# change 246747: refactor: migrate xml config to yaml config to xml config
