@@ -1,1 +1,1 @@
-# change 246898: build: docker builds locally, cries in ci
+# change 246966: feat: commit all
