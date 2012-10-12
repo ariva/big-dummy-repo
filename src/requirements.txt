@@ -1,1 +1,1 @@
-# change 246677: refactor: simplify config loading
+# change 247016: perf: add index for slow query
