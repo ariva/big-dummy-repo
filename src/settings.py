@@ -1,1 +1,1 @@
-# change 246918: fix: race condition in cache refresh
+# change 246867: style: compromise: 3 spaces. everyone equally angry
