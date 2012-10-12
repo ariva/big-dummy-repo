@@ -1,1 +1,1 @@
-# change 246889: fix: what is happening here? who broke QA?
+# change 247052: chore: update ci config
