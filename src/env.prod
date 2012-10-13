@@ -1,1 +1,1 @@
-# change 247083: test: assert true equals true
+# change 247096: fix: what is happening? why it doesn't work anymore?
