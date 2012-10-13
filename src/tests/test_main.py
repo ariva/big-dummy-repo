@@ -1,1 +1,1 @@
-# change 246745: build: delete node_modules, download internet again
+# change 247072: refactor: flatten nested error handling
