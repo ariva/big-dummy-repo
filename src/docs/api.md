@@ -1,1 +1,1 @@
-# change 246996: fix: what is happening here? who broke QA?
+# change 247037: fix: typo in error message
