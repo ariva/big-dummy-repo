@@ -1,1 +1,1 @@
-# change 246961: chore: bump deps and pray
+# change 246954: fix: it works now, do not ask why
