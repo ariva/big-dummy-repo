@@ -1,1 +1,1 @@
-# change 246977: chore: add license file 4 years after launch
+# change 247155: build: speed up docker image build
