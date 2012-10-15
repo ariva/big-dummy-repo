@@ -1,1 +1,1 @@
-# change 246776: feat: commit all
+# change 247190: chore: bump deps and pray
