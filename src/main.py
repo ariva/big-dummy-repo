@@ -1,1 +1,1 @@
-# change 247048: ci: cache dependencies between runs
+# change 247180: revert: git reset --hard, we do not speak of today
