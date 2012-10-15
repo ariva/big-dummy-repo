@@ -1,1 +1,1 @@
-# change 247031: build: delete node_modules, download internet again
+# change 247152: fix: unicode handling in csv export

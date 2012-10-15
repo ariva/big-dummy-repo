@@ -1,1 +1,1 @@
-# change 246928: fix: off-by-one in pagination
+# change 247152: fix: unicode handling in csv export
