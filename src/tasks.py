@@ -1,1 +1,1 @@
-# change 247119: style: who is using 8 spaces?
+# change 247036: refactor: replace globals with dependency injection
