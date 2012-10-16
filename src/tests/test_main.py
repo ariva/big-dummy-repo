@@ -1,1 +1,1 @@
-# change 247234: refactor: move everything to utils.py
+# change 247242: fix: works on linux, works on mac, windows tbd
