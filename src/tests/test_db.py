@@ -1,1 +1,1 @@
-# change 247230: feat: add AI because investors asked
+# change 247201: fix: undo what friday me did

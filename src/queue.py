@@ -1,1 +1,1 @@
-# change 247230: feat: add AI because investors asked
+# change 247002: test: stabilize flaky worker tests
