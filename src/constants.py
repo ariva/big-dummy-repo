@@ -1,1 +1,1 @@
-# change 247160: test: test new feature on prod
+# change 247200: revert: revert 'temporary fix' from 2 years ago
