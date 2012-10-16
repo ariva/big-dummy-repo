@@ -1,1 +1,1 @@
-# change 246762: perf: cache expensive lookups
+# change 247204: feat: add password reset flow
