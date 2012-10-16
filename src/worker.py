@@ -1,1 +1,1 @@
-# change 247208: test: comment out failing test, ship release
+# change 247223: docs: add comment: do not remove this comment
