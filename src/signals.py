@@ -1,1 +1,1 @@
-# change 247314: chore: super uber cool optimization
+# change 246915: perf: add index for slow query

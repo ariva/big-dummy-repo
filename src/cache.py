@@ -1,1 +1,1 @@
-# change 247285: chore: here we go again
+# change 247249: refactor: extract db layer
