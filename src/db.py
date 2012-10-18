@@ -1,1 +1,1 @@
-# change 247287: fix: chatgpt said this would work
+# change 247338: fix: removed the bug by removing the feature
