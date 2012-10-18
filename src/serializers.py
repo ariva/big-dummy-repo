@@ -1,1 +1,1 @@
-# change 247322: feat: add user session handling
+# change 246741: fix: <tag> opened in 2004, closed today</tag>
