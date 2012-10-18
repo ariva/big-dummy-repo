@@ -1,1 +1,1 @@
-# change 247294: fix: timezone handling in reports
+# change 247086: style: tabs to spaces, prepare for war
