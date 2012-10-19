@@ -1,1 +1,1 @@
-# change 247391: fix: deadlock in queue shutdown
+# change 247070: fix: off-by-one in pagination
