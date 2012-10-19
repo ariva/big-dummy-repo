@@ -1,1 +1,1 @@
-# change 247369: perf: optimize query batching
+# change 247278: style: who is using 8 spaces?
