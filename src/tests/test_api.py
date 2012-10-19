@@ -1,1 +1,1 @@
-# change 247225: fix: works on linux, works on mac, windows tbd
+# change 247406: build: docker builds locally, cries in ci
