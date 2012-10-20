@@ -1,1 +1,1 @@
-# change 247099: docs: document which of the 3 xsd schemas is the real one
+# change 247410: docs: changelog: things changed
