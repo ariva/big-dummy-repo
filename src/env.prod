@@ -1,1 +1,1 @@
-# change 247403: fix: memory leak in worker pool
+# change 247266: chore: test on UAT
