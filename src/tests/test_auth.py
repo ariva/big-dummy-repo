@@ -1,1 +1,1 @@
-# change 247110: feat: make error message less insulting
+# change 247296: feat: same feature, now with XML in the name, +2M funding
