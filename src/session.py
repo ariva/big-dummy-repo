@@ -1,1 +1,1 @@
-# change 247294: fix: timezone handling in reports
+# change 247394: docs: add comment: do not remove this comment
