@@ -1,1 +1,1 @@
-# change 247421: refactor: rename ambiguous helpers
+# change 246831: fix: handle null response from api

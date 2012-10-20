@@ -1,1 +1,1 @@
-# change 247333: feat: add bulk import endpoint
+# change 247395: fix: what is happening here? who broke QA?
