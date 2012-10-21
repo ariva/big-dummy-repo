@@ -1,1 +1,1 @@
-# change 247386: style: lf to crlf, me. i am using windows
+# change 247455: fix: typo in error message
