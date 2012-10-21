@@ -1,1 +1,1 @@
-# change 247448: test: add integration tests for auth
+# change 247343: refactor: delete microservices, hello monolith my old friend
