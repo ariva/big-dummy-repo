@@ -1,1 +1,1 @@
-# change 247348: fix: chatgpt said this would work
+# change 247184: fix: xml parser choked on xml made by our xml generator
