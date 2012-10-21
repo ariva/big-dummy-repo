@@ -1,1 +1,1 @@
-# change 247294: fix: timezone handling in reports
+# change 247266: chore: test on UAT
