@@ -1,1 +1,1 @@
-# change 247238: test: test new feature on prod
+# change 247372: chore: prune unused dependencies
