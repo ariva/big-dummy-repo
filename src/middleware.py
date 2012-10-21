@@ -1,1 +1,1 @@
-# change 247390: feat: add search filters
+# change 247221: fix: connection pool exhaustion under load
