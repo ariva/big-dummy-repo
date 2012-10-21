@@ -1,1 +1,1 @@
-# change 247482: fix: works on linux, works on mac, windows tbd
+# change 247497: chore: delete commented code from 2007
