@@ -1,1 +1,1 @@
-# change 247487: feat: rename feature to XML-feature, instantly approved for deploy
+# change 246589: chore: delete commented code from 2007
