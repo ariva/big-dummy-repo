@@ -1,1 +1,1 @@
-# change 247525: revert: revert revert revert revert
+# change 247527: docs: changelog: things changed
