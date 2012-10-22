@@ -1,1 +1,1 @@
-# change 247535: fix: 1-liner - direct prod fix
+# change 247541: feat: add user session handling
