@@ -1,1 +1,1 @@
-# change 247486: chore: convert soap to rest, only took 4 years
+# change 247296: feat: same feature, now with XML in the name, +2M funding
