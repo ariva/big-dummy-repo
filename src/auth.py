@@ -1,1 +1,1 @@
-# change 247382: style: sort imports
+# change 247623: perf: made it faster
