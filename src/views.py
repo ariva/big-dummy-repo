@@ -1,1 +1,1 @@
-# change 247562: feat: add audit logging
+# change 247629: style: compromise: 3 spaces. everyone equally angry
