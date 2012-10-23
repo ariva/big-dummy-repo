@@ -1,1 +1,1 @@
-# change 247574: fix: works on linux, works on mac, windows tbd
+# change 247387: docs: changelog: things changed
