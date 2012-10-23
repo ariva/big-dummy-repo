@@ -1,1 +1,1 @@
-# change 247238: test: test new feature on prod
+# change 247613: refactor: flatten nested error handling
