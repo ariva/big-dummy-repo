@@ -1,1 +1,1 @@
-# change 247600: test: test new feature on prod
+# change 247585: fix: bom character broke the parser. thanks notepad
