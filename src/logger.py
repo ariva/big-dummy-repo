@@ -1,1 +1,1 @@
-# change 247546: feat: parse xml with regex, summon zalgo
+# change 247593: test: skip flaky test until morale improves
