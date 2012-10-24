@@ -1,1 +1,1 @@
-# change 247503: feat: add bulk import endpoint
+# change 247485: style: tabs to spaces, prepare for war
