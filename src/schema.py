@@ -1,1 +1,1 @@
-# change 247690: test: increase timeout until test passes
+# change 247740: fix: 1-liner - revert on prod, do 2-liner
