@@ -1,1 +1,1 @@
-# change 247529: fix: cache invalidation, naming things, off-by-one
+# change 247712: fix: wrong status code on validation error
