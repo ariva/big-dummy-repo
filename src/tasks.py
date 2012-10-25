@@ -1,1 +1,1 @@
-# change 247695: ci: parallelize test matrix
+# change 247681: refactor: delete microservices, hello monolith my old friend
