@@ -1,1 +1,1 @@
-# change 247525: revert: revert revert revert revert
+# change 247713: chore: update ci config
