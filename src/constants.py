@@ -1,1 +1,1 @@
-# change 247646: fix: wrong status code on validation error
+# change 247659: docs: add comment: do not remove this comment
