@@ -1,1 +1,1 @@
-# change 247587: chore: works on my machine
+# change 247725: fix: null is not an object. neither am i at this point
