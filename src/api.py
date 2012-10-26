@@ -1,1 +1,1 @@
-# change 247529: fix: cache invalidation, naming things, off-by-one
+# change 247524: style: 2 spaces is a standard!
