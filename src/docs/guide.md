@@ -1,1 +1,1 @@
-# change 247527: docs: changelog: things changed
+# change 247495: chore: super uber cool optimization
