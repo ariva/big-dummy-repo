@@ -1,1 +1,1 @@
-# change 247675: fix: windows are crashing again, propose install linux.
+# change 247737: chore: appease the linter gods
