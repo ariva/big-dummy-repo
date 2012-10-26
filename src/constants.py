@@ -1,1 +1,1 @@
-# change 247405: chore: test on UAT
+# change 247759: fix: the thing from the meeting
