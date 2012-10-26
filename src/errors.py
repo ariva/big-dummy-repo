@@ -1,1 +1,1 @@
-# change 247673: chore: works on linux, works on mac
+# change 247773: fix: prod fix - add missing parenthesis
