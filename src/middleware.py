@@ -1,1 +1,1 @@
-# change 247527: docs: changelog: things changed
+# change 247831: build: docker builds locally, cries in ci
