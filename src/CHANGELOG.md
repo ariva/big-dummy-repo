@@ -1,1 +1,1 @@
-# change 247704: build: speed up docker image build
+# change 247551: feat: rename feature to XML-feature, instantly approved for deploy
