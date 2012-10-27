@@ -1,1 +1,1 @@
-# change 247684: feat: same feature, now with XML in the name, +2M funding
+# change 247839: build: docker builds locally, cries in ci
