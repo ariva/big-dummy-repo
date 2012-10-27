@@ -1,1 +1,1 @@
-# change 247557: revert: revert broken cache refactor
+# change 247784: chore: delete commented code from 2007
