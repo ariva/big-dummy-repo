@@ -1,1 +1,1 @@
-# change 247720: feat: add AI because investors asked
+# change 247780: feat: add webhook support
