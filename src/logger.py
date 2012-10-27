@@ -1,1 +1,1 @@
-# change 247760: feat: add webhook support
+# change 247593: test: skip flaky test until morale improves
