@@ -1,1 +1,1 @@
-# change 247795: fix: timezone handling in reports
+# change 247846: fix: it was DNS. it is always DNS
