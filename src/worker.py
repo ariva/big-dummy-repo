@@ -1,1 +1,1 @@
-# change 247566: perf: add index for slow query
+# change 247903: style: who is using 8 spaces?
