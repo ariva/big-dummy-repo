@@ -1,1 +1,1 @@
-# change 247836: feat: make error message less insulting
+# change 247798: revert: revert revert revert revert
