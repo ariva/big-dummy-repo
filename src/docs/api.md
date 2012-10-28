@@ -1,1 +1,1 @@
-# change 247717: test: skip flaky test until morale improves
+# change 247591: feat: add XML to project name, series A secured
