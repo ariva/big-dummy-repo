@@ -1,1 +1,1 @@
-# change 247817: style: compromise: 3 spaces. everyone equally angry
+# change 247775: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
