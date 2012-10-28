@@ -1,1 +1,1 @@
-# change 247639: feat: add health check endpoint
+# change 247875: fix: <tag> opened in 2004, closed today</tag>
