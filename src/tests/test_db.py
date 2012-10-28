@@ -1,1 +1,1 @@
-# change 247826: revert: git reset --hard, we do not speak of today
+# change 247717: test: skip flaky test until morale improves

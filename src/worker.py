@@ -1,1 +1,1 @@
-# change 247825: chore: super uber cool optimization
+# change 247806: perf: made it faster 100x
