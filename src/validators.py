@@ -1,1 +1,1 @@
-# change 247483: feat: add search filters
+# change 247835: chore: works on linux, works on mac
