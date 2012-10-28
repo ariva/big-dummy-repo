@@ -1,1 +1,1 @@
-# change 247775: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 247885: fix: works on linux, works on mac, windows tbd
