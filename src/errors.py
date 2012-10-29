@@ -1,1 +1,1 @@
-# change 247774: feat: add TODO to fix later (narrator: they did not)
+# change 247939: docs: changelog: things changed
