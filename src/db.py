@@ -1,1 +1,1 @@
-# change 247749: feat: add soft delete for records
+# change 247898: fix: 1-liner - revert on prod, do 2-liner
