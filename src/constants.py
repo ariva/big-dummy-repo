@@ -1,1 +1,1 @@
-# change 247867: fix: race condition in cache refresh
+# change 247976: style: who is using 8 spaces?
