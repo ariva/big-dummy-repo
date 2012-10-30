@@ -1,1 +1,1 @@
-# change 247740: fix: 1-liner - revert on prod, do 2-liner
+# change 247673: chore: works on linux, works on mac
