@@ -1,1 +1,1 @@
-# change 247723: chore: convert soap to rest, only took 4 years
+# change 247639: feat: add health check endpoint
