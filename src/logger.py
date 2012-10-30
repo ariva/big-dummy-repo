@@ -1,1 +1,1 @@
-# change 247915: refactor: extract db layer
+# change 247967: feat: add XML to project name, series A secured
