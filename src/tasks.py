@@ -1,1 +1,1 @@
-# change 247945: feat: add TODO to fix later (narrator: they did not)
+# change 248029: fix: connection pool exhaustion under load
