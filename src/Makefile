@@ -1,1 +1,1 @@
-# change 248000: perf: remove sleep(5) someone added to debug
+# change 248010: fix: friday 17:58 deploy, what could go wrong
