@@ -1,1 +1,1 @@
-# change 247983: style: apply formatter
+# change 247798: revert: revert revert revert revert
