@@ -1,1 +1,1 @@
-# change 247943: chore: update readme nobody reads
+# change 248034: feat: add AI because investors asked
