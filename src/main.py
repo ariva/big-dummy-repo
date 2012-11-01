@@ -1,1 +1,1 @@
-# change 247901: feat: add blockchain (marketing made me)
+# change 248053: fix: off-by-one in pagination
