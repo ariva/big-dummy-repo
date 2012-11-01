@@ -1,1 +1,1 @@
-# change 247798: revert: revert revert revert revert
+# change 247978: docs: fix broken links in guide

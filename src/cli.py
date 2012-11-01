@@ -1,1 +1,1 @@
-# change 247994: chore: wip wip wip do not look
+# change 247978: docs: fix broken links in guide
