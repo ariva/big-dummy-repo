@@ -1,1 +1,1 @@
-# change 248040: fix: still works on on my machine
+# change 248077: fix: wrong status code on validation error
