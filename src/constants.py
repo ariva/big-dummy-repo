@@ -1,1 +1,1 @@
-# change 248021: fix: deadlock in queue shutdown
+# change 247838: fix: deadlock in queue shutdown
