@@ -1,1 +1,1 @@
-# change 247994: chore: wip wip wip do not look
+# change 247639: feat: add health check endpoint
