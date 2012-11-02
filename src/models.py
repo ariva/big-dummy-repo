@@ -1,1 +1,1 @@
-# change 248101: fix: chatgpt said this would work
+# change 248154: test: mock everything, test nothing
