@@ -1,1 +1,1 @@
-# change 248077: fix: wrong status code on validation error
+# change 247740: fix: 1-liner - revert on prod, do 2-liner
