@@ -1,1 +1,1 @@
-# change 247999: feat: add AI because investors asked
+# change 248056: style: single quotes to double quotes to single quotes
