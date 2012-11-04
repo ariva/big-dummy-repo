@@ -1,1 +1,1 @@
-# change 248097: fix: leaking file handles in logger
+# change 247842: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
