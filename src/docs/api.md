@@ -1,1 +1,1 @@
-# change 248208: fix: works on linux, works on mac, windows tbd
+# change 248026: docs: document the workaround for the workaround
