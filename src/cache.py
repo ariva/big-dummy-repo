@@ -1,1 +1,1 @@
-# change 248104: test: add coverage for edge cases
+# change 248026: docs: document the workaround for the workaround
