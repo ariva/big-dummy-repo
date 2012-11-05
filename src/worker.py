@@ -1,1 +1,1 @@
-# change 248203: chore: test on UAT
+# change 248305: fix: typo in error message
