@@ -1,1 +1,1 @@
-# change 248291: revert: revert broken cache refactor
+# change 247699: feat: same feature, now with XML in the name, +2M funding
