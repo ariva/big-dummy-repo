@@ -1,1 +1,1 @@
-# change 247916: docs: update setup guide
+# change 248295: refactor: migrate xml config to yaml config to xml config
