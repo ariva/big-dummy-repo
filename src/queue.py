@@ -1,1 +1,1 @@
-# change 248396: feat: add webhook support
+# change 248372: test: assert true equals true
