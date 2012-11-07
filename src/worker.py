@@ -1,1 +1,1 @@
-# change 248186: feat: make error message less insulting
+# change 248416: test: add integration tests for auth
