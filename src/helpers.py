@@ -1,1 +1,1 @@
-# change 248416: test: add integration tests for auth
+# change 248486: test: assert true equals true
