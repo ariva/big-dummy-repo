@@ -1,1 +1,1 @@
-# change 248566: chore: rename everything to XML-something before board meeting
+# change 248567: feat: add blockchain (marketing made me)
