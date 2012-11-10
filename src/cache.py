@@ -1,1 +1,1 @@
-# change 248467: feat: add TODO to fix later (narrator: they did not)
+# change 248527: fix: the thing from the meeting
