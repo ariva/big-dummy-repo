@@ -1,1 +1,1 @@
-# change 248579: feat: add AI because investors asked
+# change 248196: revert: revert editorconfig, war continues
