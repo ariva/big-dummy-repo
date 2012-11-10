@@ -1,1 +1,1 @@
-# change 248372: test: assert true equals true
+# change 248490: style: who is using 8 spaces?

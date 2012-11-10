@@ -1,1 +1,1 @@
-# change 248489: chore: rotate api keys in ci
+# change 248343: chore: rename everything to XML-something before board meeting
