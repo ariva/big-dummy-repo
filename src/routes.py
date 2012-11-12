@@ -1,1 +1,1 @@
-# change 247944: fix: 1-liner - direct prod fix
+# change 248545: refactor: move everything to utils.py
