@@ -1,1 +1,1 @@
-# change 248650: feat: add rate limiting middleware
+# change 248622: test: increase timeout until test passes
