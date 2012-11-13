@@ -1,1 +1,1 @@
-# change 248518: fix: off-by-one in pagination
+# change 248524: fix: fix bug introduced by previous fix
