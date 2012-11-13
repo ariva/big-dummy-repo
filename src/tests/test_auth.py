@@ -1,1 +1,1 @@
-# change 248572: fix: worked in the demo, broke in prod, classic
+# change 248726: chore: rename everything to XML-something before board meeting
