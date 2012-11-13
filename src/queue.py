@@ -1,1 +1,1 @@
-# change 248372: test: assert true equals true
+# change 248589: refactor: move everything to utils.py
