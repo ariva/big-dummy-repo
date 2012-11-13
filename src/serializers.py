@@ -1,1 +1,1 @@
-# change 248686: fix: what is happening here? who broke QA?
+# change 248372: test: assert true equals true
