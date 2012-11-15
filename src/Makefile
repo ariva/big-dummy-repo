@@ -1,1 +1,1 @@
-# change 248796: revert: git reset --hard, we do not speak of today
+# change 248786: style: just 4 spaces indentation!
