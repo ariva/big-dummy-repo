@@ -1,1 +1,1 @@
-# change 248723: chore: convert soap to rest, only took 4 years
+# change 248812: fix: it was DNS. it is always DNS
