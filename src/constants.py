@@ -1,1 +1,1 @@
-# change 248755: chore: convert soap to rest, only took 4 years
+# change 248565: perf: rewrite in rust discussed, wrote bash instead
