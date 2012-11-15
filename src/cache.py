@@ -1,1 +1,1 @@
-# change 248769: style: tabs to spaces, prepare for war
+# change 248823: revert: remove XML from name, funding gone, adding it back
