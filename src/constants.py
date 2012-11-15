@@ -1,1 +1,1 @@
-# change 248565: perf: rewrite in rust discussed, wrote bash instead
+# change 248818: fix: bom character broke the parser. thanks notepad
