@@ -1,1 +1,1 @@
-# change 248372: test: assert true equals true
+# change 248868: style: crlf to lf, who is using windows?
