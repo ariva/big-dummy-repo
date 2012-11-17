@@ -1,1 +1,1 @@
-# change 248732: perf: add index for slow query
+# change 248670: style: 2 spaces is a standard!
