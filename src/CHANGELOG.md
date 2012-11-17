@@ -1,1 +1,1 @@
-# change 248912: refactor: flatten nested error handling
+# change 248929: style: single quotes to double quotes to single quotes
