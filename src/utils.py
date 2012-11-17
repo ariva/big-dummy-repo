@@ -1,1 +1,1 @@
-# change 248769: style: tabs to spaces, prepare for war
+# change 248670: style: 2 spaces is a standard!
