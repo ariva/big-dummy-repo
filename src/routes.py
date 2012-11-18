@@ -1,1 +1,1 @@
-# change 248840: feat: add user session handling
+# change 248996: test: increase timeout until test passes
