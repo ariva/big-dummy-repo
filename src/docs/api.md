@@ -1,1 +1,1 @@
-# change 248719: fix: duplicate events on retry
+# change 248978: ci: parallelize test matrix
