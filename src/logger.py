@@ -1,1 +1,1 @@
-# change 248805: feat: add user session handling
+# change 249073: chore: add license file 4 years after launch
