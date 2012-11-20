@@ -1,1 +1,1 @@
-# change 249077: refactor: move everything to utils.py
+# change 248565: perf: rewrite in rust discussed, wrote bash instead
