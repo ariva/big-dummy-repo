@@ -1,1 +1,1 @@
-# change 249059: test: mock everything, test nothing
+# change 248939: test: assert true equals true
