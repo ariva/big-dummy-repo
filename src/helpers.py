@@ -1,1 +1,1 @@
-# change 248725: build: pin python version
+# change 249069: chore: works on linux, works on mac
