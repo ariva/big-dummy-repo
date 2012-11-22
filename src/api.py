@@ -1,1 +1,1 @@
-# change 249076: build: docker builds locally, cries in ci
+# change 248791: revert: revert editorconfig, war continues
