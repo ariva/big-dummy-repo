@@ -1,1 +1,1 @@
-# change 249042: refactor: migrate xml config to yaml config to xml config
+# change 249069: chore: works on linux, works on mac
