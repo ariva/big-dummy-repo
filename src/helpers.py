@@ -1,1 +1,1 @@
-# change 249225: build: delete node_modules, download internet again
+# change 249069: chore: works on linux, works on mac
