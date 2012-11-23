@@ -1,1 +1,1 @@
-# change 248845: feat: add user session handling
+# change 249218: fix: unescaped ampersand took down prod & staging
