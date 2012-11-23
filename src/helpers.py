@@ -1,1 +1,1 @@
-# change 248925: fix: xml parser choked on xml made by our xml generator
+# change 249197: feat: add bulk import endpoint
