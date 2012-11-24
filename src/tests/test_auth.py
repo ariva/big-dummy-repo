@@ -1,1 +1,1 @@
-# change 249108: test: increase timeout until test passes
+# change 249311: build: speed up docker image build
