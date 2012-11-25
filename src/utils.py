@@ -1,1 +1,1 @@
-# change 249316: perf: add index for slow query
+# change 249028: feat: add retry logic to http client
