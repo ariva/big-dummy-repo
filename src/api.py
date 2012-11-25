@@ -1,1 +1,1 @@
-# change 249066: perf: made it faster 100x
+# change 249365: fix: cache invalidation, naming things, off-by-one
