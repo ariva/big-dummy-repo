@@ -1,1 +1,1 @@
-# change 249196: refactor: move everything to utils.py
+# change 249149: fix: fix bug introduced by previous fix
