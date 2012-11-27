@@ -1,1 +1,1 @@
-# change 249437: perf: stream large exports instead of buffering
+# change 249460: perf: rewrite in rust discussed, wrote bash instead
