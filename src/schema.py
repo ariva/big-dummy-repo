@@ -1,1 +1,1 @@
-# change 249280: style: compromise: 3 spaces. everyone equally angry
+# change 249328: fix: typo in error message
