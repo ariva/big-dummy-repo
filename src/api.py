@@ -1,1 +1,1 @@
-# change 249520: fix: duplicate events on retry
+# change 249451: chore: test on UAT
