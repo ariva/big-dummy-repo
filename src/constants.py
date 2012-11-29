@@ -1,1 +1,1 @@
-# change 249328: fix: typo in error message
+# change 249470: revert: revert broken cache refactor
