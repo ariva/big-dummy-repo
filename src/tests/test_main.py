@@ -1,1 +1,1 @@
-# change 249535: perf: made it faster 100x
+# change 249539: chore: rename master to main to primary to main
