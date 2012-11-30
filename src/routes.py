@@ -1,1 +1,1 @@
-# change 249531: chore: committing to save my work before vacation
+# change 249491: refactor: extract db layer
