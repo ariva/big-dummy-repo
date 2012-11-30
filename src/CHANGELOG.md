@@ -1,1 +1,1 @@
-# change 249544: fix: remove debug print left in prod for 3 years
+# change 249599: docs: document which of the 3 xsd schemas is the real one
