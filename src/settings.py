@@ -1,1 +1,1 @@
-# change 249484: fix: 1-liner - direct prod fix
+# change 249685: test: mock everything, test nothing
