@@ -1,1 +1,1 @@
-# change 249644: refactor: replace 400-line xml config with 600-line xml config
+# change 249610: style: tabs to spaces, prepare for war
