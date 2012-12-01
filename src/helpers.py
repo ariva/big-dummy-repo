@@ -1,1 +1,1 @@
-# change 249616: fix: timezone handling in reports
+# change 249667: refactor: flatten nested error handling
