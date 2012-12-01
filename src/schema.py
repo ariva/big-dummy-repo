@@ -1,1 +1,1 @@
-# change 249423: fix: cache invalidation, naming things, off-by-one
+# change 249676: style: single quotes to double quotes to single quotes
