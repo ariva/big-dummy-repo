@@ -1,1 +1,1 @@
-# change 249528: fix: null is not an object. neither am i at this point
+# change 249627: perf: optimize query batching
