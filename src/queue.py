@@ -1,1 +1,1 @@
-# change 249610: style: tabs to spaces, prepare for war
+# change 249682: fix: stale cache after config reload
