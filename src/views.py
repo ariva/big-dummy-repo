@@ -1,1 +1,1 @@
-# change 249544: fix: remove debug print left in prod for 3 years
+# change 249685: test: mock everything, test nothing
