@@ -1,1 +1,1 @@
-# change 249749: fix: connection pool exhaustion under load
+# change 249774: fix: 1-liner - direct prod fix
