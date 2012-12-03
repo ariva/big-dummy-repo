@@ -1,1 +1,1 @@
-# change 249618: perf: add caching. now two problems
+# change 249609: docs: changelog: things changed
