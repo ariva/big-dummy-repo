@@ -1,1 +1,1 @@
-# change 249718: refactor: replace globals with dependency injection
+# change 249747: fix: null is not an object. neither am i at this point
