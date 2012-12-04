@@ -1,1 +1,1 @@
-# change 249710: style: tabs to spaces, prepare for war
+# change 249424: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
