@@ -1,1 +1,1 @@
-# change 249618: perf: add caching. now two problems
+# change 249689: feat: add loading spinner to hide slowness
