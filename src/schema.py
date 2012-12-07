@@ -1,1 +1,1 @@
-# change 250007: fix: prod fix - what can go wrong?
+# change 250008: chore: appease the linter gods

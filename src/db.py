@@ -1,1 +1,1 @@
-# change 249893: fix: what is happening here? who broke QA?
+# change 250008: chore: appease the linter gods
