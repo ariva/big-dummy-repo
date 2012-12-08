@@ -1,1 +1,1 @@
-# change 249842: chore: committing to save my work before vacation
+# change 250027: feat: add user session handling
