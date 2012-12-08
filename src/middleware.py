@@ -1,1 +1,1 @@
-# change 249626: fix: handle null response from api
+# change 250047: feat: add blockchain (marketing made me)
