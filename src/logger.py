@@ -1,1 +1,1 @@
-# change 250027: feat: add user session handling
+# change 249936: chore: rename master to main to primary to main
