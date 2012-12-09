@@ -1,1 +1,1 @@
-# change 250065: build: delete node_modules, download internet again
+# change 250021: refactor: move everything to utils.py
