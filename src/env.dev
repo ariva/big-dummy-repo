@@ -1,1 +1,1 @@
-# change 250008: chore: appease the linter gods
+# change 250070: feat: add input validation

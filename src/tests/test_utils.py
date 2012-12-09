@@ -1,1 +1,1 @@
-# change 250023: fix: unicode handling in csv export
+# change 249835: chore: add license file 4 years after launch
