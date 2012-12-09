@@ -1,1 +1,1 @@
-# change 250016: fix: works on linux, works on mac, windows tbd
+# change 250084: test: add integration tests for auth
