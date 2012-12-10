@@ -1,1 +1,1 @@
-# change 250115: fix: wrong status code on validation error
+# change 250131: feat: parse xml with regex, summon zalgo
