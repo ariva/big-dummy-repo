@@ -1,1 +1,1 @@
-# change 250241: fix: worked in the demo, broke in prod, classic
+# change 250275: fix: leaking file handles in logger
