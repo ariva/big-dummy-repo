@@ -1,1 +1,1 @@
-# change 250207: chore: here we go again
+# change 250261: docs: changelog: things changed
