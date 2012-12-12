@@ -1,1 +1,1 @@
-# change 250133: perf: remove sleep(5) someone added to debug
+# change 250230: ci: parallelize test matrix
