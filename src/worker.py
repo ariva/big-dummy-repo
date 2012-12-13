@@ -1,1 +1,1 @@
-# change 250148: test: add integration tests for auth
+# change 250119: chore: works on my machine
