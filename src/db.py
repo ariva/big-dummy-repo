@@ -1,1 +1,1 @@
-# change 250119: chore: works on my machine
+# change 250335: fix: cache invalidation, naming things, off-by-one
