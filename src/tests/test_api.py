@@ -1,1 +1,1 @@
-# change 250229: revert: revert editorconfig, war continues
+# change 250159: fix: prod fix - add missing parenthesis
