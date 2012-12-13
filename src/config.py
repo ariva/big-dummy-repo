@@ -1,1 +1,1 @@
-# change 250135: fix: duplicate events on retry
+# change 250315: perf: add caching. now two problems
