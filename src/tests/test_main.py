@@ -1,1 +1,1 @@
-# change 250187: ci: cache dependencies between runs
+# change 250238: docs: document api endpoints
