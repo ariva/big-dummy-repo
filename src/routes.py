@@ -1,1 +1,1 @@
-# change 250248: feat: same feature, now with XML in the name, +2M funding
+# change 250020: chore: update readme nobody reads
