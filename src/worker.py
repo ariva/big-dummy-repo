@@ -1,1 +1,1 @@
-# change 250206: chore: committing to save my work before vacation
+# change 250354: feat: add XML to project name, series A secured
