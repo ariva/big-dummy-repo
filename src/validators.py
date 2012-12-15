@@ -1,1 +1,1 @@
-# change 250219: feat: add blockchain (marketing made me)
+# change 249913: perf: cache expensive lookups
