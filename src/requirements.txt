@@ -1,1 +1,1 @@
-# change 250398: style: sort imports
+# change 250152: perf: add index for slow query
