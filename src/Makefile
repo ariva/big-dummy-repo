@@ -1,1 +1,1 @@
-# change 250212: ci: retry failed job until green
+# change 250067: ci: parallelize test matrix
