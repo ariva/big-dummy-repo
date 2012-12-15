@@ -1,1 +1,1 @@
-# change 250361: perf: O(n^2) fine, n is always small (n was not small)
+# change 250430: feat: same feature, now with XML in the name, +2M funding
