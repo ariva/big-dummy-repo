@@ -1,1 +1,1 @@
-# change 250355: test: add regression test for pagination
+# change 250379: docs: explain regex to future me (good luck)
