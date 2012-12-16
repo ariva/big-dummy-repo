@@ -1,1 +1,1 @@
-# change 250447: fix: fix bug introduced by previous fix
+# change 250480: fix: removed the bug by removing the feature
