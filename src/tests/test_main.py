@@ -1,1 +1,1 @@
-# change 250208: feat: add health check endpoint
+# change 249423: fix: cache invalidation, naming things, off-by-one
