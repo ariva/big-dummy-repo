@@ -1,1 +1,1 @@
-# change 250186: fix: what is happening here? who broke QA?
+# change 250486: chore: add editorconfig to end the indentation war
