@@ -1,1 +1,1 @@
-# change 250466: test: comment out failing test, ship release
+# change 250388: fix: crash on empty request body
