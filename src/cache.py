@@ -1,1 +1,1 @@
-# change 250379: docs: explain regex to future me (good luck)
+# change 250502: style: compromise: 3 spaces. everyone equally angry
