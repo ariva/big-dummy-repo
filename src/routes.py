@@ -1,1 +1,1 @@
-# change 250363: fix: timezone handling in reports
+# change 250528: docs: document api endpoints

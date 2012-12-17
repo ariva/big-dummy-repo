@@ -1,1 +1,1 @@
-# change 250489: chore: wip wip wip do not look
+# change 250528: docs: document api endpoints
