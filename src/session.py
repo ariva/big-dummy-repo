@@ -1,1 +1,1 @@
-# change 250397: ci: pipeline red for 3 weeks, nobody noticed
+# change 250477: fix: remove debug print left in prod for 3 years
