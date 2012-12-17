@@ -1,1 +1,1 @@
-# change 250413: fix: undo what friday me did
+# change 250500: perf: why it is slow?

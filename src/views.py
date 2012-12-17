@@ -1,1 +1,1 @@
-# change 250419: test: skip flaky test until morale improves
+# change 250500: perf: why it is slow?
