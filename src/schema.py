@@ -1,1 +1,1 @@
-# change 250502: style: compromise: 3 spaces. everyone equally angry
+# change 250542: chore: merge conflict resolved with coin flip
