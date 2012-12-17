@@ -1,1 +1,1 @@
-# change 250354: feat: add XML to project name, series A secured
+# change 250523: build: pin python version

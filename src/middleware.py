@@ -1,1 +1,1 @@
-# change 250142: perf: why it is slow?
+# change 250523: build: pin python version
