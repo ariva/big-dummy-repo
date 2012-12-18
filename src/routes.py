@@ -1,1 +1,1 @@
-# change 250398: style: sort imports
+# change 250374: chore: rename master to main to primary to main
