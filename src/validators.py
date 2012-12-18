@@ -1,1 +1,1 @@
-# change 250409: perf: why it is slow?
+# change 250582: docs: add troubleshooting section
