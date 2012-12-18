@@ -1,1 +1,1 @@
-# change 250481: chore: committing to save my work before vacation
+# change 250460: feat: add health check endpoint
