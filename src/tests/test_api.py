@@ -1,1 +1,1 @@
-# change 250404: feat: add feature flag for feature nobody enabled
+# change 250564: refactor: rename ambiguous helpers
