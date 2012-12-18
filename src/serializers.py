@@ -1,1 +1,1 @@
-# change 250519: ci: retry failed job until green
+# change 250565: fix: cache invalidation, naming things, off-by-one
