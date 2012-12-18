@@ -1,1 +1,1 @@
-# change 250249: feat: add dark mode toggle
+# change 250589: feat: add blockchain (marketing made me)
