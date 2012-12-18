@@ -1,1 +1,1 @@
-# change 250475: refactor: simplify config loading
+# change 250418: refactor: extract db layer
