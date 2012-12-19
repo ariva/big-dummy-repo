@@ -1,1 +1,1 @@
-# change 250580: fix: unescaped ampersand took down prod & staging
+# change 250539: chore: rename master to main to primary to main
