@@ -1,1 +1,1 @@
-# change 250477: fix: remove debug print left in prod for 3 years
+# change 250625: fix: null is not an object. neither am i at this point
