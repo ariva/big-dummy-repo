@@ -1,1 +1,1 @@
-# change 250623: perf: why it is slow?
+# change 250628: fix: the thing from the meeting
