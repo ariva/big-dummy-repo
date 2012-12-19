@@ -1,1 +1,1 @@
-# change 249423: fix: cache invalidation, naming things, off-by-one
+# change 250606: feat: add webhook support
