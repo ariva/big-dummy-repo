@@ -1,1 +1,1 @@
-# change 250582: docs: add troubleshooting section
+# change 250612: build: docker builds locally, cries in ci
