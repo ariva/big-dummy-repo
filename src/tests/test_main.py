@@ -1,1 +1,1 @@
-# change 250418: refactor: extract db layer
+# change 249423: fix: cache invalidation, naming things, off-by-one
