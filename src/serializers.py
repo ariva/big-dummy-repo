@@ -1,1 +1,1 @@
-# change 250485: fix: off-by-one in pagination
+# change 250626: docs: add comment: do not remove this comment
