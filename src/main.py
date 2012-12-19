@@ -1,1 +1,1 @@
-# change 250570: refactor: delete microservices, hello monolith my old friend
+# change 250374: chore: rename master to main to primary to main
