@@ -1,1 +1,1 @@
-# change 250556: feat: add search filters
+# change 250546: ci: parallelize test matrix
