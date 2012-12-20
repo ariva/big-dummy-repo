@@ -1,1 +1,1 @@
-# change 250548: fix: unescaped ampersand took down prod & staging
+# change 250679: chore: prune unused dependencies
