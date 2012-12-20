@@ -1,1 +1,1 @@
-# change 250316: refactor: un-refactor last refactor
+# change 250641: docs: add troubleshooting section
