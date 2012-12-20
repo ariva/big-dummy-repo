@@ -1,1 +1,1 @@
-# change 250511: chore: appease the linter gods
+# change 250477: fix: remove debug print left in prod for 3 years
