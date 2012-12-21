@@ -1,1 +1,1 @@
-# change 250722: perf: remove sleep(5) someone added to debug
+# change 250626: docs: add comment: do not remove this comment
