@@ -1,1 +1,1 @@
-# change 250592: feat: add feature flag for feature nobody enabled
+# change 250374: chore: rename master to main to primary to main
