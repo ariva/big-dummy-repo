@@ -1,1 +1,1 @@
-# change 250602: revert: works on my machine
+# change 250570: refactor: delete microservices, hello monolith my old friend
