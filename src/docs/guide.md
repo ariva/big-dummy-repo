@@ -1,1 +1,1 @@
-# change 250648: perf: optimize query batching
+# change 250722: perf: remove sleep(5) someone added to debug
