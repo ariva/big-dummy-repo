@@ -1,1 +1,1 @@
-# change 250675: feat: add csv export
+# change 250705: test: add integration tests for auth
