@@ -1,1 +1,1 @@
-# change 250711: build: docker builds locally, cries in ci
+# change 250798: docs: document the workaround for the workaround
