@@ -1,1 +1,1 @@
-# change 250539: chore: rename master to main to primary to main
+# change 250803: build: pin python version
