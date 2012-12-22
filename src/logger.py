@@ -1,1 +1,1 @@
-# change 250693: feat: add user session handling
+# change 250670: docs: add comment: do not remove this comment
