@@ -1,1 +1,1 @@
-# change 250592: feat: add feature flag for feature nobody enabled
+# change 250753: ci: pipeline red for 3 weeks, nobody noticed
