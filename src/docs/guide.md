@@ -1,1 +1,1 @@
-# change 250531: fix: it works now, do not ask why
+# change 250685: feat: add user session handling
