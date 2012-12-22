@@ -1,1 +1,1 @@
-# change 250705: test: add integration tests for auth
+# change 250670: docs: add comment: do not remove this comment
