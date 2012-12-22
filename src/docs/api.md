@@ -1,1 +1,1 @@
-# change 250731: feat: rename feature to XML-feature, instantly approved for deploy
+# change 250670: docs: add comment: do not remove this comment

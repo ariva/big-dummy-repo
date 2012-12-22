@@ -1,1 +1,1 @@
-# change 250606: feat: add webhook support
+# change 250670: docs: add comment: do not remove this comment
