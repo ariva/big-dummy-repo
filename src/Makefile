@@ -1,1 +1,1 @@
-# change 250212: ci: retry failed job until green
+# change 250784: fix: null is not an object. neither am i at this point
