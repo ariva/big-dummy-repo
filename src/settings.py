@@ -1,1 +1,1 @@
-# change 250751: test: xml fixture larger than the app itself
+# change 250696: revert: remove XML from name, funding gone, adding it back
