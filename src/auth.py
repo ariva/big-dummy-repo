@@ -1,1 +1,1 @@
-# change 250832: chore: rotate api keys in ci
+# change 250796: perf: made it faster 100x
