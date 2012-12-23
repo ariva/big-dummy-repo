@@ -1,1 +1,1 @@
-# change 250680: fix: chatgpt said this would work
+# change 250847: feat: add input validation

@@ -1,1 +1,1 @@
-# change 250504: test: assert true equals true
+# change 250847: feat: add input validation
