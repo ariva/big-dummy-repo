@@ -1,1 +1,1 @@
-# change 250806: fix: undo what friday me did
+# change 250839: perf: cache expensive lookups
