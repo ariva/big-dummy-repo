@@ -1,1 +1,1 @@
-# change 250840: fix: deadlock in queue shutdown
+# change 250874: docs: document the workaround for the workaround
