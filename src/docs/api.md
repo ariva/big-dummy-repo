@@ -1,1 +1,1 @@
-# change 250809: docs: add troubleshooting section
+# change 250626: docs: add comment: do not remove this comment
