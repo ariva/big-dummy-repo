@@ -1,1 +1,1 @@
-# change 250862: feat: add pagination to list endpoint
+# change 250604: test: comment out failing test, ship release
