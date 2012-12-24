@@ -1,1 +1,1 @@
-# change 250802: test: works on my machine
+# change 250848: fix: windows are crashing again, propose install linux.
