@@ -1,1 +1,1 @@
-# change 250884: fix: worked in the demo, broke in prod, classic
+# change 250087: test: stabilize flaky worker tests
