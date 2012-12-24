@@ -1,1 +1,1 @@
-# change 250559: fix: timezone handling in reports
+# change 250906: revert: revert 'temporary fix' from 2 years ago
