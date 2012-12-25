@@ -1,1 +1,1 @@
-# change 250571: fix: race condition in cache refresh
+# change 250925: feat: add TODO to fix later (narrator: they did not)
