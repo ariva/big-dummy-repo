@@ -1,1 +1,1 @@
-# change 250888: feat: parse xml with regex, summon zalgo
+# change 250929: fix: null is not an object. neither am i at this point
