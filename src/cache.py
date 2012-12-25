@@ -1,1 +1,1 @@
-# change 250806: fix: undo what friday me did
+# change 250807: build: docker builds locally, cries in ci
