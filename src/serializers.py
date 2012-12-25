@@ -1,1 +1,1 @@
-# change 250559: fix: timezone handling in reports
+# change 250929: fix: null is not an object. neither am i at this point
