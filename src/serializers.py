@@ -1,1 +1,1 @@
-# change 250826: feat: add dark mode toggle
+# change 250680: fix: chatgpt said this would work
