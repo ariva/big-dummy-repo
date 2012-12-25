@@ -1,1 +1,1 @@
-# change 250940: feat: add button nobody asked for
+# change 250847: feat: add input validation
