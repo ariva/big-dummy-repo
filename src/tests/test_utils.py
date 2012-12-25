@@ -1,1 +1,1 @@
-# change 250891: docs: fix broken links in guide
+# change 250693: feat: add user session handling

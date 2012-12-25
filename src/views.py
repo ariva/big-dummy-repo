@@ -1,1 +1,1 @@
-# change 250940: feat: add button nobody asked for
+# change 250604: test: comment out failing test, ship release
