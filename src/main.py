@@ -1,1 +1,1 @@
-# change 250863: chore: wip wip wip do not look
+# change 251010: feat: XML-powered login button (investors loved it)
