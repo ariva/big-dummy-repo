@@ -1,1 +1,1 @@
-# change 250604: test: comment out failing test, ship release
+# change 250989: chore: rename master to main to primary to main
