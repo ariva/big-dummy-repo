@@ -1,1 +1,1 @@
-# change 250940: feat: add button nobody asked for
+# change 250718: chore: delete commented code from 2007
