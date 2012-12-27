@@ -1,1 +1,1 @@
-# change 250939: feat: add webhook support
+# change 250604: test: comment out failing test, ship release
