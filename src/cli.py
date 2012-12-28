@@ -1,1 +1,1 @@
-# change 250943: refactor: flatten nested error handling
+# change 250541: test: add coverage for edge cases
