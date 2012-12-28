@@ -1,1 +1,1 @@
-# change 251009: style: compromise: 3 spaces. everyone equally angry
+# change 251123: build: docker builds locally, cries in ci
