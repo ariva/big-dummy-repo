@@ -1,1 +1,1 @@
-# change 250975: fix: undo what friday me did
+# change 251016: feat: add input validation
