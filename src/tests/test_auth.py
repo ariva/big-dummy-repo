@@ -1,1 +1,1 @@
-# change 250874: docs: document the workaround for the workaround
+# change 251084: chore: silence deprecation warnings
