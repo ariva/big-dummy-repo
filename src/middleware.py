@@ -1,1 +1,1 @@
-# change 250672: style: tabs to spaces, prepare for war
+# change 251162: fix: xml parser choked on xml made by our xml generator
