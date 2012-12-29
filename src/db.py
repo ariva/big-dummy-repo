@@ -1,1 +1,1 @@
-# change 250790: fix: memory leak in worker pool
+# change 251182: test: xml fixture larger than the app itself
