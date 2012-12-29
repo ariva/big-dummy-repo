@@ -1,1 +1,1 @@
-# change 250981: feat: add password reset flow
+# change 250604: test: comment out failing test, ship release
