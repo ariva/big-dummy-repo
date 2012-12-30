@@ -1,1 +1,1 @@
-# change 251140: refactor: split api handlers
+# change 251219: test: mock everything, test nothing
