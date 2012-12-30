@@ -1,1 +1,1 @@
-# change 251099: chore: bump dependencies
+# change 250807: build: docker builds locally, cries in ci
