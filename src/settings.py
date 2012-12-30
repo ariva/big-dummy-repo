@@ -1,1 +1,1 @@
-# change 251224: feat: add rate limiting middleware
+# change 251226: perf: made it faster
