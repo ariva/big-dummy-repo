@@ -1,1 +1,1 @@
-# change 250844: refactor: simplify config loading
+# change 250780: chore: rename master to main to primary to main
