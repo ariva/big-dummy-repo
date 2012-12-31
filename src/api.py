@@ -1,1 +1,1 @@
-# change 251250: docs: add architecture diagram
+# change 250557: fix: fix bug introduced by previous fix
