@@ -1,1 +1,1 @@
-# change 251127: refactor: split utils.py into 14 files, regret
+# change 251010: feat: XML-powered login button (investors loved it)
