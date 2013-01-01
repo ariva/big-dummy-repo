@@ -1,1 +1,1 @@
-# change 251121: feat: add input validation
+# change 251325: test: xml fixture larger than the app itself
