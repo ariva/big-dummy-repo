@@ -1,1 +1,1 @@
-# change 251175: fix: unescaped ampersand took down prod & staging
+# change 250807: build: docker builds locally, cries in ci
