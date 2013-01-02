@@ -1,1 +1,1 @@
-# change 250940: feat: add button nobody asked for
+# change 251388: perf: why it is slow?
