@@ -1,1 +1,1 @@
-# change 251287: test: test new feature on prod
+# change 251231: perf: stop parsing 2gb xml into dom, stream it
