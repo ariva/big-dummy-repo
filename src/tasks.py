@@ -1,1 +1,1 @@
-# change 250807: build: docker builds locally, cries in ci
+# change 251407: perf: stream large exports instead of buffering
