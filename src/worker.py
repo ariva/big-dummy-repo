@@ -1,1 +1,1 @@
-# change 251262: docs: add troubleshooting section
+# change 250604: test: comment out failing test, ship release
