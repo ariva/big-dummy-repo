@@ -1,1 +1,1 @@
-# change 251333: perf: add caching. now two problems
+# change 251273: refactor: dedupe serializer logic
