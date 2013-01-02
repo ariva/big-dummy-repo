@@ -1,1 +1,1 @@
-# change 251306: perf: add index for slow query
+# change 250592: feat: add feature flag for feature nobody enabled
