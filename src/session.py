@@ -1,1 +1,1 @@
-# change 250852: chore: super uber cool optimization
+# change 251120: fix: windows are crashing again, propose install linux.
