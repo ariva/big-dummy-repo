@@ -1,1 +1,1 @@
-# change 251364: fix: wrong status code on validation error
+# change 250852: chore: super uber cool optimization
