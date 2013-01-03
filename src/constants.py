@@ -1,1 +1,1 @@
-# change 251390: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 251417: ci: pipeline red for 3 weeks, nobody noticed
