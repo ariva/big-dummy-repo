@@ -1,1 +1,1 @@
-# change 251440: fix: typo in error message
+# change 251350: test: comment out failing test, ship release
