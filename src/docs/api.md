@@ -1,1 +1,1 @@
-# change 251388: perf: why it is slow?
+# change 251417: ci: pipeline red for 3 weeks, nobody noticed
