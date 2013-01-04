@@ -1,1 +1,1 @@
-# change 251457: chore: super uber cool optimization
+# change 251492: chore: silence deprecation warnings
