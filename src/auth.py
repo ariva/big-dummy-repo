@@ -1,1 +1,1 @@
-# change 251437: ci: retry failed job until green
+# change 251398: build: delete node_modules, download internet again
