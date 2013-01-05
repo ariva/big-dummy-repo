@@ -1,1 +1,1 @@
-# change 251525: feat: add dark mode toggle
+# change 251532: style: semicolons back on. we are not animals
