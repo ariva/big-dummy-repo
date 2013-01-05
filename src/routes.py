@@ -1,1 +1,1 @@
-# change 251442: docs: add troubleshooting section
+# change 251240: chore: works on linux, works on mac
