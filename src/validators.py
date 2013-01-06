@@ -1,1 +1,1 @@
-# change 251567: feat: add bulk import endpoint
+# change 251016: feat: add input validation
