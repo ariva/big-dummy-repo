@@ -1,1 +1,1 @@
-# change 250849: fix: deadlock in queue shutdown
+# change 251578: fix: undo what friday me did
