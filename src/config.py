@@ -1,1 +1,1 @@
-# change 251502: feat: add loading spinner to hide slowness
+# change 250207: chore: here we go again
