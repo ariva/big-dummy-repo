@@ -1,1 +1,1 @@
-# change 251605: style: tabs to spaces, prepare for war
+# change 251598: test: stabilize flaky worker tests
