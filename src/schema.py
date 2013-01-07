@@ -1,1 +1,1 @@
-# change 251563: feat: add webhook support
+# change 251635: fix: handle null response from api
