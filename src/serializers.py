@@ -1,1 +1,1 @@
-# change 250965: docs: fix broken links in guide
+# change 251654: fix: connection pool exhaustion under load
