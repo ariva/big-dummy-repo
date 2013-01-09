@@ -1,1 +1,1 @@
-# change 251340: build: pin python version
+# change 251738: fix: xml parser choked on xml made by our xml generator
