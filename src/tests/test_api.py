@@ -1,1 +1,1 @@
-# change 251624: style: sort imports
+# change 251716: perf: rewrite in rust discussed, wrote bash instead
