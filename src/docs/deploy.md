@@ -1,1 +1,1 @@
-# change 251506: ci: retry failed job until green
+# change 251806: style: crlf to lf, who is using windows?
