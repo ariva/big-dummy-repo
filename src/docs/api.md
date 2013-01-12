@@ -1,1 +1,1 @@
-# change 251454: fix: bom character broke the parser. thanks notepad
+# change 251933: feat: add input validation
