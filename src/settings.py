@@ -1,1 +1,1 @@
-# change 251931: refactor: replace globals with dependency injection
+# change 251841: fix: wrong status code on validation error
