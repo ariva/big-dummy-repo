@@ -1,1 +1,1 @@
-# change 251768: style: apply formatter
+# change 251866: fix: cache invalidation, naming things, off-by-one
