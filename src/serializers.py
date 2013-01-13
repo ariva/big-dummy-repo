@@ -1,1 +1,1 @@
-# change 251890: chore: super uber cool optimization
+# change 251965: fix: copy-pasted from stackoverflow, seems fine
