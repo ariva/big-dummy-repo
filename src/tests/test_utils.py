@@ -1,1 +1,1 @@
-# change 251866: fix: cache invalidation, naming things, off-by-one
+# change 252026: chore: rotate api keys in ci
