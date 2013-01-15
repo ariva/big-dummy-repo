@@ -1,1 +1,1 @@
-# change 251943: fix: memory leak in worker pool
+# change 251966: docs: explain why we do not touch this file
