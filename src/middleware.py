@@ -1,1 +1,1 @@
-# change 251764: feat: add dark mode toggle
+# change 252050: refactor: rename ambiguous helpers
