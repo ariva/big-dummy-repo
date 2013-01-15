@@ -1,1 +1,1 @@
-# change 251856: fix: unescaped ampersand took down prod & staging
+# change 252072: chore: here we go again
