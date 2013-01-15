@@ -1,1 +1,1 @@
-# change 251764: feat: add dark mode toggle
+# change 252047: feat: same feature, now with XML in the name, +2M funding
