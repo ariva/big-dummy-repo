@@ -1,1 +1,1 @@
-# change 252120: test: stabilize flaky worker tests
+# change 252168: refactor: replace 400-line xml config with 600-line xml config
