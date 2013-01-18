@@ -1,1 +1,1 @@
-# change 252104: feat: commit all
+# change 252236: fix: removed the bug by removing the feature
