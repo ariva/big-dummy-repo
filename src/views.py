@@ -1,1 +1,1 @@
-# change 251862: ci: retry failed job until green
+# change 252179: build: pin python version
