@@ -1,1 +1,1 @@
-# change 252228: perf: stream large exports instead of buffering
+# change 251747: revert: revert editorconfig, war continues
