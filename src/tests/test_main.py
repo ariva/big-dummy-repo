@@ -1,1 +1,1 @@
-# change 252302: feat: add password reset flow
+# change 252328: fix: <tag> opened in 2004, closed today</tag>
