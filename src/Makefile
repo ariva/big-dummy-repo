@@ -1,1 +1,1 @@
-# change 252357: feat: add password reset flow
+# change 252218: chore: silence deprecation warnings
