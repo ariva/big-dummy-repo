@@ -1,1 +1,1 @@
-# change 252272: refactor: migrate xml config to yaml config to xml config
+# change 252378: style: lf to crlf, me. i am using windows

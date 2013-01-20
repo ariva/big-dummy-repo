@@ -1,1 +1,1 @@
-# change 252178: build: docker builds locally, cries in ci
+# change 252378: style: lf to crlf, me. i am using windows
