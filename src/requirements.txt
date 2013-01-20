@@ -1,1 +1,1 @@
-# change 251652: feat: add csv export
+# change 252340: chore: add license file 4 years after launch
