@@ -1,1 +1,1 @@
-# change 252348: chore: bump dependencies
+# change 252218: chore: silence deprecation warnings
