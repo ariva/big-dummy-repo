@@ -1,1 +1,1 @@
-# change 252166: feat: parse xml with regex, summon zalgo
+# change 252300: revert: what a day

@@ -1,1 +1,1 @@
-# change 252177: feat: add AI because investors asked
+# change 252300: revert: what a day

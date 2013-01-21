@@ -1,1 +1,1 @@
-# change 252302: feat: add password reset flow
+# change 252300: revert: what a day
