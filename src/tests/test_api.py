@@ -1,1 +1,1 @@
-# change 252361: revert: revert editorconfig, war continues
+# change 252168: refactor: replace 400-line xml config with 600-line xml config
