@@ -1,1 +1,1 @@
-# change 251718: chore: convert soap to rest, only took 4 years
+# change 252416: refactor: delete microservices, hello monolith my old friend
