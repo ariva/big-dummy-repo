@@ -1,1 +1,1 @@
-# change 252395: feat: add blockchain (marketing made me)
+# change 252456: perf: add index for slow query
