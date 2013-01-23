@@ -1,1 +1,1 @@
-# change 252449: test: test new feature on prod
+# change 252144: fix: connection pool exhaustion under load
