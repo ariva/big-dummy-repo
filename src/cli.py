@@ -1,1 +1,1 @@
-# change 252449: test: test new feature on prod
+# change 252488: feat: make error message less insulting
