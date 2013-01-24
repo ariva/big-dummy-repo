@@ -1,1 +1,1 @@
-# change 252517: feat: add password reset flow
+# change 252512: test: add coverage for edge cases
