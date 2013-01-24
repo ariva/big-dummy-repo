@@ -1,1 +1,1 @@
-# change 252448: chore: convert soap to rest, only took 4 years
+# change 252555: feat: rename feature to XML-feature, instantly approved for deploy
