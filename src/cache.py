@@ -1,1 +1,1 @@
-# change 252418: perf: who made it slower?
+# change 252628: fix: removed the bug by removing the feature
