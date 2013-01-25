@@ -1,1 +1,1 @@
-# change 252584: ci: retry failed job until green
+# change 252608: perf: rewrite in rust discussed, wrote bash instead
