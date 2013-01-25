@@ -1,1 +1,1 @@
-# change 252499: fix: copy-pasted from stackoverflow, seems fine
+# change 252594: perf: made it faster 100x
