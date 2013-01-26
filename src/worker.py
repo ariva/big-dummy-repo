@@ -1,1 +1,1 @@
-# change 252627: style: compromise: 3 spaces. everyone equally angry
+# change 252667: revert: what a day
