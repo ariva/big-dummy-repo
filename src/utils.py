@@ -1,1 +1,1 @@
-# change 252656: revert: git reset --hard, we do not speak of today
+# change 252642: test: add regression test for pagination
