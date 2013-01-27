@@ -1,1 +1,1 @@
-# change 252519: revert: what a day
+# change 252731: fix: xml parser choked on xml made by our xml generator
