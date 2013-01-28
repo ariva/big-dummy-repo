@@ -1,1 +1,1 @@
-# change 252679: refactor: split api handlers
+# change 252730: fix: 1-liner - revert on prod, do 2-liner
