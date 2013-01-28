@@ -1,1 +1,1 @@
-# change 252717: perf: why it is slow?
+# change 252758: docs: update setup guide
