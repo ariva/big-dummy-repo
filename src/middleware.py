@@ -1,1 +1,1 @@
-# change 252714: fix: remove debug print left in prod for 3 years
+# change 252755: feat: add XML to project name, series A secured
