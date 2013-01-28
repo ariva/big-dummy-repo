@@ -1,1 +1,1 @@
-# change 252643: style: tabs to spaces, prepare for war
+# change 252351: fix: leaking file handles in logger
