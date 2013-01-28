@@ -1,1 +1,1 @@
-# change 252765: build: pin python version
+# change 252769: build: docker builds locally, cries in ci
