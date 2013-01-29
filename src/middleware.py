@@ -1,1 +1,1 @@
-# change 252444: perf: made it faster
+# change 252825: refactor: flatten nested error handling
