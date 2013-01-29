@@ -1,1 +1,1 @@
-# change 252512: test: add coverage for edge cases
+# change 252821: fix: null is not an object. neither am i at this point
