@@ -1,1 +1,1 @@
-# change 252768: perf: who made it slower?
+# change 252841: refactor: migrate xml config to yaml config to xml config
