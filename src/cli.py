@@ -1,1 +1,1 @@
-# change 252772: revert: revert broken cache refactor
+# change 252807: fix: fix bug introduced by previous fix
