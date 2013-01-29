@@ -1,1 +1,1 @@
-# change 252178: build: docker builds locally, cries in ci
+# change 252760: perf: add index for slow query
