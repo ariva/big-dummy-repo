@@ -1,1 +1,1 @@
-# change 252677: fix: 1-liner - direct prod fix
+# change 252867: revert: remove XML from name, funding gone, adding it back
