@@ -1,1 +1,1 @@
-# change 252131: feat: add soft delete for records
+# change 252651: chore: committing to save my work before vacation
