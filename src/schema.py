@@ -1,1 +1,1 @@
-# change 252762: fix: fix bug introduced by previous fix
+# change 252764: fix: the thing from the meeting
