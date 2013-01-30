@@ -1,1 +1,1 @@
-# change 252513: feat: add rate limiting middleware
+# change 252490: chore: prune unused dependencies
