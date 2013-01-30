@@ -1,1 +1,1 @@
-# change 252809: feat: add button nobody asked for
+# change 252351: fix: leaking file handles in logger
