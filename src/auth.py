@@ -1,1 +1,1 @@
-# change 252834: test: skip flaky test until morale improves
+# change 252878: feat: commit all
