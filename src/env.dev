@@ -1,1 +1,1 @@
-# change 252780: style: tabs to spaces, prepare for war
+# change 252906: chore: rename master to main to primary to main
