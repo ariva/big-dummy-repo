@@ -1,1 +1,1 @@
-# change 252913: style: no spaces!!! tabs forever
+# change 252780: style: tabs to spaces, prepare for war
