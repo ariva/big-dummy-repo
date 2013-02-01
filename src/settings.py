@@ -1,1 +1,1 @@
-# change 252728: docs: changelog: things changed
+# change 253005: fix: copy-pasted from stackoverflow, seems fine
