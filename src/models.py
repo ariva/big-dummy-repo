@@ -1,1 +1,1 @@
-# change 252691: refactor: migrate xml config to yaml config to xml config
+# change 252909: perf: add index for slow query
