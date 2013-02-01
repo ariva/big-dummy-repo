@@ -1,1 +1,1 @@
-# change 252958: chore: bump deps and pray
+# change 252852: refactor: simplify config loading
