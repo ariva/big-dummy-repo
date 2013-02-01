@@ -1,1 +1,1 @@
-# change 252852: refactor: simplify config loading
+# change 253017: fix: timezone handling in reports
