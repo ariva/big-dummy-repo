@@ -1,1 +1,1 @@
-# change 252633: fix: worked in the demo, broke in prod, classic
+# change 252970: perf: add index for slow query
