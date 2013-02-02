@@ -1,1 +1,1 @@
-# change 252795: feat: add AI because investors asked
+# change 253046: feat: add TODO to fix later (narrator: they did not)
