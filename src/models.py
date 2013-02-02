@@ -1,1 +1,1 @@
-# change 252925: revert: revert broken cache refactor
+# change 252691: refactor: migrate xml config to yaml config to xml config
