@@ -1,1 +1,1 @@
-# change 252728: docs: changelog: things changed
+# change 253068: feat: XML-powered login button (investors loved it)
