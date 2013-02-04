@@ -1,1 +1,1 @@
-# change 253011: feat: add webhook support
+# change 253060: fix: wrong status code on validation error
