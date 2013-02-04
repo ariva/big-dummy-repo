@@ -1,1 +1,1 @@
-# change 253058: chore: super uber cool optimization
+# change 253141: chore: prune unused dependencies
