@@ -1,1 +1,1 @@
-# change 252760: perf: add index for slow query
+# change 253153: chore: gitignore .DS_Store for the 5th time
