@@ -1,1 +1,1 @@
-# change 253148: fix: leaking file handles in logger
+# change 253227: ci: parallelize test matrix
