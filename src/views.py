@@ -1,1 +1,1 @@
-# change 253126: chore: silence deprecation warnings
+# change 253248: docs: document which of the 3 xsd schemas is the real one
