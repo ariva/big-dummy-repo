@@ -1,1 +1,1 @@
-# change 253255: perf: stream large exports instead of buffering
+# change 253275: fix: wrong status code on validation error
