@@ -1,1 +1,1 @@
-# change 253102: fix: what is happening here? who broke QA?
+# change 253282: refactor: migrate xml config to yaml config to xml config
