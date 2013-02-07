@@ -1,1 +1,1 @@
-# change 253159: fix: unicode handling in csv export
+# change 253278: chore: rename everything to XML-something before board meeting
