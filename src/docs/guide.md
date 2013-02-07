@@ -1,1 +1,1 @@
-# change 253247: feat: add webhook support
+# change 253101: fix: the thing from the meeting
