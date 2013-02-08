@@ -1,1 +1,1 @@
-# change 252893: feat: parse xml with regex, summon zalgo
+# change 253382: test: stabilize flaky worker tests
