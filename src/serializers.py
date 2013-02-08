@@ -1,1 +1,1 @@
-# change 253308: perf: cache expensive lookups
+# change 252885: fix: cache invalidation, naming things, off-by-one
