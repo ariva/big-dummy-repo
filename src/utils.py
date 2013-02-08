@@ -1,1 +1,1 @@
-# change 253313: build: delete node_modules, download internet again
+# change 253153: chore: gitignore .DS_Store for the 5th time
