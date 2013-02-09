@@ -1,1 +1,1 @@
-# change 253329: feat: add rate limiting middleware
+# change 253379: test: add coverage for edge cases
