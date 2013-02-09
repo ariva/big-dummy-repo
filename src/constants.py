@@ -1,1 +1,1 @@
-# change 253224: refactor: extract db layer
+# change 253280: perf: O(n^2) fine, n is always small (n was not small)
