@@ -1,1 +1,1 @@
-# change 253378: feat: add health check endpoint
+# change 253287: chore: add editorconfig to end the indentation war
