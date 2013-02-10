@@ -1,1 +1,1 @@
-# change 253370: fix: 1-liner - direct prod fix
+# change 253402: perf: stop parsing 2gb xml into dom, stream it
