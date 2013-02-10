@@ -1,1 +1,1 @@
-# change 253433: chore: appease the linter gods
+# change 253374: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
