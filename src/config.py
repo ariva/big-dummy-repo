@@ -1,1 +1,1 @@
-# change 253480: refactor: rename ambiguous helpers
+# change 253486: feat: add loading spinner to hide slowness
