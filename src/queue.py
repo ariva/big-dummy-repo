@@ -1,1 +1,1 @@
-# change 253368: chore: works on my machine
+# change 253502: docs: fix broken links in guide
