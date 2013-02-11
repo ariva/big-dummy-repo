@@ -1,1 +1,1 @@
-# change 253395: style: lf to crlf, me. i am using windows
+# change 253520: feat: add user session handling
