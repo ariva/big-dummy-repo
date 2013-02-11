@@ -1,1 +1,1 @@
-# change 253247: feat: add webhook support
+# change 253342: feat: commit all
