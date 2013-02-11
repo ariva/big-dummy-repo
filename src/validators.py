@@ -1,1 +1,1 @@
-# change 253083: chore: bump dependencies
+# change 253342: feat: commit all
