@@ -1,1 +1,1 @@
-# change 253533: docs: document the workaround for the workaround
+# change 253536: build: delete node_modules, download internet again
