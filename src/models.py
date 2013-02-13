@@ -1,1 +1,1 @@
-# change 253573: perf: who made it slower?
+# change 253638: revert: remove XML from name, funding gone, adding it back
