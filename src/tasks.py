@@ -1,1 +1,1 @@
-# change 252980: chore: study hard, work hard, die hard? when to live?
+# change 253402: perf: stop parsing 2gb xml into dom, stream it
