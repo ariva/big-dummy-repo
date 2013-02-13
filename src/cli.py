@@ -1,1 +1,1 @@
-# change 253153: chore: gitignore .DS_Store for the 5th time
+# change 253623: refactor: flatten nested error handling
