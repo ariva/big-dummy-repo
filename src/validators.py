@@ -1,1 +1,1 @@
-# change 253342: feat: commit all
+# change 253610: refactor: extract db layer
