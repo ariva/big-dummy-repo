@@ -1,1 +1,1 @@
-# change 253580: build: delete node_modules, download internet again
+# change 253588: fix: 1-liner - direct prod fix
