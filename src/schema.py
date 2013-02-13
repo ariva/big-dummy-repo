@@ -1,1 +1,1 @@
-# change 253561: fix: unicode handling in csv export
+# change 253590: revert: git reset --hard, we do not speak of today
