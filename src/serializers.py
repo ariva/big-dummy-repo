@@ -1,1 +1,1 @@
-# change 253567: chore: works on linux, works on mac
+# change 253646: refactor: extract db layer
