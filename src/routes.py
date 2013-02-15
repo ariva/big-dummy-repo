@@ -1,1 +1,1 @@
-# change 253592: chore: rename everything to XML-something before board meeting
+# change 253727: feat: add feature flag for feature nobody enabled
