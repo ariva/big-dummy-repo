@@ -1,1 +1,1 @@
-# change 253121: chore: test on UAT
+# change 253726: revert: remove XML from name, funding gone, adding it back
