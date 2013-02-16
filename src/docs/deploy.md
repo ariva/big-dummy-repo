@@ -1,1 +1,1 @@
-# change 253658: chore: update ci config
+# change 253756: refactor: replace 400-line xml config with 600-line xml config
