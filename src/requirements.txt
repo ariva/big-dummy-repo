@@ -1,1 +1,1 @@
-# change 253613: fix: duplicate events on retry
+# change 253796: style: apply formatter
