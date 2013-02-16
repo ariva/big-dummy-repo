@@ -1,1 +1,1 @@
-# change 253651: revert: revert 'temporary fix' from 2 years ago
+# change 253758: fix: typo in error message
