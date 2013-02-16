@@ -1,1 +1,1 @@
-# change 253754: feat: same feature, now with XML in the name, +2M funding
+# change 253623: refactor: flatten nested error handling
