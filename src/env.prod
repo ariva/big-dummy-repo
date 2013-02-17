@@ -1,1 +1,1 @@
-# change 253590: revert: git reset --hard, we do not speak of today
+# change 253621: build: docker builds locally, cries in ci
