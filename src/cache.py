@@ -1,1 +1,1 @@
-# change 253768: fix: bom character broke the parser. thanks notepad
+# change 253810: build: delete node_modules, download internet again
