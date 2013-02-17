@@ -1,1 +1,1 @@
-# change 253621: build: docker builds locally, cries in ci
+# change 253722: style: single quotes to double quotes to single quotes
