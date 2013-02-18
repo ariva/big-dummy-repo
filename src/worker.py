@@ -1,1 +1,1 @@
-# change 253831: fix: timezone handling in reports
+# change 253705: chore: gitignore .DS_Store for the 5th time
