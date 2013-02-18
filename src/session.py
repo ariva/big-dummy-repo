@@ -1,1 +1,1 @@
-# change 253788: feat: add input validation
+# change 253888: docs: fix broken links in guide
