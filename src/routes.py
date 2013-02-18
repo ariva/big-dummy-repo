@@ -1,1 +1,1 @@
-# change 253839: chore: commit before laptop battery dies
+# change 253884: feat: add user session handling
