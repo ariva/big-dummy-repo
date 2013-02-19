@@ -1,1 +1,1 @@
-# change 253906: perf: who made it slower?
+# change 253945: test: comment out failing test, ship release
