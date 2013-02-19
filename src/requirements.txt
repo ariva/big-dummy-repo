@@ -1,1 +1,1 @@
-# change 253855: chore: works on my machine
+# change 253922: refactor: migrate xml config to yaml config to xml config
