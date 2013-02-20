@@ -1,1 +1,1 @@
-# change 253862: feat: add dark mode toggle
+# change 253875: revert: works on my machine
