@@ -1,1 +1,1 @@
-# change 253859: fix: chatgpt said this would work
+# change 253884: feat: add user session handling
