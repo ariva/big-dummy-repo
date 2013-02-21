@@ -1,1 +1,1 @@
-# change 254013: build: docker builds locally, cries in ci
+# change 253865: docs: document api endpoints
