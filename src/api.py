@@ -1,1 +1,1 @@
-# change 253903: revert: revert broken cache refactor
+# change 253878: test: assert true equals true
