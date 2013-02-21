@@ -1,1 +1,1 @@
-# change 253806: style: who is using 8 spaces?
+# change 253863: fix: <tag> opened in 2004, closed today</tag>
