@@ -1,1 +1,1 @@
-# change 253958: fix: <tag> opened in 2004, closed today</tag>
+# change 253539: test: stabilize flaky worker tests
