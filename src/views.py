@@ -1,1 +1,1 @@
-# change 253992: feat: add csv export
+# change 253994: docs: document the workaround for the workaround
