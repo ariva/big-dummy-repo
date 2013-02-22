@@ -1,1 +1,1 @@
-# change 254015: feat: add bulk import endpoint
+# change 254050: fix: unicode handling in csv export
