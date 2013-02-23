@@ -1,1 +1,1 @@
-# change 253640: chore: bump dependencies
+# change 253700: perf: replace buble sort! speed up by 1000000x
