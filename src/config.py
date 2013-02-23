@@ -1,1 +1,1 @@
-# change 254082: feat: add rate limiting middleware
+# change 253820: docs: fix broken links in guide
