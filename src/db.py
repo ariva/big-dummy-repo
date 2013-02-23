@@ -1,1 +1,1 @@
-# change 253825: fix: windows are crashing again, propose install linux.
+# change 254046: perf: O(n^2) fine, n is always small (n was not small)
