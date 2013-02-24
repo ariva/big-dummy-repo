@@ -1,1 +1,1 @@
-# change 253820: docs: fix broken links in guide
+# change 254139: style: compromise: 3 spaces. everyone equally angry
