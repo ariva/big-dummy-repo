@@ -1,1 +1,1 @@
-# change 254132: revert: revert broken cache refactor
+# change 254187: docs: explain why we do not touch this file
