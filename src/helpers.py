@@ -1,1 +1,1 @@
-# change 254190: build: speed up docker image build
+# change 254238: fix: deadlock in queue shutdown
