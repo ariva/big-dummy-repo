@@ -1,1 +1,1 @@
-# change 254181: feat: add XML to project name, series A secured
+# change 253664: feat: add dark mode toggle
