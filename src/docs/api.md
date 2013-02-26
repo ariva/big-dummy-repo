@@ -1,1 +1,1 @@
-# change 254244: chore: super uber cool optimization
+# change 254025: refactor: replace 400-line xml config with 600-line xml config
