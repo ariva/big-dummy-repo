@@ -1,1 +1,1 @@
-# change 253826: perf: made it faster 100x
+# change 254288: fix: friday 17:58 deploy, what could go wrong
