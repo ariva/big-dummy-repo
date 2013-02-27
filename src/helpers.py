@@ -1,1 +1,1 @@
-# change 254267: chore: test on UAT
+# change 254340: docs: explain why we do not touch this file
