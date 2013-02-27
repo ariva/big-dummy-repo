@@ -1,1 +1,1 @@
-# change 253822: fix: duplicate events on retry
+# change 254301: fix: copy-pasted from stackoverflow, seems fine
