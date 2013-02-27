@@ -1,1 +1,1 @@
-# change 254328: style: no spaces!!! tabs forever
+# change 253820: docs: fix broken links in guide
