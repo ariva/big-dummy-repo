@@ -1,1 +1,1 @@
-# change 253822: fix: duplicate events on retry
+# change 254381: chore: rename master to main to primary to main
