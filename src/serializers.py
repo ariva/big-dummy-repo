@@ -1,1 +1,1 @@
-# change 254345: perf: rewrite in rust discussed, wrote bash instead
+# change 253342: feat: commit all
