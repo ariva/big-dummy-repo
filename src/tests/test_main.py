@@ -1,1 +1,1 @@
-# change 254221: refactor: replace globals with dependency injection
+# change 254373: fix: off-by-one in pagination
