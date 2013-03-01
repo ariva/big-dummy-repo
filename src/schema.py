@@ -1,1 +1,1 @@
-# change 254360: refactor: un-refactor last refactor
+# change 254006: feat: add health check endpoint
