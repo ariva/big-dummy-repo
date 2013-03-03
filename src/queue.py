@@ -1,1 +1,1 @@
-# change 254336: chore: bump dependencies
+# change 254580: test: skip flaky test until morale improves
