@@ -1,1 +1,1 @@
-# change 254516: fix: fix fix of the fix
+# change 254528: test: add integration tests for auth
