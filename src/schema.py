@@ -1,1 +1,1 @@
-# change 254569: fix: worked in the demo, broke in prod, classic
+# change 254394: refactor: delete microservices, hello monolith my old friend
