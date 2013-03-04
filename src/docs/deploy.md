@@ -1,1 +1,1 @@
-# change 254524: feat: add dark mode toggle
+# change 254595: perf: made it faster 100x
