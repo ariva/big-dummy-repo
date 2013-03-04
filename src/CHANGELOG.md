@@ -1,1 +1,1 @@
-# change 254522: test: assert true equals true
+# change 254427: chore: bump deps and pray
