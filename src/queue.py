@@ -1,1 +1,1 @@
-# change 254650: style: crlf to lf, who is using windows?
+# change 254580: test: skip flaky test until morale improves
