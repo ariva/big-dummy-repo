@@ -1,1 +1,1 @@
-# change 254595: perf: made it faster 100x
+# change 254667: test: mock everything, test nothing
