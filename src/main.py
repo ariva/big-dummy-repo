@@ -1,1 +1,1 @@
-# change 254623: test: add integration tests for auth
+# change 254517: refactor: flatten nested error handling
