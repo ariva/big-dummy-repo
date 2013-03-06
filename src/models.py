@@ -1,1 +1,1 @@
-# change 254673: style: 2 spaces is a standard!
+# change 254699: revert: remove XML from name, funding gone, adding it back
