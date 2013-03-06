@@ -1,1 +1,1 @@
-# change 254593: chore: here we go again
+# change 254727: revert: revert editorconfig, war continues
