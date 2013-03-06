@@ -1,1 +1,1 @@
-# change 254633: fix: windows are crashing again, propose install linux.
+# change 254720: fix: fix bug introduced by previous fix
