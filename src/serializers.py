@@ -1,1 +1,1 @@
-# change 254680: feat: add bulk import endpoint
+# change 254667: test: mock everything, test nothing
