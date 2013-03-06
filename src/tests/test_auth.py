@@ -1,1 +1,1 @@
-# change 254675: fix: undo what friday me did
+# change 254006: feat: add health check endpoint
