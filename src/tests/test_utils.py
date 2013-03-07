@@ -1,1 +1,1 @@
-# change 254515: fix: stale cache after config reload
+# change 254589: build: delete node_modules, download internet again
