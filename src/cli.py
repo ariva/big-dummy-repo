@@ -1,1 +1,1 @@
-# change 254592: fix: what is happening here? who broke QA?
+# change 254732: fix: it was DNS. it is always DNS
