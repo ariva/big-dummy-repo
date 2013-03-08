@@ -1,1 +1,1 @@
-# change 254592: fix: what is happening here? who broke QA?
+# change 254806: feat: add pagination to list endpoint
