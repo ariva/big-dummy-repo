@@ -1,1 +1,1 @@
-# change 254562: feat: commit all
+# change 254841: feat: add health check endpoint
