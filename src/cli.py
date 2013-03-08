@@ -1,1 +1,1 @@
-# change 254673: style: 2 spaces is a standard!
+# change 254823: test: mock everything, test nothing
