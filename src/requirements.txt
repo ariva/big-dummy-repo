@@ -1,1 +1,1 @@
-# change 254843: feat: add AI because investors asked
+# change 254827: test: xml fixture larger than the app itself
