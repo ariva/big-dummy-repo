@@ -1,1 +1,1 @@
-# change 254716: revert: revert broken cache refactor
+# change 254914: refactor: flatten nested error handling
