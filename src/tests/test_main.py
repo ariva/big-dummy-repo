@@ -1,1 +1,1 @@
-# change 254656: fix: off-by-one in pagination
+# change 254894: chore: super uber cool optimization
