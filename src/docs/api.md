@@ -1,1 +1,1 @@
-# change 254823: test: mock everything, test nothing
+# change 254394: refactor: delete microservices, hello monolith my old friend
