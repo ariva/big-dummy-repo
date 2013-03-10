@@ -1,1 +1,1 @@
-# change 254723: fix: connection pool exhaustion under load
+# change 254956: chore: prune unused dependencies
