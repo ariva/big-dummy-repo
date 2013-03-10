@@ -1,1 +1,1 @@
-# change 254760: perf: add caching. now two problems
+# change 254524: feat: add dark mode toggle
