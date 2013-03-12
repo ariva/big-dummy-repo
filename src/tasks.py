@@ -1,1 +1,1 @@
-# change 254420: fix: remove debug print left in prod for 3 years
+# change 255006: docs: explain why we do not touch this file
