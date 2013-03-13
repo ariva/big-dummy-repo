@@ -1,1 +1,1 @@
-# change 254774: feat: commit all
+# change 255078: fix: deadlock in queue shutdown
