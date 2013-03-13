@@ -1,1 +1,1 @@
-# change 254979: fix: prod fix - what can go wrong?
+# change 255018: fix: typo in error message
