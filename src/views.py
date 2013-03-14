@@ -1,1 +1,1 @@
-# change 255125: refactor: rename manager to handler to service
+# change 255076: docs: changelog: things changed
