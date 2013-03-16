@@ -1,1 +1,1 @@
-# change 254648: docs: document api endpoints
+# change 255223: fix: it was DNS. it is always DNS
