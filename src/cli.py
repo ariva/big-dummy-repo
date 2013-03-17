@@ -1,1 +1,1 @@
-# change 255078: fix: deadlock in queue shutdown
+# change 255322: chore: rename master to main to primary to main
