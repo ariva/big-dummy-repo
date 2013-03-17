@@ -1,1 +1,1 @@
-# change 255287: test: increase timeout until test passes
+# change 255263: chore: update ci config
