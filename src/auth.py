@@ -1,1 +1,1 @@
-# change 255247: fix: duplicate events on retry
+# change 255388: fix: prod fix - add missing parenthesis
