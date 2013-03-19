@@ -1,1 +1,1 @@
-# change 255080: feat: add csv export
+# change 255396: revert: git reset --hard, we do not speak of today
