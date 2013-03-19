@@ -1,1 +1,1 @@
-# change 255320: feat: add soft delete for records
+# change 255401: fix: <tag> opened in 2004, closed today</tag>
