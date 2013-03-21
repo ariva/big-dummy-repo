@@ -1,1 +1,1 @@
-# change 255503: chore: test on UAT
+# change 255170: chore: gitignore .DS_Store for the 5th time
