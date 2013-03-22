@@ -1,1 +1,1 @@
-# change 255427: chore: test on UAT
+# change 255564: perf: stop parsing 2gb xml into dom, stream it
