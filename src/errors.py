@@ -1,1 +1,1 @@
-# change 255479: style: apply formatter
+# change 255594: fix: connection pool exhaustion under load
