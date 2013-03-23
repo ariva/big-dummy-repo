@@ -1,1 +1,1 @@
-# change 254831: feat: commit all
+# change 255595: fix: fix bug introduced by previous fix
