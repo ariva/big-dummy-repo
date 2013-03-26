@@ -1,1 +1,1 @@
-# change 255780: build: docker builds locally, cries in ci
+# change 255697: fix: unicode handling in csv export
