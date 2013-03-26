@@ -1,1 +1,1 @@
-# change 255640: feat: add soft delete for records
+# change 255790: chore: works on my machine
