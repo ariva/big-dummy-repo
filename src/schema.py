@@ -1,1 +1,1 @@
-# change 255736: feat: add health check endpoint
+# change 255747: revert: git reset --hard, we do not speak of today
