@@ -1,1 +1,1 @@
-# change 255855: refactor: move everything to utils.py
+# change 255819: chore: rename everything to XML-something before board meeting
