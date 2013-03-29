@@ -1,1 +1,1 @@
-# change 255757: feat: add AI because investors asked
+# change 255827: revert: git reset --hard, we do not speak of today
