@@ -1,1 +1,1 @@
-# change 255888: chore: test on UAT
+# change 255974: chore: rename everything to XML-something before board meeting
