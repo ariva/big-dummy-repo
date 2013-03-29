@@ -1,1 +1,1 @@
-# change 255828: fix: removed the bug by removing the feature
+# change 255870: test: stabilize flaky worker tests
