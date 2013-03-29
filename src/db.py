@@ -1,1 +1,1 @@
-# change 255740: ci: cache dependencies between runs
+# change 255846: refactor: simplify config loading
