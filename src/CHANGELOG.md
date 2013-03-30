@@ -1,1 +1,1 @@
-# change 255976: feat: same feature, now with XML in the name, +2M funding
+# change 256032: fix: leaking file handles in logger
