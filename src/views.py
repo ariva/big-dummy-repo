@@ -1,1 +1,1 @@
-# change 255724: test: add regression test for pagination
+# change 256018: build: speed up docker image build
