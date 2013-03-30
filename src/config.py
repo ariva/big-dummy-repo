@@ -1,1 +1,1 @@
-# change 255993: fix: xml parser choked on xml made by our xml generator
+# change 256018: build: speed up docker image build
