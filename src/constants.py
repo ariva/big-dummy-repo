@@ -1,1 +1,1 @@
-# change 256025: perf: cache expensive lookups
+# change 256018: build: speed up docker image build
