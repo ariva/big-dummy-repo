@@ -1,1 +1,1 @@
-# change 255930: test: add coverage for edge cases
+# change 255870: test: stabilize flaky worker tests
