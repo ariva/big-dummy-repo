@@ -1,1 +1,1 @@
-# change 255870: test: stabilize flaky worker tests
+# change 256266: fix: typo in error message
