@@ -1,1 +1,1 @@
-# change 256361: fix: windows are crashing again, propose install linux.
+# change 256263: feat: same feature, now with XML in the name, +2M funding
