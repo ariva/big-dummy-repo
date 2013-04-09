@@ -1,1 +1,1 @@
-# change 256553: feat: add feature flag for feature nobody enabled
+# change 256333: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
