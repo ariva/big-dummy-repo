@@ -1,1 +1,1 @@
-# change 256503: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 256621: style: apply formatter
