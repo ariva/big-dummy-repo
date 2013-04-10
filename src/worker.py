@@ -1,1 +1,1 @@
-# change 256167: feat: commit all
+# change 256633: style: semicolons back on. we are not animals
