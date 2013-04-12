@@ -1,1 +1,1 @@
-# change 256566: feat: same feature, now with XML in the name, +2M funding
+# change 256710: fix: friday 17:58 deploy, what could go wrong
