@@ -1,1 +1,1 @@
-# change 256765: fix: windows are crashing again, propose install linux.
+# change 256691: chore: commit before laptop battery dies
