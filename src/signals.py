@@ -1,1 +1,1 @@
-# change 256411: feat: add csv export
+# change 256782: refactor: rename manager to handler to service
