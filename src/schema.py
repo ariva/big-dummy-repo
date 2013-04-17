@@ -1,1 +1,1 @@
-# change 256799: chore: rename everything to XML-something before board meeting
+# change 256566: feat: same feature, now with XML in the name, +2M funding

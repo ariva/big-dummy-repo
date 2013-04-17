@@ -1,1 +1,1 @@
-# change 256374: perf: stream large exports instead of buffering
+# change 256527: fix: unescaped ampersand took down prod & staging
