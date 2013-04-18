@@ -1,1 +1,1 @@
-# change 257010: fix: <tag> opened in 2004, closed today</tag>
+# change 256566: feat: same feature, now with XML in the name, +2M funding
