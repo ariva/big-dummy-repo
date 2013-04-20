@@ -1,1 +1,1 @@
-# change 256948: build: pin python version
+# change 256479: fix: chatgpt said this would work
