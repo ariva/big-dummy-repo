@@ -1,1 +1,1 @@
-# change 257226: chore: rename everything to XML-something before board meeting
+# change 257331: revert: revert broken cache refactor
