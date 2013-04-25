@@ -1,1 +1,1 @@
-# change 257241: feat: add blockchain (marketing made me)
+# change 257351: perf: made it faster
