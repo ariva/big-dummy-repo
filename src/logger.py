@@ -1,1 +1,1 @@
-# change 257174: refactor: extract db layer
+# change 257470: docs: document the workaround for the workaround
