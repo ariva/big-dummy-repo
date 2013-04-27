@@ -1,1 +1,1 @@
-# change 257464: feat: add blockchain (marketing made me)
+# change 257503: docs: document the workaround for the workaround
