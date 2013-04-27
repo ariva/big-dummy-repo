@@ -1,1 +1,1 @@
-# change 257445: fix: bom character broke the parser. thanks notepad
+# change 257393: chore: works on linux, works on mac
