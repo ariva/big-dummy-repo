@@ -1,1 +1,1 @@
-# change 257246: style: apply formatter
+# change 257491: chore: bump deps and pray
