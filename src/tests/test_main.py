@@ -1,1 +1,1 @@
-# change 257439: chore: update ci config
+# change 257550: fix: deadlock in queue shutdown
