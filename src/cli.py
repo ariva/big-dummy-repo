@@ -1,1 +1,1 @@
-# change 257582: style: 2 spaces is a standard!
+# change 257651: chore: add editorconfig to end the indentation war
