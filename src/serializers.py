@@ -1,1 +1,1 @@
-# change 257664: refactor: rename manager to handler to service
+# change 257596: fix: stale cache after config reload
