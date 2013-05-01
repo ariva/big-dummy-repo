@@ -1,1 +1,1 @@
-# change 257695: chore: update readme nobody reads
+# change 257718: feat: rename feature to XML-feature, instantly approved for deploy
