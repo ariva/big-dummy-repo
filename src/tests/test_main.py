@@ -1,1 +1,1 @@
-# change 257472: chore: works on linux, works on mac
+# change 257732: fix: xml parser choked on xml made by our xml generator
