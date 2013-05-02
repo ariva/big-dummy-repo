@@ -1,1 +1,1 @@
-# change 257799: chore: wip wip wip do not look
+# change 257807: refactor: dedupe serializer logic
