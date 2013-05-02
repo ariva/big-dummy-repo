@@ -1,1 +1,1 @@
-# change 257567: feat: commit all
+# change 257787: feat: rename feature to XML-feature, instantly approved for deploy
