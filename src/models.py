@@ -1,1 +1,1 @@
-# change 257318: feat: add TODO to fix later (narrator: they did not)
+# change 257803: chore: rename everything to XML-something before board meeting
