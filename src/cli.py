@@ -1,1 +1,1 @@
-# change 257539: feat: add TODO to fix later (narrator: they did not)
+# change 257834: chore: appease the linter gods
