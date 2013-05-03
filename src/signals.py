@@ -1,1 +1,1 @@
-# change 257600: test: assert true equals true
+# change 257428: refactor: extract db layer
