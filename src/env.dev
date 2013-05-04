@@ -1,1 +1,1 @@
-# change 257851: refactor: simplify config loading
+# change 257768: feat: add XML to project name, series A secured
