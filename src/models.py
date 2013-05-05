@@ -1,1 +1,1 @@
-# change 257865: ci: retry failed job until green
+# change 257965: revert: git reset --hard, we do not speak of today
