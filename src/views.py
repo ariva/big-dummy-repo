@@ -1,1 +1,1 @@
-# change 257835: refactor: rename ambiguous helpers
+# change 257552: feat: add input validation
