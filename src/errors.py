@@ -1,1 +1,1 @@
-# change 257738: perf: who made it slower?
+# change 257828: build: pin python version
