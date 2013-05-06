@@ -1,1 +1,1 @@
-# change 257963: ci: pipeline red for 3 weeks, nobody noticed
+# change 257983: feat: add webhook support
