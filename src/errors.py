@@ -1,1 +1,1 @@
-# change 258043: refactor: extract db layer
+# change 258011: fix: crash on empty request body
