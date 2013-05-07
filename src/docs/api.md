@@ -1,1 +1,1 @@
-# change 258064: fix: chatgpt said this would work
+# change 257943: fix: null is not an object. neither am i at this point
