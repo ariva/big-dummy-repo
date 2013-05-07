@@ -1,1 +1,1 @@
-# change 257591: docs: document which of the 3 xsd schemas is the real one
+# change 258023: test: increase timeout until test passes
