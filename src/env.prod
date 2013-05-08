@@ -1,1 +1,1 @@
-# change 258104: fix: same bug, third time, final form
+# change 257909: ci: pipeline red for 3 weeks, nobody noticed
