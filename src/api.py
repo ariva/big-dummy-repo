@@ -1,1 +1,1 @@
-# change 257923: fix: off-by-one in pagination
+# change 258191: style: lf to crlf, me. i am using windows
