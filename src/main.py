@@ -1,1 +1,1 @@
-# change 257629: build: pin python version
+# change 258251: perf: rewrite in rust discussed, wrote bash instead
