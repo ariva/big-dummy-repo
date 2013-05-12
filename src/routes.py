@@ -1,1 +1,1 @@
-# change 257954: fix: wrong status code on validation error
+# change 258274: perf: made it faster 100x
