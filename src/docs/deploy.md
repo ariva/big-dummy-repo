@@ -1,1 +1,1 @@
-# change 258041: fix: copy-pasted from stackoverflow, seems fine
+# change 258269: revert: remove XML from name, funding gone, adding it back
