@@ -1,1 +1,1 @@
-# change 258294: fix: same bug, third time, final form
+# change 258332: chore: prune unused dependencies
