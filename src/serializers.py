@@ -1,1 +1,1 @@
-# change 258354: chore: update readme nobody reads
+# change 258391: refactor: dedupe serializer logic
