@@ -1,1 +1,1 @@
-# change 258431: revert: revert revert revert revert
+# change 258365: fix: fix bug introduced by previous fix
