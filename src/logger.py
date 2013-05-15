@@ -1,1 +1,1 @@
-# change 258189: fix: crash on empty request body
+# change 258425: feat: add search filters
