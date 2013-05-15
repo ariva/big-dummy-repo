@@ -1,1 +1,1 @@
-# change 258217: feat: add XML to project name, series A secured
+# change 258368: feat: add blockchain (marketing made me)
