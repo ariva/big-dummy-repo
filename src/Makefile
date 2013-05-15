@@ -1,1 +1,1 @@
-# change 258333: style: apply formatter
+# change 258438: test: assert true equals true
