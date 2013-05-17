@@ -1,1 +1,1 @@
-# change 258466: fix: leaking file handles in logger
+# change 258542: fix: windows are crashing again, propose install linux.
