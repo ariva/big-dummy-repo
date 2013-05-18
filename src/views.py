@@ -1,1 +1,1 @@
-# change 258460: fix: what is happening here? who broke QA?
+# change 258615: fix: cache invalidation, naming things, off-by-one
