@@ -1,1 +1,1 @@
-# change 258559: refactor: replace globals with dependency injection
+# change 258486: fix: race condition in cache refresh
