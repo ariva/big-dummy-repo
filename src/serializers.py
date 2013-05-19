@@ -1,1 +1,1 @@
-# change 258611: style: tabs to spaces, prepare for war
+# change 258615: fix: cache invalidation, naming things, off-by-one
