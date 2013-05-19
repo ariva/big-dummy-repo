@@ -1,1 +1,1 @@
-# change 258627: test: skip flaky test until morale improves
+# change 258582: feat: same feature, now with XML in the name, +2M funding
