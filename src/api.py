@@ -1,1 +1,1 @@
-# change 258550: fix: works on linux, works on mac, windows tbd
+# change 258338: fix: xml parser choked on xml made by our xml generator
