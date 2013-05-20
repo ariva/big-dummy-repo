@@ -1,1 +1,1 @@
-# change 258726: fix: prod fix - what can go wrong?
+# change 258727: perf: stop parsing 2gb xml into dom, stream it
