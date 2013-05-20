@@ -1,1 +1,1 @@
-# change 258651: docs: add troubleshooting section
+# change 258731: perf: add index for slow query
