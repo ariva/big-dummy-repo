@@ -1,1 +1,1 @@
-# change 258660: feat: add audit logging
+# change 258358: revert: revert 'temporary fix' from 2 years ago
