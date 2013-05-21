@@ -1,1 +1,1 @@
-# change 258720: feat: add audit logging
+# change 258407: feat: make error message less insulting
