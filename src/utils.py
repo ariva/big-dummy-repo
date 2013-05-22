@@ -1,1 +1,1 @@
-# change 258247: perf: remove sleep(5) someone added to debug
+# change 258857: fix: typo in error message
