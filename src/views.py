@@ -1,1 +1,1 @@
-# change 258734: refactor: un-refactor last refactor
+# change 258786: fix: typo in error message
