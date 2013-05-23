@@ -1,1 +1,1 @@
-# change 258731: perf: add index for slow query
+# change 258675: perf: replace buble sort! speed up by 1000000x
