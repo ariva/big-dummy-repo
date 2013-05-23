@@ -1,1 +1,1 @@
-# change 258873: feat: XML-powered login button (investors loved it)
+# change 258882: style: single quotes to double quotes to single quotes
