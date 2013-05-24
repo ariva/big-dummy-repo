@@ -1,1 +1,1 @@
-# change 258800: revert: revert editorconfig, war continues
+# change 258941: test: add coverage for edge cases
