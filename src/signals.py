@@ -1,1 +1,1 @@
-# change 258912: chore: commit before laptop battery dies
+# change 258398: refactor: flatten nested error handling
