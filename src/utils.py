@@ -1,1 +1,1 @@
-# change 259006: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 258614: refactor: replace globals with dependency injection
