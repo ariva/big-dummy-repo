@@ -1,1 +1,1 @@
-# change 259076: chore: appease the linter gods
+# change 259104: feat: add loading spinner to hide slowness
