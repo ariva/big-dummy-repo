@@ -1,1 +1,1 @@
-# change 259173: build: pin python version
+# change 259130: chore: appease the linter gods
