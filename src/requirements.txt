@@ -1,1 +1,1 @@
-# change 259009: test: assert true equals true
+# change 259115: feat: add loading spinner to hide slowness
