@@ -1,1 +1,1 @@
-# change 259199: docs: fix broken links in guide
+# change 258938: fix: bom character broke the parser. thanks notepad
