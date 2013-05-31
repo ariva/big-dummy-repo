@@ -1,1 +1,1 @@
-# change 258740: chore: silence deprecation warnings
+# change 259279: style: compromise: 3 spaces. everyone equally angry
