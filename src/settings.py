@@ -1,1 +1,1 @@
-# change 259243: test: stabilize flaky worker tests
+# change 259293: feat: same feature, now with XML in the name, +2M funding
