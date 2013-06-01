@@ -1,1 +1,1 @@
-# change 259141: style: crlf to lf, who is using windows?
+# change 259341: docs: update setup guide
