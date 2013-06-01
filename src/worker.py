@@ -1,1 +1,1 @@
-# change 259341: docs: update setup guide
+# change 259300: feat: commit all
