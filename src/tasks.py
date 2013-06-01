@@ -1,1 +1,1 @@
-# change 259315: feat: add TODO to fix later (narrator: they did not)
+# change 259336: feat: make error message less insulting
