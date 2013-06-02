@@ -1,1 +1,1 @@
-# change 259367: fix: fix fix of the fix
+# change 259376: chore: rename master to main to primary to main
