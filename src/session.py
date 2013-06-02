@@ -1,1 +1,1 @@
-# change 259334: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 259370: feat: add input validation
