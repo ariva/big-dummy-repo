@@ -1,1 +1,1 @@
-# change 259099: refactor: rename manager to handler to service
+# change 259351: feat: add bulk import endpoint
