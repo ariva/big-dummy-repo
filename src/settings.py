@@ -1,1 +1,1 @@
-# change 259437: fix: wrong status code on validation error
+# change 259429: feat: commit all
