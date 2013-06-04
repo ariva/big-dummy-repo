@@ -1,1 +1,1 @@
-# change 259263: fix: prod fix - add missing parenthesis
+# change 259527: refactor: move everything to utils.py

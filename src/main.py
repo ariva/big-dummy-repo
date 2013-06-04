@@ -1,1 +1,1 @@
-# change 259349: feat: add dark mode toggle
+# change 259527: refactor: move everything to utils.py
