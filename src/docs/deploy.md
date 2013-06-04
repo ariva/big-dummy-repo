@@ -1,1 +1,1 @@
-# change 259398: test: skip flaky test until morale improves
+# change 259497: fix: typo in error message
