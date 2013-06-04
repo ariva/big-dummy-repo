@@ -1,1 +1,1 @@
-# change 259500: fix: worked in the demo, broke in prod, classic
+# change 259349: feat: add dark mode toggle
