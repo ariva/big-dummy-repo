@@ -1,1 +1,1 @@
-# change 259516: perf: made it faster 100x
+# change 259379: chore: add editorconfig to end the indentation war
