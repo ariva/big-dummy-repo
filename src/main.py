@@ -1,1 +1,1 @@
-# change 259480: fix: stale cache after config reload
+# change 259370: feat: add input validation
