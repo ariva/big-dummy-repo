@@ -1,1 +1,1 @@
-# change 259442: docs: add comment: do not remove this comment
+# change 259549: chore: rename master to main to primary to main
