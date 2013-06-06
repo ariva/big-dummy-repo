@@ -1,1 +1,1 @@
-# change 259370: feat: add input validation
+# change 259595: build: speed up docker image build
