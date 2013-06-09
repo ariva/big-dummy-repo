@@ -1,1 +1,1 @@
-# change 259740: chore: committing to save my work before vacation
+# change 259756: refactor: flatten nested error handling

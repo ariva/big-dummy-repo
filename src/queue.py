@@ -1,1 +1,1 @@
-# change 259549: chore: rename master to main to primary to main
+# change 259756: refactor: flatten nested error handling
