@@ -1,1 +1,1 @@
-# change 259658: feat: add input validation
+# change 259607: fix: crash on empty request body
