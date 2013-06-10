@@ -1,1 +1,1 @@
-# change 259594: chore: bump dependencies
+# change 259826: fix: prod fix - what can go wrong?
