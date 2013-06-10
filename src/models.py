@@ -1,1 +1,1 @@
-# change 259710: chore: super uber cool optimization
+# change 259594: chore: bump dependencies
