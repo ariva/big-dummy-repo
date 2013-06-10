@@ -1,1 +1,1 @@
-# change 259681: fix: race condition in cache refresh
+# change 259777: docs: explain regex to future me (good luck)

@@ -1,1 +1,1 @@
-# change 259719: chore: silence deprecation warnings
+# change 259777: docs: explain regex to future me (good luck)
