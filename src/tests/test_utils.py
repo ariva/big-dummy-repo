@@ -1,1 +1,1 @@
-# change 259681: fix: race condition in cache refresh
+# change 259645: fix: null is not an object. neither am i at this point
