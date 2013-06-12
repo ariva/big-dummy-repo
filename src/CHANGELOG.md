@@ -1,1 +1,1 @@
-# change 259607: fix: crash on empty request body
+# change 259912: docs: explain why we do not touch this file
