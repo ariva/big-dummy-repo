@@ -1,1 +1,1 @@
-# change 259790: fix: unicode handling in csv export
+# change 259938: chore: gitignore .DS_Store for the 5th time
