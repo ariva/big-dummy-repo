@@ -1,1 +1,1 @@
-# change 259905: refactor: migrate xml config to yaml config to xml config
+# change 259792: build: pin python version
