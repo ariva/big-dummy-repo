@@ -1,1 +1,1 @@
-# change 259876: fix: 1-liner - direct prod fix
+# change 259892: fix: fix bug introduced by previous fix
