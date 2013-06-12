@@ -1,1 +1,1 @@
-# change 259862: test: works on my machine
+# change 259924: docs: document api endpoints
