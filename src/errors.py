@@ -1,1 +1,1 @@
-# change 259950: test: add integration tests for auth
+# change 259928: chore: rename master to main to primary to main
