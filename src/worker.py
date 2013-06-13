@@ -1,1 +1,1 @@
-# change 259938: chore: gitignore .DS_Store for the 5th time
+# change 259991: style: crlf to lf, who is using windows?
