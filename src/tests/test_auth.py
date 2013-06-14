@@ -1,1 +1,1 @@
-# change 259954: docs: document which of the 3 xsd schemas is the real one
+# change 260006: feat: add input validation
