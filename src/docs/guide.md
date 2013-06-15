@@ -1,1 +1,1 @@
-# change 260029: fix: typo in error message
+# change 260033: docs: document the workaround for the workaround
