@@ -1,1 +1,1 @@
-# change 260040: feat: add user session handling
+# change 260063: feat: rename feature to XML-feature, instantly approved for deploy
