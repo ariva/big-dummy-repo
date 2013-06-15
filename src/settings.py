@@ -1,1 +1,1 @@
-# change 259846: fix: connection pool exhaustion under load
+# change 260067: refactor: rename manager to handler to service
