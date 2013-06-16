@@ -1,1 +1,1 @@
-# change 260102: test: skip flaky test until morale improves
+# change 260126: fix: deadlock in queue shutdown
