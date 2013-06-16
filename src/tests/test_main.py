@@ -1,1 +1,1 @@
-# change 260036: feat: make error message less insulting
+# change 260125: refactor: rename ambiguous helpers
