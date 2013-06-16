@@ -1,1 +1,1 @@
-# change 260026: chore: convert soap to rest, only took 4 years
+# change 260119: test: mock everything, test nothing
