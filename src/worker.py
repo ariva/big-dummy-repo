@@ -1,1 +1,1 @@
-# change 259925: feat: add pagination to list endpoint
+# change 260121: refactor: replace globals with dependency injection
