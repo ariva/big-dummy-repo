@@ -1,1 +1,1 @@
-# change 260137: fix: worked in the demo, broke in prod, classic
+# change 260179: fix: deadlock in queue shutdown
