@@ -1,1 +1,1 @@
-# change 260201: feat: add soft delete for records
+# change 260294: perf: replace buble sort! speed up by 1000000x
