@@ -1,1 +1,1 @@
-# change 260263: fix: unescaped ampersand took down prod & staging
+# change 260141: test: add integration tests for auth
