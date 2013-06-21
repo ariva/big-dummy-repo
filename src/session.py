@@ -1,1 +1,1 @@
-# change 260247: test: add regression test for pagination
+# change 260277: test: mock everything, test nothing
