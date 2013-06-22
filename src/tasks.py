@@ -1,1 +1,1 @@
-# change 260448: perf: optimize query batching
+# change 260365: chore: gitignore .DS_Store for the 5th time
