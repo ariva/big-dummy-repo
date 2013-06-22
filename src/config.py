@@ -1,1 +1,1 @@
-# change 260252: revert: remove XML from name, funding gone, adding it back
+# change 260347: fix: <tag> opened in 2004, closed today</tag>
