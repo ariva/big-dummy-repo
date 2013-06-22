@@ -1,1 +1,1 @@
-# change 260390: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 260437: chore: update readme nobody reads
