@@ -1,1 +1,1 @@
-# change 260452: revert: what a day
+# change 260274: feat: add soft delete for records
