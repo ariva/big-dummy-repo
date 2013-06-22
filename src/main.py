@@ -1,1 +1,1 @@
-# change 260307: chore: commit before laptop battery dies
+# change 260424: fix: wrong status code on validation error
