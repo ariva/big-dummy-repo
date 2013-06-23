@@ -1,1 +1,1 @@
-# change 260340: style: crlf to lf, who is using windows?
+# change 260505: fix: crash on empty request body
