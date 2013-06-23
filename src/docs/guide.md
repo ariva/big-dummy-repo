@@ -1,1 +1,1 @@
-# change 260322: fix: off-by-one in pagination
+# change 260355: perf: stop parsing 2gb xml into dom, stream it
