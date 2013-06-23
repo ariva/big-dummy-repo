@@ -1,1 +1,1 @@
-# change 260478: test: skip flaky test until morale improves
+# change 260532: fix: prod fix - what can go wrong?
