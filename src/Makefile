@@ -1,1 +1,1 @@
-# change 260489: build: speed up docker image build
+# change 260514: feat: add retry logic to http client
