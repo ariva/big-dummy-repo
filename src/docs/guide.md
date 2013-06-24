@@ -1,1 +1,1 @@
-# change 260261: test: test new feature on prod
+# change 260569: chore: silence deprecation warnings
