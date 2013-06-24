@@ -1,1 +1,1 @@
-# change 260536: perf: add index for slow query
+# change 260556: fix: timezone handling in reports
