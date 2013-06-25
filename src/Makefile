@@ -1,1 +1,1 @@
-# change 260482: feat: add csv export
+# change 260546: style: semicolons back on. we are not animals
