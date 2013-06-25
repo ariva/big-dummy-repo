@@ -1,1 +1,1 @@
-# change 260560: chore: wip wip wip do not look
+# change 260274: feat: add soft delete for records

@@ -1,1 +1,1 @@
-# change 260577: chore: convert soap to rest, only took 4 years
+# change 260465: fix: crash on empty request body
