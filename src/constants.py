@@ -1,1 +1,1 @@
-# change 260424: fix: wrong status code on validation error
+# change 260629: refactor: migrate xml config to yaml config to xml config
