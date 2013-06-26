@@ -1,1 +1,1 @@
-# change 260451: ci: parallelize test matrix
+# change 260404: fix: the thing from the meeting
