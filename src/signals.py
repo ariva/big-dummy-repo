@@ -1,1 +1,1 @@
-# change 260650: build: speed up docker image build
+# change 260571: docs: update setup guide
