@@ -1,1 +1,1 @@
-# change 260523: style: single quotes to double quotes to single quotes
+# change 260355: perf: stop parsing 2gb xml into dom, stream it
