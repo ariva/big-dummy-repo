@@ -1,1 +1,1 @@
-# change 260711: build: speed up docker image build
+# change 260404: fix: the thing from the meeting
