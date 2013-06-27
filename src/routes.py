@@ -1,1 +1,1 @@
-# change 260548: chore: works on linux, works on mac
+# change 260716: refactor: delete microservices, hello monolith my old friend
