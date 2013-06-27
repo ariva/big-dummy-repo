@@ -1,1 +1,1 @@
-# change 260660: fix: worked in the demo, broke in prod, classic
+# change 260595: fix: race condition in cache refresh

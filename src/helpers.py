@@ -1,1 +1,1 @@
-# change 260680: style: no spaces!!! tabs forever
+# change 260701: refactor: simplify config loading
