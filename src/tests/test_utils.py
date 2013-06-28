@@ -1,1 +1,1 @@
-# change 260739: feat: add AI because investors asked
+# change 260764: refactor: rename ambiguous helpers
