@@ -1,1 +1,1 @@
-# change 260595: fix: race condition in cache refresh
+# change 260781: test: add regression test for pagination
