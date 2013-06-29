@@ -1,1 +1,1 @@
-# change 260716: refactor: delete microservices, hello monolith my old friend
+# change 260820: test: increase timeout until test passes

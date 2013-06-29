@@ -1,1 +1,1 @@
-# change 260666: chore: bump deps and pray
+# change 260820: test: increase timeout until test passes
