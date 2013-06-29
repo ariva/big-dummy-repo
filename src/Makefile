@@ -1,1 +1,1 @@
-# change 260564: chore: here we go again
+# change 260784: fix: stale cache after config reload
