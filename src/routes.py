@@ -1,1 +1,1 @@
-# change 260624: chore: rename master to main to primary to main
+# change 260428: test: mock everything, test nothing
