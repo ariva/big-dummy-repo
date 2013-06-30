@@ -1,1 +1,1 @@
-# change 260807: feat: rename feature to XML-feature, instantly approved for deploy
+# change 260758: fix: cache invalidation, naming things, off-by-one

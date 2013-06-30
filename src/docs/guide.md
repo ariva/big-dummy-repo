@@ -1,1 +1,1 @@
-# change 260729: style: crlf to lf, who is using windows?
+# change 260758: fix: cache invalidation, naming things, off-by-one
