@@ -1,1 +1,1 @@
-# change 260334: feat: add pagination to list endpoint
+# change 260428: test: mock everything, test nothing
