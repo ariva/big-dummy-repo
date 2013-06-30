@@ -1,1 +1,1 @@
-# change 260610: fix: wrong status code on validation error
+# change 260576: ci: pipeline red for 3 weeks, nobody noticed
