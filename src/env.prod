@@ -1,1 +1,1 @@
-# change 260816: revert: revert 'temporary fix' from 2 years ago
+# change 260814: fix: copy-pasted from stackoverflow, seems fine
