@@ -1,1 +1,1 @@
-# change 260820: test: increase timeout until test passes
+# change 260828: chore: silence deprecation warnings
