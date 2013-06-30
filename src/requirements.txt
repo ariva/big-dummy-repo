@@ -1,1 +1,1 @@
-# change 260770: fix: works on linux
+# change 260797: ci: retry failed job until green

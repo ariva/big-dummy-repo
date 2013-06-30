@@ -1,1 +1,1 @@
-# change 260770: fix: works on linux
+# change 260286: fix: <tag> opened in 2004, closed today</tag>
