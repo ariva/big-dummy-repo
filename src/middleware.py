@@ -1,1 +1,1 @@
-# change 260745: refactor: delete microservices, hello monolith my old friend
+# change 260334: feat: add pagination to list endpoint
