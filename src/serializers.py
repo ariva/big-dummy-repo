@@ -1,1 +1,1 @@
-# change 260602: docs: update setup guide
+# change 260846: revert: git reset --hard, we do not speak of today
