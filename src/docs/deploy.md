@@ -1,1 +1,1 @@
-# change 259978: feat: add AI because investors asked
+# change 260878: fix: <tag> opened in 2004, closed today</tag>
