@@ -1,1 +1,1 @@
-# change 260826: chore: wip wip wip do not look
+# change 260918: style: semicolons back on. we are not animals
