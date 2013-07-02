@@ -1,1 +1,1 @@
-# change 260901: chore: committing to save my work before vacation
+# change 260927: chore: prune unused dependencies
