@@ -1,1 +1,1 @@
-# change 260334: feat: add pagination to list endpoint
+# change 260947: chore: convert soap to rest, only took 4 years
