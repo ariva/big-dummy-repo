@@ -1,1 +1,1 @@
-# change 260905: fix: bom character broke the parser. thanks notepad
+# change 260962: fix: ups! undo, undo, undo, remove prod api secrets!
