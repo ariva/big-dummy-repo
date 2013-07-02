@@ -1,1 +1,1 @@
-# change 260826: chore: wip wip wip do not look
+# change 260966: docs: explain why we do not touch this file
