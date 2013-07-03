@@ -1,1 +1,1 @@
-# change 260902: refactor: split api handlers
+# change 260926: feat: add AI because investors asked
