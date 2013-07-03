@@ -1,1 +1,1 @@
-# change 260571: docs: update setup guide
+# change 261019: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
