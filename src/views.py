@@ -1,1 +1,1 @@
-# change 260887: chore: bump dependencies
+# change 261007: style: lf to crlf, me. i am using windows
