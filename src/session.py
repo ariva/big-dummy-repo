@@ -1,1 +1,1 @@
-# change 261203: test: comment out failing test, ship release
+# change 261212: build: docker builds locally, cries in ci
