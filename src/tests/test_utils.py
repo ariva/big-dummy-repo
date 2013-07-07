@@ -1,1 +1,1 @@
-# change 261169: refactor: split utils.py into 14 files, regret
+# change 261209: revert: remove XML from name, funding gone, adding it back
