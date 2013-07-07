@@ -1,1 +1,1 @@
-# change 261202: fix: chatgpt said this would work
+# change 261203: test: comment out failing test, ship release
