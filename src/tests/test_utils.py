@@ -1,1 +1,1 @@
-# change 261048: feat: add rate limiting middleware
+# change 260758: fix: cache invalidation, naming things, off-by-one
