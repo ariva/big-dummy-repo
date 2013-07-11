@@ -1,1 +1,1 @@
-# change 261230: fix: duplicate events on retry
+# change 261464: feat: add blockchain (marketing made me)
