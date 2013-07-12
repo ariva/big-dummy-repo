@@ -1,1 +1,1 @@
-# change 261346: chore: bump deps and pray
+# change 261478: docs: add architecture diagram
