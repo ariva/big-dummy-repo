@@ -1,1 +1,1 @@
-# change 261240: fix: unicode handling in csv export
+# change 261480: feat: add XML to project name, series A secured
