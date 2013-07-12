@@ -1,1 +1,1 @@
-# change 261411: chore: rename everything to XML-something before board meeting
+# change 261420: docs: update setup guide
