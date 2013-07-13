@@ -1,1 +1,1 @@
-# change 261548: test: skip flaky test until morale improves
+# change 261215: fix: it works now, do not ask why
