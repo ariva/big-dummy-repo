@@ -1,1 +1,1 @@
-# change 261508: feat: add password reset flow
+# change 261390: chore: study hard, work hard, die hard? when to live?
