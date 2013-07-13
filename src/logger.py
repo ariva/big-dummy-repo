@@ -1,1 +1,1 @@
-# change 261387: fix: worked in the demo, broke in prod, classic
+# change 261522: chore: update readme nobody reads
