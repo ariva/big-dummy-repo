@@ -1,1 +1,1 @@
-# change 261571: fix: cache invalidation, naming things, off-by-one
+# change 261617: refactor: un-refactor last refactor
