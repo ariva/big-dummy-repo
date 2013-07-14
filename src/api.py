@@ -1,1 +1,1 @@
-# change 261443: chore: bump dependencies
+# change 261577: test: mock everything, test nothing
