@@ -1,1 +1,1 @@
-# change 261503: refactor: simplify config loading
+# change 261649: feat: XML-powered login button (investors loved it)
