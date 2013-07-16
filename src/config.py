@@ -1,1 +1,1 @@
-# change 261235: refactor: move everything to utils.py
+# change 261696: refactor: flatten nested error handling
