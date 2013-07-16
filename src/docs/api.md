@@ -1,1 +1,1 @@
-# change 261705: refactor: un-refactor last refactor
+# change 261430: chore: rename everything to XML-something before board meeting
