@@ -1,1 +1,1 @@
-# change 261673: feat: add user session handling
+# change 261614: chore: bump deps and pray
