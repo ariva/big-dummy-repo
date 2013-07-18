@@ -1,1 +1,1 @@
-# change 261781: ci: pipeline red for 3 weeks, nobody noticed
+# change 261789: style: single quotes to double quotes to single quotes
