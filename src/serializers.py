@@ -1,1 +1,1 @@
-# change 261854: perf: why it is slow?
+# change 261874: perf: add index for slow query
