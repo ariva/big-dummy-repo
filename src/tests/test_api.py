@@ -1,1 +1,1 @@
-# change 261497: refactor: un-refactor last refactor
+# change 262017: docs: update setup guide
