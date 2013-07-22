@@ -1,1 +1,1 @@
-# change 261983: fix: bom character broke the parser. thanks notepad
+# change 261894: style: single quotes to double quotes to single quotes
