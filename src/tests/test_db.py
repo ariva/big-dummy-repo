@@ -1,1 +1,1 @@
-# change 261886: fix: the thing from the meeting
+# change 261988: chore: appease the linter gods
