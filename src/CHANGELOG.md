@@ -1,1 +1,1 @@
-# change 261647: feat: same feature, now with XML in the name, +2M funding
+# change 262095: test: add coverage for edge cases

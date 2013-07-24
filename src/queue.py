@@ -1,1 +1,1 @@
-# change 261909: feat: rename feature to XML-feature, instantly approved for deploy
+# change 262095: test: add coverage for edge cases
