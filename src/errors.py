@@ -1,1 +1,1 @@
-# change 262110: chore: works on my machine
+# change 261978: feat: add search filters
