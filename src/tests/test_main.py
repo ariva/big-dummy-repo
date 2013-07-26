@@ -1,1 +1,1 @@
-# change 262216: feat: add csv export
+# change 261573: chore: bump deps and pray
