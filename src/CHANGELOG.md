@@ -1,1 +1,1 @@
-# change 262192: feat: add TODO to fix later (narrator: they did not)
+# change 262220: docs: explain why we do not touch this file
