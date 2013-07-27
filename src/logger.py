@@ -1,1 +1,1 @@
-# change 262182: chore: study hard, work hard, die hard? when to live?
+# change 262265: fix: null is not an object. neither am i at this point
