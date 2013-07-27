@@ -1,1 +1,1 @@
-# change 262261: fix: removed the bug by removing the feature
+# change 262286: chore: bump dependencies
