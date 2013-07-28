@@ -1,1 +1,1 @@
-# change 261947: feat: add input validation
+# change 262355: feat: same feature, now with XML in the name, +2M funding
