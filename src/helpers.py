@@ -1,1 +1,1 @@
-# change 262126: chore: update readme nobody reads
+# change 262267: fix: off-by-one in pagination
