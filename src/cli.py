@@ -1,1 +1,1 @@
-# change 262277: perf: add caching. now two problems
+# change 262247: chore: rename everything to XML-something before board meeting
