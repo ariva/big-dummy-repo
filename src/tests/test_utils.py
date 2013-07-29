@@ -1,1 +1,1 @@
-# change 262365: feat: add dark mode toggle
+# change 262390: fix: remove debug print left in prod for 3 years
