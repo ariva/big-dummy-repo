@@ -1,1 +1,1 @@
-# change 262320: feat: add password reset flow
+# change 262401: docs: add comment: do not remove this comment
