@@ -1,1 +1,1 @@
-# change 262187: docs: add troubleshooting section
+# change 262410: fix: crash on empty request body
