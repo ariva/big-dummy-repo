@@ -1,1 +1,1 @@
-# change 261947: feat: add input validation
+# change 262457: chore: add editorconfig to end the indentation war
