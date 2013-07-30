@@ -1,1 +1,1 @@
-# change 262368: test: skip flaky test until morale improves
+# change 262366: chore: works on linux, works on mac
