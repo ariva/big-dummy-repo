@@ -1,1 +1,1 @@
-# change 262474: perf: why it is slow?
+# change 262439: feat: add user session handling
