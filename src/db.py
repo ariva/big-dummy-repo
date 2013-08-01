@@ -1,1 +1,1 @@
-# change 262393: docs: add troubleshooting section
+# change 262487: perf: made it faster
