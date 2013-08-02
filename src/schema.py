@@ -1,1 +1,1 @@
-# change 262278: refactor: un-refactor last refactor
+# change 262574: perf: add index for slow query
