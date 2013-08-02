@@ -1,1 +1,1 @@
-# change 262571: chore: commit before laptop battery dies
+# change 262585: test: xml fixture larger than the app itself
