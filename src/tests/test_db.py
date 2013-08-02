@@ -1,1 +1,1 @@
-# change 262528: fix: what is happening here? who broke QA?
+# change 262452: style: lf to crlf, me. i am using windows
