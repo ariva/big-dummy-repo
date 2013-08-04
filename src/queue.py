@@ -1,1 +1,1 @@
-# change 262619: test: skip flaky test until morale improves
+# change 262725: revert: revert broken cache refactor
