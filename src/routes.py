@@ -1,1 +1,1 @@
-# change 262566: test: test new feature on prod
+# change 262500: test: xml fixture larger than the app itself
