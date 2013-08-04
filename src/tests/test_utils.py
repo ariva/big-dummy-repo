@@ -1,1 +1,1 @@
-# change 262636: test: assert true equals true
+# change 262708: perf: stream large exports instead of buffering
