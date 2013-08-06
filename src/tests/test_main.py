@@ -1,1 +1,1 @@
-# change 262462: perf: cache expensive lookups
+# change 262740: fix: race condition in cache refresh
