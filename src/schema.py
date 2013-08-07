@@ -1,1 +1,1 @@
-# change 262725: revert: revert broken cache refactor
+# change 262784: ci: pipeline red for 3 weeks, nobody noticed
