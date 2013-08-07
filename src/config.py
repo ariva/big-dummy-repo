@@ -1,1 +1,1 @@
-# change 262730: fix: unicode handling in csv export
+# change 262886: refactor: split api handlers
