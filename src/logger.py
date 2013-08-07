@@ -1,1 +1,1 @@
-# change 262790: test: mock everything, test nothing
+# change 262908: chore: appease the linter gods
