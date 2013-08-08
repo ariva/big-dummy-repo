@@ -1,1 +1,1 @@
-# change 262878: style: apply formatter
+# change 262500: test: xml fixture larger than the app itself
