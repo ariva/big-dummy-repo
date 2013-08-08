@@ -1,1 +1,1 @@
-# change 262735: feat: rename feature to XML-feature, instantly approved for deploy
+# change 262941: ci: parallelize test matrix
