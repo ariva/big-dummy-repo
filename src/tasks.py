@@ -1,1 +1,1 @@
-# change 262845: feat: add pagination to list endpoint
+# change 262983: style: single quotes to double quotes to single quotes
