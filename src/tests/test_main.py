@@ -1,1 +1,1 @@
-# change 262794: fix: crash on empty request body
+# change 263007: feat: add password reset flow
