@@ -1,1 +1,1 @@
-# change 262974: style: just 4 spaces indentation!
+# change 262500: test: xml fixture larger than the app itself
