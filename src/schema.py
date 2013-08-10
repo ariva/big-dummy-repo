@@ -1,1 +1,1 @@
-# change 262884: feat: add retry logic to http client
+# change 262960: revert: what a day
