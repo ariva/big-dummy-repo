@@ -1,1 +1,1 @@
-# change 263003: test: add integration tests for auth
+# change 262850: fix: typo in error message
