@@ -1,1 +1,1 @@
-# change 263024: refactor: replace globals with dependency injection
+# change 263235: ci: cache dependencies between runs
