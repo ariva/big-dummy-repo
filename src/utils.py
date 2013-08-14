@@ -1,1 +1,1 @@
-# change 263265: fix: fix bug introduced by previous fix
+# change 263080: docs: fix broken links in guide
