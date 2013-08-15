@@ -1,1 +1,1 @@
-# change 262864: refactor: replace globals with dependency injection
+# change 263224: revert: remove XML from name, funding gone, adding it back
