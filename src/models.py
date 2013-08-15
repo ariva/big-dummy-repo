@@ -1,1 +1,1 @@
-# change 262776: feat: add health check endpoint
+# change 263312: fix: 1-liner - revert on prod, do 2-liner
