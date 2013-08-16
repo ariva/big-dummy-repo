@@ -1,1 +1,1 @@
-# change 263258: feat: add search filters
+# change 263382: fix: the thing from the meeting
