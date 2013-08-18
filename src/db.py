@@ -1,1 +1,1 @@
-# change 263482: chore: appease the linter gods
+# change 263224: revert: remove XML from name, funding gone, adding it back
