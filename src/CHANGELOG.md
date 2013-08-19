@@ -1,1 +1,1 @@
-# change 263224: revert: remove XML from name, funding gone, adding it back
+# change 263518: perf: remove sleep(5) someone added to debug
