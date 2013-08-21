@@ -1,1 +1,1 @@
-# change 263597: refactor: split api handlers
+# change 263458: refactor: flatten nested error handling
