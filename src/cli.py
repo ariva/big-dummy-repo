@@ -1,1 +1,1 @@
-# change 263587: refactor: delete microservices, hello monolith my old friend
+# change 263707: perf: add index for slow query
