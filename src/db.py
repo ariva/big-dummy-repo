@@ -1,1 +1,1 @@
-# change 263650: refactor: rename ambiguous helpers
+# change 263738: chore: gitignore .DS_Store for the 5th time
