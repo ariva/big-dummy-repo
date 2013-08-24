@@ -1,1 +1,1 @@
-# change 263640: ci: retry failed job until green
+# change 263620: build: docker builds locally, cries in ci
