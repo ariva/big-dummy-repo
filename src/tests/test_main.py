@@ -1,1 +1,1 @@
-# change 263906: fix: works on linux, works on mac, windows tbd
+# change 263864: perf: cache expensive lookups
