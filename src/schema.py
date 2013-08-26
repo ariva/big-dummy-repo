@@ -1,1 +1,1 @@
-# change 263869: feat: add user session handling
+# change 263897: revert: remove XML from name, funding gone, adding it back
