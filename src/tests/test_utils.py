@@ -1,1 +1,1 @@
-# change 263943: revert: git reset --hard, we do not speak of today
+# change 263784: fix: handle null response from api
