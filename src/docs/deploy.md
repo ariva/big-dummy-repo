@@ -1,1 +1,1 @@
-# change 263856: ci: pipeline red for 3 weeks, nobody noticed
+# change 263921: feat: add pagination to list endpoint
