@@ -1,1 +1,1 @@
-# change 263883: chore: test on UAT
+# change 263875: refactor: simplify config loading
