@@ -1,1 +1,1 @@
-# change 263875: refactor: simplify config loading
+# change 264062: perf: replace buble sort! speed up by 1000000x
