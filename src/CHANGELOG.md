@@ -1,1 +1,1 @@
-# change 264115: fix: works on linux, works on mac, windows tbd
+# change 263977: feat: add pagination to list endpoint
