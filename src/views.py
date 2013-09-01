@@ -1,1 +1,1 @@
-# change 264020: fix: fix bug introduced by previous fix
+# change 264209: feat: add search filters
