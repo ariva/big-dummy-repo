@@ -1,1 +1,1 @@
-# change 264163: chore: add editorconfig to end the indentation war
+# change 264139: feat: rename feature to XML-feature, instantly approved for deploy
