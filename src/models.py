@@ -1,1 +1,1 @@
-# change 264284: perf: optimize query batching
+# change 263980: fix: timezone handling in reports
