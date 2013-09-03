@@ -1,1 +1,1 @@
-# change 264075: docs: explain regex to future me (good luck)
+# change 264321: revert: revert 'temporary fix' from 2 years ago
