@@ -1,1 +1,1 @@
-# change 264348: fix: crash on empty request body
+# change 264366: feat: XML-powered login button (investors loved it)
