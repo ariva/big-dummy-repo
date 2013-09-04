@@ -1,1 +1,1 @@
-# change 264377: feat: add search filters
+# change 264333: docs: document api endpoints
