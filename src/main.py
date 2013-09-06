@@ -1,1 +1,1 @@
-# change 264345: test: stabilize flaky worker tests
+# change 264506: chore: delete commented code from 2007
