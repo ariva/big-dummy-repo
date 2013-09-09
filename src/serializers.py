@@ -1,1 +1,1 @@
-# change 264521: feat: add dark mode toggle
+# change 264495: feat: add retry logic to http client
