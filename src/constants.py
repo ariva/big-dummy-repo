@@ -1,1 +1,1 @@
-# change 264579: fix: leaking file handles in logger
+# change 264673: build: speed up docker image build
