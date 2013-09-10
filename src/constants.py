@@ -1,1 +1,1 @@
-# change 264641: fix: undo what friday me did
+# change 264662: chore: silence deprecation warnings
