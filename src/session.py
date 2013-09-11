@@ -1,1 +1,1 @@
-# change 264520: feat: add rate limiting middleware
+# change 264724: fix: the thing from the meeting
