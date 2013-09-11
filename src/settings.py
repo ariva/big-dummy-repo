@@ -1,1 +1,1 @@
-# change 264520: feat: add rate limiting middleware
+# change 264714: refactor: dedupe serializer logic
