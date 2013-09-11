@@ -1,1 +1,1 @@
-# change 264668: feat: add audit logging
+# change 264582: fix: typo in error message
