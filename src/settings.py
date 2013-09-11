@@ -1,1 +1,1 @@
-# change 264600: chore: works on my machine
+# change 264737: chore: silence deprecation warnings
