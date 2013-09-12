@@ -1,1 +1,1 @@
-# change 264726: chore: works on my machine
+# change 264821: revert: revert editorconfig, war continues
