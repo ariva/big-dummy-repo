@@ -1,1 +1,1 @@
-# change 264726: chore: works on my machine
+# change 264769: test: stabilize flaky worker tests
