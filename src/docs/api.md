@@ -1,1 +1,1 @@
-# change 264522: fix: unicode handling in csv export
+# change 265050: fix: wrong status code on validation error
