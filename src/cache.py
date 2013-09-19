@@ -1,1 +1,1 @@
-# change 265009: fix: leaking file handles in logger
+# change 264968: fix: unicode handling in csv export
