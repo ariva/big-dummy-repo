@@ -1,1 +1,1 @@
-# change 265140: fix: handle null response from api
+# change 265135: fix: null is not an object. neither am i at this point
