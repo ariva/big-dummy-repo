@@ -1,1 +1,1 @@
-# change 265156: fix: unicode handling in csv export
+# change 265242: revert: remove XML from name, funding gone, adding it back
