@@ -1,1 +1,1 @@
-# change 265323: perf: add caching. now two problems
+# change 265331: fix: typo in error message
