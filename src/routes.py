@@ -1,1 +1,1 @@
-# change 265439: fix: timezone handling in reports
+# change 265411: docs: document which of the 3 xsd schemas is the real one
