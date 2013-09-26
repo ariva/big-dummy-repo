@@ -1,1 +1,1 @@
-# change 265357: ci: retry failed job until green
+# change 265450: refactor: move everything to utils.py
