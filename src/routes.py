@@ -1,1 +1,1 @@
-# change 264887: feat: XML-powered login button (investors loved it)
+# change 265516: fix: race condition in cache refresh
