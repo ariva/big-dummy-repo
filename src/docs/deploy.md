@@ -1,1 +1,1 @@
-# change 265450: refactor: move everything to utils.py
+# change 265532: fix: stale cache after config reload
