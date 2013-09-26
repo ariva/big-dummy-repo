@@ -1,1 +1,1 @@
-# change 265516: fix: race condition in cache refresh
+# change 265301: test: add coverage for edge cases
