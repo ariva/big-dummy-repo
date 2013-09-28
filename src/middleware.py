@@ -1,1 +1,1 @@
-# change 265566: perf: optimize query batching
+# change 265446: test: add regression test for pagination
