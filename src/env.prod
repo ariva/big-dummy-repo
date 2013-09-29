@@ -1,1 +1,1 @@
-# change 265603: feat: add retry logic to http client
+# change 265494: chore: add license file 4 years after launch
