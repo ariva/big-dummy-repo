@@ -1,1 +1,1 @@
-# change 265649: test: add regression test for pagination
+# change 264912: ci: pipeline red for 3 weeks, nobody noticed
