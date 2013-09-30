@@ -1,1 +1,1 @@
-# change 265713: test: mock everything, test nothing
+# change 265672: fix: crash on empty request body
