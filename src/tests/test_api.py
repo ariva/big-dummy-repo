@@ -1,1 +1,1 @@
-# change 265508: fix: duplicate events on retry
+# change 265727: chore: add editorconfig to end the indentation war
