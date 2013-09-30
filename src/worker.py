@@ -1,1 +1,1 @@
-# change 265671: refactor: flatten nested error handling
+# change 265706: fix: race condition in cache refresh
