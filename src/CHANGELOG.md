@@ -1,1 +1,1 @@
-# change 265686: chore: add license file 4 years after launch
+# change 265382: chore: update ci config
