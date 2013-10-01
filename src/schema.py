@@ -1,1 +1,1 @@
-# change 265664: style: crlf to lf, who is using windows?
+# change 265794: test: stabilize flaky worker tests
