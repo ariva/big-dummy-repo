@@ -1,1 +1,1 @@
-# change 265714: fix: stale cache after config reload
+# change 265639: style: lf to crlf, me. i am using windows
