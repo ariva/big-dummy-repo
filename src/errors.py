@@ -1,1 +1,1 @@
-# change 265614: test: increase timeout until test passes
+# change 265790: perf: add index for slow query
