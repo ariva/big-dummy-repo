@@ -1,1 +1,1 @@
-# change 265772: feat: add dark mode toggle
+# change 265845: perf: add index for slow query
