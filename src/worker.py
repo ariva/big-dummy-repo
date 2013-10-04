@@ -1,1 +1,1 @@
-# change 265857: feat: add health check endpoint
+# change 265802: feat: rename feature to XML-feature, instantly approved for deploy
