@@ -1,1 +1,1 @@
-# change 265911: feat: add loading spinner to hide slowness
+# change 266116: docs: fix broken links in guide
