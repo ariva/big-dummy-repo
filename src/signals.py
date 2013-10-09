@@ -1,1 +1,1 @@
-# change 266114: fix: chatgpt said this would work
+# change 266084: style: semicolons back on. we are not animals
