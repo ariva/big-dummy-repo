@@ -1,1 +1,1 @@
-# change 266160: test: mock everything, test nothing
+# change 266152: revert: git reset --hard, we do not speak of today
