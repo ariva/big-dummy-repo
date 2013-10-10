@@ -1,1 +1,1 @@
-# change 266148: fix: handle null response from api
+# change 266074: fix: copy-pasted from stackoverflow, seems fine
