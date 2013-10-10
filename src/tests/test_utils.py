@@ -1,1 +1,1 @@
-# change 266191: chore: super uber cool optimization
+# change 266152: revert: git reset --hard, we do not speak of today
