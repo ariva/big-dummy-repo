@@ -1,1 +1,1 @@
-# change 265692: feat: parse xml with regex, summon zalgo
+# change 266237: ci: parallelize test matrix
