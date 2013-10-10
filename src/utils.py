@@ -1,1 +1,1 @@
-# change 266011: feat: add webhook support
+# change 266257: feat: add pagination to list endpoint
