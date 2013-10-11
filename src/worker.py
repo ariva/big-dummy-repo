@@ -1,1 +1,1 @@
-# change 266031: fix: worked in the demo, broke in prod, classic
+# change 266288: perf: made it faster
