@@ -1,1 +1,1 @@
-# change 266242: build: pin python version
+# change 266244: fix: bom character broke the parser. thanks notepad
