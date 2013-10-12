@@ -1,1 +1,1 @@
-# change 266078: fix: leaking file handles in logger
+# change 266340: docs: document the workaround for the workaround
