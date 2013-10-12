@@ -1,1 +1,1 @@
-# change 266104: style: no spaces!!! tabs forever
+# change 266339: fix: <tag> opened in 2004, closed today</tag>
