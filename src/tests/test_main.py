@@ -1,1 +1,1 @@
-# change 266190: test: comment out failing test, ship release
+# change 266352: test: stabilize flaky worker tests
