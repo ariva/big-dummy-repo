@@ -1,1 +1,1 @@
-# change 266181: fix: crash on empty request body
+# change 266282: fix: fix bug introduced by previous fix
