@@ -1,1 +1,1 @@
-# change 266398: fix: undo what friday me did
+# change 266416: chore: prune unused dependencies

@@ -1,1 +1,1 @@
-# change 266383: fix: stale cache after config reload
+# change 265954: chore: super uber cool optimization
