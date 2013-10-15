@@ -1,1 +1,1 @@
-# change 266069: fix: works on linux
+# change 266522: fix: memory leak in worker pool
