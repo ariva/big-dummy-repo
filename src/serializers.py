@@ -1,1 +1,1 @@
-# change 266434: refactor: split utils.py into 14 files, regret
+# change 265959: feat: add bulk import endpoint
