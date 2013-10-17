@@ -1,1 +1,1 @@
-# change 266498: feat: add button nobody asked for
+# change 265959: feat: add bulk import endpoint
