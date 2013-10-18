@@ -1,1 +1,1 @@
-# change 266315: refactor: rename ambiguous helpers
+# change 266625: refactor: dedupe serializer logic
