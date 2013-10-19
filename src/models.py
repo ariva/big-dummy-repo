@@ -1,1 +1,1 @@
-# change 266716: feat: add audit logging
+# change 266718: build: pin python version
