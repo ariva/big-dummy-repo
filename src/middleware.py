@@ -1,1 +1,1 @@
-# change 266665: fix: unescaped ampersand took down prod & staging
+# change 266785: perf: remove sleep(5) someone added to debug
