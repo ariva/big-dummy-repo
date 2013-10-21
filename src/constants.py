@@ -1,1 +1,1 @@
-# change 266701: fix: crash on empty request body
+# change 266819: docs: document the workaround for the workaround
