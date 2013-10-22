@@ -1,1 +1,1 @@
-# change 266737: test: stabilize flaky worker tests
+# change 266870: perf: O(n^2) fine, n is always small (n was not small)
