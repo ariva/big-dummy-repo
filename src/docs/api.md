@@ -1,1 +1,1 @@
-# change 265959: feat: add bulk import endpoint
+# change 266876: fix: <tag> opened in 2004, closed today</tag>

@@ -1,1 +1,1 @@
-# change 266796: chore: appease the linter gods
+# change 266876: fix: <tag> opened in 2004, closed today</tag>
