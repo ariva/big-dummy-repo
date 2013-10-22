@@ -1,1 +1,1 @@
-# change 266851: fix: stale cache after config reload
+# change 266904: fix: typo in error message
