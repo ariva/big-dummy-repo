@@ -1,1 +1,1 @@
-# change 266238: style: sort imports
+# change 266850: feat: add soft delete for records
