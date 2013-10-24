@@ -1,1 +1,1 @@
-# change 266851: fix: stale cache after config reload
+# change 266984: chore: add license file 4 years after launch
