@@ -1,1 +1,1 @@
-# change 266728: fix: remove debug print left in prod for 3 years
+# change 266992: feat: rename feature to XML-feature, instantly approved for deploy
