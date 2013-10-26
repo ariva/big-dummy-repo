@@ -1,1 +1,1 @@
-# change 266929: build: speed up docker image build
+# change 267077: feat: add pagination to list endpoint
