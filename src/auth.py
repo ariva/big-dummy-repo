@@ -1,1 +1,1 @@
-# change 266914: feat: add rate limiting middleware
+# change 267215: feat: add search filters
