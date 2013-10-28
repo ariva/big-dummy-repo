@@ -1,1 +1,1 @@
-# change 267112: build: speed up docker image build
+# change 267200: fix: unicode handling in csv export
