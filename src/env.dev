@@ -1,1 +1,1 @@
-# change 267053: fix: race condition in cache refresh
+# change 267197: fix: cache invalidation, naming things, off-by-one
