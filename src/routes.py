@@ -1,1 +1,1 @@
-# change 266852: chore: works on my machine
+# change 267229: docs: changelog: things changed
