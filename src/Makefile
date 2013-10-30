@@ -1,1 +1,1 @@
-# change 266608: feat: add audit logging
+# change 267279: perf: made it faster
