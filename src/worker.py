@@ -1,1 +1,1 @@
-# change 267385: docs: add troubleshooting section
+# change 267390: fix: <tag> opened in 2004, closed today</tag>
