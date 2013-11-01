@@ -1,1 +1,1 @@
-# change 267299: ci: parallelize test matrix
+# change 267386: style: apply formatter
