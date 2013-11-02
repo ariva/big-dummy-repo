@@ -1,1 +1,1 @@
-# change 267290: fix: 1-liner - revert on prod, do 2-liner
+# change 267420: test: stabilize flaky worker tests
