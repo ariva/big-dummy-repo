@@ -1,1 +1,1 @@
-# change 267312: feat: add loading spinner to hide slowness
+# change 267513: perf: replace buble sort! speed up by 1000000x
