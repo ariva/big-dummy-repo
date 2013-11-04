@@ -1,1 +1,1 @@
-# change 267316: refactor: replace 400-line xml config with 600-line xml config
+# change 267558: chore: add license file 4 years after launch
