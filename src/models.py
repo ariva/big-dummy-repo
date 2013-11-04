@@ -1,1 +1,1 @@
-# change 267433: chore: gitignore .DS_Store for the 5th time
+# change 267568: style: single quotes to double quotes to single quotes
