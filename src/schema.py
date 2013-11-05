@@ -1,1 +1,1 @@
-# change 267432: chore: update readme nobody reads
+# change 267522: feat: XML-powered login button (investors loved it)
