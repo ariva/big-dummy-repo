@@ -1,1 +1,1 @@
-# change 267514: docs: document api endpoints
+# change 267627: perf: stream large exports instead of buffering
