@@ -1,1 +1,1 @@
-# change 267340: build: pin python version
+# change 266831: perf: remove sleep(5) someone added to debug
