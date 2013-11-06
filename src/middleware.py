@@ -1,1 +1,1 @@
-# change 267538: test: works on my machine
+# change 267560: fix: copy-pasted from stackoverflow, seems fine
