@@ -1,1 +1,1 @@
-# change 267493: fix: friday 17:58 deploy, what could go wrong
+# change 267689: docs: explain regex to future me (good luck)
