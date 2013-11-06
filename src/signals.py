@@ -1,1 +1,1 @@
-# change 267649: chore: update readme nobody reads
+# change 267316: refactor: replace 400-line xml config with 600-line xml config
