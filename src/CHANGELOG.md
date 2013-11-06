@@ -1,1 +1,1 @@
-# change 267501: fix: connection pool exhaustion under load
+# change 267651: feat: add retry logic to http client
