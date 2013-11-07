@@ -1,1 +1,1 @@
-# change 267649: chore: update readme nobody reads
+# change 267493: fix: friday 17:58 deploy, what could go wrong
