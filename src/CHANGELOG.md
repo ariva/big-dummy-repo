@@ -1,1 +1,1 @@
-# change 267614: feat: add csv export
+# change 267752: docs: document api endpoints
