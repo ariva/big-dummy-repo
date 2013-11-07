@@ -1,1 +1,1 @@
-# change 267649: chore: update readme nobody reads
+# change 267659: fix: chatgpt said this would work
