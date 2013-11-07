@@ -1,1 +1,1 @@
-# change 267649: chore: update readme nobody reads
+# change 267740: test: stabilize flaky worker tests
