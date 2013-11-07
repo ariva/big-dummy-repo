@@ -1,1 +1,1 @@
-# change 267537: chore: silence deprecation warnings
+# change 267700: test: skip flaky test until morale improves
