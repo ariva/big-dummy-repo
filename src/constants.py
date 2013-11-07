@@ -1,1 +1,1 @@
-# change 267696: perf: who made it slower?
+# change 267660: perf: rewrite in rust discussed, wrote bash instead
