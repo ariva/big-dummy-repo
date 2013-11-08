@@ -1,1 +1,1 @@
-# change 267738: perf: why it is slow?
+# change 267792: feat: add health check endpoint
