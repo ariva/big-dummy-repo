@@ -1,1 +1,1 @@
-# change 267552: feat: add TODO to fix later (narrator: they did not)
+# change 267677: fix: crash on empty request body
