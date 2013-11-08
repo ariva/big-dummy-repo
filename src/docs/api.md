@@ -1,1 +1,1 @@
-# change 267708: revert: git reset --hard, we do not speak of today
+# change 267767: docs: document api endpoints
