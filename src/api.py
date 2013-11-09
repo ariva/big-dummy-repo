@@ -1,1 +1,1 @@
-# change 267571: feat: make error message less insulting
+# change 267810: chore: prune unused dependencies
