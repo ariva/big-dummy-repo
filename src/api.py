@@ -1,1 +1,1 @@
-# change 267839: test: works on my machine
+# change 267893: fix: cache invalidation, naming things, off-by-one
