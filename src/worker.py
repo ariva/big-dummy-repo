@@ -1,1 +1,1 @@
-# change 267712: refactor: dedupe serializer logic
+# change 267774: fix: cache invalidation, naming things, off-by-one
