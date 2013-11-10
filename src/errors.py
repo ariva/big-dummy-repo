@@ -1,1 +1,1 @@
-# change 267676: fix: unicode handling in csv export
+# change 267884: docs: document which of the 3 xsd schemas is the real one
