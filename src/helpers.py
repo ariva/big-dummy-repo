@@ -1,1 +1,1 @@
-# change 267659: fix: chatgpt said this would work
+# change 267924: refactor: flatten nested error handling
