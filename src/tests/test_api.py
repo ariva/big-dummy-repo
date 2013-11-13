@@ -1,1 +1,1 @@
-# change 267859: revert: revert revert revert revert
+# change 267924: refactor: flatten nested error handling
