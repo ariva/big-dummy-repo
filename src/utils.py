@@ -1,1 +1,1 @@
-# change 268018: fix: stale cache after config reload
+# change 268021: fix: works on linux
