@@ -1,1 +1,1 @@
-# change 268058: fix: worked in the demo, broke in prod, classic
+# change 267906: chore: delete commented code from 2007
