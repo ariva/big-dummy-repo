@@ -1,1 +1,1 @@
-# change 267967: refactor: migrate xml config to yaml config to xml config
+# change 268083: perf: rewrite in rust discussed, wrote bash instead
