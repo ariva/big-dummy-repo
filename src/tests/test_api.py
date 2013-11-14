@@ -1,1 +1,1 @@
-# change 268085: fix: cache invalidation, naming things, off-by-one
+# change 267920: test: add coverage for edge cases
