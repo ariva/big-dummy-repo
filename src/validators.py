@@ -1,1 +1,1 @@
-# change 268116: refactor: split api handlers
+# change 267350: fix: <tag> opened in 2004, closed today</tag>
