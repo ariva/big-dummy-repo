@@ -1,1 +1,1 @@
-# change 268021: fix: works on linux
+# change 268247: fix: crash on empty request body
