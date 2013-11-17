@@ -1,1 +1,1 @@
-# change 268080: fix: stale cache after config reload
+# change 267350: fix: <tag> opened in 2004, closed today</tag>

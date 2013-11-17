@@ -1,1 +1,1 @@
-# change 268163: fix: wrong status code on validation error
+# change 268096: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
