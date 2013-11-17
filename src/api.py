@@ -1,1 +1,1 @@
-# change 268228: docs: update setup guide
+# change 268241: feat: add dark mode toggle
