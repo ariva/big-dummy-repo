@@ -1,1 +1,1 @@
-# change 268161: ci: cache dependencies between runs
+# change 268308: refactor: rename manager to handler to service
