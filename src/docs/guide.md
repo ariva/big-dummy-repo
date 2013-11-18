@@ -1,1 +1,1 @@
-# change 268222: docs: changelog: things changed
+# change 267925: perf: stop parsing 2gb xml into dom, stream it
