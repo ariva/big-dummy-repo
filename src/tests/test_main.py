@@ -1,1 +1,1 @@
-# change 268309: fix: undo what friday me did
+# change 268325: fix: connection pool exhaustion under load
