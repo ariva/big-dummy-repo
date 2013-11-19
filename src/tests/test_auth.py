@@ -1,1 +1,1 @@
-# change 268078: test: test new feature on prod
+# change 268341: docs: update setup guide
