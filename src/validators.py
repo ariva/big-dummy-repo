@@ -1,1 +1,1 @@
-# change 268247: fix: crash on empty request body
+# change 268366: fix: chatgpt said this would work
