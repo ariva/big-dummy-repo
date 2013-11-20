@@ -1,1 +1,1 @@
-# change 268154: fix: unescaped ampersand took down prod & staging
+# change 268312: test: add coverage for edge cases
