@@ -1,1 +1,1 @@
-# change 268273: fix: unicode handling in csv export
+# change 268376: perf: add index for slow query
