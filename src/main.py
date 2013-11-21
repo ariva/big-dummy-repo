@@ -1,1 +1,1 @@
-# change 268312: test: add coverage for edge cases
+# change 267350: fix: <tag> opened in 2004, closed today</tag>
