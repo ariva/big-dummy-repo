@@ -1,1 +1,1 @@
-# change 268498: fix: what is happening here? who broke QA?
+# change 268522: docs: changelog: things changed
