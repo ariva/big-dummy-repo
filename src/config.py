@@ -1,1 +1,1 @@
-# change 268346: fix: duplicate events on retry
+# change 268263: style: lf to crlf, me. i am using windows
