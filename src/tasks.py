@@ -1,1 +1,1 @@
-# change 268494: refactor: dedupe serializer logic
+# change 268510: fix: memory leak in worker pool
