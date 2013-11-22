@@ -1,1 +1,1 @@
-# change 268372: perf: optimize query batching
+# change 268452: feat: add input validation
