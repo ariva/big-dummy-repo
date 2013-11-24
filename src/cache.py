@@ -1,1 +1,1 @@
-# change 268499: refactor: move everything to utils.py
+# change 268481: chore: add editorconfig to end the indentation war
