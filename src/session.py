@@ -1,1 +1,1 @@
-# change 268432: fix: stale cache after config reload
+# change 268107: docs: add comment: do not remove this comment
