@@ -1,1 +1,1 @@
-# change 268475: fix: unescaped ampersand took down prod & staging
+# change 268673: style: who is using 8 spaces?
