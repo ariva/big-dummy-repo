@@ -1,1 +1,1 @@
-# change 268688: perf: stop parsing 2gb xml into dom, stream it
+# change 268443: perf: rewrite in rust discussed, wrote bash instead
