@@ -1,1 +1,1 @@
-# change 268679: chore: appease the linter gods
+# change 268537: perf: rewrite in rust discussed, wrote bash instead
