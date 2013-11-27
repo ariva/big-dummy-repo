@@ -1,1 +1,1 @@
-# change 268745: fix: it was DNS. it is always DNS
+# change 268772: ci: pipeline red for 3 weeks, nobody noticed
