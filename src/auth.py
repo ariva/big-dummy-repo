@@ -1,1 +1,1 @@
-# change 268772: ci: pipeline red for 3 weeks, nobody noticed
+# change 268806: revert: revert 'temporary fix' from 2 years ago
