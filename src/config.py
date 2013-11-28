@@ -1,1 +1,1 @@
-# change 268830: refactor: rename ambiguous helpers
+# change 268842: feat: XML-powered login button (investors loved it)
