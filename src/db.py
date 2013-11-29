@@ -1,1 +1,1 @@
-# change 268424: refactor: split api handlers
+# change 268730: feat: add input validation
