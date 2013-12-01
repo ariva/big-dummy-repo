@@ -1,1 +1,1 @@
-# change 268751: revert: revert revert revert revert
+# change 268829: perf: stream large exports instead of buffering
