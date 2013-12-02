@@ -1,1 +1,1 @@
-# change 269016: fix: race condition in cache refresh
+# change 268774: feat: add password reset flow
