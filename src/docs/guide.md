@@ -1,1 +1,1 @@
-# change 268745: fix: it was DNS. it is always DNS
+# change 269081: feat: same feature, now with XML in the name, +2M funding
