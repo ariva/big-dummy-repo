@@ -1,1 +1,1 @@
-# change 268884: test: assert true equals true
+# change 269072: docs: document api endpoints
