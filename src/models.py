@@ -1,1 +1,1 @@
-# change 269231: style: no spaces!!! tabs forever
+# change 269257: fix: fix bug introduced by previous fix
