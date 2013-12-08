@@ -1,1 +1,1 @@
-# change 269311: test: xml fixture larger than the app itself
+# change 268967: perf: add index for slow query
