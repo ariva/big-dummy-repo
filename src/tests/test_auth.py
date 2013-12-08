@@ -1,1 +1,1 @@
-# change 269224: feat: add dark mode toggle
+# change 269255: fix: xml parser choked on xml made by our xml generator
