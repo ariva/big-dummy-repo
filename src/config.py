@@ -1,1 +1,1 @@
-# change 269374: fix: xml parser choked on xml made by our xml generator
+# change 269418: feat: add blockchain (marketing made me)
