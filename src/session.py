@@ -1,1 +1,1 @@
-# change 269273: fix: unicode handling in csv export
+# change 269294: feat: add loading spinner to hide slowness
