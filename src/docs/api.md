@@ -1,1 +1,1 @@
-# change 269014: perf: rewrite in rust discussed, wrote bash instead
+# change 269437: feat: add soft delete for records
