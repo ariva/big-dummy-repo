@@ -1,1 +1,1 @@
-# change 269443: fix: stale cache after config reload
+# change 269482: perf: cache expensive lookups
