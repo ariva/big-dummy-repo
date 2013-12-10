@@ -1,1 +1,1 @@
-# change 269402: feat: add audit logging
+# change 269503: docs: document api endpoints
