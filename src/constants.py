@@ -1,1 +1,1 @@
-# change 269252: chore: works on my machine
+# change 269459: chore: bump deps and pray
