@@ -1,1 +1,1 @@
-# change 269387: fix: works on linux
+# change 269500: chore: delete commented code from 2007
