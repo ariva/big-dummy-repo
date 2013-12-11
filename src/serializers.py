@@ -1,1 +1,1 @@
-# change 269530: chore: merge conflict resolved with coin flip
+# change 269272: feat: add health check endpoint
