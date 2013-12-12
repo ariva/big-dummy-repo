@@ -1,1 +1,1 @@
-# change 269547: feat: add retry logic to http client
+# change 269561: feat: add health check endpoint

@@ -1,1 +1,1 @@
-# change 269320: ci: cache dependencies between runs
+# change 269561: feat: add health check endpoint
