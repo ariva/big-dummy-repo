@@ -1,1 +1,1 @@
-# change 269424: refactor: split api handlers
+# change 269522: build: pin python version
