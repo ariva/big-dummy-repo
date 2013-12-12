@@ -1,1 +1,1 @@
-# change 269396: style: apply formatter
+# change 269391: chore: rename everything to XML-something before board meeting
