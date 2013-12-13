@@ -1,1 +1,1 @@
-# change 269561: feat: add health check endpoint
+# change 269622: feat: add input validation
