@@ -1,1 +1,1 @@
-# change 269587: fix: works on linux, works on mac, windows tbd
+# change 269662: ci: retry failed job until green
