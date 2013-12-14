@@ -1,1 +1,1 @@
-# change 269631: fix: <tag> opened in 2004, closed today</tag>
+# change 269668: refactor: replace globals with dependency injection
