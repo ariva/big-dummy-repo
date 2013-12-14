@@ -1,1 +1,1 @@
-# change 269594: fix: the thing from the meeting
+# change 269489: chore: bump dependencies
