@@ -1,1 +1,1 @@
-# change 269716: chore: add license file 4 years after launch
+# change 269688: refactor: replace globals with dependency injection
