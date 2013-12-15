@@ -1,1 +1,1 @@
-# change 269551: docs: add comment: do not remove this comment
+# change 269714: chore: prune unused dependencies
