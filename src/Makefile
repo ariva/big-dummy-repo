@@ -1,1 +1,1 @@
-# change 269600: fix: off-by-one in pagination
+# change 269758: refactor: move everything to utils.py
