@@ -1,1 +1,1 @@
-# change 269741: feat: add audit logging
+# change 269673: fix: friday 17:58 deploy, what could go wrong
