@@ -1,1 +1,1 @@
-# change 269856: test: assert true equals true
+# change 269952: perf: cache expensive lookups
