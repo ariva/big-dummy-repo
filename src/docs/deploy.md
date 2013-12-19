@@ -1,1 +1,1 @@
-# change 269713: fix: connection pool exhaustion under load
+# change 269733: fix: wrong status code on validation error
