@@ -1,1 +1,1 @@
-# change 269862: build: docker builds locally, cries in ci
+# change 269952: perf: cache expensive lookups
