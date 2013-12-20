@@ -1,1 +1,1 @@
-# change 269780: ci: pipeline red for 3 weeks, nobody noticed
+# change 269871: perf: made it faster 100x
