@@ -1,1 +1,1 @@
-# change 269733: fix: wrong status code on validation error
+# change 269975: style: apply formatter
