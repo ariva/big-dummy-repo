@@ -1,1 +1,1 @@
-# change 270044: feat: commit all
+# change 269710: fix: unicode handling in csv export
