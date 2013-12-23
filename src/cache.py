@@ -1,1 +1,1 @@
-# change 269838: revert: works on my machine
+# change 270141: perf: add index for slow query
