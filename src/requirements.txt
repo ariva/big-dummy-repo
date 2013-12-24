@@ -1,1 +1,1 @@
-# change 270080: test: mock everything, test nothing
+# change 270100: ci: pipeline red for 3 weeks, nobody noticed
