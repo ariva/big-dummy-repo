@@ -1,1 +1,1 @@
-# change 270180: chore: rotate api keys in ci
+# change 270200: chore: commit before laptop battery dies
