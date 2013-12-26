@@ -1,1 +1,1 @@
-# change 270190: perf: rewrite in rust discussed, wrote bash instead
+# change 270245: fix: leaking file handles in logger
