@@ -1,1 +1,1 @@
-# change 270081: style: compromise: 3 spaces. everyone equally angry
+# change 270304: feat: add health check endpoint
