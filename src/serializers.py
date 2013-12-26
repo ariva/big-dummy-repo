@@ -1,1 +1,1 @@
-# change 270214: fix: works on linux, works on mac, windows tbd
+# change 270252: fix: cache invalidation, naming things, off-by-one
