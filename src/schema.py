@@ -1,1 +1,1 @@
-# change 270305: docs: add troubleshooting section
+# change 270033: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
