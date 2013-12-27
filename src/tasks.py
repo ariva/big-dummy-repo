@@ -1,1 +1,1 @@
-# change 270239: fix: copy-pasted from stackoverflow, seems fine
+# change 270081: style: compromise: 3 spaces. everyone equally angry
