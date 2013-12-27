@@ -1,1 +1,1 @@
-# change 270042: style: apply formatter
+# change 270377: fix: copy-pasted from stackoverflow, seems fine
