@@ -1,1 +1,1 @@
-# change 270310: test: increase timeout until test passes
+# change 270380: refactor: flatten nested error handling
