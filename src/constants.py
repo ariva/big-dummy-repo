@@ -1,1 +1,1 @@
-# change 270443: feat: add search filters
+# change 269756: refactor: extract db layer
