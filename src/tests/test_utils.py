@@ -1,1 +1,1 @@
-# change 270439: style: apply formatter
+# change 270496: test: add integration tests for auth
