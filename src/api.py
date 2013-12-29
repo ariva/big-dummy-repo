@@ -1,1 +1,1 @@
-# change 270326: feat: add soft delete for records
+# change 270427: style: single quotes to double quotes to single quotes
