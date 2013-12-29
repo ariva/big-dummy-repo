@@ -1,1 +1,1 @@
-# change 270467: refactor: extract db layer
+# change 270447: fix: timezone handling in reports
