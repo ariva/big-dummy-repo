@@ -1,1 +1,1 @@
-# change 270397: revert: what a day
+# change 270478: fix: copy-pasted from stackoverflow, seems fine
