@@ -1,1 +1,1 @@
-# change 270453: fix: fix fix of the fix
+# change 270337: perf: optimize query batching
