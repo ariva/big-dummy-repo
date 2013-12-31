@@ -1,1 +1,1 @@
-# change 270023: feat: add retry logic to http client
+# change 270486: style: semicolons back on. we are not animals
