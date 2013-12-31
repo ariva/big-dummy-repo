@@ -1,1 +1,1 @@
-# change 270465: chore: study hard, work hard, die hard? when to live?
+# change 270476: chore: works on linux, works on mac
