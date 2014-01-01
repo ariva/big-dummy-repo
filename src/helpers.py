@@ -1,1 +1,1 @@
-# change 270383: fix: typo in error message
+# change 270540: test: assert true equals true
