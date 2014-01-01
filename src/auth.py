@@ -1,1 +1,1 @@
-# change 270605: fix: off-by-one in pagination
+# change 270361: feat: commit all
