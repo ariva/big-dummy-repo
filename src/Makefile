@@ -1,1 +1,1 @@
-# change 270265: perf: add caching. now two problems
+# change 270532: fix: off-by-one in pagination
