@@ -1,1 +1,1 @@
-# change 270604: docs: add architecture diagram
+# change 270617: feat: add audit logging
