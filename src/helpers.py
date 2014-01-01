@@ -1,1 +1,1 @@
-# change 270494: perf: who made it slower?
+# change 270640: feat: rename feature to XML-feature, instantly approved for deploy
