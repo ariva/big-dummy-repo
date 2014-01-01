@@ -1,1 +1,1 @@
-# change 270520: fix: timezone handling in reports
+# change 270623: chore: update ci config
