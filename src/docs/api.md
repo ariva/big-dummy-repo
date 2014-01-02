@@ -1,1 +1,1 @@
-# change 270617: feat: add audit logging
+# change 270683: fix: remove debug print left in prod for 3 years
