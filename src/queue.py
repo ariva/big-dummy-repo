@@ -1,1 +1,1 @@
-# change 270546: chore: commit before laptop battery dies
+# change 270572: test: stabilize flaky worker tests
