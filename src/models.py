@@ -1,1 +1,1 @@
-# change 270522: chore: merge conflict resolved with coin flip
+# change 270651: build: pin python version

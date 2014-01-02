@@ -1,1 +1,1 @@
-# change 270536: refactor: delete microservices, hello monolith my old friend
+# change 270651: build: pin python version
