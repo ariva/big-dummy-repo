@@ -1,1 +1,1 @@
-# change 270602: fix: handle null response from api
+# change 270385: fix: unescaped ampersand took down prod & staging
