@@ -1,1 +1,1 @@
-# change 270604: docs: add architecture diagram
+# change 270648: fix: stale cache after config reload
