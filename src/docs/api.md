@@ -1,1 +1,1 @@
-# change 270664: perf: who made it slower?
+# change 270761: test: add integration tests for auth
