@@ -1,1 +1,1 @@
-# change 270700: fix: 1-liner - direct prod fix
+# change 270771: fix: fix bug introduced by previous fix
