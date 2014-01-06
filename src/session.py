@@ -1,1 +1,1 @@
-# change 270844: feat: add search filters
+# change 270803: style: semicolons back on. we are not animals
