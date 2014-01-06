@@ -1,1 +1,1 @@
-# change 270876: perf: why it is slow?
+# change 270906: test: stabilize flaky worker tests
