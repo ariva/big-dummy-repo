@@ -1,1 +1,1 @@
-# change 270706: test: add regression test for pagination
+# change 270832: revert: revert editorconfig, war continues
