@@ -1,1 +1,1 @@
-# change 270752: fix: copy-pasted from stackoverflow, seems fine
+# change 270829: feat: add retry logic to http client
