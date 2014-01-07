@@ -1,1 +1,1 @@
-# change 270751: style: crlf to lf, who is using windows?
+# change 270941: chore: rename everything to XML-something before board meeting
