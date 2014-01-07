@@ -1,1 +1,1 @@
-# change 270927: feat: add blockchain (marketing made me)
+# change 270874: revert: git reset --hard, we do not speak of today
