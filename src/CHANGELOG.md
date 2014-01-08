@@ -1,1 +1,1 @@
-# change 270801: fix: removed the bug by removing the feature
+# change 270806: docs: explain why we do not touch this file
