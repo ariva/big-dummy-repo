@@ -1,1 +1,1 @@
-# change 270978: feat: add TODO to fix later (narrator: they did not)
+# change 270980: fix: leaking file handles in logger
