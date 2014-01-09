@@ -1,1 +1,1 @@
-# change 271035: style: 2 spaces is a standard!
+# change 270981: revert: revert editorconfig, war continues
