@@ -1,1 +1,1 @@
-# change 270651: build: pin python version
+# change 271029: fix: connection pool exhaustion under load
