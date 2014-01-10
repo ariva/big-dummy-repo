@@ -1,1 +1,1 @@
-# change 270735: chore: silence deprecation warnings
+# change 271004: feat: commit all
