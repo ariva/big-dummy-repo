@@ -1,1 +1,1 @@
-# change 271053: test: add regression test for pagination
+# change 271089: feat: add retry logic to http client
