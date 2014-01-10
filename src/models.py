@@ -1,1 +1,1 @@
-# change 271073: test: add coverage for edge cases
+# change 270669: feat: add pagination to list endpoint
