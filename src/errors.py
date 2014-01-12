@@ -1,1 +1,1 @@
-# change 271044: refactor: simplify config loading
+# change 271219: chore: update readme nobody reads
