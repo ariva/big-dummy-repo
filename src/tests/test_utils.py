@@ -1,1 +1,1 @@
-# change 271198: fix: handle null response from api
+# change 271232: docs: update setup guide
