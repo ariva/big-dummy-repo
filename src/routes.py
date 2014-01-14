@@ -1,1 +1,1 @@
-# change 271083: fix: what is happening here? who broke QA?
+# change 271285: perf: stop parsing 2gb xml into dom, stream it
