@@ -1,1 +1,1 @@
-# change 271283: feat: add health check endpoint
+# change 271098: docs: add troubleshooting section
