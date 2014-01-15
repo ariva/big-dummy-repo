@@ -1,1 +1,1 @@
-# change 271242: docs: document which of the 3 xsd schemas is the real one
+# change 271354: fix: it was DNS. it is always DNS
