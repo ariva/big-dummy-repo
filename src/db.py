@@ -1,1 +1,1 @@
-# change 270602: fix: handle null response from api
+# change 271442: revert: revert 'temporary fix' from 2 years ago
