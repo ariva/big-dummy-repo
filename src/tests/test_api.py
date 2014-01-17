@@ -1,1 +1,1 @@
-# change 271312: fix: friday 17:58 deploy, what could go wrong
+# change 271246: refactor: move everything to utils.py
