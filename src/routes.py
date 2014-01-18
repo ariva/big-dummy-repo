@@ -1,1 +1,1 @@
-# change 271501: fix: windows are crashing again, propose install linux.
+# change 271506: fix: cache invalidation, naming things, off-by-one
