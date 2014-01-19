@@ -1,1 +1,1 @@
-# change 271479: fix: handle null response from api
+# change 271582: fix: deadlock in queue shutdown
