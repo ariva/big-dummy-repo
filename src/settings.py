@@ -1,1 +1,1 @@
-# change 271566: refactor: replace 400-line xml config with 600-line xml config
+# change 271242: docs: document which of the 3 xsd schemas is the real one
