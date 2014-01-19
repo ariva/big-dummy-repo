@@ -1,1 +1,1 @@
-# change 271505: fix: remove debug print left in prod for 3 years
+# change 271461: chore: gitignore .DS_Store for the 5th time
