@@ -1,1 +1,1 @@
-# change 271575: chore: bump dependencies
+# change 271596: fix: copy-pasted from stackoverflow, seems fine
