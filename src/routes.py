@@ -1,1 +1,1 @@
-# change 271361: docs: add comment: do not remove this comment
+# change 271611: revert: remove XML from name, funding gone, adding it back
