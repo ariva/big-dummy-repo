@@ -1,1 +1,1 @@
-# change 271437: fix: duplicate events on retry
+# change 271486: feat: add retry logic to http client
