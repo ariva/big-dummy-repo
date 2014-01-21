@@ -1,1 +1,1 @@
-# change 271654: style: crlf to lf, who is using windows?
+# change 271714: fix: connection pool exhaustion under load
