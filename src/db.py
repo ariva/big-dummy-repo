@@ -1,1 +1,1 @@
-# change 271361: docs: add comment: do not remove this comment
+# change 271566: refactor: replace 400-line xml config with 600-line xml config
