@@ -1,1 +1,1 @@
-# change 271656: fix: works on linux
+# change 271428: chore: prune unused dependencies
