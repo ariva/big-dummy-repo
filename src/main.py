@@ -1,1 +1,1 @@
-# change 271627: fix: timezone handling in reports
+# change 271662: style: apply formatter
