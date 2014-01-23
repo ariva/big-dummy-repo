@@ -1,1 +1,1 @@
-# change 271486: feat: add retry logic to http client
+# change 271557: test: add integration tests for auth
