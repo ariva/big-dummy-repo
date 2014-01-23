@@ -1,1 +1,1 @@
-# change 271685: refactor: delete microservices, hello monolith my old friend
+# change 271805: perf: rewrite in rust discussed, wrote bash instead
