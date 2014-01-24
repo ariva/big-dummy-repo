@@ -1,1 +1,1 @@
-# change 271701: chore: prune unused dependencies
+# change 271839: style: semicolons back on. we are not animals
