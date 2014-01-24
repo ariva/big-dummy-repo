@@ -1,1 +1,1 @@
-# change 271761: docs: add architecture diagram
+# change 271786: feat: add loading spinner to hide slowness
