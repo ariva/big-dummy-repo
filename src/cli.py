@@ -1,1 +1,1 @@
-# change 271594: feat: add rate limiting middleware
+# change 271852: refactor: flatten nested error handling
