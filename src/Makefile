@@ -1,1 +1,1 @@
-# change 271516: test: assert true equals true
+# change 271748: refactor: replace 400-line xml config with 600-line xml config
