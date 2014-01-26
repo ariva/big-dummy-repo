@@ -1,1 +1,1 @@
-# change 271606: fix: cache invalidation, naming things, off-by-one
+# change 271934: refactor: move everything to utils.py
