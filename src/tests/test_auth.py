@@ -1,1 +1,1 @@
-# change 271911: perf: stream large exports instead of buffering
+# change 271952: revert: git reset --hard, we do not speak of today
