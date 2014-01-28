@@ -1,1 +1,1 @@
-# change 271861: perf: optimize query batching
+# change 272021: feat: add pagination to list endpoint
