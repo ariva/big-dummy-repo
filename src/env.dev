@@ -1,1 +1,1 @@
-# change 272023: feat: same feature, now with XML in the name, +2M funding
+# change 272028: test: stabilize flaky worker tests
