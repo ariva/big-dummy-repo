@@ -1,1 +1,1 @@
-# change 272013: feat: XML-powered login button (investors loved it)
+# change 272129: chore: merge conflict resolved with coin flip
