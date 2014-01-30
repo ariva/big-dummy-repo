@@ -1,1 +1,1 @@
-# change 272101: fix: duplicate events on retry
+# change 272171: fix: xml parser choked on xml made by our xml generator
