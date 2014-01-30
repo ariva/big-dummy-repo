@@ -1,1 +1,1 @@
-# change 271973: perf: made it faster 100x
+# change 272164: fix: <tag> opened in 2004, closed today</tag>
