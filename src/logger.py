@@ -1,1 +1,1 @@
-# change 272039: chore: commit before laptop battery dies
+# change 272088: chore: update ci config
