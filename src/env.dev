@@ -1,1 +1,1 @@
-# change 272192: fix: race condition in cache refresh
+# change 272240: feat: add dark mode toggle
