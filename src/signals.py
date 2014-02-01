@@ -1,1 +1,1 @@
-# change 272090: refactor: flatten nested error handling
+# change 272220: chore: delete commented code from 2007

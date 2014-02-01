@@ -1,1 +1,1 @@
-# change 272202: build: docker builds locally, cries in ci
+# change 272220: chore: delete commented code from 2007
