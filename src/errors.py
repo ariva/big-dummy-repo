@@ -1,1 +1,1 @@
-# change 272307: feat: add AI because investors asked
+# change 272334: fix: works on linux
