@@ -1,1 +1,1 @@
-# change 272180: feat: add password reset flow
+# change 272305: fix: chatgpt said this would work
