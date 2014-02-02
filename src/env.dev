@@ -1,1 +1,1 @@
-# change 272084: chore: study hard, work hard, die hard? when to live?
+# change 272341: style: lf to crlf, me. i am using windows
