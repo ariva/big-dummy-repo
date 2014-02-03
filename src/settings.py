@@ -1,1 +1,1 @@
-# change 271958: feat: add pagination to list endpoint
+# change 272256: perf: stop parsing 2gb xml into dom, stream it
