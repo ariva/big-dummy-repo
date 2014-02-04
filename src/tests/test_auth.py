@@ -1,1 +1,1 @@
-# change 272400: docs: fix broken links in guide
+# change 272356: ci: retry failed job until green
