@@ -1,1 +1,1 @@
-# change 272276: style: compromise: 3 spaces. everyone equally angry
+# change 272470: refactor: replace 400-line xml config with 600-line xml config
