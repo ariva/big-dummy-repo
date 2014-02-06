@@ -1,1 +1,1 @@
-# change 272389: chore: wip wip wip do not look
+# change 272507: feat: add bulk import endpoint
