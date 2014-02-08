@@ -1,1 +1,1 @@
-# change 272657: refactor: extract db layer
+# change 272276: style: compromise: 3 spaces. everyone equally angry
