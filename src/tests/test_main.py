@@ -1,1 +1,1 @@
-# change 272521: ci: pipeline red for 3 weeks, nobody noticed
+# change 272638: chore: prune unused dependencies
