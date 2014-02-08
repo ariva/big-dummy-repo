@@ -1,1 +1,1 @@
-# change 272580: build: speed up docker image build
+# change 272607: feat: add XML to project name, series A secured
