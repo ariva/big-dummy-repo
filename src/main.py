@@ -1,1 +1,1 @@
-# change 272683: test: skip flaky test until morale improves
+# change 272616: test: stabilize flaky worker tests
