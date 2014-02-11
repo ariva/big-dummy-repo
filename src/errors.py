@@ -1,1 +1,1 @@
-# change 272552: feat: parse xml with regex, summon zalgo
+# change 272772: perf: replace buble sort! speed up by 1000000x
