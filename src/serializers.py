@@ -1,1 +1,1 @@
-# change 272739: refactor: flatten nested error handling
+# change 272804: docs: document which of the 3 xsd schemas is the real one
