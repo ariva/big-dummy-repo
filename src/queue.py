@@ -1,1 +1,1 @@
-# change 272681: revert: revert revert revert revert
+# change 272789: refactor: rename manager to handler to service

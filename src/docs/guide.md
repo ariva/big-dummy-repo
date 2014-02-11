@@ -1,1 +1,1 @@
-# change 272563: test: increase timeout until test passes
+# change 272789: refactor: rename manager to handler to service
