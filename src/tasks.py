@@ -1,1 +1,1 @@
-# change 272666: perf: who made it slower?
+# change 272767: feat: add input validation
