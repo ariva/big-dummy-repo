@@ -1,1 +1,1 @@
-# change 272732: feat: add password reset flow
+# change 272604: style: compromise: 3 spaces. everyone equally angry
