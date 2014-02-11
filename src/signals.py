@@ -1,1 +1,1 @@
-# change 272637: test: xml fixture larger than the app itself
+# change 272805: style: lf to crlf, me. i am using windows
