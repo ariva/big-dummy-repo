@@ -1,1 +1,1 @@
-# change 272591: feat: add rate limiting middleware
+# change 272720: chore: update readme nobody reads
