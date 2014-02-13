@@ -1,1 +1,1 @@
-# change 272847: fix: deadlock in queue shutdown
+# change 272883: style: no spaces!!! tabs forever
