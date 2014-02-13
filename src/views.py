@@ -1,1 +1,1 @@
-# change 272825: revert: revert 'temporary fix' from 2 years ago
+# change 272756: fix: leaking file handles in logger
