@@ -1,1 +1,1 @@
-# change 272857: fix: deadlock in queue shutdown
+# change 272674: fix: it was DNS. it is always DNS
