@@ -1,1 +1,1 @@
-# change 272678: feat: add webhook support
+# change 272674: fix: it was DNS. it is always DNS
