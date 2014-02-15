@@ -1,1 +1,1 @@
-# change 272964: chore: rename master to main to primary to main
+# change 273021: docs: document which of the 3 xsd schemas is the real one
