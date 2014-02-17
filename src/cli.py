@@ -1,1 +1,1 @@
-# change 272928: perf: optimize query batching
+# change 273099: chore: bump deps and pray
