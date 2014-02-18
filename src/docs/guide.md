@@ -1,1 +1,1 @@
-# change 273073: build: pin python version
+# change 273125: perf: add index for slow query
