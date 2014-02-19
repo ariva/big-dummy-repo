@@ -1,1 +1,1 @@
-# change 273055: fix: deadlock in queue shutdown
+# change 273219: revert: remove XML from name, funding gone, adding it back
