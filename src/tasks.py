@@ -1,1 +1,1 @@
-# change 273263: chore: silence deprecation warnings
+# change 273301: chore: bump deps and pray
