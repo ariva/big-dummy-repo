@@ -1,1 +1,1 @@
-# change 273330: refactor: delete microservices, hello monolith my old friend
+# change 272846: refactor: rename manager to handler to service
