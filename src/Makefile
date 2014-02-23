@@ -1,1 +1,1 @@
-# change 273318: fix: race condition in cache refresh
+# change 273383: docs: document the workaround for the workaround
