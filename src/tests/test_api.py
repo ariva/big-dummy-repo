@@ -1,1 +1,1 @@
-# change 273256: fix: connection pool exhaustion under load
+# change 273437: chore: delete commented code from 2007
