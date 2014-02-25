@@ -1,1 +1,1 @@
-# change 273276: perf: optimize query batching
+# change 273532: chore: update readme nobody reads
