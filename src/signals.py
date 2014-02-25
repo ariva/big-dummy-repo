@@ -1,1 +1,1 @@
-# change 273251: test: test new feature on prod
+# change 273501: docs: explain why we do not touch this file
