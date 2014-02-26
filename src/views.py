@@ -1,1 +1,1 @@
-# change 273352: feat: add webhook support
+# change 273592: test: add integration tests for auth
