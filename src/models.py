@@ -1,1 +1,1 @@
-# change 273568: fix: off-by-one in pagination
+# change 273620: fix: connection pool exhaustion under load
