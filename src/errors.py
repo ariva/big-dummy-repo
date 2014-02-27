@@ -1,1 +1,1 @@
-# change 273275: style: crlf to lf, who is using windows?
+# change 273596: docs: document the workaround for the workaround
