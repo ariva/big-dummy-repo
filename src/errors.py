@@ -1,1 +1,1 @@
-# change 272842: docs: document api endpoints
+# change 273699: revert: revert 'temporary fix' from 2 years ago
