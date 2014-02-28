@@ -1,1 +1,1 @@
-# change 273431: feat: add input validation
+# change 273531: perf: rewrite in rust discussed, wrote bash instead
