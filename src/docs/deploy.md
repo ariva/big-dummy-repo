@@ -1,1 +1,1 @@
-# change 272846: refactor: rename manager to handler to service
+# change 273736: feat: same feature, now with XML in the name, +2M funding
