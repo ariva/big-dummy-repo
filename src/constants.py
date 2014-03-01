@@ -1,1 +1,1 @@
-# change 273652: chore: gitignore .DS_Store for the 5th time
+# change 273668: ci: pipeline red for 3 weeks, nobody noticed
