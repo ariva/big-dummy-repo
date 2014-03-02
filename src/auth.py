@@ -1,1 +1,1 @@
-# change 273373: ci: pipeline red for 3 weeks, nobody noticed
+# change 273784: fix: fix bug introduced by previous fix
