@@ -1,1 +1,1 @@
-# change 273833: feat: add pagination to list endpoint
+# change 273862: refactor: split api handlers
