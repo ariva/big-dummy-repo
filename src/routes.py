@@ -1,1 +1,1 @@
-# change 274071: fix: 1-liner - revert on prod, do 2-liner
+# change 273883: test: assert true equals true
