@@ -1,1 +1,1 @@
-# change 274130: perf: made it faster
+# change 274180: feat: add user session handling
