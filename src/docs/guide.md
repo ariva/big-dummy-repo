@@ -1,1 +1,1 @@
-# change 273739: chore: bump dependencies
+# change 273904: fix: deadlock in queue shutdown
