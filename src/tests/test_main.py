@@ -1,1 +1,1 @@
-# change 274324: perf: why it is slow?
+# change 274374: refactor: simplify config loading
