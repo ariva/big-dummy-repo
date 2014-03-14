@@ -1,1 +1,1 @@
-# change 273769: style: apply formatter
+# change 274374: refactor: simplify config loading
