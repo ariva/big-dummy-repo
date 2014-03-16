@@ -1,1 +1,1 @@
-# change 274506: feat: add soft delete for records
+# change 274514: chore: rotate api keys in ci
