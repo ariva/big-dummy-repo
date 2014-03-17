@@ -1,1 +1,1 @@
-# change 274478: refactor: migrate xml config to yaml config to xml config
+# change 274618: feat: make error message less insulting
