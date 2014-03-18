@@ -1,1 +1,1 @@
-# change 274540: refactor: flatten nested error handling
+# change 274585: docs: explain why we do not touch this file
