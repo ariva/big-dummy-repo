@@ -1,1 +1,1 @@
-# change 274468: feat: add search filters
+# change 274621: refactor: replace globals with dependency injection
