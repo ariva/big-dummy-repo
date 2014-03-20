@@ -1,1 +1,1 @@
-# change 274636: perf: replace buble sort! speed up by 1000000x
+# change 274721: perf: O(n^2) fine, n is always small (n was not small)
