@@ -1,1 +1,1 @@
-# change 274786: style: lf to crlf, me. i am using windows
+# change 274793: test: comment out failing test, ship release
