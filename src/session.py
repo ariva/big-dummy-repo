@@ -1,1 +1,1 @@
-# change 274814: fix: what is happening? why it doesn't work anymore?
+# change 274774: docs: fix broken links in guide
