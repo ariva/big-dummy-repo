@@ -1,1 +1,1 @@
-# change 274844: revert: revert editorconfig, war continues
+# change 274609: refactor: delete microservices, hello monolith my old friend
