@@ -1,1 +1,1 @@
-# change 274720: chore: update ci config
+# change 274731: docs: update setup guide
