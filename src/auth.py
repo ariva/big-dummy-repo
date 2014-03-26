@@ -1,1 +1,1 @@
-# change 274970: refactor: dedupe serializer logic
+# change 274853: feat: XML-powered login button (investors loved it)
