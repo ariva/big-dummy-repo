@@ -1,1 +1,1 @@
-# change 275065: feat: add retry logic to http client
+# change 274921: perf: replace buble sort! speed up by 1000000x
