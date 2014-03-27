@@ -1,1 +1,1 @@
-# change 274883: feat: add webhook support
+# change 275094: feat: add loading spinner to hide slowness
