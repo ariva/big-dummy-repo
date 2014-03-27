@@ -1,1 +1,1 @@
-# change 274995: feat: add loading spinner to hide slowness
+# change 275089: style: compromise: 3 spaces. everyone equally angry
