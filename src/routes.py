@@ -1,1 +1,1 @@
-# change 274975: chore: delete commented code from 2007
+# change 275190: chore: prune unused dependencies
