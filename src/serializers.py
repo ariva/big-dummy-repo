@@ -1,1 +1,1 @@
-# change 275200: perf: made it faster
+# change 275278: docs: update setup guide
