@@ -1,1 +1,1 @@
-# change 274883: feat: add webhook support
+# change 275273: revert: revert 'temporary fix' from 2 years ago
