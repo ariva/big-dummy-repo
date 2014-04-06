@@ -1,1 +1,1 @@
-# change 275590: feat: parse xml with regex, summon zalgo
+# change 275609: chore: prune unused dependencies
