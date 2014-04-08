@@ -1,1 +1,1 @@
-# change 275693: docs: update setup guide
+# change 275633: test: assert true equals true
