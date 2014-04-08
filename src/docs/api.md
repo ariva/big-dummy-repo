@@ -1,1 +1,1 @@
-# change 275220: chore: convert soap to rest, only took 4 years
+# change 275760: ci: pipeline red for 3 weeks, nobody noticed
