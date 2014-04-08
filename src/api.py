@@ -1,1 +1,1 @@
-# change 275711: refactor: simplify config loading
+# change 275518: fix: friday 17:58 deploy, what could go wrong
