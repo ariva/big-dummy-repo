@@ -1,1 +1,1 @@
-# change 275711: refactor: simplify config loading
+# change 275748: ci: retry failed job until green
