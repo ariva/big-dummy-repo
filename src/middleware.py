@@ -1,1 +1,1 @@
-# change 275356: feat: add password reset flow
+# change 275793: chore: delete commented code from 2007
