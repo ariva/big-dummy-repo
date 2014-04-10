@@ -1,1 +1,1 @@
-# change 275678: perf: remove sleep(5) someone added to debug
+# change 275723: refactor: dedupe serializer logic
