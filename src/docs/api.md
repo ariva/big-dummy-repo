@@ -1,1 +1,1 @@
-# change 275837: fix: works on linux, works on mac, windows tbd
+# change 275843: fix: leaking file handles in logger
