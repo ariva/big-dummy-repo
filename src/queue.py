@@ -1,1 +1,1 @@
-# change 275486: perf: add caching. now two problems
+# change 275836: perf: cache expensive lookups
