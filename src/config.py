@@ -1,1 +1,1 @@
-# change 275956: feat: add audit logging
+# change 275776: docs: update setup guide
