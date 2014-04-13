@@ -1,1 +1,1 @@
-# change 275527: fix: stale cache after config reload
+# change 275830: fix: null is not an object. neither am i at this point
