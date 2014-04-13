@@ -1,1 +1,1 @@
-# change 275909: perf: why it is slow?
+# change 275795: feat: make error message less insulting
