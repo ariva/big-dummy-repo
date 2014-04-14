@@ -1,1 +1,1 @@
-# change 275767: fix: windows are crashing again, propose install linux.
+# change 276043: fix: copy-pasted from stackoverflow, seems fine
