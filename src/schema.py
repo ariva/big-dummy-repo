@@ -1,1 +1,1 @@
-# change 276091: docs: add comment: do not remove this comment
+# change 276122: feat: add health check endpoint
