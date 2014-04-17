@@ -1,1 +1,1 @@
-# change 275932: fix: unescaped ampersand took down prod & staging
+# change 276206: fix: leaking file handles in logger
