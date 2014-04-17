@@ -1,1 +1,1 @@
-# change 276110: fix: timezone handling in reports
+# change 276206: fix: leaking file handles in logger
