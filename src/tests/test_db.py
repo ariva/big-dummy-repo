@@ -1,1 +1,1 @@
-# change 275737: fix: leaking file handles in logger
+# change 276200: refactor: dedupe serializer logic
