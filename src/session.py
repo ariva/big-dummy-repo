@@ -1,1 +1,1 @@
-# change 276098: chore: appease the linter gods
+# change 276256: fix: fix bug introduced by previous fix
