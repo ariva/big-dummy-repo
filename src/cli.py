@@ -1,1 +1,1 @@
-# change 276190: feat: add health check endpoint
+# change 276240: fix: prod fix - what can go wrong?
