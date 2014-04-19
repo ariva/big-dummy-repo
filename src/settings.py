@@ -1,1 +1,1 @@
-# change 276304: feat: add AI because investors asked
+# change 276352: fix: worked in the demo, broke in prod, classic
