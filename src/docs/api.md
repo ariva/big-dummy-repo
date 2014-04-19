@@ -1,1 +1,1 @@
-# change 276250: feat: add search filters
+# change 275951: test: add integration tests for auth
