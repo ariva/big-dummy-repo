@@ -1,1 +1,1 @@
-# change 276426: style: apply formatter
+# change 276247: refactor: rename ambiguous helpers
