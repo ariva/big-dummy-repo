@@ -1,1 +1,1 @@
-# change 276277: feat: XML-powered login button (investors loved it)
+# change 276480: revert: remove XML from name, funding gone, adding it back
