@@ -1,1 +1,1 @@
-# change 276512: refactor: split api handlers
+# change 276515: docs: document api endpoints
