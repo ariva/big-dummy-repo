@@ -1,1 +1,1 @@
-# change 276442: fix: it was DNS. it is always DNS
+# change 276719: fix: cache invalidation, naming things, off-by-one
