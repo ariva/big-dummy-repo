@@ -1,1 +1,1 @@
-# change 276518: chore: add license file 4 years after launch
+# change 276720: perf: remove sleep(5) someone added to debug
