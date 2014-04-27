@@ -1,1 +1,1 @@
-# change 276751: feat: add pagination to list endpoint
+# change 276211: refactor: replace 400-line xml config with 600-line xml config
