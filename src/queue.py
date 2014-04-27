@@ -1,1 +1,1 @@
-# change 276706: chore: test on UAT
+# change 276780: docs: add architecture diagram
