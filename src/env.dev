@@ -1,1 +1,1 @@
-# change 276626: feat: add TODO to fix later (narrator: they did not)
+# change 276747: fix: cache invalidation, naming things, off-by-one
