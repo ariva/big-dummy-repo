@@ -1,1 +1,1 @@
-# change 276660: chore: gitignore .DS_Store for the 5th time
+# change 276799: chore: merge conflict resolved with coin flip
