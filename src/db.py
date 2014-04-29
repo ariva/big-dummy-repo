@@ -1,1 +1,1 @@
-# change 276743: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 276788: refactor: rename manager to handler to service
