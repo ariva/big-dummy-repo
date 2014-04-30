@@ -1,1 +1,1 @@
-# change 276815: chore: rename everything to XML-something before board meeting
+# change 276875: fix: null is not an object. neither am i at this point
