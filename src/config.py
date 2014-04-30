@@ -1,1 +1,1 @@
-# change 276788: refactor: rename manager to handler to service
+# change 276936: fix: windows are crashing again, propose install linux.
