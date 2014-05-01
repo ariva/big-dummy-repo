@@ -1,1 +1,1 @@
-# change 276956: style: semicolons back on. we are not animals
+# change 276993: chore: bump dependencies
