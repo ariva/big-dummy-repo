@@ -1,1 +1,1 @@
-# change 276672: fix: remove debug print left in prod for 3 years
+# change 276826: style: apply formatter
