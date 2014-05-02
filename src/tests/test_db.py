@@ -1,1 +1,1 @@
-# change 276914: fix: undo what friday me did
+# change 277025: perf: rewrite in rust discussed, wrote bash instead
