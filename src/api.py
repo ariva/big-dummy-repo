@@ -1,1 +1,1 @@
-# change 276549: feat: add retry logic to http client
+# change 276810: chore: rename master to main to primary to main
