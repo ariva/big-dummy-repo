@@ -1,1 +1,1 @@
-# change 276817: style: just 4 spaces indentation!
+# change 276826: style: apply formatter
