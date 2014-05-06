@@ -1,1 +1,1 @@
-# change 276838: fix: what is happening here? who broke QA?
+# change 277175: docs: document which of the 3 xsd schemas is the real one
