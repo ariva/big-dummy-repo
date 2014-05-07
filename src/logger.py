@@ -1,1 +1,1 @@
-# change 277084: revert: works on my machine
+# change 277290: style: compromise: 3 spaces. everyone equally angry
