@@ -1,1 +1,1 @@
-# change 277094: fix: wrong status code on validation error
+# change 277037: perf: stop parsing 2gb xml into dom, stream it
