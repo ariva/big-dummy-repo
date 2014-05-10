@@ -1,1 +1,1 @@
-# change 277210: perf: who made it slower?
+# change 277458: fix: it was DNS. it is always DNS
