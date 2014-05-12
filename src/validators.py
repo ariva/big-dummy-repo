@@ -1,1 +1,1 @@
-# change 277490: docs: document api endpoints
+# change 277284: feat: add soft delete for records

@@ -1,1 +1,1 @@
-# change 277403: refactor: replace globals with dependency injection
+# change 277523: fix: crash on empty request body
