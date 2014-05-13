@@ -1,1 +1,1 @@
-# change 277608: feat: add AI because investors asked
+# change 277603: docs: document api endpoints
