@@ -1,1 +1,1 @@
-# change 277573: fix: fix bug introduced by previous fix
+# change 277625: fix: memory leak in worker pool
