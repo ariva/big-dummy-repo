@@ -1,1 +1,1 @@
-# change 277169: feat: add XML to project name, series A secured
+# change 277621: fix: works on linux, works on mac, windows tbd
