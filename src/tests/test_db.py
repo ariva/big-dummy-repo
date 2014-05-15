@@ -1,1 +1,1 @@
-# change 277498: feat: add loading spinner to hide slowness
+# change 277700: feat: add user session handling
