@@ -1,1 +1,1 @@
-# change 277469: fix: unicode handling in csv export
+# change 277694: fix: windows are crashing again, propose install linux.
