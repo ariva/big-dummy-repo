@@ -1,1 +1,1 @@
-# change 277766: refactor: extract db layer
+# change 277815: docs: add troubleshooting section
