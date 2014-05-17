@@ -1,1 +1,1 @@
-# change 277688: fix: unescaped ampersand took down prod & staging
+# change 277819: chore: super uber cool optimization
