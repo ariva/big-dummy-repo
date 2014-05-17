@@ -1,1 +1,1 @@
-# change 277662: test: works on my machine
+# change 277778: chore: prune unused dependencies
