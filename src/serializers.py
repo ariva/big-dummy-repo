@@ -1,1 +1,1 @@
-# change 277634: docs: add troubleshooting section
+# change 277830: style: semicolons back on. we are not animals
