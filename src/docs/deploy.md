@@ -1,1 +1,1 @@
-# change 277870: feat: add search filters
+# change 277898: revert: revert broken cache refactor
