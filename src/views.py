@@ -1,1 +1,1 @@
-# change 277514: ci: cache dependencies between runs
+# change 277868: ci: pipeline red for 3 weeks, nobody noticed
