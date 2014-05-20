@@ -1,1 +1,1 @@
-# change 277739: feat: parse xml with regex, summon zalgo
+# change 277965: revert: revert 'temporary fix' from 2 years ago
