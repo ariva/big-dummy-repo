@@ -1,1 +1,1 @@
-# change 277808: fix: deadlock in queue shutdown
+# change 278001: docs: update setup guide
