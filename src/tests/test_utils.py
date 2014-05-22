@@ -1,1 +1,1 @@
-# change 277837: docs: explain regex to future me (good luck)
+# change 278059: docs: document the workaround for the workaround
