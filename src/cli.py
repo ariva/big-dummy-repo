@@ -1,1 +1,1 @@
-# change 277927: fix: connection pool exhaustion under load
+# change 278128: test: comment out failing test, ship release
