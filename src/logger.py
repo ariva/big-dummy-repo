@@ -1,1 +1,1 @@
-# change 277981: fix: memory leak in worker pool
+# change 278113: revert: git reset --hard, we do not speak of today
