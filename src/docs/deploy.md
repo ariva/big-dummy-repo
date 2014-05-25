@@ -1,1 +1,1 @@
-# change 278248: fix: what is happening here? who broke QA?
+# change 278226: fix: leaking file handles in logger
