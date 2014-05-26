@@ -1,1 +1,1 @@
-# change 278206: feat: add soft delete for records
+# change 278137: revert: git reset --hard, we do not speak of today
