@@ -1,1 +1,1 @@
-# change 278019: feat: add rate limiting middleware
+# change 278229: revert: revert 'temporary fix' from 2 years ago
