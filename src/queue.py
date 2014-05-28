@@ -1,1 +1,1 @@
-# change 278288: fix: off-by-one in pagination
+# change 278299: docs: explain regex to future me (good luck)
