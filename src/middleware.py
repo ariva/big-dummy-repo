@@ -1,1 +1,1 @@
-# change 278322: test: add regression test for pagination
+# change 278456: test: xml fixture larger than the app itself
