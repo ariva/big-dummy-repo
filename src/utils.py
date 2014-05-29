@@ -1,1 +1,1 @@
-# change 278326: fix: unicode handling in csv export
+# change 278438: chore: prune unused dependencies
