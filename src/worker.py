@@ -1,1 +1,1 @@
-# change 278481: fix: <tag> opened in 2004, closed today</tag>
+# change 278489: test: skip flaky test until morale improves
