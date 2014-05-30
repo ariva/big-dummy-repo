@@ -1,1 +1,1 @@
-# change 278497: revert: what a day
+# change 278252: fix: stale cache after config reload
