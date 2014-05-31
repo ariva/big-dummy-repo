@@ -1,1 +1,1 @@
-# change 278495: feat: add search filters
+# change 278408: refactor: split api handlers
