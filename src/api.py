@@ -1,1 +1,1 @@
-# change 278486: refactor: flatten nested error handling
+# change 278499: chore: update readme nobody reads
