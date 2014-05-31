@@ -1,1 +1,1 @@
-# change 278480: chore: merge conflict resolved with coin flip
+# change 278526: fix: the thing from the meeting
