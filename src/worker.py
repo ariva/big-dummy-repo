@@ -1,1 +1,1 @@
-# change 278162: fix: 1-liner - revert on prod, do 2-liner
+# change 278353: refactor: flatten nested error handling
