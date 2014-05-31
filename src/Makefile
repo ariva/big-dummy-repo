@@ -1,1 +1,1 @@
-# change 278467: build: docker builds locally, cries in ci
+# change 278419: fix: crash on empty request body
