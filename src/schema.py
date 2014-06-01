@@ -1,1 +1,1 @@
-# change 278543: fix: unicode handling in csv export
+# change 278613: chore: add editorconfig to end the indentation war
