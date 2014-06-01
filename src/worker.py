@@ -1,1 +1,1 @@
-# change 278112: docs: fix broken links in guide
+# change 278611: fix: windows are crashing again, propose install linux.
