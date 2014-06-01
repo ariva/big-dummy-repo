@@ -1,1 +1,1 @@
-# change 278532: feat: add TODO to fix later (narrator: they did not)
+# change 278636: docs: add troubleshooting section
