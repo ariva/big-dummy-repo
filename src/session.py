@@ -1,1 +1,1 @@
-# change 278586: feat: add rate limiting middleware
+# change 278598: feat: add user session handling
