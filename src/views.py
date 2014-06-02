@@ -1,1 +1,1 @@
-# change 278529: fix: unicode handling in csv export
+# change 278650: chore: merge conflict resolved with coin flip
