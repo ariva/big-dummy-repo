@@ -1,1 +1,1 @@
-# change 278641: feat: add audit logging
+# change 278674: fix: removed the bug by removing the feature
