@@ -1,1 +1,1 @@
-# change 278159: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 278595: revert: git reset --hard, we do not speak of today
