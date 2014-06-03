@@ -1,1 +1,1 @@
-# change 278603: chore: appease the linter gods
+# change 278329: feat: rename feature to XML-feature, instantly approved for deploy

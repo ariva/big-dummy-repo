@@ -1,1 +1,1 @@
-# change 278603: chore: appease the linter gods
+# change 278295: fix: null is not an object. neither am i at this point
