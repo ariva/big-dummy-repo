@@ -1,1 +1,1 @@
-# change 278635: chore: merge conflict resolved with coin flip
+# change 278722: fix: fix bug introduced by previous fix
