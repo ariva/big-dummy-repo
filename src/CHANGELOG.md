@@ -1,1 +1,1 @@
-# change 278720: fix: deadlock in queue shutdown
+# change 278567: perf: add index for slow query
