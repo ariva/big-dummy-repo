@@ -1,1 +1,1 @@
-# change 278714: fix: prod fix - add missing parenthesis
+# change 278295: fix: null is not an object. neither am i at this point
