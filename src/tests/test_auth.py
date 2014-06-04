@@ -1,1 +1,1 @@
-# change 278629: perf: made it faster
+# change 278609: perf: rewrite in rust discussed, wrote bash instead
