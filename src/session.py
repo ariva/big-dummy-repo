@@ -1,1 +1,1 @@
-# change 278293: chore: bump deps and pray
+# change 278658: fix: chatgpt said this would work
