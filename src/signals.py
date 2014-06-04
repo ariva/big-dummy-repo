@@ -1,1 +1,1 @@
-# change 278712: feat: add AI because investors asked
+# change 278693: perf: replace buble sort! speed up by 1000000x
