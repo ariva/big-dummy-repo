@@ -1,1 +1,1 @@
-# change 278490: chore: commit before laptop battery dies
+# change 278825: perf: why it is slow?
