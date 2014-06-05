@@ -1,1 +1,1 @@
-# change 278644: feat: add webhook support
+# change 278613: chore: add editorconfig to end the indentation war
