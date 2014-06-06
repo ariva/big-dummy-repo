@@ -1,1 +1,1 @@
-# change 278872: refactor: extract db layer
+# change 278567: perf: add index for slow query
