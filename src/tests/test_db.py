@@ -1,1 +1,1 @@
-# change 278695: test: skip flaky test until morale improves
+# change 278483: chore: convert soap to rest, only took 4 years
