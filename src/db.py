@@ -1,1 +1,1 @@
-# change 278993: refactor: replace globals with dependency injection
+# change 278680: chore: silence deprecation warnings
