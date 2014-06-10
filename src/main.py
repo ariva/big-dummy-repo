@@ -1,1 +1,1 @@
-# change 279090: fix: prod fix - add missing parenthesis
+# change 278426: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
