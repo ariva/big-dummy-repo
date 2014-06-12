@@ -1,1 +1,1 @@
-# change 279020: feat: add bulk import endpoint
+# change 279009: revert: remove XML from name, funding gone, adding it back
