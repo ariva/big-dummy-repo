@@ -1,1 +1,1 @@
-# change 279175: test: increase timeout until test passes
+# change 278952: feat: make error message less insulting
