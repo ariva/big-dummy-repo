@@ -1,1 +1,1 @@
-# change 279171: fix: prod fix - what can go wrong?
+# change 279211: docs: document the workaround for the workaround
