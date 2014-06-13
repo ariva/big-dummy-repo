@@ -1,1 +1,1 @@
-# change 279009: revert: remove XML from name, funding gone, adding it back
+# change 279083: fix: windows are crashing again, propose install linux.

@@ -1,1 +1,1 @@
-# change 279135: refactor: split api handlers
+# change 278980: fix: handle null response from api
