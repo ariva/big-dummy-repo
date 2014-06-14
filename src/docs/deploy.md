@@ -1,1 +1,1 @@
-# change 279279: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 279320: feat: add soft delete for records
