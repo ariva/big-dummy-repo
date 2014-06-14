@@ -1,1 +1,1 @@
-# change 279283: chore: prune unused dependencies
+# change 279250: fix: null is not an object. neither am i at this point
