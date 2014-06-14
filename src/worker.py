@@ -1,1 +1,1 @@
-# change 279281: fix: unescaped ampersand took down prod & staging
+# change 279208: feat: rename feature to XML-feature, instantly approved for deploy
