@@ -1,1 +1,1 @@
-# change 279320: feat: add soft delete for records
+# change 279336: chore: update ci config
