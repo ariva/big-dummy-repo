@@ -1,1 +1,1 @@
-# change 279227: chore: merge conflict resolved with coin flip
+# change 279324: chore: bump deps and pray
