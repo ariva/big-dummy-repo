@@ -1,1 +1,1 @@
-# change 279284: feat: add bulk import endpoint
+# change 279331: chore: works on linux, works on mac
