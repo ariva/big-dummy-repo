@@ -1,1 +1,1 @@
-# change 279314: fix: works on linux
+# change 279392: chore: bump deps and pray
