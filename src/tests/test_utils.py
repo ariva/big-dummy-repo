@@ -1,1 +1,1 @@
-# change 279157: fix: memory leak in worker pool
+# change 279381: chore: rename master to main to primary to main
