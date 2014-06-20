@@ -1,1 +1,1 @@
-# change 279457: refactor: replace 400-line xml config with 600-line xml config
+# change 279634: fix: undo what friday me did
