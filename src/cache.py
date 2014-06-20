@@ -1,1 +1,1 @@
-# change 279507: refactor: replace globals with dependency injection
+# change 279457: refactor: replace 400-line xml config with 600-line xml config
