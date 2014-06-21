@@ -1,1 +1,1 @@
-# change 279426: fix: what is happening? why it doesn't work anymore?
+# change 279493: docs: explain why we do not touch this file
