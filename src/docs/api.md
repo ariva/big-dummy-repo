@@ -1,1 +1,1 @@
-# change 279692: revert: revert editorconfig, war continues
+# change 279600: test: works on my machine
