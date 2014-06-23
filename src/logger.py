@@ -1,1 +1,1 @@
-# change 279602: perf: remove sleep(5) someone added to debug
+# change 279745: docs: document which of the 3 xsd schemas is the real one
