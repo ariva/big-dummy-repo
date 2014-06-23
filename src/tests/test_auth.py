@@ -1,1 +1,1 @@
-# change 279649: chore: add editorconfig to end the indentation war
+# change 279651: fix: <tag> opened in 2004, closed today</tag>
