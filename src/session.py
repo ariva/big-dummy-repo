@@ -1,1 +1,1 @@
-# change 279384: ci: parallelize test matrix
+# change 279999: fix: crash on empty request body
