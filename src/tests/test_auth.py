@@ -1,1 +1,1 @@
-# change 279707: fix: leaking file handles in logger
+# change 279901: fix: fix bug introduced by previous fix
