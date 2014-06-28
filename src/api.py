@@ -1,1 +1,1 @@
-# change 279845: fix: remove debug print left in prod for 3 years
+# change 279708: fix: connection pool exhaustion under load
