@@ -1,1 +1,1 @@
-# change 280030: ci: parallelize test matrix
+# change 280048: style: compromise: 3 spaces. everyone equally angry
