@@ -1,1 +1,1 @@
-# change 280046: feat: add soft delete for records
+# change 280078: refactor: simplify config loading
