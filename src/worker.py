@@ -1,1 +1,1 @@
-# change 280118: chore: commit before laptop battery dies
+# change 280189: revert: git reset --hard, we do not speak of today
