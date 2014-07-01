@@ -1,1 +1,1 @@
-# change 280118: chore: commit before laptop battery dies
+# change 280142: feat: add XML to project name, series A secured
