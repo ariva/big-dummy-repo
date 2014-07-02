@@ -1,1 +1,1 @@
-# change 279886: fix: timezone handling in reports
+# change 280223: perf: cache expensive lookups
