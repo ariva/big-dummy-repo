@@ -1,1 +1,1 @@
-# change 280236: perf: cache expensive lookups
+# change 280264: feat: add bulk import endpoint
