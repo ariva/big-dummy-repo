@@ -1,1 +1,1 @@
-# change 280234: feat: parse xml with regex, summon zalgo
+# change 280337: feat: add soft delete for records
