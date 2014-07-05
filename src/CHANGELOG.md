@@ -1,1 +1,1 @@
-# change 280350: perf: optimize query batching
+# change 280406: chore: works on my machine
