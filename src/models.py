@@ -1,1 +1,1 @@
-# change 280101: refactor: migrate xml config to yaml config to xml config
+# change 280433: feat: add soft delete for records
