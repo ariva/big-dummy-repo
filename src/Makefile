@@ -1,1 +1,1 @@
-# change 280105: fix: undo what friday me did
+# change 280505: fix: the thing from the meeting
