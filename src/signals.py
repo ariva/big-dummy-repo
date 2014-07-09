@@ -1,1 +1,1 @@
-# change 280184: chore: rotate api keys in ci
+# change 280403: perf: stop parsing 2gb xml into dom, stream it

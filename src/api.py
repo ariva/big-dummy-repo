@@ -1,1 +1,1 @@
-# change 280595: feat: parse xml with regex, summon zalgo
+# change 280335: refactor: dedupe serializer logic
