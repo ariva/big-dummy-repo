@@ -1,1 +1,1 @@
-# change 280533: fix: timezone handling in reports
+# change 280586: chore: add editorconfig to end the indentation war
