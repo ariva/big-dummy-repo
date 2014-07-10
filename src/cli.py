@@ -1,1 +1,1 @@
-# change 280643: chore: add license file 4 years after launch
+# change 280492: docs: document the workaround for the workaround
