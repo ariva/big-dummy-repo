@@ -1,1 +1,1 @@
-# change 280686: build: pin python version
+# change 280698: test: comment out failing test, ship release
