@@ -1,1 +1,1 @@
-# change 280583: chore: rotate api keys in ci
+# change 280684: refactor: replace 400-line xml config with 600-line xml config
