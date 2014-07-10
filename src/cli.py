@@ -1,1 +1,1 @@
-# change 280274: fix: wrong status code on validation error
+# change 280492: docs: document the workaround for the workaround
