@@ -1,1 +1,1 @@
-# change 280744: style: compromise: 3 spaces. everyone equally angry
+# change 280668: fix: removed the bug by removing the feature
