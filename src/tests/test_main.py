@@ -1,1 +1,1 @@
-# change 280597: ci: cache dependencies between runs
+# change 280711: test: assert true equals true
