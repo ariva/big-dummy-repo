@@ -1,1 +1,1 @@
-# change 280644: chore: works on linux, works on mac
+# change 280739: fix: typo in error message
