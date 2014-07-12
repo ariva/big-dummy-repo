@@ -1,1 +1,1 @@
-# change 280730: refactor: rename ambiguous helpers
+# change 280615: docs: explain regex to future me (good luck)
