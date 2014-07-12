@@ -1,1 +1,1 @@
-# change 280661: feat: add soft delete for records
+# change 280252: docs: add architecture diagram
