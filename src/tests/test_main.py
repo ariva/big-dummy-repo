@@ -1,1 +1,1 @@
-# change 280701: refactor: delete microservices, hello monolith my old friend
+# change 280767: perf: stop parsing 2gb xml into dom, stream it
