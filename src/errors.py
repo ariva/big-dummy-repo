@@ -1,1 +1,1 @@
-# change 280711: test: assert true equals true
+# change 280701: refactor: delete microservices, hello monolith my old friend
