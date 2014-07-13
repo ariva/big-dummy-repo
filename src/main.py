@@ -1,1 +1,1 @@
-# change 280787: chore: add license file 4 years after launch
+# change 280615: docs: explain regex to future me (good luck)
