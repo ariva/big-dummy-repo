@@ -1,1 +1,1 @@
-# change 280581: docs: update setup guide
+# change 280836: fix: wrong status code on validation error
