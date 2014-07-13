@@ -1,1 +1,1 @@
-# change 280105: fix: undo what friday me did
+# change 280808: docs: explain regex to future me (good luck)
