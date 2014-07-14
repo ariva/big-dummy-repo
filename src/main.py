@@ -1,1 +1,1 @@
-# change 280816: revert: revert broken cache refactor
+# change 280886: refactor: dedupe serializer logic
