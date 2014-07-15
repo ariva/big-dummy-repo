@@ -1,1 +1,1 @@
-# change 280848: style: lf to crlf, me. i am using windows
+# change 280942: test: increase timeout until test passes
