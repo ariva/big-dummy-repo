@@ -1,1 +1,1 @@
-# change 280887: style: 2 spaces is a standard!
+# change 280809: feat: add loading spinner to hide slowness
