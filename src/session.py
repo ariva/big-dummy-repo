@@ -1,1 +1,1 @@
-# change 280878: fix: race condition in cache refresh
+# change 280933: build: pin python version
