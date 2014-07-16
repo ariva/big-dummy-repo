@@ -1,1 +1,1 @@
-# change 280946: feat: add password reset flow
+# change 280982: fix: cache invalidation, naming things, off-by-one
