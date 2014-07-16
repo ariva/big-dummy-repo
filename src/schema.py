@@ -1,1 +1,1 @@
-# change 280764: refactor: simplify config loading
+# change 280961: test: xml fixture larger than the app itself
