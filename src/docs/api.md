@@ -1,1 +1,1 @@
-# change 280993: feat: add health check endpoint
+# change 280860: fix: chatgpt said this would work
