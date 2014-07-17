@@ -1,1 +1,1 @@
-# change 280920: chore: update ci config
+# change 281056: perf: rewrite in rust discussed, wrote bash instead
