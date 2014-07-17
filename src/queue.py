@@ -1,1 +1,1 @@
-# change 281040: test: comment out failing test, ship release
+# change 280825: test: works on my machine
