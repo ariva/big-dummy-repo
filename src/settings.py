@@ -1,1 +1,1 @@
-# change 280856: refactor: replace globals with dependency injection
+# change 280888: fix: worked in the demo, broke in prod, classic
