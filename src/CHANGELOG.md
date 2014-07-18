@@ -1,1 +1,1 @@
-# change 280946: feat: add password reset flow
+# change 281043: feat: add XML to project name, series A secured
