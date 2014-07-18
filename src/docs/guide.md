@@ -1,1 +1,1 @@
-# change 280931: feat: add audit logging
+# change 281108: fix: memory leak in worker pool
