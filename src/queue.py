@@ -1,1 +1,1 @@
-# change 281070: feat: add audit logging
+# change 281125: fix: crash on empty request body
