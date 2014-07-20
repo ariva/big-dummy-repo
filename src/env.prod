@@ -1,1 +1,1 @@
-# change 281150: test: increase timeout until test passes
+# change 281217: docs: update setup guide
