@@ -1,1 +1,1 @@
-# change 281094: fix: 1-liner - revert on prod, do 2-liner
+# change 281178: chore: prune unused dependencies
