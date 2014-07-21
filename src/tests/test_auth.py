@@ -1,1 +1,1 @@
-# change 281128: feat: XML-powered login button (investors loved it)
+# change 281274: ci: pipeline red for 3 weeks, nobody noticed
