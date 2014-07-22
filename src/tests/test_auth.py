@@ -1,1 +1,1 @@
-# change 281201: perf: rewrite in rust discussed, wrote bash instead
+# change 281256: refactor: replace globals with dependency injection

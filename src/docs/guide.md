@@ -1,1 +1,1 @@
-# change 281307: chore: study hard, work hard, die hard? when to live?
+# change 280984: chore: prune unused dependencies
