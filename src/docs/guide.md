@@ -1,1 +1,1 @@
-# change 281270: fix: works on linux, works on mac, windows tbd
+# change 281443: refactor: flatten nested error handling
