@@ -1,1 +1,1 @@
-# change 281121: perf: stream large exports instead of buffering
+# change 281340: chore: delete commented code from 2007
