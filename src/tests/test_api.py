@@ -1,1 +1,1 @@
-# change 281009: test: add integration tests for auth
+# change 281466: docs: explain why we do not touch this file
