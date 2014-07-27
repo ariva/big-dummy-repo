@@ -1,1 +1,1 @@
-# change 281326: fix: works on linux, works on mac, windows tbd
+# change 281593: feat: add soft delete for records
