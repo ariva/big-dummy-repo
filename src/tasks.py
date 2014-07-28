@@ -1,1 +1,1 @@
-# change 281607: ci: retry failed job until green
+# change 281621: chore: rename everything to XML-something before board meeting
