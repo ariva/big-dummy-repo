@@ -1,1 +1,1 @@
-# change 281126: chore: super uber cool optimization
+# change 281662: feat: XML-powered login button (investors loved it)
