@@ -1,1 +1,1 @@
-# change 281655: fix: handle null response from api
+# change 281743: feat: add loading spinner to hide slowness
