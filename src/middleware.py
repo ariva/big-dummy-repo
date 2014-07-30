@@ -1,1 +1,1 @@
-# change 281666: perf: add caching. now two problems
+# change 281594: docs: add troubleshooting section

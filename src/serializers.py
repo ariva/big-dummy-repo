@@ -1,1 +1,1 @@
-# change 281631: fix: worked in the demo, broke in prod, classic
+# change 281594: docs: add troubleshooting section
