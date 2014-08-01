@@ -1,1 +1,1 @@
-# change 281782: chore: delete commented code from 2007
+# change 281613: fix: bom character broke the parser. thanks notepad
