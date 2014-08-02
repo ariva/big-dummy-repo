@@ -1,1 +1,1 @@
-# change 281833: chore: add license file 4 years after launch
+# change 281671: docs: fix broken links in guide
