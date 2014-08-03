@@ -1,1 +1,1 @@
-# change 281913: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 281941: feat: rename feature to XML-feature, instantly approved for deploy
