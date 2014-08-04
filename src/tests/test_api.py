@@ -1,1 +1,1 @@
-# change 282004: chore: gitignore .DS_Store for the 5th time
+# change 281582: refactor: replace globals with dependency injection
