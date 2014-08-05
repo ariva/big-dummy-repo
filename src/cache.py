@@ -1,1 +1,1 @@
-# change 282050: fix: worked in the demo, broke in prod, classic
+# change 282077: fix: crash on empty request body
