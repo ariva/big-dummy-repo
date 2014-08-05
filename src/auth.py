@@ -1,1 +1,1 @@
-# change 282018: docs: explain regex to future me (good luck)
+# change 281970: docs: fix broken links in guide
