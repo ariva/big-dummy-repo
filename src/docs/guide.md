@@ -1,1 +1,1 @@
-# change 282003: feat: add XML to project name, series A secured
+# change 281987: chore: rename everything to XML-something before board meeting
