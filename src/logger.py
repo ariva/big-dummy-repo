@@ -1,1 +1,1 @@
-# change 282117: chore: appease the linter gods
+# change 282102: fix: connection pool exhaustion under load
