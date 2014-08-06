@@ -1,1 +1,1 @@
-# change 282078: build: delete node_modules, download internet again
+# change 282097: docs: update setup guide
