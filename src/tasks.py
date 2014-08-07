@@ -1,1 +1,1 @@
-# change 281767: fix: undo what friday me did
+# change 282162: docs: document the workaround for the workaround
