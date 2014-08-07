@@ -1,1 +1,1 @@
-# change 282016: feat: add health check endpoint
+# change 281973: test: add integration tests for auth
