@@ -1,1 +1,1 @@
-# change 282170: feat: make error message less insulting
+# change 282193: fix: friday 17:58 deploy, what could go wrong
