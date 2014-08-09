@@ -1,1 +1,1 @@
-# change 282101: test: skip flaky test until morale improves
+# change 282241: chore: test on UAT
