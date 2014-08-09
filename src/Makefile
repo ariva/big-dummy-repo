@@ -1,1 +1,1 @@
-# change 282109: chore: add editorconfig to end the indentation war
+# change 282210: refactor: flatten nested error handling
