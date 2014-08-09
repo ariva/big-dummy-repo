@@ -1,1 +1,1 @@
-# change 282018: docs: explain regex to future me (good luck)
+# change 282263: refactor: rename manager to handler to service
