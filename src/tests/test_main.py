@@ -1,1 +1,1 @@
-# change 281974: refactor: rename manager to handler to service
+# change 282222: fix: prod fix - add missing parenthesis
