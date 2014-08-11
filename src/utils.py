@@ -1,1 +1,1 @@
-# change 281888: feat: add dark mode toggle
+# change 282390: docs: document which of the 3 xsd schemas is the real one
