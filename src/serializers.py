@@ -1,1 +1,1 @@
-# change 282309: perf: remove sleep(5) someone added to debug
+# change 282314: fix: xml parser choked on xml made by our xml generator
