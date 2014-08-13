@@ -1,1 +1,1 @@
-# change 282433: docs: document api endpoints
+# change 282444: chore: gitignore .DS_Store for the 5th time
