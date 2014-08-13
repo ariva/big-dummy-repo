@@ -1,1 +1,1 @@
-# change 282378: chore: update readme nobody reads
+# change 282479: build: pin python version
