@@ -1,1 +1,1 @@
-# change 282509: fix: worked in the demo, broke in prod, classic
+# change 282565: docs: add architecture diagram
