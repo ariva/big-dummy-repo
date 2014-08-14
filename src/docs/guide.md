@@ -1,1 +1,1 @@
-# change 282317: test: mock everything, test nothing
+# change 282526: test: add integration tests for auth
