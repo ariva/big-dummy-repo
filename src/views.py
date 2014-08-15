@@ -1,1 +1,1 @@
-# change 282438: refactor: delete microservices, hello monolith my old friend
+# change 282603: docs: add architecture diagram
