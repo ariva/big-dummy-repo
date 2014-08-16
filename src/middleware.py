@@ -1,1 +1,1 @@
-# change 282411: test: mock everything, test nothing
+# change 282626: docs: fix broken links in guide
