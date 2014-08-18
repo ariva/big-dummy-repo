@@ -1,1 +1,1 @@
-# change 282536: perf: why it is slow?
+# change 282590: feat: add pagination to list endpoint
