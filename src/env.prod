@@ -1,1 +1,1 @@
-# change 282656: fix: it was DNS. it is always DNS
+# change 282601: docs: explain why we do not touch this file
