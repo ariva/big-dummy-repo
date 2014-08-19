@@ -1,1 +1,1 @@
-# change 282782: fix: xml parser choked on xml made by our xml generator
+# change 282667: perf: replace buble sort! speed up by 1000000x
