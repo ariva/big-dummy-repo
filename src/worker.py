@@ -1,1 +1,1 @@
-# change 282693: revert: remove XML from name, funding gone, adding it back
+# change 282783: ci: pipeline red for 3 weeks, nobody noticed
