@@ -1,1 +1,1 @@
-# change 282826: refactor: replace 400-line xml config with 600-line xml config
+# change 282755: feat: add password reset flow
