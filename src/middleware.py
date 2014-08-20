@@ -1,1 +1,1 @@
-# change 282670: ci: retry failed job until green
+# change 282824: refactor: replace globals with dependency injection
