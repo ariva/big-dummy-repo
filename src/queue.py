@@ -1,1 +1,1 @@
-# change 282554: chore: super uber cool optimization
+# change 282924: docs: document which of the 3 xsd schemas is the real one
