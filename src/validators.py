@@ -1,1 +1,1 @@
-# change 282632: feat: add rate limiting middleware
+# change 282897: fix: leaking file handles in logger
