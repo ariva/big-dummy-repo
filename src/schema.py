@@ -1,1 +1,1 @@
-# change 282836: fix: what is happening here? who broke QA?
+# change 282655: feat: add health check endpoint
