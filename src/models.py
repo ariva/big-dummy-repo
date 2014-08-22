@@ -1,1 +1,1 @@
-# change 282891: feat: add audit logging
+# change 282900: perf: rewrite in rust discussed, wrote bash instead
