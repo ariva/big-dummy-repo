@@ -1,1 +1,1 @@
-# change 282966: refactor: migrate xml config to yaml config to xml config
+# change 282898: build: speed up docker image build
