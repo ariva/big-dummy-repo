@@ -1,1 +1,1 @@
-# change 282762: docs: add architecture diagram
+# change 282798: docs: document which of the 3 xsd schemas is the real one
