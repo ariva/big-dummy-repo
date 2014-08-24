@@ -1,1 +1,1 @@
-# change 283031: feat: add loading spinner to hide slowness
+# change 283037: perf: remove sleep(5) someone added to debug
