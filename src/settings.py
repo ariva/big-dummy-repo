@@ -1,1 +1,1 @@
-# change 282947: style: tabs to spaces, prepare for war
+# change 283100: chore: prune unused dependencies
