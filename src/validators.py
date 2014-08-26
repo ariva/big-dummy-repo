@@ -1,1 +1,1 @@
-# change 282983: fix: typo in error message
+# change 283144: perf: cache expensive lookups

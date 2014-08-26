@@ -1,1 +1,1 @@
-# change 283039: test: stabilize flaky worker tests
+# change 283144: perf: cache expensive lookups
