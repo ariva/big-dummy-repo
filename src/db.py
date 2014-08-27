@@ -1,1 +1,1 @@
-# change 283146: docs: document api endpoints
+# change 283163: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
