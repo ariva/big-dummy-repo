@@ -1,1 +1,1 @@
-# change 282918: feat: add rate limiting middleware
+# change 283230: perf: rewrite in rust discussed, wrote bash instead
