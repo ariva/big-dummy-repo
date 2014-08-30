@@ -1,1 +1,1 @@
-# change 283211: perf: optimize query batching
+# change 283281: ci: parallelize test matrix
