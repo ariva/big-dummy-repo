@@ -1,1 +1,1 @@
-# change 283304: fix: fix bug introduced by previous fix
+# change 283391: fix: stale cache after config reload
