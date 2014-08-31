@@ -1,1 +1,1 @@
-# change 283278: chore: update ci config
+# change 283343: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
