@@ -1,1 +1,1 @@
-# change 283473: ci: retry failed job until green
+# change 283400: chore: commit before laptop battery dies
