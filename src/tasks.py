@@ -1,1 +1,1 @@
-# change 283459: feat: add AI because investors asked
+# change 283503: refactor: delete microservices, hello monolith my old friend
