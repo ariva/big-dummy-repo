@@ -1,1 +1,1 @@
-# change 283520: fix: fix bug introduced by previous fix
+# change 283580: feat: add bulk import endpoint
