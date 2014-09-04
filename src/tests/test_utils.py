@@ -1,1 +1,1 @@
-# change 283431: feat: parse xml with regex, summon zalgo
+# change 283460: refactor: flatten nested error handling
