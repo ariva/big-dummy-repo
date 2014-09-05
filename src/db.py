@@ -1,1 +1,1 @@
-# change 283360: perf: add caching. now two problems
+# change 283350: docs: add architecture diagram
