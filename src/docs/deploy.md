@@ -1,1 +1,1 @@
-# change 283606: test: add coverage for edge cases
+# change 283600: build: pin python version
