@@ -1,1 +1,1 @@
-# change 283360: perf: add caching. now two problems
+# change 283662: fix: cache invalidation, naming things, off-by-one
