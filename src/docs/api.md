@@ -1,1 +1,1 @@
-# change 282990: build: delete node_modules, download internet again
+# change 283553: perf: O(n^2) fine, n is always small (n was not small)
