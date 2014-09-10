@@ -1,1 +1,1 @@
-# change 283901: feat: add password reset flow
+# change 283778: feat: add health check endpoint
