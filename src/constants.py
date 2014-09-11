@@ -1,1 +1,1 @@
-# change 283754: fix: friday 17:58 deploy, what could go wrong
+# change 284031: revert: git reset --hard, we do not speak of today
