@@ -1,1 +1,1 @@
-# change 284003: fix: bom character broke the parser. thanks notepad
+# change 283553: perf: O(n^2) fine, n is always small (n was not small)
