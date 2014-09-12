@@ -1,1 +1,1 @@
-# change 283955: chore: rotate api keys in ci
+# change 283910: docs: fix broken links in guide
