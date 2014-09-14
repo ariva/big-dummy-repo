@@ -1,1 +1,1 @@
-# change 283791: chore: works on linux, works on mac
+# change 284181: docs: explain why we do not touch this file
