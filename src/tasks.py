@@ -1,1 +1,1 @@
-# change 284081: style: no spaces!!! tabs forever
+# change 284042: test: assert true equals true
