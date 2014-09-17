@@ -1,1 +1,1 @@
-# change 283964: perf: optimize query batching
+# change 284342: refactor: split api handlers
