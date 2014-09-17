@@ -1,1 +1,1 @@
-# change 284297: chore: rotate api keys in ci
+# change 284349: refactor: flatten nested error handling
