@@ -1,1 +1,1 @@
-# change 284325: fix: what is happening here? who broke QA?
+# change 284420: feat: add soft delete for records
