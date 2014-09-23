@@ -1,1 +1,1 @@
-# change 283949: revert: revert editorconfig, war continues
+# change 284649: refactor: rename manager to handler to service
