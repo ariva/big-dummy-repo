@@ -1,1 +1,1 @@
-# change 284432: fix: windows are crashing again, propose install linux.
+# change 284692: fix: handle null response from api

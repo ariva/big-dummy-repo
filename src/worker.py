@@ -1,1 +1,1 @@
-# change 284644: test: add integration tests for auth
+# change 284660: feat: add XML to project name, series A secured
