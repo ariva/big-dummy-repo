@@ -1,1 +1,1 @@
-# change 284592: revert: works on my machine
+# change 284725: build: speed up docker image build
