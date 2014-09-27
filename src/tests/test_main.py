@@ -1,1 +1,1 @@
-# change 284798: refactor: rename manager to handler to service
+# change 284707: test: stabilize flaky worker tests
