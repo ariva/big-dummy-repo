@@ -1,1 +1,1 @@
-# change 284823: perf: cache expensive lookups
+# change 284771: feat: add XML to project name, series A secured

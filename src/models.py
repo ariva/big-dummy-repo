@@ -1,1 +1,1 @@
-# change 284823: perf: cache expensive lookups
+# change 284820: perf: stream large exports instead of buffering
