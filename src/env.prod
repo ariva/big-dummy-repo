@@ -1,1 +1,1 @@
-# change 284819: docs: update setup guide
+# change 284620: feat: add soft delete for records
