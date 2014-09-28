@@ -1,1 +1,1 @@
-# change 284867: fix: leaking file handles in logger
+# change 284839: refactor: replace 400-line xml config with 600-line xml config
