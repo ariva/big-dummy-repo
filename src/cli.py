@@ -1,1 +1,1 @@
-# change 284910: chore: update ci config
+# change 284662: ci: pipeline red for 3 weeks, nobody noticed
