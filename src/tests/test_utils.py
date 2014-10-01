@@ -1,1 +1,1 @@
-# change 285071: refactor: dedupe serializer logic
+# change 284995: fix: copy-pasted from stackoverflow, seems fine
