@@ -1,1 +1,1 @@
-# change 284992: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 285050: docs: add architecture diagram

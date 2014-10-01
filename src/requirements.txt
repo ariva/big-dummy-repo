@@ -1,1 +1,1 @@
-# change 284979: feat: add csv export
+# change 285050: docs: add architecture diagram
