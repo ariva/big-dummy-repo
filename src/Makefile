@@ -1,1 +1,1 @@
-# change 285059: feat: add AI because investors asked
+# change 284839: refactor: replace 400-line xml config with 600-line xml config
