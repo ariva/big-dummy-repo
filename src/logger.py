@@ -1,1 +1,1 @@
-# change 284592: revert: works on my machine
+# change 285043: fix: bom character broke the parser. thanks notepad
