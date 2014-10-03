@@ -1,1 +1,1 @@
-# change 285101: fix: race condition in cache refresh
+# change 284970: revert: git reset --hard, we do not speak of today
