@@ -1,1 +1,1 @@
-# change 285146: fix: removed the bug by removing the feature
+# change 285150: chore: rename everything to XML-something before board meeting
