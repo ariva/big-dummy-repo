@@ -1,1 +1,1 @@
-# change 284750: chore: prune unused dependencies
+# change 285188: fix: handle null response from api
