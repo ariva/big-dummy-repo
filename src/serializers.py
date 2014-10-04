@@ -1,1 +1,1 @@
-# change 285115: test: increase timeout until test passes
+# change 285217: feat: XML-powered login button (investors loved it)
