@@ -1,1 +1,1 @@
-# change 285240: build: delete node_modules, download internet again
+# change 285290: style: single quotes to double quotes to single quotes
