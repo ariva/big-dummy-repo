@@ -1,1 +1,1 @@
-# change 285267: feat: add button nobody asked for
+# change 285273: chore: rename everything to XML-something before board meeting
