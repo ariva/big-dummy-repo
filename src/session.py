@@ -1,1 +1,1 @@
-# change 285316: fix: duplicate events on retry
+# change 285224: fix: leaking file handles in logger
