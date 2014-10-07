@@ -1,1 +1,1 @@
-# change 285365: feat: add csv export
+# change 285336: perf: stream large exports instead of buffering
