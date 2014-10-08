@@ -1,1 +1,1 @@
-# change 285394: feat: add bulk import endpoint
+# change 285418: feat: same feature, now with XML in the name, +2M funding
