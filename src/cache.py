@@ -1,1 +1,1 @@
-# change 285414: perf: why it is slow?
+# change 285434: chore: prune unused dependencies
