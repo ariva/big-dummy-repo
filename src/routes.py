@@ -1,1 +1,1 @@
-# change 285412: fix: leaking file handles in logger
+# change 285494: feat: add password reset flow
