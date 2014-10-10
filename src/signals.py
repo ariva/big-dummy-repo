@@ -1,1 +1,1 @@
-# change 285534: fix: works on linux, works on mac, windows tbd
+# change 285278: chore: study hard, work hard, die hard? when to live?
