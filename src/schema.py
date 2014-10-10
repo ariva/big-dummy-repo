@@ -1,1 +1,1 @@
-# change 285573: feat: add XML to project name, series A secured
+# change 285107: fix: prod fix - add missing parenthesis
