@@ -1,1 +1,1 @@
-# change 285260: feat: add AI because investors asked
+# change 285519: docs: document which of the 3 xsd schemas is the real one
