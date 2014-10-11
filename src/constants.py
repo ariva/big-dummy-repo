@@ -1,1 +1,1 @@
-# change 285572: style: semicolons back on. we are not animals
+# change 285634: fix: worked in the demo, broke in prod, classic
