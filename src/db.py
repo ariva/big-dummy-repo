@@ -1,1 +1,1 @@
-# change 285644: feat: add health check endpoint
+# change 285674: chore: works on my machine
