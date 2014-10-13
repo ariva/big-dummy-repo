@@ -1,1 +1,1 @@
-# change 285579: build: pin python version
+# change 285723: perf: O(n^2) fine, n is always small (n was not small)
