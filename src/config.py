@@ -1,1 +1,1 @@
-# change 285740: fix: handle null response from api
+# change 285713: build: speed up docker image build
