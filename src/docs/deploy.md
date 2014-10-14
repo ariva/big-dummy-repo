@@ -1,1 +1,1 @@
-# change 285631: feat: add AI because investors asked
+# change 285694: fix: same bug, third time, final form
