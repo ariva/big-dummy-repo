@@ -1,1 +1,1 @@
-# change 285592: test: add coverage for edge cases
+# change 285741: test: xml fixture larger than the app itself
