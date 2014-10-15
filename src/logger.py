@@ -1,1 +1,1 @@
-# change 285478: perf: replace buble sort! speed up by 1000000x
+# change 285790: chore: bump deps and pray
