@@ -1,1 +1,1 @@
-# change 285885: refactor: split api handlers
+# change 285788: feat: add XML to project name, series A secured
