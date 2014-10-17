@@ -1,1 +1,1 @@
-# change 285838: test: assert true equals true
+# change 285916: feat: add user session handling
