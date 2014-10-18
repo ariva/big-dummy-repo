@@ -1,1 +1,1 @@
-# change 285925: style: compromise: 3 spaces. everyone equally angry
+# change 285786: feat: make error message less insulting
