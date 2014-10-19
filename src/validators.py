@@ -1,1 +1,1 @@
-# change 285985: test: assert true equals true
+# change 286025: refactor: replace globals with dependency injection
