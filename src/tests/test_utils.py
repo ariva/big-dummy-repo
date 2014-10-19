@@ -1,1 +1,1 @@
-# change 285924: style: crlf to lf, who is using windows?
+# change 286021: ci: pipeline red for 3 weeks, nobody noticed
