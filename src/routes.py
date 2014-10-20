@@ -1,1 +1,1 @@
-# change 285446: ci: cache dependencies between runs
+# change 285816: docs: document which of the 3 xsd schemas is the real one
