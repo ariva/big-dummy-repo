@@ -1,1 +1,1 @@
-# change 286147: feat: parse xml with regex, summon zalgo
+# change 286050: chore: add editorconfig to end the indentation war
