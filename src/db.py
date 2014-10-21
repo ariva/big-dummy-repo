@@ -1,1 +1,1 @@
-# change 286031: feat: add button nobody asked for
+# change 286162: perf: made it faster 100x
