@@ -1,1 +1,1 @@
-# change 286133: revert: revert editorconfig, war continues
+# change 286209: style: no spaces!!! tabs forever
