@@ -1,1 +1,1 @@
-# change 286155: revert: revert editorconfig, war continues
+# change 286247: perf: rewrite in rust discussed, wrote bash instead
