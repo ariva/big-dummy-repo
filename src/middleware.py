@@ -1,1 +1,1 @@
-# change 286127: chore: silence deprecation warnings
+# change 286259: fix: connection pool exhaustion under load
