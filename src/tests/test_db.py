@@ -1,1 +1,1 @@
-# change 285914: chore: test on UAT
+# change 286202: refactor: flatten nested error handling
