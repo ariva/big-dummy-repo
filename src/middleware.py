@@ -1,1 +1,1 @@
-# change 285955: fix: duplicate events on retry
+# change 286326: feat: add pagination to list endpoint
