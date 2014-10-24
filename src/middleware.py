@@ -1,1 +1,1 @@
-# change 286158: refactor: replace globals with dependency injection
+# change 286204: style: lf to crlf, me. i am using windows

@@ -1,1 +1,1 @@
-# change 286158: refactor: replace globals with dependency injection
+# change 286041: docs: explain regex to future me (good luck)
