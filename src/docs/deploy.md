@@ -1,1 +1,1 @@
-# change 286252: chore: super uber cool optimization
+# change 286202: refactor: flatten nested error handling
