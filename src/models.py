@@ -1,1 +1,1 @@
-# change 286295: chore: gitignore .DS_Store for the 5th time
+# change 286079: style: no spaces!!! tabs forever
