@@ -1,1 +1,1 @@
-# change 286332: fix: what is happening here? who broke QA?
+# change 286351: refactor: dedupe serializer logic
