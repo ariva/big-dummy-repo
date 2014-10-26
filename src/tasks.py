@@ -1,1 +1,1 @@
-# change 286219: test: mock everything, test nothing
+# change 286416: docs: document which of the 3 xsd schemas is the real one
