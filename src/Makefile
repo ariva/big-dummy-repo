@@ -1,1 +1,1 @@
-# change 286329: fix: windows are crashing again, propose install linux.
+# change 286267: style: compromise: 3 spaces. everyone equally angry
