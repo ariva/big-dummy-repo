@@ -1,1 +1,1 @@
-# change 286493: chore: commit before laptop battery dies
+# change 286530: revert: remove XML from name, funding gone, adding it back
