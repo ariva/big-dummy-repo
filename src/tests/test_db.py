@@ -1,1 +1,1 @@
-# change 286390: feat: add webhook support
+# change 286491: refactor: split api handlers
