@@ -1,1 +1,1 @@
-# change 286390: feat: add webhook support
+# change 286436: feat: add bulk import endpoint
