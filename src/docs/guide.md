@@ -1,1 +1,1 @@
-# change 286474: style: 2 spaces is a standard!
+# change 286683: perf: cache expensive lookups
