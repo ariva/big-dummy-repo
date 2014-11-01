@@ -1,1 +1,1 @@
-# change 286546: feat: add csv export
+# change 286761: refactor: migrate xml config to yaml config to xml config
