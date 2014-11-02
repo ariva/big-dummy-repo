@@ -1,1 +1,1 @@
-# change 286760: fix: race condition in cache refresh
+# change 286790: chore: test on UAT
