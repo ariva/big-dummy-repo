@@ -1,1 +1,1 @@
-# change 286331: chore: convert soap to rest, only took 4 years
+# change 286785: test: xml fixture larger than the app itself
