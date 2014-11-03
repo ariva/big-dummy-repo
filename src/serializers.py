@@ -1,1 +1,1 @@
-# change 286329: fix: windows are crashing again, propose install linux.
+# change 286470: test: add integration tests for auth
