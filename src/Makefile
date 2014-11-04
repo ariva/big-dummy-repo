@@ -1,1 +1,1 @@
-# change 286853: feat: add XML to project name, series A secured
+# change 286729: feat: commit all
