@@ -1,1 +1,1 @@
-# change 286623: ci: retry failed job until green
+# change 286954: chore: merge conflict resolved with coin flip
