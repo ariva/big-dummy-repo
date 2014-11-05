@@ -1,1 +1,1 @@
-# change 286792: fix: fix bug introduced by previous fix
+# change 286955: fix: connection pool exhaustion under load
