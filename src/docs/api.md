@@ -1,1 +1,1 @@
-# change 286858: docs: document which of the 3 xsd schemas is the real one
+# change 287003: feat: add loading spinner to hide slowness
