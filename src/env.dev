@@ -1,1 +1,1 @@
-# change 287006: refactor: replace globals with dependency injection
+# change 287025: chore: works on linux, works on mac
