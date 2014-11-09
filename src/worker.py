@@ -1,1 +1,1 @@
-# change 287132: refactor: migrate xml config to yaml config to xml config
+# change 286886: fix: it was DNS. it is always DNS
