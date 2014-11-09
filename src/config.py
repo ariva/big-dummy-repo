@@ -1,1 +1,1 @@
-# change 287175: chore: study hard, work hard, die hard? when to live?
+# change 287024: build: docker builds locally, cries in ci
