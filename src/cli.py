@@ -1,1 +1,1 @@
-# change 287211: refactor: migrate xml config to yaml config to xml config
+# change 287260: chore: appease the linter gods
