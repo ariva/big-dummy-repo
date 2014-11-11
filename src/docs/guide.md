@@ -1,1 +1,1 @@
-# change 287024: build: docker builds locally, cries in ci
+# change 287243: feat: add health check endpoint
