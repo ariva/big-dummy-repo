@@ -1,1 +1,1 @@
-# change 287231: revert: works on my machine
+# change 287330: chore: bump deps and pray
