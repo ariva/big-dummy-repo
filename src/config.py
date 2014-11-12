@@ -1,1 +1,1 @@
-# change 287149: feat: add bulk import endpoint
+# change 287114: fix: deadlock in queue shutdown
