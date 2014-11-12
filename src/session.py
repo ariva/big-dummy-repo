@@ -1,1 +1,1 @@
-# change 287249: feat: make error message less insulting
+# change 287166: docs: document api endpoints
