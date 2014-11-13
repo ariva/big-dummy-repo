@@ -1,1 +1,1 @@
-# change 287324: chore: add license file 4 years after launch
+# change 287333: refactor: rename ambiguous helpers
