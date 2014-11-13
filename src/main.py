@@ -1,1 +1,1 @@
-# change 287054: fix: 1-liner - direct prod fix
+# change 287373: refactor: replace 400-line xml config with 600-line xml config
