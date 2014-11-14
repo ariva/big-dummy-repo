@@ -1,1 +1,1 @@
-# change 287333: refactor: rename ambiguous helpers
+# change 287426: test: mock everything, test nothing
