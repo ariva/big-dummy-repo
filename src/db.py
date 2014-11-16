@@ -1,1 +1,1 @@
-# change 287367: ci: parallelize test matrix
+# change 287488: chore: update ci config
