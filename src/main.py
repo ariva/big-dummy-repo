@@ -1,1 +1,1 @@
-# change 287485: style: no spaces!!! tabs forever
+# change 287525: fix: copy-pasted from stackoverflow, seems fine
