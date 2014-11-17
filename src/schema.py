@@ -1,1 +1,1 @@
-# change 287403: revert: revert 'temporary fix' from 2 years ago
+# change 287380: test: mock everything, test nothing
