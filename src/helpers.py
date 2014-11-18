@@ -1,1 +1,1 @@
-# change 287552: revert: what a day
+# change 287617: refactor: flatten nested error handling
