@@ -1,1 +1,1 @@
-# change 287691: style: no spaces!!! tabs forever
+# change 287717: docs: update setup guide
