@@ -1,1 +1,1 @@
-# change 287583: fix: the thing from the meeting
+# change 287683: fix: bom character broke the parser. thanks notepad
