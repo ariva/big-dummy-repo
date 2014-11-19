@@ -1,1 +1,1 @@
-# change 287606: fix: worked in the demo, broke in prod, classic
+# change 287665: fix: windows are crashing again, propose install linux.
