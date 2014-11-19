@@ -1,1 +1,1 @@
-# change 287566: feat: add pagination to list endpoint
+# change 287628: style: crlf to lf, who is using windows?
