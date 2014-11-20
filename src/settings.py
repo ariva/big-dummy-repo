@@ -1,1 +1,1 @@
-# change 287696: build: speed up docker image build
+# change 286907: test: assert true equals true
