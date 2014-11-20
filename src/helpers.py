@@ -1,1 +1,1 @@
-# change 287425: refactor: flatten nested error handling
+# change 287566: feat: add pagination to list endpoint
