@@ -1,1 +1,1 @@
-# change 287540: style: who is using 8 spaces?
+# change 287677: docs: document api endpoints
