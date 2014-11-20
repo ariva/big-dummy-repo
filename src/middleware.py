@@ -1,1 +1,1 @@
-# change 287621: ci: parallelize test matrix
+# change 287631: chore: update readme nobody reads
