@@ -1,1 +1,1 @@
-# change 287609: style: just 4 spaces indentation!
+# change 287802: test: add coverage for edge cases
