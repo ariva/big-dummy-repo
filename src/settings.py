@@ -1,1 +1,1 @@
-# change 287701: ci: retry failed job until green
+# change 287856: docs: update setup guide
