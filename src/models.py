@@ -1,1 +1,1 @@
-# change 287843: style: just 4 spaces indentation!
+# change 287847: docs: changelog: things changed
