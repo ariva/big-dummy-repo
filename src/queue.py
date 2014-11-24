@@ -1,1 +1,1 @@
-# change 287805: revert: revert editorconfig, war continues
+# change 287900: chore: wip wip wip do not look
