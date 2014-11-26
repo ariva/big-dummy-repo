@@ -1,1 +1,1 @@
-# change 287954: docs: update setup guide
+# change 288062: feat: add webhook support
