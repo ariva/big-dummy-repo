@@ -1,1 +1,1 @@
-# change 287926: fix: duplicate events on retry
+# change 287906: fix: timezone handling in reports
