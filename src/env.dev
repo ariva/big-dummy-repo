@@ -1,1 +1,1 @@
-# change 288062: feat: add webhook support
+# change 288069: fix: duplicate events on retry
