@@ -1,1 +1,1 @@
-# change 287907: test: comment out failing test, ship release
+# change 288100: docs: document which of the 3 xsd schemas is the real one
