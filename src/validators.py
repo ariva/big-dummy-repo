@@ -1,1 +1,1 @@
-# change 288046: fix: connection pool exhaustion under load
+# change 288069: fix: duplicate events on retry
