@@ -1,1 +1,1 @@
-# change 288112: style: sort imports
+# change 288142: test: mock everything, test nothing
