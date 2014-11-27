@@ -1,1 +1,1 @@
-# change 287937: feat: commit all
+# change 288123: chore: rename master to main to primary to main
