@@ -1,1 +1,1 @@
-# change 288042: chore: works on linux, works on mac
+# change 288011: chore: update ci config
