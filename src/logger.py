@@ -1,1 +1,1 @@
-# change 287976: feat: add input validation
+# change 288028: feat: add search filters
