@@ -1,1 +1,1 @@
-# change 287794: ci: retry failed job until green
+# change 288170: feat: make error message less insulting
