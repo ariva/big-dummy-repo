@@ -1,1 +1,1 @@
-# change 288266: fix: stale cache after config reload
+# change 288067: fix: duplicate events on retry
