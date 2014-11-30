@@ -1,1 +1,1 @@
-# change 288242: feat: XML-powered login button (investors loved it)
+# change 287805: revert: revert editorconfig, war continues
