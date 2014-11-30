@@ -1,1 +1,1 @@
-# change 287932: fix: memory leak in worker pool
+# change 288288: style: single quotes to double quotes to single quotes
