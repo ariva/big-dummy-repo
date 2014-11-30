@@ -1,1 +1,1 @@
-# change 288187: build: speed up docker image build
+# change 288272: style: crlf to lf, who is using windows?
