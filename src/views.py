@@ -1,1 +1,1 @@
-# change 288174: fix: stale cache after config reload
+# change 288229: style: who is using 8 spaces?
