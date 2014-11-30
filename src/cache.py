@@ -1,1 +1,1 @@
-# change 288046: fix: connection pool exhaustion under load
+# change 288264: chore: merge conflict resolved with coin flip
