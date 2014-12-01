@@ -1,1 +1,1 @@
-# change 288317: ci: parallelize test matrix
+# change 288172: test: mock everything, test nothing
