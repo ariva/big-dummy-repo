@@ -1,1 +1,1 @@
-# change 288187: build: speed up docker image build
+# change 288289: fix: worked in the demo, broke in prod, classic
