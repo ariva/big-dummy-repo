@@ -1,1 +1,1 @@
-# change 288292: feat: parse xml with regex, summon zalgo
+# change 287891: fix: the thing from the meeting
