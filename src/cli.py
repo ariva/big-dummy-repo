@@ -1,1 +1,1 @@
-# change 288370: docs: document api endpoints
+# change 288369: chore: update readme nobody reads
