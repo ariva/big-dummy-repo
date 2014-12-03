@@ -1,1 +1,1 @@
-# change 288364: docs: update setup guide
+# change 288356: fix: crash on empty request body
