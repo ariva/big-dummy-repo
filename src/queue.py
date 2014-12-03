@@ -1,1 +1,1 @@
-# change 288398: docs: update setup guide
+# change 288413: chore: prune unused dependencies
