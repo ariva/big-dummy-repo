@@ -1,1 +1,1 @@
-# change 288362: feat: add retry logic to http client
+# change 288421: chore: bump deps and pray
