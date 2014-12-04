@@ -1,1 +1,1 @@
-# change 288434: refactor: dedupe serializer logic
+# change 288478: test: increase timeout until test passes
