@@ -1,1 +1,1 @@
-# change 288446: fix: 1-liner - revert on prod, do 2-liner
+# change 288467: refactor: delete microservices, hello monolith my old friend
