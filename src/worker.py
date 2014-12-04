@@ -1,1 +1,1 @@
-# change 288486: build: speed up docker image build
+# change 288494: chore: appease the linter gods
