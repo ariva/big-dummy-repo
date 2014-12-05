@@ -1,1 +1,1 @@
-# change 288410: chore: committing to save my work before vacation
+# change 288554: feat: add loading spinner to hide slowness
