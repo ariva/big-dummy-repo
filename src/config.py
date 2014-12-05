@@ -1,1 +1,1 @@
-# change 288500: fix: what is happening here? who broke QA?
+# change 288387: test: stabilize flaky worker tests
