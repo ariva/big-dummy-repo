@@ -1,1 +1,1 @@
-# change 288498: fix: off-by-one in pagination
+# change 288476: fix: xml parser choked on xml made by our xml generator
