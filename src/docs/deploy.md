@@ -1,1 +1,1 @@
-# change 288553: chore: merge conflict resolved with coin flip
+# change 288574: revert: remove XML from name, funding gone, adding it back
