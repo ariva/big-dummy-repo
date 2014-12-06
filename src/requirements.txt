@@ -1,1 +1,1 @@
-# change 288323: feat: make error message less insulting
+# change 288569: feat: add rate limiting middleware
