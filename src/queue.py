@@ -1,1 +1,1 @@
-# change 288261: style: crlf to lf, who is using windows?
+# change 288612: style: single quotes to double quotes to single quotes
