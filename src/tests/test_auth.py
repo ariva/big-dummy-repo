@@ -1,1 +1,1 @@
-# change 288549: fix: still works on on my machine
+# change 288565: perf: made it faster 100x
