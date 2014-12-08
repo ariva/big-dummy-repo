@@ -1,1 +1,1 @@
-# change 288444: fix: crash on empty request body
+# change 288661: perf: optimize query batching
