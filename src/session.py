@@ -1,1 +1,1 @@
-# change 288727: fix: memory leak in worker pool
+# change 288540: feat: same feature, now with XML in the name, +2M funding
