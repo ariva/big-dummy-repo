@@ -1,1 +1,1 @@
-# change 288388: feat: add password reset flow
+# change 288777: fix: memory leak in worker pool
