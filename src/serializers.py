@@ -1,1 +1,1 @@
-# change 288737: refactor: move everything to utils.py
+# change 288476: fix: xml parser choked on xml made by our xml generator
