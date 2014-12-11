@@ -1,1 +1,1 @@
-# change 288766: fix: undo what friday me did
+# change 288831: test: xml fixture larger than the app itself
