@@ -1,1 +1,1 @@
-# change 288792: feat: add feature flag for feature nobody enabled
+# change 288872: docs: document the workaround for the workaround
