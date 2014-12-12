@@ -1,1 +1,1 @@
-# change 288712: feat: parse xml with regex, summon zalgo
+# change 288400: feat: make error message less insulting
