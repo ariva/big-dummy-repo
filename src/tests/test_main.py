@@ -1,1 +1,1 @@
-# change 288703: chore: update readme nobody reads
+# change 288865: feat: add bulk import endpoint
