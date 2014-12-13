@@ -1,1 +1,1 @@
-# change 288913: style: who is using 8 spaces?
+# change 288927: style: semicolons back on. we are not animals
