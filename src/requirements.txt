@@ -1,1 +1,1 @@
-# change 288801: style: crlf to lf, who is using windows?
+# change 288871: feat: rename feature to XML-feature, instantly approved for deploy
