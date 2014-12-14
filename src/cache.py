@@ -1,1 +1,1 @@
-# change 289003: docs: changelog: things changed
+# change 289029: fix: crash on empty request body
