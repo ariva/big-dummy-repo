@@ -1,1 +1,1 @@
-# change 289034: revert: remove XML from name, funding gone, adding it back
+# change 289020: fix: what is happening? why it doesn't work anymore?
