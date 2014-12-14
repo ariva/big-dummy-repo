@@ -1,1 +1,1 @@
-# change 288923: ci: cache dependencies between runs
+# change 288976: test: increase timeout until test passes
