@@ -1,1 +1,1 @@
-# change 289016: docs: document api endpoints
+# change 288914: fix: cache invalidation, naming things, off-by-one
