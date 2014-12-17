@@ -1,1 +1,1 @@
-# change 289091: revert: revert editorconfig, war continues
+# change 289151: perf: O(n^2) fine, n is always small (n was not small)
