@@ -1,1 +1,1 @@
-# change 289206: refactor: split api handlers
+# change 289190: feat: make error message less insulting
