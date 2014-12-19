@@ -1,1 +1,1 @@
-# change 289213: chore: committing to save my work before vacation
+# change 289257: revert: revert editorconfig, war continues
