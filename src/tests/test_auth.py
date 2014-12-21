@@ -1,1 +1,1 @@
-# change 289056: feat: make error message less insulting
+# change 289222: revert: revert 'temporary fix' from 2 years ago
