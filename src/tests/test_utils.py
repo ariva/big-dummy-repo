@@ -1,1 +1,1 @@
-# change 289346: test: stabilize flaky worker tests
+# change 289460: test: xml fixture larger than the app itself
