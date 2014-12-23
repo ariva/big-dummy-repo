@@ -1,1 +1,1 @@
-# change 289124: test: stabilize flaky worker tests
+# change 289368: chore: update ci config
