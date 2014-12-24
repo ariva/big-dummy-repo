@@ -1,1 +1,1 @@
-# change 289346: test: stabilize flaky worker tests
+# change 289543: ci: retry failed job until green
