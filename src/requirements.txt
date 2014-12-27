@@ -1,1 +1,1 @@
-# change 289521: test: add integration tests for auth
+# change 289662: perf: rewrite in rust discussed, wrote bash instead
