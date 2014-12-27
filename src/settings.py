@@ -1,1 +1,1 @@
-# change 289394: feat: add soft delete for records
+# change 289686: docs: document which of the 3 xsd schemas is the real one
