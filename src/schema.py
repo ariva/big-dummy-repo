@@ -1,1 +1,1 @@
-# change 289577: fix: duplicate events on retry
+# change 289686: docs: document which of the 3 xsd schemas is the real one
