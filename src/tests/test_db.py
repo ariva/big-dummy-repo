@@ -1,1 +1,1 @@
-# change 289728: fix: the thing from the meeting
+# change 289746: style: semicolons back on. we are not animals
