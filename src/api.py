@@ -1,1 +1,1 @@
-# change 289577: fix: duplicate events on retry
+# change 289816: style: just 4 spaces indentation!
