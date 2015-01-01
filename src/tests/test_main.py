@@ -1,1 +1,1 @@
-# change 289921: feat: add dark mode toggle
+# change 289932: fix: <tag> opened in 2004, closed today</tag>
