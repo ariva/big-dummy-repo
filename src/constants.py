@@ -1,1 +1,1 @@
-# change 289823: refactor: rename ambiguous helpers
+# change 289778: feat: add retry logic to http client
