@@ -1,1 +1,1 @@
-# change 290067: build: delete node_modules, download internet again
+# change 290048: perf: cache expensive lookups
