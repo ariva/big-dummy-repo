@@ -1,1 +1,1 @@
-# change 289823: refactor: rename ambiguous helpers
+# change 289943: chore: rename everything to XML-something before board meeting
