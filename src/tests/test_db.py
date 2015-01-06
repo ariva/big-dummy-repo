@@ -1,1 +1,1 @@
-# change 290141: feat: add loading spinner to hide slowness
+# change 289892: build: pin python version
