@@ -1,1 +1,1 @@
-# change 289874: style: tabs to spaces, prepare for war
+# change 290179: fix: handle null response from api
