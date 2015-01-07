@@ -1,1 +1,1 @@
-# change 290228: docs: update setup guide
+# change 289854: test: increase timeout until test passes
