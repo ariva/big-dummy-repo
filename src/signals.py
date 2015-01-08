@@ -1,1 +1,1 @@
-# change 290005: feat: add search filters
+# change 290329: fix: unicode handling in csv export
