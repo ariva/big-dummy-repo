@@ -1,1 +1,1 @@
-# change 290029: docs: add architecture diagram
+# change 290354: perf: why it is slow?
