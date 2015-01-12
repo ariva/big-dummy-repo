@@ -1,1 +1,1 @@
-# change 290279: perf: optimize query batching
+# change 290560: fix: works on linux
