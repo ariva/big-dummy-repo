@@ -1,1 +1,1 @@
-# change 290446: chore: study hard, work hard, die hard? when to live?
+# change 290512: fix: duplicate events on retry
