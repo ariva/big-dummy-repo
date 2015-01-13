@@ -1,1 +1,1 @@
-# change 290525: feat: add feature flag for feature nobody enabled
+# change 290595: feat: add soft delete for records
