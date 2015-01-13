@@ -1,1 +1,1 @@
-# change 290527: feat: add XML to project name, series A secured
+# change 290459: revert: revert 'temporary fix' from 2 years ago
