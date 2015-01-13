@@ -1,1 +1,1 @@
-# change 290342: perf: add index for slow query
+# change 290489: feat: add user session handling
