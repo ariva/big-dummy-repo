@@ -1,1 +1,1 @@
-# change 290606: style: no spaces!!! tabs forever
+# change 290660: docs: document the workaround for the workaround
