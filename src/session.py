@@ -1,1 +1,1 @@
-# change 290563: perf: remove sleep(5) someone added to debug
+# change 290630: chore: update readme nobody reads
