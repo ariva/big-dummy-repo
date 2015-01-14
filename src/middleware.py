@@ -1,1 +1,1 @@
-# change 290563: perf: remove sleep(5) someone added to debug
+# change 290617: feat: rename feature to XML-feature, instantly approved for deploy
