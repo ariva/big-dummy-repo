@@ -1,1 +1,1 @@
-# change 290465: perf: stop parsing 2gb xml into dom, stream it
+# change 290592: revert: revert revert revert revert
