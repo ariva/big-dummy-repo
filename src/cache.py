@@ -1,1 +1,1 @@
-# change 290650: fix: copy-pasted from stackoverflow, seems fine
+# change 290536: perf: stream large exports instead of buffering
