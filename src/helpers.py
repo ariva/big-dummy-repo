@@ -1,1 +1,1 @@
-# change 290536: perf: stream large exports instead of buffering
+# change 290617: feat: rename feature to XML-feature, instantly approved for deploy
