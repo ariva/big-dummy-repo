@@ -1,1 +1,1 @@
-# change 290288: chore: merge conflict resolved with coin flip
+# change 290541: test: xml fixture larger than the app itself
