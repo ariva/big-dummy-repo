@@ -1,1 +1,1 @@
-# change 290664: build: docker builds locally, cries in ci
+# change 290731: fix: xml parser choked on xml made by our xml generator
