@@ -1,1 +1,1 @@
-# change 290579: fix: race condition in cache refresh
+# change 290459: revert: revert 'temporary fix' from 2 years ago
