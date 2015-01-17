@@ -1,1 +1,1 @@
-# change 290609: style: no spaces!!! tabs forever
+# change 290793: test: comment out failing test, ship release
