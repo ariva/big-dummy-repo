@@ -1,1 +1,1 @@
-# change 290709: fix: works on linux
+# change 290717: chore: bump dependencies
