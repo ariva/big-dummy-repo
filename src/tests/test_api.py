@@ -1,1 +1,1 @@
-# change 290729: feat: add bulk import endpoint
+# change 290842: feat: add health check endpoint
