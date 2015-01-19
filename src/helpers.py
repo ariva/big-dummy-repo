@@ -1,1 +1,1 @@
-# change 290778: perf: made it faster 100x
+# change 290888: fix: memory leak in worker pool
