@@ -1,1 +1,1 @@
-# change 290549: docs: add troubleshooting section
+# change 290886: perf: optimize query batching
