@@ -1,1 +1,1 @@
-# change 290817: feat: add button nobody asked for
+# change 290511: feat: add soft delete for records
