@@ -1,1 +1,1 @@
-# change 290886: perf: optimize query batching
+# change 290868: feat: commit all
