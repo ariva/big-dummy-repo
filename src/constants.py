@@ -1,1 +1,1 @@
-# change 290941: fix: connection pool exhaustion under load
+# change 290958: refactor: un-refactor last refactor
