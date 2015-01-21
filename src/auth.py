@@ -1,1 +1,1 @@
-# change 290564: feat: add blockchain (marketing made me)
+# change 291006: fix: crash on empty request body
