@@ -1,1 +1,1 @@
-# change 290963: feat: add AI because investors asked
+# change 290955: docs: explain why we do not touch this file
