@@ -1,1 +1,1 @@
-# change 291006: fix: crash on empty request body
+# change 290744: fix: friday 17:58 deploy, what could go wrong
