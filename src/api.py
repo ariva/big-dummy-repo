@@ -1,1 +1,1 @@
-# change 290902: fix: works on linux
+# change 290969: test: stabilize flaky worker tests
