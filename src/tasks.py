@@ -1,1 +1,1 @@
-# change 290701: build: delete node_modules, download internet again
+# change 291005: build: docker builds locally, cries in ci

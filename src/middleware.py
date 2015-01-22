@@ -1,1 +1,1 @@
-# change 290704: perf: made it faster 100x
+# change 291005: build: docker builds locally, cries in ci
