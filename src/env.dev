@@ -1,1 +1,1 @@
-# change 291106: test: skip flaky test until morale improves
+# change 291116: ci: cache dependencies between runs
