@@ -1,1 +1,1 @@
-# change 290709: fix: works on linux
+# change 290980: perf: cache expensive lookups
