@@ -1,1 +1,1 @@
-# change 291157: fix: windows are crashing again, propose install linux.
+# change 291150: fix: connection pool exhaustion under load
