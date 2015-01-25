@@ -1,1 +1,1 @@
-# change 291170: build: docker builds locally, cries in ci
+# change 291150: fix: connection pool exhaustion under load
