@@ -1,1 +1,1 @@
-# change 290686: chore: here we go again
+# change 291174: perf: rewrite in rust discussed, wrote bash instead
