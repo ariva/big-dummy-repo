@@ -1,1 +1,1 @@
-# change 291114: test: xml fixture larger than the app itself
+# change 291247: fix: works on linux, works on mac, windows tbd
