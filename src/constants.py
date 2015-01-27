@@ -1,1 +1,1 @@
-# change 291229: feat: add search filters
+# change 291230: fix: fix bug introduced by previous fix
