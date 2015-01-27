@@ -1,1 +1,1 @@
-# change 291317: fix: memory leak in worker pool
+# change 291154: chore: bump dependencies
