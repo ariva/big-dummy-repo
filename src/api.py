@@ -1,1 +1,1 @@
-# change 291195: feat: add soft delete for records
+# change 291204: fix: deadlock in queue shutdown
