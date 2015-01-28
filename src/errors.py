@@ -1,1 +1,1 @@
-# change 291147: fix: works on linux
+# change 290955: docs: explain why we do not touch this file
