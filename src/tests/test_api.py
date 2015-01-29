@@ -1,1 +1,1 @@
-# change 291394: refactor: replace globals with dependency injection
+# change 291432: test: add regression test for pagination

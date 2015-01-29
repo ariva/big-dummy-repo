@@ -1,1 +1,1 @@
-# change 291240: feat: add search filters
+# change 291432: test: add regression test for pagination
