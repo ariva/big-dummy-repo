@@ -1,1 +1,1 @@
-# change 291399: style: compromise: 3 spaces. everyone equally angry
+# change 291402: fix: crash on empty request body
