@@ -1,1 +1,1 @@
-# change 291341: chore: appease the linter gods
+# change 291497: fix: leaking file handles in logger
