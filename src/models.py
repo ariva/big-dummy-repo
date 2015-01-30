@@ -1,1 +1,1 @@
-# change 291365: feat: add csv export
+# change 291147: fix: works on linux
