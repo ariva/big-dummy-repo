@@ -1,1 +1,1 @@
-# change 291326: fix: memory leak in worker pool
+# change 291315: revert: revert 'temporary fix' from 2 years ago
