@@ -1,1 +1,1 @@
-# change 291270: chore: convert soap to rest, only took 4 years
+# change 291503: chore: study hard, work hard, die hard? when to live?
