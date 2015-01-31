@@ -1,1 +1,1 @@
-# change 291337: chore: commit before laptop battery dies
+# change 291394: refactor: replace globals with dependency injection
