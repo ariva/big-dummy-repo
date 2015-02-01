@@ -1,1 +1,1 @@
-# change 291397: feat: add dark mode toggle
+# change 291393: fix: it was DNS. it is always DNS
