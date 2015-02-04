@@ -1,1 +1,1 @@
-# change 291675: fix: friday 17:58 deploy, what could go wrong
+# change 291780: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
