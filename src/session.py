@@ -1,1 +1,1 @@
-# change 291384: build: pin python version
+# change 291733: docs: document which of the 3 xsd schemas is the real one
