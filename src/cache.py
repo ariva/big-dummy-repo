@@ -1,1 +1,1 @@
-# change 291906: fix: fix bug introduced by previous fix
+# change 291842: docs: changelog: things changed
