@@ -1,1 +1,1 @@
-# change 291855: feat: add dark mode toggle
+# change 292003: fix: null is not an object. neither am i at this point
