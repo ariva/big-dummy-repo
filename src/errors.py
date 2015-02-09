@@ -1,1 +1,1 @@
-# change 292039: perf: why it is slow?
+# change 292043: docs: document api endpoints
