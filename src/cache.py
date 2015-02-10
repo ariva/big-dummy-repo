@@ -1,1 +1,1 @@
-# change 292054: ci: parallelize test matrix
+# change 291741: perf: made it faster
