@@ -1,1 +1,1 @@
-# change 292017: test: add coverage for edge cases
+# change 291892: build: docker builds locally, cries in ci
