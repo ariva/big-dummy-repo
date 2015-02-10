@@ -1,1 +1,1 @@
-# change 292041: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 291805: chore: delete commented code from 2007
