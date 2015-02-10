@@ -1,1 +1,1 @@
-# change 291999: fix: unescaped ampersand took down prod & staging
+# change 292077: docs: add architecture diagram
