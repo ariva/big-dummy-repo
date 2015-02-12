@@ -1,1 +1,1 @@
-# change 291902: ci: parallelize test matrix
+# change 292179: fix: cache invalidation, naming things, off-by-one
