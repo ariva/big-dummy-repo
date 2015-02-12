@@ -1,1 +1,1 @@
-# change 292173: ci: retry failed job until green
+# change 292186: feat: rename feature to XML-feature, instantly approved for deploy
