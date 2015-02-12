@@ -1,1 +1,1 @@
-# change 292106: fix: stale cache after config reload
+# change 291945: feat: add soft delete for records
