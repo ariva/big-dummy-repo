@@ -1,1 +1,1 @@
-# change 292118: feat: add button nobody asked for
+# change 291546: chore: appease the linter gods
