@@ -1,1 +1,1 @@
-# change 291892: build: docker builds locally, cries in ci
+# change 292109: refactor: move everything to utils.py
