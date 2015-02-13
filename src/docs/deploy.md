@@ -1,1 +1,1 @@
-# change 291735: feat: same feature, now with XML in the name, +2M funding
+# change 291814: refactor: migrate xml config to yaml config to xml config
