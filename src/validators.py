@@ -1,1 +1,1 @@
-# change 292188: fix: leaking file handles in logger
+# change 292250: refactor: simplify config loading
