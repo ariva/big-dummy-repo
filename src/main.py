@@ -1,1 +1,1 @@
-# change 292206: fix: timezone handling in reports
+# change 292312: ci: retry failed job until green
