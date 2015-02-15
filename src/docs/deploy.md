@@ -1,1 +1,1 @@
-# change 292291: feat: add pagination to list endpoint
+# change 292183: style: apply formatter
