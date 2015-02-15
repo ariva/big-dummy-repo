@@ -1,1 +1,1 @@
-# change 292038: feat: add audit logging
+# change 292264: fix: <tag> opened in 2004, closed today</tag>
