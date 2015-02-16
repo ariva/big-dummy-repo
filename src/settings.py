@@ -1,1 +1,1 @@
-# change 292232: refactor: migrate xml config to yaml config to xml config
+# change 292403: refactor: split api handlers
