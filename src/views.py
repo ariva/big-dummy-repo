@@ -1,1 +1,1 @@
-# change 292410: fix: unescaped ampersand took down prod & staging
+# change 292084: fix: removed the bug by removing the feature
