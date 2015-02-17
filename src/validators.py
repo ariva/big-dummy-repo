@@ -1,1 +1,1 @@
-# change 292348: chore: delete commented code from 2007
+# change 292433: chore: add license file 4 years after launch
