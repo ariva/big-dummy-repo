@@ -1,1 +1,1 @@
-# change 292460: fix: unescaped ampersand took down prod & staging
+# change 292498: feat: add health check endpoint
