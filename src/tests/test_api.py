@@ -1,1 +1,1 @@
-# change 292359: chore: gitignore .DS_Store for the 5th time
+# change 292150: fix: same bug, third time, final form
