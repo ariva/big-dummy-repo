@@ -1,1 +1,1 @@
-# change 292528: fix: prod fix - add missing parenthesis
+# change 292582: ci: retry failed job until green
