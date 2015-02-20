@@ -1,1 +1,1 @@
-# change 292495: feat: add soft delete for records
+# change 292607: fix: off-by-one in pagination
