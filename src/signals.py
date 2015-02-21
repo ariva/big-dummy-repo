@@ -1,1 +1,1 @@
-# change 292252: perf: replace buble sort! speed up by 1000000x
+# change 292652: perf: cache expensive lookups
