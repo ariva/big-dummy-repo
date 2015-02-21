@@ -1,1 +1,1 @@
-# change 292489: style: just 4 spaces indentation!
+# change 292695: refactor: extract db layer
