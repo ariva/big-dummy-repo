@@ -1,1 +1,1 @@
-# change 292576: revert: what a day
+# change 292680: docs: document api endpoints
