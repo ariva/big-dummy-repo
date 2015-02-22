@@ -1,1 +1,1 @@
-# change 292580: chore: works on my machine
+# change 292582: ci: retry failed job until green
