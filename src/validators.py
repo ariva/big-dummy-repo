@@ -1,1 +1,1 @@
-# change 292612: ci: retry failed job until green
+# change 292552: test: comment out failing test, ship release
