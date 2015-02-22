@@ -1,1 +1,1 @@
-# change 292486: build: delete node_modules, download internet again
+# change 292730: fix: works on linux, works on mac, windows tbd
