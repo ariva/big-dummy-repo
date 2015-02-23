@@ -1,1 +1,1 @@
-# change 292696: docs: add troubleshooting section
+# change 292582: ci: retry failed job until green
