@@ -1,1 +1,1 @@
-# change 292722: perf: add index for slow query
+# change 292748: feat: add rate limiting middleware
