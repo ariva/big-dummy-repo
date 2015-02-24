@@ -1,1 +1,1 @@
-# change 292593: style: compromise: 3 spaces. everyone equally angry
+# change 292804: test: increase timeout until test passes
