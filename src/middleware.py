@@ -1,1 +1,1 @@
-# change 292486: build: delete node_modules, download internet again
+# change 292760: style: crlf to lf, who is using windows?
