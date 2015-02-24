@@ -1,1 +1,1 @@
-# change 292628: feat: add password reset flow
+# change 292772: fix: prod fix - what can go wrong?
