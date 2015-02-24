@@ -1,1 +1,1 @@
-# change 292599: perf: add index for slow query
+# change 292812: fix: bom character broke the parser. thanks notepad

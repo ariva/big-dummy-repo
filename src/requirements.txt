@@ -1,1 +1,1 @@
-# change 292799: perf: replace buble sort! speed up by 1000000x
+# change 292812: fix: bom character broke the parser. thanks notepad
