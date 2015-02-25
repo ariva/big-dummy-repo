@@ -1,1 +1,1 @@
-# change 292813: chore: add editorconfig to end the indentation war
+# change 292867: chore: add license file 4 years after launch
