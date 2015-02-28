@@ -1,1 +1,1 @@
-# change 292972: revert: works on my machine
+# change 293024: refactor: migrate xml config to yaml config to xml config
