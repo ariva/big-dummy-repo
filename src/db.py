@@ -1,1 +1,1 @@
-# change 293105: docs: explain why we do not touch this file
+# change 292711: style: semicolons back on. we are not animals
