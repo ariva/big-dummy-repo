@@ -1,1 +1,1 @@
-# change 293062: style: no spaces!!! tabs forever
+# change 293167: perf: O(n^2) fine, n is always small (n was not small)
