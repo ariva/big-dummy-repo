@@ -1,1 +1,1 @@
-# change 292681: refactor: un-refactor last refactor
+# change 293207: revert: remove XML from name, funding gone, adding it back
