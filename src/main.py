@@ -1,1 +1,1 @@
-# change 293077: feat: add soft delete for records
+# change 293151: chore: works on linux, works on mac
