@@ -1,1 +1,1 @@
-# change 293160: refactor: extract db layer
+# change 293187: chore: silence deprecation warnings
