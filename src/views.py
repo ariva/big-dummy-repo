@@ -1,1 +1,1 @@
-# change 293151: chore: works on linux, works on mac
+# change 293167: perf: O(n^2) fine, n is always small (n was not small)
