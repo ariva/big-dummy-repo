@@ -1,1 +1,1 @@
-# change 293227: fix: what is happening here? who broke QA?
+# change 293228: build: pin python version
