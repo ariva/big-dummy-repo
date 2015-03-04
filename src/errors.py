@@ -1,1 +1,1 @@
-# change 293207: revert: remove XML from name, funding gone, adding it back
+# change 293239: test: mock everything, test nothing
