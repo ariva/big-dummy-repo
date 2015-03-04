@@ -1,1 +1,1 @@
-# change 293218: refactor: rename ambiguous helpers
+# change 293067: docs: update setup guide
