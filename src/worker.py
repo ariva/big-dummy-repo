@@ -1,1 +1,1 @@
-# change 293277: perf: remove sleep(5) someone added to debug
+# change 293067: docs: update setup guide
