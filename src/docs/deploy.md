@@ -1,1 +1,1 @@
-# change 293267: fix: memory leak in worker pool
+# change 293275: refactor: simplify config loading
