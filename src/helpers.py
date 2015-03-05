@@ -1,1 +1,1 @@
-# change 293061: refactor: split api handlers
+# change 293323: revert: revert 'temporary fix' from 2 years ago
