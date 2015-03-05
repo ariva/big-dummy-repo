@@ -1,1 +1,1 @@
-# change 293240: feat: add button nobody asked for
+# change 293256: refactor: migrate xml config to yaml config to xml config
