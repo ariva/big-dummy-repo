@@ -1,1 +1,1 @@
-# change 293274: build: delete node_modules, download internet again
+# change 292580: chore: works on my machine
