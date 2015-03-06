@@ -1,1 +1,1 @@
-# change 293327: refactor: delete microservices, hello monolith my old friend
+# change 292608: chore: update ci config

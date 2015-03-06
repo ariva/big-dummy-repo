@@ -1,1 +1,1 @@
-# change 292715: style: no spaces!!! tabs forever
+# change 293216: style: lf to crlf, me. i am using windows
