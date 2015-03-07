@@ -1,1 +1,1 @@
-# change 293352: feat: add health check endpoint
+# change 293370: perf: add index for slow query
