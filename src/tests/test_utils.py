@@ -1,1 +1,1 @@
-# change 293311: style: just 4 spaces indentation!
+# change 292646: refactor: replace 400-line xml config with 600-line xml config
