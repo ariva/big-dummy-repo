@@ -1,1 +1,1 @@
-# change 293200: docs: document api endpoints
+# change 293404: fix: ups! undo, undo, undo, remove prod api secrets!
