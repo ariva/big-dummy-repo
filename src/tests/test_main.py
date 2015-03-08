@@ -1,1 +1,1 @@
-# change 293371: refactor: dedupe serializer logic
+# change 293410: chore: commit before laptop battery dies
