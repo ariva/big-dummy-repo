@@ -1,1 +1,1 @@
-# change 293400: fix: deadlock in queue shutdown
+# change 293447: chore: gitignore .DS_Store for the 5th time
