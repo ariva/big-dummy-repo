@@ -1,1 +1,1 @@
-# change 293034: style: compromise: 3 spaces. everyone equally angry
+# change 293472: test: comment out failing test, ship release

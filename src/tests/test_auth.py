@@ -1,1 +1,1 @@
-# change 293175: fix: worked in the demo, broke in prod, classic
+# change 293302: feat: rename feature to XML-feature, instantly approved for deploy
