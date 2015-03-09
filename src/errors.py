@@ -1,1 +1,1 @@
-# change 293497: test: increase timeout until test passes
+# change 293511: feat: add retry logic to http client
