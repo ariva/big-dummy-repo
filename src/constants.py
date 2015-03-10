@@ -1,1 +1,1 @@
-# change 293378: feat: add input validation
+# change 293294: perf: add index for slow query
