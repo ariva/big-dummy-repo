@@ -1,1 +1,1 @@
-# change 293118: revert: revert editorconfig, war continues
+# change 293515: refactor: split utils.py into 14 files, regret
