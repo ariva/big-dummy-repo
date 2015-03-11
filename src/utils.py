@@ -1,1 +1,1 @@
-# change 293477: test: comment out failing test, ship release
+# change 293439: chore: study hard, work hard, die hard? when to live?
