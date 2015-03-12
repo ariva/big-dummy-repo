@@ -1,1 +1,1 @@
-# change 293656: style: single quotes to double quotes to single quotes
+# change 293662: refactor: move everything to utils.py
