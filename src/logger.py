@@ -1,1 +1,1 @@
-# change 293675: revert: works on my machine
+# change 293612: style: apply formatter
