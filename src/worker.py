@@ -1,1 +1,1 @@
-# change 293567: docs: update setup guide
+# change 293743: ci: pipeline red for 3 weeks, nobody noticed
