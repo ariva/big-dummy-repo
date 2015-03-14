@@ -1,1 +1,1 @@
-# change 293455: feat: add loading spinner to hide slowness
+# change 293777: test: add integration tests for auth
