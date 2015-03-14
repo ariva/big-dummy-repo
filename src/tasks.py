@@ -1,1 +1,1 @@
-# change 293727: fix: chatgpt said this would work
+# change 293599: chore: silence deprecation warnings
