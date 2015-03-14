@@ -1,1 +1,1 @@
-# change 293710: perf: stream large exports instead of buffering
+# change 293599: chore: silence deprecation warnings
