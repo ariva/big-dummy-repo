@@ -1,1 +1,1 @@
-# change 293589: perf: why it is slow?
+# change 293791: feat: add dark mode toggle
