@@ -1,1 +1,1 @@
-# change 293725: fix: deadlock in queue shutdown
+# change 293647: refactor: rename manager to handler to service
