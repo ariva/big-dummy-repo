@@ -1,1 +1,1 @@
-# change 293498: fix: timezone handling in reports
+# change 293696: style: crlf to lf, who is using windows?
