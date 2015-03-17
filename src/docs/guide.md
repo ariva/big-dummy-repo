@@ -1,1 +1,1 @@
-# change 293760: fix: deadlock in queue shutdown
+# change 293893: feat: add health check endpoint
