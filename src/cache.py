@@ -1,1 +1,1 @@
-# change 293640: fix: 1-liner - revert on prod, do 2-liner
+# change 293939: docs: document the workaround for the workaround
