@@ -1,1 +1,1 @@
-# change 293762: fix: windows are crashing again, propose install linux.
+# change 293936: docs: changelog: things changed

@@ -1,1 +1,1 @@
-# change 293748: fix: works on linux
+# change 293936: docs: changelog: things changed
