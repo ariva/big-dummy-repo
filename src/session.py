@@ -1,1 +1,1 @@
-# change 293909: revert: revert revert revert revert
+# change 293980: docs: document api endpoints
