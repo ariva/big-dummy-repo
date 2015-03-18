@@ -1,1 +1,1 @@
-# change 293865: chore: works on linux, works on mac
+# change 293779: fix: crash on empty request body
