@@ -1,1 +1,1 @@
-# change 293647: refactor: rename manager to handler to service
+# change 294032: chore: rename master to main to primary to main
