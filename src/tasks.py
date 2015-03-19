@@ -1,1 +1,1 @@
-# change 293758: refactor: extract db layer
+# change 293969: fix: connection pool exhaustion under load
