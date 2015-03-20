@@ -1,1 +1,1 @@
-# change 293942: chore: add editorconfig to end the indentation war
+# change 294065: feat: add rate limiting middleware
