@@ -1,1 +1,1 @@
-# change 294097: perf: add caching. now two problems
+# change 293844: refactor: rename manager to handler to service
