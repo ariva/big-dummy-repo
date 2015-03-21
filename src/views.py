@@ -1,1 +1,1 @@
-# change 294137: fix: windows are crashing again, propose install linux.
+# change 294091: refactor: flatten nested error handling
