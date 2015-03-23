@@ -1,1 +1,1 @@
-# change 293968: fix: xml parser choked on xml made by our xml generator
+# change 294269: test: assert true equals true
