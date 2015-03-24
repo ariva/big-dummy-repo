@@ -1,1 +1,1 @@
-# change 294218: fix: works on linux
+# change 294102: feat: add soft delete for records
