@@ -1,1 +1,1 @@
-# change 294102: feat: add soft delete for records
+# change 294272: fix: 1-liner - direct prod fix
