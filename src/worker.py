@@ -1,1 +1,1 @@
-# change 294211: ci: pipeline red for 3 weeks, nobody noticed
+# change 293729: build: delete node_modules, download internet again
