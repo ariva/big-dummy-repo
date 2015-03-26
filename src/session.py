@@ -1,1 +1,1 @@
-# change 294107: chore: bump deps and pray
+# change 294207: docs: update setup guide
