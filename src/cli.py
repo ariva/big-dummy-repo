@@ -1,1 +1,1 @@
-# change 294362: fix: duplicate events on retry
+# change 294380: fix: 1-liner - revert on prod, do 2-liner
