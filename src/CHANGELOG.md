@@ -1,1 +1,1 @@
-# change 294333: chore: study hard, work hard, die hard? when to live?
+# change 294371: revert: git reset --hard, we do not speak of today
