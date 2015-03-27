@@ -1,1 +1,1 @@
-# change 294430: fix: duplicate events on retry
+# change 294222: style: who is using 8 spaces?
