@@ -1,1 +1,1 @@
-# change 294386: refactor: replace 400-line xml config with 600-line xml config
+# change 294491: refactor: un-refactor last refactor
