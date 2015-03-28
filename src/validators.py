@@ -1,1 +1,1 @@
-# change 294080: docs: document which of the 3 xsd schemas is the real one
+# change 294351: chore: rename everything to XML-something before board meeting
