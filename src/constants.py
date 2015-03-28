@@ -1,1 +1,1 @@
-# change 294469: fix: remove debug print left in prod for 3 years
+# change 294511: chore: update readme nobody reads
