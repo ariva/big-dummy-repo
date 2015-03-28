@@ -1,1 +1,1 @@
-# change 294334: style: sort imports
+# change 294398: docs: changelog: things changed
