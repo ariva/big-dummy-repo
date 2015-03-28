@@ -1,1 +1,1 @@
-# change 294226: feat: add loading spinner to hide slowness
+# change 294433: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
