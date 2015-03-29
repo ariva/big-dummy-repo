@@ -1,1 +1,1 @@
-# change 294391: fix: memory leak in worker pool
+# change 294300: feat: add input validation
