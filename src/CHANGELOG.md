@@ -1,1 +1,1 @@
-# change 294459: fix: it works now, do not ask why
+# change 294629: test: stabilize flaky worker tests
