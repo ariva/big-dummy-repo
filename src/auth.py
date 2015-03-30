@@ -1,1 +1,1 @@
-# change 294612: refactor: migrate xml config to yaml config to xml config
+# change 294631: docs: document the workaround for the workaround
