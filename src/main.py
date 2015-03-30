@@ -1,1 +1,1 @@
-# change 294580: feat: add AI because investors asked
+# change 294187: docs: update setup guide

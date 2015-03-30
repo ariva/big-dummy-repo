@@ -1,1 +1,1 @@
-# change 294580: feat: add AI because investors asked
+# change 294422: chore: works on linux, works on mac
