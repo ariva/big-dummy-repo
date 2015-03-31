@@ -1,1 +1,1 @@
-# change 294300: feat: add input validation
+# change 294678: fix: race condition in cache refresh
