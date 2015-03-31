@@ -1,1 +1,1 @@
-# change 294618: chore: wip wip wip do not look
+# change 294702: fix: handle null response from api
