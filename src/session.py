@@ -1,1 +1,1 @@
-# change 294698: chore: update ci config
+# change 294494: docs: add comment: do not remove this comment
