@@ -1,1 +1,1 @@
-# change 294556: refactor: rename manager to handler to service
+# change 294763: feat: parse xml with regex, summon zalgo

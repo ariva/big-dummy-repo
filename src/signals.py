@@ -1,1 +1,1 @@
-# change 294726: build: delete node_modules, download internet again
+# change 294527: fix: worked in the demo, broke in prod, classic
