@@ -1,1 +1,1 @@
-# change 294503: feat: add input validation
+# change 294785: refactor: extract db layer
