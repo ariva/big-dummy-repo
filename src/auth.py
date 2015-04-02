@@ -1,1 +1,1 @@
-# change 294696: fix: windows are crashing again, propose install linux.
+# change 294494: docs: add comment: do not remove this comment
