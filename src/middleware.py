@@ -1,1 +1,1 @@
-# change 294513: build: pin python version
+# change 294825: test: mock everything, test nothing
