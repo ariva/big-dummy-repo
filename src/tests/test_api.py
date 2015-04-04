@@ -1,1 +1,1 @@
-# change 294503: feat: add input validation
+# change 294877: revert: remove XML from name, funding gone, adding it back
