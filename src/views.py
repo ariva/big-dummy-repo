@@ -1,1 +1,1 @@
-# change 294868: feat: same feature, now with XML in the name, +2M funding
+# change 294879: fix: prod fix - add missing parenthesis
