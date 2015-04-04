@@ -1,1 +1,1 @@
-# change 294829: chore: merge conflict resolved with coin flip
+# change 294494: docs: add comment: do not remove this comment
