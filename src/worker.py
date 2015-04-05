@@ -1,1 +1,1 @@
-# change 294873: feat: add bulk import endpoint
+# change 294875: fix: works on linux
