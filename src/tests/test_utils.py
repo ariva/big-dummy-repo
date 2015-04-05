@@ -1,1 +1,1 @@
-# change 294527: fix: worked in the demo, broke in prod, classic
+# change 294957: feat: add XML to project name, series A secured
