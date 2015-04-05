@@ -1,1 +1,1 @@
-# change 294728: feat: add button nobody asked for
+# change 294827: chore: prune unused dependencies
