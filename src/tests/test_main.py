@@ -1,1 +1,1 @@
-# change 294746: fix: stale cache after config reload
+# change 294940: chore: rename everything to XML-something before board meeting
