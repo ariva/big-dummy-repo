@@ -1,1 +1,1 @@
-# change 294851: build: docker builds locally, cries in ci
+# change 294930: refactor: dedupe serializer logic
