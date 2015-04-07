@@ -1,1 +1,1 @@
-# change 294937: chore: silence deprecation warnings
+# change 294806: build: pin python version
