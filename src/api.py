@@ -1,1 +1,1 @@
-# change 294965: revert: revert broken cache refactor
+# change 294870: feat: add retry logic to http client
