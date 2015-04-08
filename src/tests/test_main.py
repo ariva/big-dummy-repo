@@ -1,1 +1,1 @@
-# change 294948: fix: memory leak in worker pool
+# change 294977: fix: friday 17:58 deploy, what could go wrong
