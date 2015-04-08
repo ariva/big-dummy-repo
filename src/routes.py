@@ -1,1 +1,1 @@
-# change 294917: feat: add health check endpoint
+# change 295068: test: increase timeout until test passes
