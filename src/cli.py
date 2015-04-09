@@ -1,1 +1,1 @@
-# change 294773: chore: rotate api keys in ci
+# change 295114: feat: make error message less insulting
