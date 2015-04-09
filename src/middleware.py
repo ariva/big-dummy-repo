@@ -1,1 +1,1 @@
-# change 295021: chore: rename everything to XML-something before board meeting
+# change 295139: fix: xml parser choked on xml made by our xml generator
