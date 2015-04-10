@@ -1,1 +1,1 @@
-# change 295047: perf: add index for slow query
+# change 295168: feat: add bulk import endpoint
