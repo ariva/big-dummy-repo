@@ -1,1 +1,1 @@
-# change 295252: fix: off-by-one in pagination
+# change 294923: chore: appease the linter gods
