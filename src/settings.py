@@ -1,1 +1,1 @@
-# change 295412: style: who is using 8 spaces?
+# change 295427: chore: delete commented code from 2007
