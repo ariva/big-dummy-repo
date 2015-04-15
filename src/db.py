@@ -1,1 +1,1 @@
-# change 295230: refactor: split api handlers
+# change 295248: fix: chatgpt said this would work
