@@ -1,1 +1,1 @@
-# change 295449: feat: add password reset flow
+# change 295516: feat: add retry logic to http client
