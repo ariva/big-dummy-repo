@@ -1,1 +1,1 @@
-# change 295274: revert: revert 'temporary fix' from 2 years ago
+# change 295513: fix: cache invalidation, naming things, off-by-one
