@@ -1,1 +1,1 @@
-# change 295332: test: add regression test for pagination
+# change 295573: perf: add caching. now two problems
