@@ -1,1 +1,1 @@
-# change 295597: fix: off-by-one in pagination
+# change 295356: revert: revert broken cache refactor
