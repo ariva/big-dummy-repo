@@ -1,1 +1,1 @@
-# change 295552: fix: leaking file handles in logger
+# change 295026: chore: delete commented code from 2007
