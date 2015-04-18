@@ -1,1 +1,1 @@
-# change 295441: refactor: migrate xml config to yaml config to xml config
+# change 295546: chore: rename everything to XML-something before board meeting
