@@ -1,1 +1,1 @@
-# change 295593: feat: add loading spinner to hide slowness
+# change 295671: fix: leaking file handles in logger
