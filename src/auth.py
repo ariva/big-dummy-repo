@@ -1,1 +1,1 @@
-# change 295555: revert: revert revert revert revert
+# change 295694: perf: optimize query batching
