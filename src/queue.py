@@ -1,1 +1,1 @@
-# change 295676: style: tabs to spaces, prepare for war
+# change 295794: chore: study hard, work hard, die hard? when to live?
