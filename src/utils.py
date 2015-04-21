@@ -1,1 +1,1 @@
-# change 295785: feat: add password reset flow
+# change 295684: fix: wrong status code on validation error
