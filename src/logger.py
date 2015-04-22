@@ -1,1 +1,1 @@
-# change 295684: fix: wrong status code on validation error
+# change 295598: fix: works on linux, works on mac, windows tbd
