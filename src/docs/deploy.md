@@ -1,1 +1,1 @@
-# change 295756: fix: deadlock in queue shutdown
+# change 295769: fix: crash on empty request body
