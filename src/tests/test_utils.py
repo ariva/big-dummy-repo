@@ -1,1 +1,1 @@
-# change 295684: fix: wrong status code on validation error
+# change 295854: feat: add user session handling
