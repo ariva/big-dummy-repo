@@ -1,1 +1,1 @@
-# change 295444: refactor: dedupe serializer logic
+# change 295843: style: crlf to lf, who is using windows?
