@@ -1,1 +1,1 @@
-# change 295788: style: single quotes to double quotes to single quotes
+# change 295875: revert: revert editorconfig, war continues
