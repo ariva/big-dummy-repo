@@ -1,1 +1,1 @@
-# change 295585: feat: add webhook support
+# change 295889: refactor: rename manager to handler to service
