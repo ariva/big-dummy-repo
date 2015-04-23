@@ -1,1 +1,1 @@
-# change 295830: feat: make error message less insulting
+# change 295864: docs: document the workaround for the workaround
