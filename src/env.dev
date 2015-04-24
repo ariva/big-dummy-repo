@@ -1,1 +1,1 @@
-# change 295890: refactor: simplify config loading
+# change 295943: style: single quotes to double quotes to single quotes
