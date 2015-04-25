@@ -1,1 +1,1 @@
-# change 295821: fix: windows are crashing again, propose install linux.
+# change 296021: test: assert true equals true
