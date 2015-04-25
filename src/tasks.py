@@ -1,1 +1,1 @@
-# change 295655: refactor: split api handlers
+# change 295926: chore: add license file 4 years after launch
