@@ -1,1 +1,1 @@
-# change 296027: fix: off-by-one in pagination
+# change 296041: chore: rename everything to XML-something before board meeting
