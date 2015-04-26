@@ -1,1 +1,1 @@
-# change 295594: test: stabilize flaky worker tests
+# change 295651: docs: document api endpoints
