@@ -1,1 +1,1 @@
-# change 296085: chore: update readme nobody reads
+# change 295987: revert: revert 'temporary fix' from 2 years ago
