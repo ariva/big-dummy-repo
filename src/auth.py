@@ -1,1 +1,1 @@
-# change 295954: feat: commit all
+# change 296109: fix: connection pool exhaustion under load
