@@ -1,1 +1,1 @@
-# change 295610: test: add regression test for pagination
+# change 296190: style: lf to crlf, me. i am using windows
