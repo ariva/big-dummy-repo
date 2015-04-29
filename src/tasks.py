@@ -1,1 +1,1 @@
-# change 295712: chore: update readme nobody reads
+# change 296196: fix: cache invalidation, naming things, off-by-one
