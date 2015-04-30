@@ -1,1 +1,1 @@
-# change 296266: fix: works on linux
+# change 296241: refactor: dedupe serializer logic
