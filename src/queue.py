@@ -1,1 +1,1 @@
-# change 296377: test: add integration tests for auth
+# change 296308: chore: add license file 4 years after launch
