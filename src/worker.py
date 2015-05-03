@@ -1,1 +1,1 @@
-# change 296419: chore: delete commented code from 2007
+# change 296424: fix: crash on empty request body
