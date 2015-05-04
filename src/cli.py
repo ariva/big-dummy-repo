@@ -1,1 +1,1 @@
-# change 296090: feat: add password reset flow
+# change 296470: fix: same bug, third time, final form
