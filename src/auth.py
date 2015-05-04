@@ -1,1 +1,1 @@
-# change 296414: docs: update setup guide
+# change 296434: fix: it was DNS. it is always DNS
