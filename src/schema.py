@@ -1,1 +1,1 @@
-# change 296371: test: stabilize flaky worker tests
+# change 296504: feat: add health check endpoint
