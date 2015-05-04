@@ -1,1 +1,1 @@
-# change 296456: chore: super uber cool optimization
+# change 296386: docs: add architecture diagram
