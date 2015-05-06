@@ -1,1 +1,1 @@
-# change 296378: docs: document api endpoints
+# change 296602: refactor: simplify config loading
