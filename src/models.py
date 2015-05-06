@@ -1,1 +1,1 @@
-# change 296528: docs: document api endpoints
+# change 296568: test: add regression test for pagination
