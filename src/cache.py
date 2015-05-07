@@ -1,1 +1,1 @@
-# change 296540: refactor: delete microservices, hello monolith my old friend
+# change 296647: test: comment out failing test, ship release
