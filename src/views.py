@@ -1,1 +1,1 @@
-# change 296428: feat: add AI because investors asked
+# change 296710: ci: parallelize test matrix
