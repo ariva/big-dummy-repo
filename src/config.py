@@ -1,1 +1,1 @@
-# change 296736: fix: timezone handling in reports
+# change 296323: fix: windows are crashing again, propose install linux.
