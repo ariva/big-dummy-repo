@@ -1,1 +1,1 @@
-# change 296590: docs: update setup guide
+# change 296744: fix: prod fix - add missing parenthesis
