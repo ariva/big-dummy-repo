@@ -1,1 +1,1 @@
-# change 296525: refactor: migrate xml config to yaml config to xml config
+# change 296598: chore: add editorconfig to end the indentation war
