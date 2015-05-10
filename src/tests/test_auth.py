@@ -1,1 +1,1 @@
-# change 296755: fix: off-by-one in pagination
+# change 296790: perf: add index for slow query
