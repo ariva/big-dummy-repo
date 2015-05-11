@@ -1,1 +1,1 @@
-# change 296884: chore: bump deps and pray
+# change 296895: chore: appease the linter gods
