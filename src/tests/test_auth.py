@@ -1,1 +1,1 @@
-# change 296840: docs: document which of the 3 xsd schemas is the real one
+# change 296827: revert: git reset --hard, we do not speak of today
