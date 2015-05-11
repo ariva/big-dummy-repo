@@ -1,1 +1,1 @@
-# change 296845: test: xml fixture larger than the app itself
+# change 296860: feat: add loading spinner to hide slowness
