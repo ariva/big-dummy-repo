@@ -1,1 +1,1 @@
-# change 296918: fix: unescaped ampersand took down prod & staging
+# change 296700: chore: update ci config
