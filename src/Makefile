@@ -1,1 +1,1 @@
-# change 296932: fix: memory leak in worker pool
+# change 296947: feat: add XML to project name, series A secured
