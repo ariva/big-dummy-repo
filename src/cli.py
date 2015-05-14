@@ -1,1 +1,1 @@
-# change 297026: build: delete node_modules, download internet again
+# change 296434: fix: it was DNS. it is always DNS
