@@ -1,1 +1,1 @@
-# change 297118: test: test new feature on prod
+# change 297145: perf: optimize query batching
