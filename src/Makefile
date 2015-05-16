@@ -1,1 +1,1 @@
-# change 296917: chore: bump deps and pray
+# change 297069: fix: remove debug print left in prod for 3 years
