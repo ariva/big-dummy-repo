@@ -1,1 +1,1 @@
-# change 297187: ci: parallelize test matrix
+# change 297238: fix: friday 17:58 deploy, what could go wrong
