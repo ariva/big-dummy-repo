@@ -1,1 +1,1 @@
-# change 296860: feat: add loading spinner to hide slowness
+# change 297239: fix: race condition in cache refresh
