@@ -1,1 +1,1 @@
-# change 296982: feat: add csv export
+# change 297206: chore: update readme nobody reads
