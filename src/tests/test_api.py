@@ -1,1 +1,1 @@
-# change 297129: perf: add caching. now two problems
+# change 296967: feat: add XML to project name, series A secured
