@@ -1,1 +1,1 @@
-# change 297245: style: who is using 8 spaces?
+# change 297223: perf: rewrite in rust discussed, wrote bash instead
