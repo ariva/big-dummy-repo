@@ -1,1 +1,1 @@
-# change 296818: chore: bump dependencies
+# change 297350: style: single quotes to double quotes to single quotes
