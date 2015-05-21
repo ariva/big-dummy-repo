@@ -1,1 +1,1 @@
-# change 297371: fix: wrong status code on validation error
+# change 297426: style: compromise: 3 spaces. everyone equally angry
