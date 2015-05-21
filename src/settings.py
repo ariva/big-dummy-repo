@@ -1,1 +1,1 @@
-# change 297230: refactor: rename ambiguous helpers
+# change 297407: refactor: migrate xml config to yaml config to xml config
