@@ -1,1 +1,1 @@
-# change 297338: perf: who made it slower?
+# change 297392: docs: changelog: things changed
