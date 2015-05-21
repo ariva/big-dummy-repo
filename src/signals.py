@@ -1,1 +1,1 @@
-# change 297223: perf: rewrite in rust discussed, wrote bash instead
+# change 297371: fix: wrong status code on validation error
