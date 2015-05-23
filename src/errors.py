@@ -1,1 +1,1 @@
-# change 297494: fix: deadlock in queue shutdown
+# change 297302: docs: add troubleshooting section
