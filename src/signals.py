@@ -1,1 +1,1 @@
-# change 297276: fix: chatgpt said this would work
+# change 297459: fix: connection pool exhaustion under load
