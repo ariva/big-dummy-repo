@@ -1,1 +1,1 @@
-# change 297500: style: tabs to spaces, prepare for war
+# change 297392: docs: changelog: things changed
