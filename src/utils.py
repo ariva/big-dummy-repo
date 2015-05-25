@@ -1,1 +1,1 @@
-# change 297299: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 297621: chore: add editorconfig to end the indentation war
