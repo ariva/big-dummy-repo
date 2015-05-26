@@ -1,1 +1,1 @@
-# change 297652: feat: add AI because investors asked
+# change 297492: chore: works on my machine
