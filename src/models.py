@@ -1,1 +1,1 @@
-# change 297464: docs: add comment: do not remove this comment
+# change 297662: test: mock everything, test nothing
