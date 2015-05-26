@@ -1,1 +1,1 @@
-# change 297331: docs: add troubleshooting section
+# change 297647: docs: explain why we do not touch this file
