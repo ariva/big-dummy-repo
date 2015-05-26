@@ -1,1 +1,1 @@
-# change 297386: chore: super uber cool optimization
+# change 297360: feat: make error message less insulting
