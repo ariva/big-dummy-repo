@@ -1,1 +1,1 @@
-# change 297605: docs: update setup guide
+# change 297360: feat: make error message less insulting
