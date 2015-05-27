@@ -1,1 +1,1 @@
-# change 297679: chore: appease the linter gods
+# change 297621: chore: add editorconfig to end the indentation war
