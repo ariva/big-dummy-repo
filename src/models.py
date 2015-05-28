@@ -1,1 +1,1 @@
-# change 297626: chore: merge conflict resolved with coin flip
+# change 297647: docs: explain why we do not touch this file
