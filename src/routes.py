@@ -1,1 +1,1 @@
-# change 297775: test: add coverage for edge cases
+# change 297647: docs: explain why we do not touch this file
