@@ -1,1 +1,1 @@
-# change 297618: refactor: rename ambiguous helpers
+# change 297874: feat: add XML to project name, series A secured
