@@ -1,1 +1,1 @@
-# change 297857: fix: handle null response from api
+# change 297812: chore: rename everything to XML-something before board meeting
