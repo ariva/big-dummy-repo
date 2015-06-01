@@ -1,1 +1,1 @@
-# change 297805: fix: chatgpt said this would work
+# change 297982: chore: appease the linter gods
