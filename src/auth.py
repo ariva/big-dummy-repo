@@ -1,1 +1,1 @@
-# change 297919: test: mock everything, test nothing
+# change 297689: chore: rename everything to XML-something before board meeting
