@@ -1,1 +1,1 @@
-# change 297963: feat: XML-powered login button (investors loved it)
+# change 298061: test: add coverage for edge cases
