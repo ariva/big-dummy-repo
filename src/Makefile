@@ -1,1 +1,1 @@
-# change 297941: revert: revert broken cache refactor
+# change 298079: perf: stop parsing 2gb xml into dom, stream it
