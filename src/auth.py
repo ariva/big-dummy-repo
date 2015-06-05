@@ -1,1 +1,1 @@
-# change 297973: fix: the thing from the meeting
+# change 297946: refactor: dedupe serializer logic
