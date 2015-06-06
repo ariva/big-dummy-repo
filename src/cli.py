@@ -1,1 +1,1 @@
-# change 298212: fix: cache invalidation, naming things, off-by-one
+# change 298239: build: speed up docker image build
