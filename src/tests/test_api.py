@@ -1,1 +1,1 @@
-# change 298206: test: stabilize flaky worker tests
+# change 297946: refactor: dedupe serializer logic
