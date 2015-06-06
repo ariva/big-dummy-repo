@@ -1,1 +1,1 @@
-# change 297946: refactor: dedupe serializer logic
+# change 298255: feat: add XML to project name, series A secured
