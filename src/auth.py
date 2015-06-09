@@ -1,1 +1,1 @@
-# change 298357: style: semicolons back on. we are not animals
+# change 297946: refactor: dedupe serializer logic
