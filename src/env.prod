@@ -1,1 +1,1 @@
-# change 298377: refactor: migrate xml config to yaml config to xml config
+# change 298479: style: tabs to spaces, prepare for war
