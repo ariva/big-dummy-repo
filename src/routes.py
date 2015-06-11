@@ -1,1 +1,1 @@
-# change 298513: ci: pipeline red for 3 weeks, nobody noticed
+# change 298520: fix: works on linux
