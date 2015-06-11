@@ -1,1 +1,1 @@
-# change 298339: revert: revert 'temporary fix' from 2 years ago
+# change 298524: refactor: replace 400-line xml config with 600-line xml config
