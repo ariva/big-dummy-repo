@@ -1,1 +1,1 @@
-# change 298615: feat: add password reset flow
+# change 298654: test: add integration tests for auth
