@@ -1,1 +1,1 @@
-# change 298431: ci: parallelize test matrix
+# change 298678: revert: what a day
