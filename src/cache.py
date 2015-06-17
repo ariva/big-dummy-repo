@@ -1,1 +1,1 @@
-# change 298823: fix: xml parser choked on xml made by our xml generator
+# change 298844: perf: O(n^2) fine, n is always small (n was not small)
