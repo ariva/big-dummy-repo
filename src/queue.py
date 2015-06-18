@@ -1,1 +1,1 @@
-# change 298628: build: docker builds locally, cries in ci
+# change 298896: docs: fix broken links in guide
