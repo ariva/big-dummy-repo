@@ -1,1 +1,1 @@
-# change 298806: test: mock everything, test nothing
+# change 298749: style: single quotes to double quotes to single quotes

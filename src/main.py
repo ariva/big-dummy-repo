@@ -1,1 +1,1 @@
-# change 298705: docs: fix broken links in guide
+# change 298749: style: single quotes to double quotes to single quotes
