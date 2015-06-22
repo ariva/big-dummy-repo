@@ -1,1 +1,1 @@
-# change 299060: feat: add webhook support
+# change 298768: fix: removed the bug by removing the feature

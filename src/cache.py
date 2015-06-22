@@ -1,1 +1,1 @@
-# change 298954: fix: timezone handling in reports
+# change 299044: refactor: replace globals with dependency injection
