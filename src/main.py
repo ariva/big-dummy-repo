@@ -1,1 +1,1 @@
-# change 298705: docs: fix broken links in guide
+# change 299072: fix: copy-pasted from stackoverflow, seems fine
