@@ -1,1 +1,1 @@
-# change 299006: chore: convert soap to rest, only took 4 years
+# change 298929: feat: XML-powered login button (investors loved it)
