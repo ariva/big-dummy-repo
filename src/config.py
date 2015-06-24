@@ -1,1 +1,1 @@
-# change 299106: refactor: migrate xml config to yaml config to xml config
+# change 298768: fix: removed the bug by removing the feature

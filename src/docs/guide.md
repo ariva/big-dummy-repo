@@ -1,1 +1,1 @@
-# change 299092: docs: changelog: things changed
+# change 298563: feat: add search filters
