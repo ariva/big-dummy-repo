@@ -1,1 +1,1 @@
-# change 299230: ci: cache dependencies between runs
+# change 298722: test: comment out failing test, ship release
