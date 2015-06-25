@@ -1,1 +1,1 @@
-# change 298936: perf: add caching. now two problems
+# change 299246: feat: add search filters
