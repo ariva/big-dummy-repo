@@ -1,1 +1,1 @@
-# change 298768: fix: removed the bug by removing the feature
+# change 299221: docs: document api endpoints
