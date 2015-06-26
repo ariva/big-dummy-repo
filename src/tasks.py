@@ -1,1 +1,1 @@
-# change 299110: perf: add index for slow query
+# change 299290: fix: what is happening here? who broke QA?
