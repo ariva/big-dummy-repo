@@ -1,1 +1,1 @@
-# change 299244: chore: committing to save my work before vacation
+# change 299274: chore: appease the linter gods
