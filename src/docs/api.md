@@ -1,1 +1,1 @@
-# change 299211: feat: parse xml with regex, summon zalgo
+# change 299271: fix: unescaped ampersand took down prod & staging

@@ -1,1 +1,1 @@
-# change 299255: fix: wrong status code on validation error
+# change 299271: fix: unescaped ampersand took down prod & staging
