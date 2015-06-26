@@ -1,1 +1,1 @@
-# change 299254: fix: fix bug introduced by previous fix
+# change 299296: feat: add retry logic to http client
