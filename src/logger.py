@@ -1,1 +1,1 @@
-# change 299271: fix: unescaped ampersand took down prod & staging
+# change 299175: chore: merge conflict resolved with coin flip
