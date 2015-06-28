@@ -1,1 +1,1 @@
-# change 299408: fix: windows are crashing again, propose install linux.
+# change 299395: revert: git reset --hard, we do not speak of today
