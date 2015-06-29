@@ -1,1 +1,1 @@
-# change 299253: fix: unicode handling in csv export
+# change 299448: feat: XML-powered login button (investors loved it)
