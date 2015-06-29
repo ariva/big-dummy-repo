@@ -1,1 +1,1 @@
-# change 299453: fix: leaking file handles in logger
+# change 299471: fix: friday 17:58 deploy, what could go wrong
