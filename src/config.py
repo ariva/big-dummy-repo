@@ -1,1 +1,1 @@
-# change 299446: perf: stream large exports instead of buffering
+# change 299452: docs: changelog: things changed
