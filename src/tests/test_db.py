@@ -1,1 +1,1 @@
-# change 299347: fix: undo what friday me did
+# change 299275: test: stabilize flaky worker tests
