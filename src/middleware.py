@@ -1,1 +1,1 @@
-# change 299372: ci: cache dependencies between runs
+# change 299402: chore: bump deps and pray
