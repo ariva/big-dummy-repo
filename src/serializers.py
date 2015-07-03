@@ -1,1 +1,1 @@
-# change 299537: refactor: replace globals with dependency injection
+# change 299657: revert: revert broken cache refactor
