@@ -1,1 +1,1 @@
-# change 299397: chore: prune unused dependencies
+# change 299767: fix: copy-pasted from stackoverflow, seems fine
