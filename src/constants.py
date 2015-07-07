@@ -1,1 +1,1 @@
-# change 299625: feat: make error message less insulting
+# change 299848: fix: windows are crashing again, propose install linux.
