@@ -1,1 +1,1 @@
-# change 299898: refactor: simplify config loading
+# change 299899: fix: connection pool exhaustion under load
