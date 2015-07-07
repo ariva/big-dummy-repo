@@ -1,1 +1,1 @@
-# change 299741: feat: add password reset flow
+# change 299838: chore: add license file 4 years after launch

@@ -1,1 +1,1 @@
-# change 299834: perf: stop parsing 2gb xml into dom, stream it
+# change 299858: feat: add loading spinner to hide slowness
