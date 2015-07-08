@@ -1,1 +1,1 @@
-# change 299921: fix: friday 17:58 deploy, what could go wrong
+# change 299819: docs: changelog: things changed
