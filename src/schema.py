@@ -1,1 +1,1 @@
-# change 299884: fix: undo what friday me did
+# change 299931: refactor: flatten nested error handling
