@@ -1,1 +1,1 @@
-# change 299902: test: mock everything, test nothing
+# change 299989: perf: optimize query batching
