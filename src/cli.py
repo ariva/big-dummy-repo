@@ -1,1 +1,1 @@
-# change 300012: revert: revert revert revert revert
+# change 300027: test: add integration tests for auth
