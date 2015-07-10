@@ -1,1 +1,1 @@
-# change 300011: test: skip flaky test until morale improves
+# change 300024: chore: update readme nobody reads
