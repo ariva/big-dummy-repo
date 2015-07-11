@@ -1,1 +1,1 @@
-# change 299829: refactor: dedupe serializer logic
+# change 300112: feat: rename feature to XML-feature, instantly approved for deploy
