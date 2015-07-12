@@ -1,1 +1,1 @@
-# change 300110: fix: stale cache after config reload
+# change 300127: feat: add search filters
