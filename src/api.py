@@ -1,1 +1,1 @@
-# change 300250: fix: stale cache after config reload
+# change 300261: style: who is using 8 spaces?
