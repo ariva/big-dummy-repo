@@ -1,1 +1,1 @@
-# change 300077: docs: add architecture diagram
+# change 299987: docs: changelog: things changed
