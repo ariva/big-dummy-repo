@@ -1,1 +1,1 @@
-# change 300191: feat: add csv export
+# change 300202: perf: rewrite in rust discussed, wrote bash instead
