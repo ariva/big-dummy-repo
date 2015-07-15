@@ -1,1 +1,1 @@
-# change 300290: fix: it works now, do not ask why
+# change 300288: fix: <tag> opened in 2004, closed today</tag>
