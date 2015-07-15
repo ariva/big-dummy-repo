@@ -1,1 +1,1 @@
-# change 300217: fix: removed the bug by removing the feature
+# change 300283: feat: add user session handling
