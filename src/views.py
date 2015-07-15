@@ -1,1 +1,1 @@
-# change 300096: perf: why it is slow?
+# change 300302: revert: revert 'temporary fix' from 2 years ago
