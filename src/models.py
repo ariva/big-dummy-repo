@@ -1,1 +1,1 @@
-# change 300239: perf: stream large exports instead of buffering
+# change 300347: build: pin python version
