@@ -1,1 +1,1 @@
-# change 300401: test: skip flaky test until morale improves
+# change 300300: chore: bump deps and pray
