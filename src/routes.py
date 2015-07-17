@@ -1,1 +1,1 @@
-# change 300097: refactor: migrate xml config to yaml config to xml config
+# change 300405: fix: worked in the demo, broke in prod, classic
