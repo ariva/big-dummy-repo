@@ -1,1 +1,1 @@
-# change 300411: test: increase timeout until test passes
+# change 300448: test: add regression test for pagination
