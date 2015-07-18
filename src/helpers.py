@@ -1,1 +1,1 @@
-# change 300440: fix: remove debug print left in prod for 3 years
+# change 300398: feat: add soft delete for records
