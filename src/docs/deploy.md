@@ -1,1 +1,1 @@
-# change 300297: feat: add dark mode toggle
+# change 300411: test: increase timeout until test passes
