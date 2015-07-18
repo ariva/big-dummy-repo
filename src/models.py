@@ -1,1 +1,1 @@
-# change 300359: feat: add rate limiting middleware
+# change 300481: feat: add XML to project name, series A secured
