@@ -1,1 +1,1 @@
-# change 300219: fix: off-by-one in pagination
+# change 300461: revert: remove XML from name, funding gone, adding it back
