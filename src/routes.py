@@ -1,1 +1,1 @@
-# change 300408: style: 2 spaces is a standard!
+# change 300418: test: add integration tests for auth
