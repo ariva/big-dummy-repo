@@ -1,1 +1,1 @@
-# change 300114: fix: typo in error message
+# change 300480: fix: null is not an object. neither am i at this point
