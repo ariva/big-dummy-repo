@@ -1,1 +1,1 @@
-# change 300524: fix: windows are crashing again, propose install linux.
+# change 300540: fix: off-by-one in pagination

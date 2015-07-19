@@ -1,1 +1,1 @@
-# change 300230: perf: cache expensive lookups
+# change 300540: fix: off-by-one in pagination
