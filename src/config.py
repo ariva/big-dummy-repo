@@ -1,1 +1,1 @@
-# change 300474: feat: add webhook support
+# change 300527: refactor: flatten nested error handling
