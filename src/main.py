@@ -1,1 +1,1 @@
-# change 300470: docs: explain why we do not touch this file
+# change 300523: build: speed up docker image build
