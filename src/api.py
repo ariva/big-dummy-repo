@@ -1,1 +1,1 @@
-# change 300537: fix: works on linux
+# change 300231: perf: stream large exports instead of buffering
