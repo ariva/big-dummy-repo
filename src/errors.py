@@ -1,1 +1,1 @@
-# change 300345: style: just 4 spaces indentation!
+# change 300597: ci: retry failed job until green
