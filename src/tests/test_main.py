@@ -1,1 +1,1 @@
-# change 300452: fix: same bug, third time, final form
+# change 300590: fix: typo in error message
