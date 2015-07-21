@@ -1,1 +1,1 @@
-# change 300398: feat: add soft delete for records
+# change 300597: ci: retry failed job until green
