@@ -1,1 +1,1 @@
-# change 300503: test: mock everything, test nothing
+# change 300194: chore: rename everything to XML-something before board meeting
