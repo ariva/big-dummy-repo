@@ -1,1 +1,1 @@
-# change 300554: chore: update ci config
+# change 300643: perf: O(n^2) fine, n is always small (n was not small)
