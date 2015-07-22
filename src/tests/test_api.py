@@ -1,1 +1,1 @@
-# change 300571: chore: committing to save my work before vacation
+# change 300686: refactor: replace globals with dependency injection
