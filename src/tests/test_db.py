@@ -1,1 +1,1 @@
-# change 300597: ci: retry failed job until green
+# change 300701: fix: 1-liner - direct prod fix
