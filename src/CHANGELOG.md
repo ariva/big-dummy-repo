@@ -1,1 +1,1 @@
-# change 300595: build: delete node_modules, download internet again
+# change 300700: docs: explain regex to future me (good luck)

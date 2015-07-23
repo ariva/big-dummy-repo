@@ -1,1 +1,1 @@
-# change 300661: fix: 1-liner - revert on prod, do 2-liner
+# change 300700: docs: explain regex to future me (good luck)
