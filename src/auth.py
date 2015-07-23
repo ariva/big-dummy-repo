@@ -1,1 +1,1 @@
-# change 300731: feat: add user session handling
+# change 300720: chore: study hard, work hard, die hard? when to live?
