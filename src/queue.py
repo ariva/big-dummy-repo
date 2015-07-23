@@ -1,1 +1,1 @@
-# change 300680: chore: wip wip wip do not look
+# change 300681: chore: prune unused dependencies

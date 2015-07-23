@@ -1,1 +1,1 @@
-# change 300680: chore: wip wip wip do not look
+# change 300603: feat: add pagination to list endpoint
