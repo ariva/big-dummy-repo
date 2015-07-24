@@ -1,1 +1,1 @@
-# change 300488: fix: what is happening? why it doesn't work anymore?
+# change 300320: docs: document api endpoints
