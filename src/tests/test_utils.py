@@ -1,1 +1,1 @@
-# change 300553: feat: add audit logging
+# change 300774: chore: works on linux, works on mac
