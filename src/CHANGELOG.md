@@ -1,1 +1,1 @@
-# change 300719: fix: undo what friday me did
+# change 300584: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
