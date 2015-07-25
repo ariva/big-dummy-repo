@@ -1,1 +1,1 @@
-# change 300752: refactor: flatten nested error handling
+# change 300806: revert: revert 'temporary fix' from 2 years ago
