@@ -1,1 +1,1 @@
-# change 300596: style: who is using 8 spaces?
+# change 300745: chore: bump dependencies
