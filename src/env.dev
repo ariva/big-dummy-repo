@@ -1,1 +1,1 @@
-# change 300572: feat: add search filters
+# change 300804: perf: who made it slower?
