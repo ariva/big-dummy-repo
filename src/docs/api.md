@@ -1,1 +1,1 @@
-# change 300597: ci: retry failed job until green
+# change 300831: feat: parse xml with regex, summon zalgo
