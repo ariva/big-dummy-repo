@@ -1,1 +1,1 @@
-# change 300725: fix: cache invalidation, naming things, off-by-one
+# change 300812: fix: what is happening here? who broke QA?
