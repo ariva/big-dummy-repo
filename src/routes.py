@@ -1,1 +1,1 @@
-# change 300809: feat: make error message less insulting
+# change 300887: perf: stop parsing 2gb xml into dom, stream it
