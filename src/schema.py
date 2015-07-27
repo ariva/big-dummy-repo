@@ -1,1 +1,1 @@
-# change 300596: style: who is using 8 spaces?
+# change 300766: refactor: rename manager to handler to service
