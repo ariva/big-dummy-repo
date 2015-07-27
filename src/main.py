@@ -1,1 +1,1 @@
-# change 300824: docs: update setup guide
+# change 300929: fix: works on linux, works on mac, windows tbd
