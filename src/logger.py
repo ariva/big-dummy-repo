@@ -1,1 +1,1 @@
-# change 300756: chore: appease the linter gods
+# change 300470: docs: explain why we do not touch this file
