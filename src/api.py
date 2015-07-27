@@ -1,1 +1,1 @@
-# change 300911: fix: prod fix - what can go wrong?
+# change 300930: docs: changelog: things changed
