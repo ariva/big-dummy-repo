@@ -1,1 +1,1 @@
-# change 300696: fix: what is happening? why it doesn't work anymore?
+# change 300977: docs: explain why we do not touch this file
