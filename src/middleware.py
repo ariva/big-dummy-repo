@@ -1,1 +1,1 @@
-# change 301088: perf: rewrite in rust discussed, wrote bash instead
+# change 301060: test: add regression test for pagination
