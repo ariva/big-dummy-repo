@@ -1,1 +1,1 @@
-# change 301056: fix: windows are crashing again, propose install linux.
+# change 301066: fix: same bug, third time, final form
