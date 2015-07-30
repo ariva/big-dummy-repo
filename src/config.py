@@ -1,1 +1,1 @@
-# change 301064: docs: add architecture diagram
+# change 300839: chore: works on my machine
