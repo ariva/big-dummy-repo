@@ -1,1 +1,1 @@
-# change 301108: refactor: simplify config loading
+# change 300880: fix: prod fix - what can go wrong?
