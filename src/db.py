@@ -1,1 +1,1 @@
-# change 301147: docs: changelog: things changed
+# change 301146: fix: handle null response from api
