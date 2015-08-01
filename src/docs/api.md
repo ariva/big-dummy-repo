@@ -1,1 +1,1 @@
-# change 301035: perf: add caching. now two problems
+# change 301162: test: add integration tests for auth
