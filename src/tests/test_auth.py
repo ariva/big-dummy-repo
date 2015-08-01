@@ -1,1 +1,1 @@
-# change 301130: feat: add button nobody asked for
+# change 301150: test: increase timeout until test passes

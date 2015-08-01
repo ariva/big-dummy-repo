@@ -1,1 +1,1 @@
-# change 301185: build: pin python version
+# change 301150: test: increase timeout until test passes
