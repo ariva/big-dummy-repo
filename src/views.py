@@ -1,1 +1,1 @@
-# change 301166: build: delete node_modules, download internet again
+# change 301253: feat: add retry logic to http client
