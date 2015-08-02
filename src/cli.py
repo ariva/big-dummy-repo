@@ -1,1 +1,1 @@
-# change 301088: perf: rewrite in rust discussed, wrote bash instead
+# change 301168: fix: fix bug introduced by previous fix
