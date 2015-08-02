@@ -1,1 +1,1 @@
-# change 301033: fix: wrong status code on validation error
+# change 301235: fix: worked in the demo, broke in prod, classic
