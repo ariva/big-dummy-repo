@@ -1,1 +1,1 @@
-# change 301224: chore: here we go again
+# change 301225: chore: appease the linter gods
