@@ -1,1 +1,1 @@
-# change 300875: feat: add search filters
+# change 301235: fix: worked in the demo, broke in prod, classic
