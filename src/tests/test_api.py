@@ -1,1 +1,1 @@
-# change 301237: ci: parallelize test matrix
+# change 301260: fix: null is not an object. neither am i at this point
