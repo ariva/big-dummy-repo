@@ -1,1 +1,1 @@
-# change 301263: refactor: split utils.py into 14 files, regret
+# change 301294: feat: make error message less insulting
