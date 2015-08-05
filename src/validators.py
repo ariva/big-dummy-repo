@@ -1,1 +1,1 @@
-# change 301326: feat: add AI because investors asked
+# change 301309: fix: memory leak in worker pool

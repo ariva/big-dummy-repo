@@ -1,1 +1,1 @@
-# change 301379: perf: who made it slower?
+# change 301226: chore: silence deprecation warnings
