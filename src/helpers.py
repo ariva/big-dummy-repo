@@ -1,1 +1,1 @@
-# change 301432: fix: duplicate events on retry
+# change 301433: perf: stream large exports instead of buffering
