@@ -1,1 +1,1 @@
-# change 301354: chore: bump dependencies
+# change 301438: chore: add editorconfig to end the indentation war
