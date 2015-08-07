@@ -1,1 +1,1 @@
-# change 301225: chore: appease the linter gods
+# change 301503: refactor: rename ambiguous helpers
