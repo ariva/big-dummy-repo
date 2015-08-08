@@ -1,1 +1,1 @@
-# change 301398: feat: add blockchain (marketing made me)
+# change 300754: fix: fix bug introduced by previous fix
