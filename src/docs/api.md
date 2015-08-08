@@ -1,1 +1,1 @@
-# change 301460: refactor: replace 400-line xml config with 600-line xml config
+# change 301592: ci: retry failed job until green
