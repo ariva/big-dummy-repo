@@ -1,1 +1,1 @@
-# change 301495: fix: race condition in cache refresh
+# change 301458: test: increase timeout until test passes
