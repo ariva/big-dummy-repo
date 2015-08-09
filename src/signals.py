@@ -1,1 +1,1 @@
-# change 301330: refactor: flatten nested error handling
+# change 301591: docs: update setup guide
