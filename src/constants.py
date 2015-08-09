@@ -1,1 +1,1 @@
-# change 301599: feat: add loading spinner to hide slowness
+# change 301527: fix: friday 17:58 deploy, what could go wrong
