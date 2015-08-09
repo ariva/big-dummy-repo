@@ -1,1 +1,1 @@
-# change 301577: fix: race condition in cache refresh
+# change 301429: style: semicolons back on. we are not animals
