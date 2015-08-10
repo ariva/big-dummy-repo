@@ -1,1 +1,1 @@
-# change 301571: fix: leaking file handles in logger
+# change 301519: perf: stream large exports instead of buffering
