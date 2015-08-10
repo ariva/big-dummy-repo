@@ -1,1 +1,1 @@
-# change 301636: fix: it was DNS. it is always DNS
+# change 301689: docs: update setup guide
