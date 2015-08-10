@@ -1,1 +1,1 @@
-# change 301651: refactor: simplify config loading
+# change 301642: feat: add soft delete for records
