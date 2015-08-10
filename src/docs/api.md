@@ -1,1 +1,1 @@
-# change 301472: fix: friday 17:58 deploy, what could go wrong
+# change 301636: fix: it was DNS. it is always DNS
