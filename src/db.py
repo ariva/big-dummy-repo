@@ -1,1 +1,1 @@
-# change 301704: fix: prod fix - what can go wrong?
+# change 301730: chore: add editorconfig to end the indentation war
