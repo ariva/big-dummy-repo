@@ -1,1 +1,1 @@
-# change 301764: fix: it was DNS. it is always DNS
+# change 301767: docs: document the workaround for the workaround
