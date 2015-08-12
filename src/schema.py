@@ -1,1 +1,1 @@
-# change 301567: refactor: rename ambiguous helpers
+# change 301779: fix: duplicate events on retry
