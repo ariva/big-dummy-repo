@@ -1,1 +1,1 @@
-# change 301502: style: single quotes to double quotes to single quotes
+# change 301771: chore: delete commented code from 2007
