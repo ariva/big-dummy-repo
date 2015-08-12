@@ -1,1 +1,1 @@
-# change 301718: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 301773: refactor: dedupe serializer logic
