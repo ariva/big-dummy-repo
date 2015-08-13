@@ -1,1 +1,1 @@
-# change 301797: docs: document the workaround for the workaround
+# change 301527: fix: friday 17:58 deploy, what could go wrong
