@@ -1,1 +1,1 @@
-# change 301496: chore: here we go again
+# change 301597: chore: update ci config
