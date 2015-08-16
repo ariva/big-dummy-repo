@@ -1,1 +1,1 @@
-# change 301977: feat: add blockchain (marketing made me)
+# change 301527: fix: friday 17:58 deploy, what could go wrong
