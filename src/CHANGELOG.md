@@ -1,1 +1,1 @@
-# change 301850: test: comment out failing test, ship release
+# change 302010: docs: document api endpoints
