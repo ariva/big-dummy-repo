@@ -1,1 +1,1 @@
-# change 301904: fix: race condition in cache refresh
+# change 301991: perf: optimize query batching
