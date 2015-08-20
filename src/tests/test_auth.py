@@ -1,1 +1,1 @@
-# change 302026: chore: commit before laptop battery dies
+# change 302205: feat: add input validation
