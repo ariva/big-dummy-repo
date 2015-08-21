@@ -1,1 +1,1 @@
-# change 301864: refactor: migrate xml config to yaml config to xml config
+# change 302205: feat: add input validation

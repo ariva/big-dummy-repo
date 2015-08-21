@@ -1,1 +1,1 @@
-# change 302272: ci: retry failed job until green
+# change 302114: test: add coverage for edge cases
