@@ -1,1 +1,1 @@
-# change 302218: chore: study hard, work hard, die hard? when to live?
+# change 302260: fix: unicode handling in csv export

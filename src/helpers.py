@@ -1,1 +1,1 @@
-# change 302094: feat: rename feature to XML-feature, instantly approved for deploy
+# change 302260: fix: unicode handling in csv export
