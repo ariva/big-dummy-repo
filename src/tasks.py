@@ -1,1 +1,1 @@
-# change 302130: perf: stream large exports instead of buffering
+# change 302257: docs: explain regex to future me (good luck)
