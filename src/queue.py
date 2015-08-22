@@ -1,1 +1,1 @@
-# change 302113: chore: update ci config
+# change 302363: fix: removed the bug by removing the feature
