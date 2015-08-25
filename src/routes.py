@@ -1,1 +1,1 @@
-# change 302327: fix: it was DNS. it is always DNS
+# change 302476: style: single quotes to double quotes to single quotes
