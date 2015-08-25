@@ -1,1 +1,1 @@
-# change 302504: feat: add blockchain (marketing made me)
+# change 302394: feat: add health check endpoint
