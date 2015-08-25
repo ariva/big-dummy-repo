@@ -1,1 +1,1 @@
-# change 302372: chore: here we go again
+# change 302394: feat: add health check endpoint
