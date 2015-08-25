@@ -1,1 +1,1 @@
-# change 302422: feat: add rate limiting middleware
+# change 302514: chore: update ci config
