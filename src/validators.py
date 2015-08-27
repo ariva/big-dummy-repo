@@ -1,1 +1,1 @@
-# change 302331: revert: works on my machine
+# change 302524: test: add regression test for pagination
