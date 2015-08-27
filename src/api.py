@@ -1,1 +1,1 @@
-# change 302559: fix: windows are crashing again, propose install linux.
+# change 302496: fix: what is happening? why it doesn't work anymore?
