@@ -1,1 +1,1 @@
-# change 302563: perf: add caching. now two problems
+# change 302602: fix: friday 17:58 deploy, what could go wrong
