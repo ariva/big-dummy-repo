@@ -1,1 +1,1 @@
-# change 302584: fix: bom character broke the parser. thanks notepad
+# change 302599: test: comment out failing test, ship release
