@@ -1,1 +1,1 @@
-# change 302563: perf: add caching. now two problems
+# change 302648: feat: add health check endpoint
