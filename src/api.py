@@ -1,1 +1,1 @@
-# change 302418: fix: wrong status code on validation error
+# change 302496: fix: what is happening? why it doesn't work anymore?
