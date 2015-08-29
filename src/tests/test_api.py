@@ -1,1 +1,1 @@
-# change 302632: docs: document the workaround for the workaround
+# change 301991: perf: optimize query batching
