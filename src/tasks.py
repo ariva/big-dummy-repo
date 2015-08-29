@@ -1,1 +1,1 @@
-# change 302613: test: add regression test for pagination
+# change 302698: fix: leaking file handles in logger
