@@ -1,1 +1,1 @@
-# change 302563: perf: add caching. now two problems
+# change 302703: fix: connection pool exhaustion under load
