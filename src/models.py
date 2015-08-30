@@ -1,1 +1,1 @@
-# change 302697: refactor: dedupe serializer logic
+# change 302464: fix: xml parser choked on xml made by our xml generator
