@@ -1,1 +1,1 @@
-# change 302723: revert: what a day
+# change 302780: refactor: replace globals with dependency injection
