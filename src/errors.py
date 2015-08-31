@@ -1,1 +1,1 @@
-# change 302766: style: tabs to spaces, prepare for war
+# change 302410: revert: what a day
