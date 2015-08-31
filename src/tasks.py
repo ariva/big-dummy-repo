@@ -1,1 +1,1 @@
-# change 302812: build: speed up docker image build
+# change 302394: feat: add health check endpoint
