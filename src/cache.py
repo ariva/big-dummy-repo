@@ -1,1 +1,1 @@
-# change 302831: chore: here we go again
+# change 302703: fix: connection pool exhaustion under load
