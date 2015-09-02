@@ -1,1 +1,1 @@
-# change 302828: chore: commit before laptop battery dies
+# change 302836: test: increase timeout until test passes
