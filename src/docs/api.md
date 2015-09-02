@@ -1,1 +1,1 @@
-# change 302761: feat: add loading spinner to hide slowness
+# change 302924: fix: typo in error message
