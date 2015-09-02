@@ -1,1 +1,1 @@
-# change 302576: style: single quotes to double quotes to single quotes
+# change 302893: test: add integration tests for auth
