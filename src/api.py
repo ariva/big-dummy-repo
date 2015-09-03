@@ -1,1 +1,1 @@
-# change 302872: docs: explain regex to future me (good luck)
+# change 302934: fix: cache invalidation, naming things, off-by-one
