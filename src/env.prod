@@ -1,1 +1,1 @@
-# change 302942: fix: still works on on my machine
+# change 302947: docs: update setup guide
