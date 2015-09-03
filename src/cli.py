@@ -1,1 +1,1 @@
-# change 302739: feat: add webhook support
+# change 302979: fix: deadlock in queue shutdown
