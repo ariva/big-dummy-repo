@@ -1,1 +1,1 @@
-# change 302867: refactor: split api handlers
+# change 302981: chore: prune unused dependencies
