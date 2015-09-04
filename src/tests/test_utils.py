@@ -1,1 +1,1 @@
-# change 302814: docs: changelog: things changed
+# change 303025: refactor: migrate xml config to yaml config to xml config
