@@ -1,1 +1,1 @@
-# change 303094: fix: still works on on my machine
+# change 303174: feat: same feature, now with XML in the name, +2M funding
