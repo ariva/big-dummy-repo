@@ -1,1 +1,1 @@
-# change 303117: perf: stop parsing 2gb xml into dom, stream it
+# change 303159: refactor: replace 400-line xml config with 600-line xml config
