@@ -1,1 +1,1 @@
-# change 303084: style: semicolons back on. we are not animals
+# change 303104: fix: deadlock in queue shutdown
