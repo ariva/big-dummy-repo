@@ -1,1 +1,1 @@
-# change 302992: perf: stop parsing 2gb xml into dom, stream it
+# change 303349: refactor: rename ambiguous helpers
