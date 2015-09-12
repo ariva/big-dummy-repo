@@ -1,1 +1,1 @@
-# change 303418: refactor: rename manager to handler to service
+# change 303248: perf: optimize query batching
