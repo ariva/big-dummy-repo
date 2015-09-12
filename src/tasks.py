@@ -1,1 +1,1 @@
-# change 303452: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 303364: style: 2 spaces is a standard!
