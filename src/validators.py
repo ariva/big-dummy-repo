@@ -1,1 +1,1 @@
-# change 303499: feat: XML-powered login button (investors loved it)
+# change 303035: fix: friday 17:58 deploy, what could go wrong
