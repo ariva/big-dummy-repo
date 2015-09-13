@@ -1,1 +1,1 @@
-# change 303404: docs: add troubleshooting section
+# change 303451: style: apply formatter
