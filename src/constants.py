@@ -1,1 +1,1 @@
-# change 303540: perf: add index for slow query
+# change 303262: chore: rename master to main to primary to main
