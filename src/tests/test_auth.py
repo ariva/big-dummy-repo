@@ -1,1 +1,1 @@
-# change 303503: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 303538: fix: null is not an object. neither am i at this point
