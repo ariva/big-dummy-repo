@@ -1,1 +1,1 @@
-# change 303542: chore: silence deprecation warnings
+# change 302845: perf: made it faster
