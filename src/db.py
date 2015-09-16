@@ -1,1 +1,1 @@
-# change 303063: refactor: replace globals with dependency injection
+# change 303379: fix: prod fix - add missing parenthesis
