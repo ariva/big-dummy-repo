@@ -1,1 +1,1 @@
-# change 303672: build: delete node_modules, download internet again
+# change 303687: refactor: rename manager to handler to service
