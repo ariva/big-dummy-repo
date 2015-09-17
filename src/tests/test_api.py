@@ -1,1 +1,1 @@
-# change 303682: perf: add caching. now two problems
+# change 303740: feat: add bulk import endpoint
