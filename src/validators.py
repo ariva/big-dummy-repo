@@ -1,1 +1,1 @@
-# change 303563: docs: document api endpoints
+# change 303754: test: skip flaky test until morale improves
