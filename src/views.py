@@ -1,1 +1,1 @@
-# change 303702: style: single quotes to double quotes to single quotes
+# change 303449: docs: document api endpoints
