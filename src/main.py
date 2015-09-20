@@ -1,1 +1,1 @@
-# change 303563: docs: document api endpoints
+# change 303836: fix: stale cache after config reload
