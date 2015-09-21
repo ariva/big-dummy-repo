@@ -1,1 +1,1 @@
-# change 303834: feat: add soft delete for records
+# change 303006: perf: add index for slow query
