@@ -1,1 +1,1 @@
-# change 303749: refactor: un-refactor last refactor
+# change 303845: test: xml fixture larger than the app itself
