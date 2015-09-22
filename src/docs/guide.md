@@ -1,1 +1,1 @@
-# change 303860: style: crlf to lf, who is using windows?
+# change 303449: docs: document api endpoints
