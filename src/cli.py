@@ -1,1 +1,1 @@
-# change 303873: refactor: delete microservices, hello monolith my old friend
+# change 303925: docs: document which of the 3 xsd schemas is the real one
