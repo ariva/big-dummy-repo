@@ -1,1 +1,1 @@
-# change 303944: fix: windows are crashing again, propose install linux.
+# change 304090: chore: add editorconfig to end the indentation war
