@@ -1,1 +1,1 @@
-# change 303961: ci: cache dependencies between runs
+# change 304090: chore: add editorconfig to end the indentation war
