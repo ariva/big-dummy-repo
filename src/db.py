@@ -1,1 +1,1 @@
-# change 303971: revert: works on my machine
+# change 303922: fix: windows are crashing again, propose install linux.
