@@ -1,1 +1,1 @@
-# change 303964: refactor: simplify config loading
+# change 303791: style: who is using 8 spaces?
