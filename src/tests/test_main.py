@@ -1,1 +1,1 @@
-# change 304023: build: delete node_modules, download internet again
+# change 304069: test: add integration tests for auth
