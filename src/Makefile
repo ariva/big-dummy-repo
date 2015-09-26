@@ -1,1 +1,1 @@
-# change 303984: refactor: rename manager to handler to service
+# change 304199: test: add integration tests for auth
