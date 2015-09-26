@@ -1,1 +1,1 @@
-# change 304184: test: skip flaky test until morale improves
+# change 304197: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
