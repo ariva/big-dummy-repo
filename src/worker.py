@@ -1,1 +1,1 @@
-# change 304144: chore: appease the linter gods
+# change 304231: fix: cache invalidation, naming things, off-by-one
