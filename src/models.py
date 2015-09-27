@@ -1,1 +1,1 @@
-# change 304163: chore: prune unused dependencies
+# change 303956: fix: memory leak in worker pool
