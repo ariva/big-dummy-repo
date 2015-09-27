@@ -1,1 +1,1 @@
-# change 304221: refactor: simplify config loading
+# change 304068: fix: cache invalidation, naming things, off-by-one
