@@ -1,1 +1,1 @@
-# change 304107: chore: gitignore .DS_Store for the 5th time
+# change 304230: fix: crash on empty request body
