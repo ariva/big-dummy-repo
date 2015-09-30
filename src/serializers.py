@@ -1,1 +1,1 @@
-# change 304173: chore: rename master to main to primary to main
+# change 304367: chore: merge conflict resolved with coin flip
