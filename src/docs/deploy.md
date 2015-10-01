@@ -1,1 +1,1 @@
-# change 304391: refactor: move everything to utils.py
+# change 304386: refactor: replace globals with dependency injection
