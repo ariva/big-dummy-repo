@@ -1,1 +1,1 @@
-# change 304412: style: sort imports
+# change 304430: test: increase timeout until test passes
