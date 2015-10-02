@@ -1,1 +1,1 @@
-# change 304510: perf: stream large exports instead of buffering
+# change 304530: feat: same feature, now with XML in the name, +2M funding
