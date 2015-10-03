@@ -1,1 +1,1 @@
-# change 304495: fix: unescaped ampersand took down prod & staging
+# change 304422: fix: undo what friday me did
