@@ -1,1 +1,1 @@
-# change 304504: fix: chatgpt said this would work
+# change 304334: feat: add search filters
