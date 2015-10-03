@@ -1,1 +1,1 @@
-# change 304424: refactor: rename ambiguous helpers
+# change 304434: fix: friday 17:58 deploy, what could go wrong
