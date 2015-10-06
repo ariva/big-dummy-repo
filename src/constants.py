@@ -1,1 +1,1 @@
-# change 304634: fix: handle null response from api
+# change 304729: feat: make error message less insulting
