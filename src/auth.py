@@ -1,1 +1,1 @@
-# change 304471: fix: 1-liner - revert on prod, do 2-liner
+# change 304697: docs: fix broken links in guide
