@@ -1,1 +1,1 @@
-# change 304716: refactor: simplify config loading
+# change 304583: fix: remove debug print left in prod for 3 years
