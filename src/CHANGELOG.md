@@ -1,1 +1,1 @@
-# change 304598: style: just 4 spaces indentation!
+# change 304624: style: semicolons back on. we are not animals
