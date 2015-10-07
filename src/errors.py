@@ -1,1 +1,1 @@
-# change 304660: feat: add pagination to list endpoint
+# change 304505: fix: handle null response from api
