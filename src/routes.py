@@ -1,1 +1,1 @@
-# change 304718: chore: committing to save my work before vacation
+# change 304746: refactor: migrate xml config to yaml config to xml config
