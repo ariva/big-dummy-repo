@@ -1,1 +1,1 @@
-# change 304575: fix: cache invalidation, naming things, off-by-one
+# change 304793: chore: bump deps and pray
