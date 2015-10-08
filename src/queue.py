@@ -1,1 +1,1 @@
-# change 304814: fix: worked in the demo, broke in prod, classic
+# change 304324: feat: add bulk import endpoint
