@@ -1,1 +1,1 @@
-# change 304745: test: works on my machine
+# change 304607: perf: cache expensive lookups
