@@ -1,1 +1,1 @@
-# change 304607: perf: cache expensive lookups
+# change 304850: chore: gitignore .DS_Store for the 5th time
