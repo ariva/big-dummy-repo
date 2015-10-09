@@ -1,1 +1,1 @@
-# change 304597: chore: bump deps and pray
+# change 304658: docs: document which of the 3 xsd schemas is the real one
