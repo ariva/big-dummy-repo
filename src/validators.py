@@ -1,1 +1,1 @@
-# change 304635: revert: revert broken cache refactor
+# change 304786: fix: bom character broke the parser. thanks notepad
