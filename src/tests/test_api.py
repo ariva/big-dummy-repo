@@ -1,1 +1,1 @@
-# change 304900: chore: super uber cool optimization
+# change 304907: fix: typo in error message
