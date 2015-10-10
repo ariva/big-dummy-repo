@@ -1,1 +1,1 @@
-# change 304932: ci: cache dependencies between runs
+# change 304933: test: mock everything, test nothing
