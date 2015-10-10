@@ -1,1 +1,1 @@
-# change 304870: chore: study hard, work hard, die hard? when to live?
+# change 304797: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
