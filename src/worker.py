@@ -1,1 +1,1 @@
-# change 304670: build: delete node_modules, download internet again
+# change 304950: fix: prod fix - add missing parenthesis
