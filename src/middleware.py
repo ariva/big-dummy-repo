@@ -1,1 +1,1 @@
-# change 304770: fix: timezone handling in reports
+# change 304979: test: stabilize flaky worker tests
