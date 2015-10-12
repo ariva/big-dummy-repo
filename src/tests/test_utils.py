@@ -1,1 +1,1 @@
-# change 305032: feat: add AI because investors asked
+# change 304844: refactor: simplify config loading
