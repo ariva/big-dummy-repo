@@ -1,1 +1,1 @@
-# change 305012: fix: 1-liner - direct prod fix
+# change 304797: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
