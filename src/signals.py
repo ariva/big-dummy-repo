@@ -1,1 +1,1 @@
-# change 304832: docs: document the workaround for the workaround
+# change 304992: fix: unicode handling in csv export
