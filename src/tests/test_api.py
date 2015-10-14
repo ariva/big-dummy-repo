@@ -1,1 +1,1 @@
-# change 305045: feat: add password reset flow
+# change 304832: docs: document the workaround for the workaround
