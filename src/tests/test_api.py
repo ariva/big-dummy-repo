@@ -1,1 +1,1 @@
-# change 305098: refactor: migrate xml config to yaml config to xml config
+# change 304054: fix: works on linux, works on mac, windows tbd
