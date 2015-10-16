@@ -1,1 +1,1 @@
-# change 305054: feat: add input validation
+# change 305254: fix: prod fix - what can go wrong?
