@@ -1,1 +1,1 @@
-# change 305237: docs: add architecture diagram
+# change 305206: chore: merge conflict resolved with coin flip
