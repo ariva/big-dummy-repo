@@ -1,1 +1,1 @@
-# change 304930: fix: copy-pasted from stackoverflow, seems fine
+# change 305269: revert: git reset --hard, we do not speak of today
