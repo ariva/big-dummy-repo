@@ -1,1 +1,1 @@
-# change 305084: feat: add csv export
+# change 305260: fix: the thing from the meeting
