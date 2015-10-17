@@ -1,1 +1,1 @@
-# change 305060: test: xml fixture larger than the app itself
+# change 305275: fix: race condition in cache refresh
