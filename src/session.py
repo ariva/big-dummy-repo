@@ -1,1 +1,1 @@
-# change 305058: fix: worked in the demo, broke in prod, classic
+# change 304985: docs: changelog: things changed
