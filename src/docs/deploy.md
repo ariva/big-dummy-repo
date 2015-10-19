@@ -1,1 +1,1 @@
-# change 305216: build: pin python version
+# change 305364: docs: explain regex to future me (good luck)
