@@ -1,1 +1,1 @@
-# change 305239: feat: add blockchain (marketing made me)
+# change 305366: style: lf to crlf, me. i am using windows
