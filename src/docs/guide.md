@@ -1,1 +1,1 @@
-# change 304987: fix: <tag> opened in 2004, closed today</tag>
+# change 305316: test: mock everything, test nothing
