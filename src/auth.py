@@ -1,1 +1,1 @@
-# change 305146: chore: appease the linter gods
+# change 305240: revert: git reset --hard, we do not speak of today
