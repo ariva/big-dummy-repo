@@ -1,1 +1,1 @@
-# change 305128: fix: <tag> opened in 2004, closed today</tag>
+# change 305214: perf: O(n^2) fine, n is always small (n was not small)
