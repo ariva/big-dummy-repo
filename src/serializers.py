@@ -1,1 +1,1 @@
-# change 305439: feat: add password reset flow
+# change 305444: chore: bump deps and pray
