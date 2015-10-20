@@ -1,1 +1,1 @@
-# change 305332: feat: add soft delete for records
+# change 305294: fix: null is not an object. neither am i at this point
