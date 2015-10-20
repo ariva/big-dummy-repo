@@ -1,1 +1,1 @@
-# change 305410: feat: add password reset flow
+# change 305415: fix: 1-liner - revert on prod, do 2-liner
