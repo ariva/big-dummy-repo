@@ -1,1 +1,1 @@
-# change 305022: perf: stop parsing 2gb xml into dom, stream it
+# change 305499: fix: xml parser choked on xml made by our xml generator
