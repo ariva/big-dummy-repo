@@ -1,1 +1,1 @@
-# change 305216: build: pin python version
+# change 305493: fix: worked in the demo, broke in prod, classic
