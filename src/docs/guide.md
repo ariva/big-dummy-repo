@@ -1,1 +1,1 @@
-# change 305467: refactor: replace 400-line xml config with 600-line xml config
+# change 305211: chore: silence deprecation warnings
