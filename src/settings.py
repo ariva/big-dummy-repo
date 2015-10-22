@@ -1,1 +1,1 @@
-# change 304985: docs: changelog: things changed
+# change 305557: test: comment out failing test, ship release
