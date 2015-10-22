@@ -1,1 +1,1 @@
-# change 305531: feat: add soft delete for records
+# change 305446: fix: ups! undo, undo, undo, remove prod api secrets!
