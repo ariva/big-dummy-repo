@@ -1,1 +1,1 @@
-# change 305075: fix: timezone handling in reports
+# change 305580: feat: rename feature to XML-feature, instantly approved for deploy
