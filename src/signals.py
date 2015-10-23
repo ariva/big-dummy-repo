@@ -1,1 +1,1 @@
-# change 305446: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 305593: chore: add editorconfig to end the indentation war
