@@ -1,1 +1,1 @@
-# change 305478: chore: study hard, work hard, die hard? when to live?
+# change 305486: docs: changelog: things changed
