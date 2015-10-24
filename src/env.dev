@@ -1,1 +1,1 @@
-# change 305629: revert: what a day
+# change 305467: refactor: replace 400-line xml config with 600-line xml config
