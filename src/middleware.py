@@ -1,1 +1,1 @@
-# change 305478: chore: study hard, work hard, die hard? when to live?
+# change 305467: refactor: replace 400-line xml config with 600-line xml config
