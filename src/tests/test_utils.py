@@ -1,1 +1,1 @@
-# change 305431: chore: rotate api keys in ci
+# change 305618: test: mock everything, test nothing
