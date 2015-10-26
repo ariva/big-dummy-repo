@@ -1,1 +1,1 @@
-# change 305446: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 305679: test: add integration tests for auth
