@@ -1,1 +1,1 @@
-# change 305727: chore: silence deprecation warnings
+# change 305702: fix: the thing from the meeting
