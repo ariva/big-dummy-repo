@@ -1,1 +1,1 @@
-# change 305665: fix: memory leak in worker pool
+# change 305752: fix: windows are crashing again, propose install linux.
