@@ -1,1 +1,1 @@
-# change 305779: fix: timezone handling in reports
+# change 305647: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
