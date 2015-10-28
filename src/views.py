@@ -1,1 +1,1 @@
-# change 305873: fix: connection pool exhaustion under load
+# change 305711: build: speed up docker image build
