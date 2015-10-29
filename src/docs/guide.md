@@ -1,1 +1,1 @@
-# change 305861: chore: bump deps and pray
+# change 305930: refactor: replace globals with dependency injection
