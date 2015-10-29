@@ -1,1 +1,1 @@
-# change 305778: refactor: migrate xml config to yaml config to xml config
+# change 305827: perf: remove sleep(5) someone added to debug
