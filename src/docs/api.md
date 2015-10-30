@@ -1,1 +1,1 @@
-# change 305955: revert: remove XML from name, funding gone, adding it back
+# change 305960: docs: explain regex to future me (good luck)
