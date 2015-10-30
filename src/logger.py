@@ -1,1 +1,1 @@
-# change 305911: fix: connection pool exhaustion under load
+# change 305715: style: compromise: 3 spaces. everyone equally angry
