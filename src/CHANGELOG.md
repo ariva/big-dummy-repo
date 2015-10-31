@@ -1,1 +1,1 @@
-# change 305532: style: sort imports
+# change 305943: feat: add retry logic to http client
