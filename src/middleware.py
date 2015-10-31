@@ -1,1 +1,1 @@
-# change 305789: fix: timezone handling in reports
+# change 306001: refactor: dedupe serializer logic
