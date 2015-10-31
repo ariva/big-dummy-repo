@@ -1,1 +1,1 @@
-# change 305932: docs: fix broken links in guide
+# change 305978: test: add regression test for pagination
