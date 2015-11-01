@@ -1,1 +1,1 @@
-# change 305745: fix: windows are crashing again, propose install linux.
+# change 306053: feat: add retry logic to http client
