@@ -1,1 +1,1 @@
-# change 305432: feat: add csv export
+# change 305892: chore: works on linux, works on mac
