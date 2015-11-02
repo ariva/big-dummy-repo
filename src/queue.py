@@ -1,1 +1,1 @@
-# change 306020: feat: same feature, now with XML in the name, +2M funding
+# change 306158: style: semicolons back on. we are not animals
