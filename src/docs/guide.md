@@ -1,1 +1,1 @@
-# change 306074: revert: revert broken cache refactor
+# change 306148: feat: add bulk import endpoint
