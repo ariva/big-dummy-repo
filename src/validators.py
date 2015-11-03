@@ -1,1 +1,1 @@
-# change 306170: fix: remove debug print left in prod for 3 years
+# change 305926: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
