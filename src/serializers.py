@@ -1,1 +1,1 @@
-# change 306181: feat: add input validation
+# change 305926: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
