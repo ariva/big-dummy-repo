@@ -1,1 +1,1 @@
-# change 306156: fix: bom character broke the parser. thanks notepad
+# change 306199: fix: wrong status code on validation error
