@@ -1,1 +1,1 @@
-# change 306257: perf: made it faster 100x
+# change 306267: test: works on my machine
