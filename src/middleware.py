@@ -1,1 +1,1 @@
-# change 306268: ci: cache dependencies between runs
+# change 305612: fix: it was DNS. it is always DNS
