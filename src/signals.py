@@ -1,1 +1,1 @@
-# change 306194: fix: undo what friday me did
+# change 306200: chore: rename master to main to primary to main
