@@ -1,1 +1,1 @@
-# change 306340: chore: here we go again
+# change 306313: perf: cache expensive lookups
