@@ -1,1 +1,1 @@
-# change 306359: fix: connection pool exhaustion under load
+# change 305926: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
