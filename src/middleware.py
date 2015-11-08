@@ -1,1 +1,1 @@
-# change 306263: fix: bom character broke the parser. thanks notepad
+# change 306446: feat: same feature, now with XML in the name, +2M funding
