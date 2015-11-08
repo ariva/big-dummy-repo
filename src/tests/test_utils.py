@@ -1,1 +1,1 @@
-# change 306251: chore: prune unused dependencies
+# change 306337: fix: prod fix - what can go wrong?
