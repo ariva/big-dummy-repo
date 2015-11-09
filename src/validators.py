@@ -1,1 +1,1 @@
-# change 306405: docs: add architecture diagram
+# change 306481: docs: add architecture diagram
