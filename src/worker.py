@@ -1,1 +1,1 @@
-# change 306460: fix: still works on on my machine
+# change 305926: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
