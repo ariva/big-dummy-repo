@@ -1,1 +1,1 @@
-# change 305978: test: add regression test for pagination
+# change 306557: perf: add index for slow query
