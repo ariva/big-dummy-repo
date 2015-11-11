@@ -1,1 +1,1 @@
-# change 306538: fix: worked in the demo, broke in prod, classic
+# change 306599: refactor: replace 400-line xml config with 600-line xml config
