@@ -1,1 +1,1 @@
-# change 306547: fix: works on linux, works on mac, windows tbd
+# change 306574: refactor: extract db layer
