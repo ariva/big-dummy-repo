@@ -1,1 +1,1 @@
-# change 306622: fix: windows are crashing again, propose install linux.
+# change 306575: docs: document the workaround for the workaround
