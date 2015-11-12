@@ -1,1 +1,1 @@
-# change 306530: fix: off-by-one in pagination
+# change 306495: fix: timezone handling in reports
