@@ -1,1 +1,1 @@
-# change 305781: style: who is using 8 spaces?
+# change 306696: fix: crash on empty request body
