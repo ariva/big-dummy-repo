@@ -1,1 +1,1 @@
-# change 306592: fix: unescaped ampersand took down prod & staging
+# change 306815: style: lf to crlf, me. i am using windows
