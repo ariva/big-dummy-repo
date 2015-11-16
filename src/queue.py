@@ -1,1 +1,1 @@
-# change 306608: ci: retry failed job until green
+# change 306876: style: lf to crlf, me. i am using windows
