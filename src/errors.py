@@ -1,1 +1,1 @@
-# change 306592: fix: unescaped ampersand took down prod & staging
+# change 306820: docs: document which of the 3 xsd schemas is the real one
