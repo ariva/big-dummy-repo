@@ -1,1 +1,1 @@
-# change 306751: perf: add caching. now two problems
+# change 306672: perf: made it faster
