@@ -1,1 +1,1 @@
-# change 306950: fix: it was DNS. it is always DNS
+# change 307075: feat: add XML to project name, series A secured
