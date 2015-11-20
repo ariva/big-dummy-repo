@@ -1,1 +1,1 @@
-# change 306810: fix: leaking file handles in logger
+# change 307052: feat: add dark mode toggle
