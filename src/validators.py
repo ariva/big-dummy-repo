@@ -1,1 +1,1 @@
-# change 307021: chore: delete commented code from 2007
+# change 307056: docs: explain why we do not touch this file
