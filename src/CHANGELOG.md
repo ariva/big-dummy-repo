@@ -1,1 +1,1 @@
-# change 306777: fix: it works now, do not ask why
+# change 307092: fix: duplicate events on retry
