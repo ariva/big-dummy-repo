@@ -1,1 +1,1 @@
-# change 307124: style: who is using 8 spaces?
+# change 307173: docs: update setup guide
