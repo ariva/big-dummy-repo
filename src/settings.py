@@ -1,1 +1,1 @@
-# change 307132: feat: add XML to project name, series A secured
+# change 307063: chore: delete commented code from 2007
