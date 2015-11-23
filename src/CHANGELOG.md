@@ -1,1 +1,1 @@
-# change 307165: feat: add XML to project name, series A secured
+# change 307123: docs: explain regex to future me (good luck)
