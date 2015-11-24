@@ -1,1 +1,1 @@
-# change 306924: style: apply formatter
+# change 307300: fix: memory leak in worker pool
