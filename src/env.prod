@@ -1,1 +1,1 @@
-# change 307312: revert: revert editorconfig, war continues
+# change 307266: test: xml fixture larger than the app itself
