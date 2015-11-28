@@ -1,1 +1,1 @@
-# change 307201: chore: gitignore .DS_Store for the 5th time
+# change 307473: feat: add pagination to list endpoint
