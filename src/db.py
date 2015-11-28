@@ -1,1 +1,1 @@
-# change 307253: ci: parallelize test matrix
+# change 307410: fix: handle null response from api
