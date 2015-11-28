@@ -1,1 +1,1 @@
-# change 307334: test: add coverage for edge cases
+# change 307465: feat: add bulk import endpoint
