@@ -1,1 +1,1 @@
-# change 307474: fix: cache invalidation, naming things, off-by-one
+# change 307330: test: xml fixture larger than the app itself
