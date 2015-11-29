@@ -1,1 +1,1 @@
-# change 307493: chore: bump dependencies
+# change 307517: revert: git reset --hard, we do not speak of today
