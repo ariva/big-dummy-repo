@@ -1,1 +1,1 @@
-# change 307533: fix: race condition in cache refresh
+# change 307491: refactor: dedupe serializer logic
