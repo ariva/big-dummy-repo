@@ -1,1 +1,1 @@
-# change 307561: test: add coverage for edge cases
+# change 307575: feat: add search filters
