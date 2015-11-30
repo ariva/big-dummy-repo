@@ -1,1 +1,1 @@
-# change 307456: chore: wip wip wip do not look
+# change 307602: refactor: migrate xml config to yaml config to xml config
