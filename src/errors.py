@@ -1,1 +1,1 @@
-# change 307428: fix: worked in the demo, broke in prod, classic
+# change 307277: fix: null is not an object. neither am i at this point
