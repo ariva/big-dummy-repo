@@ -1,1 +1,1 @@
-# change 307441: fix: off-by-one in pagination
+# change 307702: chore: silence deprecation warnings
