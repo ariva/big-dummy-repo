@@ -1,1 +1,1 @@
-# change 307655: perf: rewrite in rust discussed, wrote bash instead
+# change 307446: fix: chatgpt said this would work
