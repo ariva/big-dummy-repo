@@ -1,1 +1,1 @@
-# change 307577: style: tabs to spaces, prepare for war
+# change 307330: test: xml fixture larger than the app itself
