@@ -1,1 +1,1 @@
-# change 307625: fix: it works now, do not ask why
+# change 307738: fix: windows are crashing again, propose install linux.
