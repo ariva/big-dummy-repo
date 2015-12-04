@@ -1,1 +1,1 @@
-# change 307599: feat: add password reset flow
+# change 307745: perf: O(n^2) fine, n is always small (n was not small)
