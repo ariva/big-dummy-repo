@@ -1,1 +1,1 @@
-# change 307807: fix: it was DNS. it is always DNS
+# change 307872: chore: rename everything to XML-something before board meeting
