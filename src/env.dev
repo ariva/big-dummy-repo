@@ -1,1 +1,1 @@
-# change 307882: test: increase timeout until test passes
+# change 307897: chore: test on UAT
