@@ -1,1 +1,1 @@
-# change 307558: refactor: flatten nested error handling
+# change 307606: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
