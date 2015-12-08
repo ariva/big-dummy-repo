@@ -1,1 +1,1 @@
-# change 307984: perf: O(n^2) fine, n is always small (n was not small)
+# change 308015: style: apply formatter
