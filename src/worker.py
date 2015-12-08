@@ -1,1 +1,1 @@
-# change 307896: chore: add license file 4 years after launch
+# change 307836: chore: rename everything to XML-something before board meeting
