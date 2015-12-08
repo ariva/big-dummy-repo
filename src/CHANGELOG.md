@@ -1,1 +1,1 @@
-# change 307955: revert: git reset --hard, we do not speak of today
+# change 307836: chore: rename everything to XML-something before board meeting
