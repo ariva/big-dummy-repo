@@ -1,1 +1,1 @@
-# change 308060: fix: copy-pasted from stackoverflow, seems fine
+# change 308120: revert: revert editorconfig, war continues
