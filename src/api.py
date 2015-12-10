@@ -1,1 +1,1 @@
-# change 307668: test: add integration tests for auth
+# change 308071: style: semicolons back on. we are not animals
