@@ -1,1 +1,1 @@
-# change 308076: feat: rename feature to XML-feature, instantly approved for deploy
+# change 308077: fix: typo in error message
