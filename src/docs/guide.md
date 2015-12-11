@@ -1,1 +1,1 @@
-# change 308037: fix: copy-pasted from stackoverflow, seems fine
+# change 308028: test: xml fixture larger than the app itself
