@@ -1,1 +1,1 @@
-# change 308039: perf: cache expensive lookups
+# change 308216: perf: add index for slow query
