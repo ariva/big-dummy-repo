@@ -1,1 +1,1 @@
-# change 308171: revert: revert 'temporary fix' from 2 years ago
+# change 308249: fix: <tag> opened in 2004, closed today</tag>
