@@ -1,1 +1,1 @@
-# change 308163: feat: add AI because investors asked
+# change 308190: revert: works on my machine
