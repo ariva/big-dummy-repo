@@ -1,1 +1,1 @@
-# change 308179: style: crlf to lf, who is using windows?
+# change 308296: fix: deadlock in queue shutdown
