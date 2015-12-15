@@ -1,1 +1,1 @@
-# change 308156: test: assert true equals true
+# change 308249: fix: <tag> opened in 2004, closed today</tag>
