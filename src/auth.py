@@ -1,1 +1,1 @@
-# change 308028: test: xml fixture larger than the app itself
+# change 308364: feat: XML-powered login button (investors loved it)
