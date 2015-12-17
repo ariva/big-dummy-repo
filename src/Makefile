@@ -1,1 +1,1 @@
-# change 308415: fix: typo in error message
+# change 308249: fix: <tag> opened in 2004, closed today</tag>
