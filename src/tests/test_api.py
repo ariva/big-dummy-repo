@@ -1,1 +1,1 @@
-# change 308448: refactor: extract db layer
+# change 308530: revert: remove XML from name, funding gone, adding it back
