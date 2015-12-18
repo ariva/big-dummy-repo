@@ -1,1 +1,1 @@
-# change 308377: fix: handle null response from api
+# change 308537: fix: stale cache after config reload

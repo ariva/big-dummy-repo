@@ -1,1 +1,1 @@
-# change 308497: revert: revert 'temporary fix' from 2 years ago
+# change 308537: fix: stale cache after config reload
