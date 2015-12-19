@@ -1,1 +1,1 @@
-# change 308554: chore: rename everything to XML-something before board meeting
+# change 308503: feat: add user session handling
