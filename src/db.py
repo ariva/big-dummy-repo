@@ -1,1 +1,1 @@
-# change 308546: ci: retry failed job until green
+# change 308641: docs: document the workaround for the workaround
