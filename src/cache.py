@@ -1,1 +1,1 @@
-# change 308672: refactor: replace 400-line xml config with 600-line xml config
+# change 308684: refactor: simplify config loading
