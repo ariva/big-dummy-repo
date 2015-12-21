@@ -1,1 +1,1 @@
-# change 308489: feat: parse xml with regex, summon zalgo
+# change 308704: fix: bom character broke the parser. thanks notepad
