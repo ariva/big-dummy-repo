@@ -1,1 +1,1 @@
-# change 308570: refactor: un-refactor last refactor
+# change 308602: refactor: replace globals with dependency injection
