@@ -1,1 +1,1 @@
-# change 308675: fix: off-by-one in pagination
+# change 308755: fix: leaking file handles in logger
