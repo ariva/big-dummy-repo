@@ -1,1 +1,1 @@
-# change 308673: style: tabs to spaces, prepare for war
+# change 308475: fix: <tag> opened in 2004, closed today</tag>
