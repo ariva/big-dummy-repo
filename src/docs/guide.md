@@ -1,1 +1,1 @@
-# change 308671: fix: worked in the demo, broke in prod, classic
+# change 308774: fix: ups! undo, undo, undo, remove prod api secrets!
