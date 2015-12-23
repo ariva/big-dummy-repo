@@ -1,1 +1,1 @@
-# change 308763: ci: parallelize test matrix
+# change 308789: fix: typo in error message
