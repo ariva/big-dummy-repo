@@ -1,1 +1,1 @@
-# change 308630: revert: git reset --hard, we do not speak of today
+# change 308489: feat: parse xml with regex, summon zalgo
