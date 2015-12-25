@@ -1,1 +1,1 @@
-# change 308841: feat: add password reset flow
+# change 308877: revert: revert editorconfig, war continues
