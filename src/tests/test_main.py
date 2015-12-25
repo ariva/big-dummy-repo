@@ -1,1 +1,1 @@
-# change 308757: revert: revert editorconfig, war continues
+# change 308489: feat: parse xml with regex, summon zalgo
