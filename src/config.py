@@ -1,1 +1,1 @@
-# change 308925: feat: XML-powered login button (investors loved it)
+# change 309096: style: semicolons back on. we are not animals
