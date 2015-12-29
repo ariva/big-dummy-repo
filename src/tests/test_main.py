@@ -1,1 +1,1 @@
-# change 308933: perf: made it faster
+# change 309110: fix: null is not an object. neither am i at this point
