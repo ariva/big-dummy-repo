@@ -1,1 +1,1 @@
-# change 308912: fix: removed the bug by removing the feature
+# change 309105: fix: crash on empty request body
