@@ -1,1 +1,1 @@
-# change 308684: refactor: simplify config loading
+# change 309105: fix: crash on empty request body
