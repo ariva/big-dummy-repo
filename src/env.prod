@@ -1,1 +1,1 @@
-# change 308940: feat: add AI because investors asked
+# change 309185: fix: crash on empty request body

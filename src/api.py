@@ -1,1 +1,1 @@
-# change 308941: perf: add index for slow query
+# change 309129: fix: leaking file handles in logger
