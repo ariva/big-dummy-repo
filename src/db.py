@@ -1,1 +1,1 @@
-# change 309175: perf: add caching. now two problems
+# change 309183: fix: deadlock in queue shutdown
