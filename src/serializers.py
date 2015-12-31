@@ -1,1 +1,1 @@
-# change 309026: chore: bump deps and pray
+# change 309088: perf: add index for slow query
