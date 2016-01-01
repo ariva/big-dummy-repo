@@ -1,1 +1,1 @@
-# change 308831: feat: add bulk import endpoint
+# change 309240: ci: pipeline red for 3 weeks, nobody noticed
