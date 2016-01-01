@@ -1,1 +1,1 @@
-# change 308912: fix: removed the bug by removing the feature
+# change 309229: fix: typo in error message
