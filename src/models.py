@@ -1,1 +1,1 @@
-# change 309378: perf: rewrite in rust discussed, wrote bash instead
+# change 309469: feat: XML-powered login button (investors loved it)
