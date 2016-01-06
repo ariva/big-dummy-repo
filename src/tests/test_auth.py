@@ -1,1 +1,1 @@
-# change 309483: test: add integration tests for auth
+# change 309485: docs: add architecture diagram
