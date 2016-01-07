@@ -1,1 +1,1 @@
-# change 309547: fix: connection pool exhaustion under load
+# change 309600: fix: xml parser choked on xml made by our xml generator
