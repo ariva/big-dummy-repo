@@ -1,1 +1,1 @@
-# change 309289: perf: who made it slower?
+# change 309654: chore: prune unused dependencies
