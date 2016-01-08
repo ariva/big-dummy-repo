@@ -1,1 +1,1 @@
-# change 309382: fix: timezone handling in reports
+# change 309497: feat: add soft delete for records
