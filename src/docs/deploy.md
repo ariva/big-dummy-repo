@@ -1,1 +1,1 @@
-# change 309608: test: add coverage for edge cases
+# change 309611: feat: add XML to project name, series A secured
