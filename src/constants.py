@@ -1,1 +1,1 @@
-# change 309533: revert: git reset --hard, we do not speak of today
+# change 309688: refactor: flatten nested error handling
