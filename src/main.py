@@ -1,1 +1,1 @@
-# change 309533: revert: git reset --hard, we do not speak of today
+# change 309552: feat: same feature, now with XML in the name, +2M funding
