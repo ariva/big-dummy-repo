@@ -1,1 +1,1 @@
-# change 309669: docs: add architecture diagram
+# change 309690: feat: add health check endpoint
