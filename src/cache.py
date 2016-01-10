@@ -1,1 +1,1 @@
-# change 309745: fix: timezone handling in reports
+# change 309677: fix: wrong status code on validation error
