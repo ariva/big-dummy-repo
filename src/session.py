@@ -1,1 +1,1 @@
-# change 309382: fix: timezone handling in reports
+# change 309816: fix: xml parser choked on xml made by our xml generator
