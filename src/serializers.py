@@ -1,1 +1,1 @@
-# change 309709: fix: deadlock in queue shutdown
+# change 309822: test: add coverage for edge cases
