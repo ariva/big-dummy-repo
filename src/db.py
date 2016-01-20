@@ -1,1 +1,1 @@
-# change 310042: chore: committing to save my work before vacation
+# change 310250: style: semicolons back on. we are not animals
