@@ -1,1 +1,1 @@
-# change 310205: ci: pipeline red for 3 weeks, nobody noticed
+# change 310235: chore: appease the linter gods
