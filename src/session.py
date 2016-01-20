@@ -1,1 +1,1 @@
-# change 310246: chore: commit before laptop battery dies
+# change 310272: refactor: migrate xml config to yaml config to xml config
