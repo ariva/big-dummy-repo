@@ -1,1 +1,1 @@
-# change 310244: refactor: un-refactor last refactor
+# change 310274: feat: make error message less insulting
