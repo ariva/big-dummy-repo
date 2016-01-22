@@ -1,1 +1,1 @@
-# change 310058: fix: <tag> opened in 2004, closed today</tag>
+# change 310351: perf: cache expensive lookups
