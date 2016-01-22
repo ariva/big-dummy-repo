@@ -1,1 +1,1 @@
-# change 310248: feat: add input validation
+# change 310353: feat: add user session handling
