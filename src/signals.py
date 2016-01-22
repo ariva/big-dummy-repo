@@ -1,1 +1,1 @@
-# change 310337: fix: handle null response from api
+# change 310351: perf: cache expensive lookups
