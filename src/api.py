@@ -1,1 +1,1 @@
-# change 310329: feat: add blockchain (marketing made me)
+# change 309950: fix: wrong status code on validation error
