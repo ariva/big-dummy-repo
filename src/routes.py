@@ -1,1 +1,1 @@
-# change 310064: fix: duplicate events on retry
+# change 310122: chore: add license file 4 years after launch
