@@ -1,1 +1,1 @@
-# change 310395: fix: windows are crashing again, propose install linux.
+# change 310132: feat: add user session handling
