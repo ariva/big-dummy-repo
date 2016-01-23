@@ -1,1 +1,1 @@
-# change 310347: docs: document api endpoints
+# change 310351: perf: cache expensive lookups
