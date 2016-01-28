@@ -1,1 +1,1 @@
-# change 310569: revert: revert editorconfig, war continues
+# change 310709: docs: document the workaround for the workaround
