@@ -1,1 +1,1 @@
-# change 310439: fix: chatgpt said this would work
+# change 310544: refactor: replace globals with dependency injection
