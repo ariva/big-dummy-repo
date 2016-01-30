@@ -1,1 +1,1 @@
-# change 310580: feat: add audit logging
+# change 310779: fix: prod fix - add missing parenthesis
