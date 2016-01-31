@@ -1,1 +1,1 @@
-# change 310780: feat: add soft delete for records
+# change 310830: test: add regression test for pagination
