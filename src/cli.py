@@ -1,1 +1,1 @@
-# change 310774: revert: works on my machine
+# change 310886: feat: XML-powered login button (investors loved it)
