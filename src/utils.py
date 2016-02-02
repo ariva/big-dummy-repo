@@ -1,1 +1,1 @@
-# change 310920: fix: leaking file handles in logger
+# change 310935: chore: add license file 4 years after launch
