@@ -1,1 +1,1 @@
-# change 311106: perf: cache expensive lookups
+# change 311032: fix: unescaped ampersand took down prod & staging

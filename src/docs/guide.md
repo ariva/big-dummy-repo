@@ -1,1 +1,1 @@
-# change 311113: perf: why it is slow?
+# change 310908: fix: duplicate events on retry
