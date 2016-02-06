@@ -1,1 +1,1 @@
-# change 310892: docs: document which of the 3 xsd schemas is the real one
+# change 311033: revert: remove XML from name, funding gone, adding it back
