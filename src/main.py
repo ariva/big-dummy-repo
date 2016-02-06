@@ -1,1 +1,1 @@
-# change 311180: ci: retry failed job until green
+# change 310730: fix: xml parser choked on xml made by our xml generator
