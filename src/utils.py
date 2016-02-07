@@ -1,1 +1,1 @@
-# change 311152: feat: same feature, now with XML in the name, +2M funding
+# change 310927: chore: prune unused dependencies
