@@ -1,1 +1,1 @@
-# change 310635: ci: parallelize test matrix
+# change 311202: feat: add retry logic to http client
