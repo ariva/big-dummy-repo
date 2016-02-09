@@ -1,1 +1,1 @@
-# change 311056: perf: cache expensive lookups
+# change 311242: feat: rename feature to XML-feature, instantly approved for deploy
