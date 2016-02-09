@@ -1,1 +1,1 @@
-# change 311225: style: semicolons back on. we are not animals
+# change 311304: revert: works on my machine
