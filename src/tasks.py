@@ -1,1 +1,1 @@
-# change 311324: chore: wip wip wip do not look
+# change 311328: docs: update setup guide
