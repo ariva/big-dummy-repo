@@ -1,1 +1,1 @@
-# change 311303: style: crlf to lf, who is using windows?
+# change 311320: refactor: migrate xml config to yaml config to xml config
