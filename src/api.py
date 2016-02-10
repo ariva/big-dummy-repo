@@ -1,1 +1,1 @@
-# change 311382: style: tabs to spaces, prepare for war
+# change 311202: feat: add retry logic to http client
