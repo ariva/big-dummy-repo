@@ -1,1 +1,1 @@
-# change 311368: chore: delete commented code from 2007
+# change 311276: refactor: dedupe serializer logic
