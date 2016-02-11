@@ -1,1 +1,1 @@
-# change 311329: fix: timezone handling in reports
+# change 311202: feat: add retry logic to http client
