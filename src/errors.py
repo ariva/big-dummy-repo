@@ -1,1 +1,1 @@
-# change 311427: fix: duplicate events on retry
+# change 311526: fix: off-by-one in pagination
