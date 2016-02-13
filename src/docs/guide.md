@@ -1,1 +1,1 @@
-# change 311508: fix: windows are crashing again, propose install linux.
+# change 311246: feat: add input validation
