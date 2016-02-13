@@ -1,1 +1,1 @@
-# change 311495: perf: why it is slow?
+# change 311496: feat: add XML to project name, series A secured
