@@ -1,1 +1,1 @@
-# change 311450: feat: add TODO to fix later (narrator: they did not)
+# change 311386: refactor: flatten nested error handling
