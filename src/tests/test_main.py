@@ -1,1 +1,1 @@
-# change 311518: build: docker builds locally, cries in ci
+# change 311643: chore: gitignore .DS_Store for the 5th time
