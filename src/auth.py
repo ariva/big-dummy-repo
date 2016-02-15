@@ -1,1 +1,1 @@
-# change 311384: chore: convert soap to rest, only took 4 years
+# change 311650: perf: stop parsing 2gb xml into dom, stream it
