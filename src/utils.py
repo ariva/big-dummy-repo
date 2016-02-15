@@ -1,1 +1,1 @@
-# change 311531: chore: rename master to main to primary to main
+# change 311564: docs: document the workaround for the workaround
