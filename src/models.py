@@ -1,1 +1,1 @@
-# change 311573: feat: make error message less insulting
+# change 311446: fix: xml parser choked on xml made by our xml generator
