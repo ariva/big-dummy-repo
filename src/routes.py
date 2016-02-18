@@ -1,1 +1,1 @@
-# change 311709: test: works on my machine
+# change 311739: fix: deadlock in queue shutdown
