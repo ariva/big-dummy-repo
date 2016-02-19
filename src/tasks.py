@@ -1,1 +1,1 @@
-# change 311764: feat: add audit logging
+# change 311815: fix: bom character broke the parser. thanks notepad
