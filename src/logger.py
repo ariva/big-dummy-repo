@@ -1,1 +1,1 @@
-# change 311710: feat: add password reset flow
+# change 311592: chore: rename everything to XML-something before board meeting
