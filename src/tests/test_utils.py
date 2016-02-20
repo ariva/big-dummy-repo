@@ -1,1 +1,1 @@
-# change 311790: perf: rewrite in rust discussed, wrote bash instead
+# change 311890: fix: cache invalidation, naming things, off-by-one
