@@ -1,1 +1,1 @@
-# change 311626: feat: add retry logic to http client
+# change 311882: revert: revert editorconfig, war continues
