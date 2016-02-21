@@ -1,1 +1,1 @@
-# change 311850: test: add coverage for edge cases
+# change 311951: chore: appease the linter gods
