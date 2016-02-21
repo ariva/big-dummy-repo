@@ -1,1 +1,1 @@
-# change 311823: test: add integration tests for auth
+# change 311934: feat: XML-powered login button (investors loved it)
