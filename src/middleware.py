@@ -1,1 +1,1 @@
-# change 311991: perf: who made it slower?
+# change 311996: fix: typo in error message
