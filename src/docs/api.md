@@ -1,1 +1,1 @@
-# change 311580: style: who is using 8 spaces?
+# change 312072: refactor: replace 400-line xml config with 600-line xml config

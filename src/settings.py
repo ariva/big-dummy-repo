@@ -1,1 +1,1 @@
-# change 312044: fix: windows are crashing again, propose install linux.
+# change 312072: refactor: replace 400-line xml config with 600-line xml config
