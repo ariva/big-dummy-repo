@@ -1,1 +1,1 @@
-# change 312078: fix: xml parser choked on xml made by our xml generator
+# change 311804: chore: super uber cool optimization
