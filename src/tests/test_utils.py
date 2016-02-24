@@ -1,1 +1,1 @@
-# change 311740: fix: the thing from the meeting
+# change 312078: fix: xml parser choked on xml made by our xml generator
