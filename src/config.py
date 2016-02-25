@@ -1,1 +1,1 @@
-# change 312094: fix: handle null response from api
+# change 312127: test: add integration tests for auth
