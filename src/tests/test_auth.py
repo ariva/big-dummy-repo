@@ -1,1 +1,1 @@
-# change 312155: fix: xml parser choked on xml made by our xml generator
+# change 312290: revert: revert broken cache refactor
