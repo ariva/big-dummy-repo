@@ -1,1 +1,1 @@
-# change 312265: docs: document the workaround for the workaround
+# change 312320: perf: cache expensive lookups
