@@ -1,1 +1,1 @@
-# change 312125: chore: rename master to main to primary to main
+# change 312336: chore: rename everything to XML-something before board meeting
