@@ -1,1 +1,1 @@
-# change 311976: perf: rewrite in rust discussed, wrote bash instead
+# change 312245: fix: crash on empty request body
