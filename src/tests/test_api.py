@@ -1,1 +1,1 @@
-# change 312030: chore: committing to save my work before vacation
+# change 312350: perf: rewrite in rust discussed, wrote bash instead
