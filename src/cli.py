@@ -1,1 +1,1 @@
-# change 312369: perf: O(n^2) fine, n is always small (n was not small)
+# change 311989: fix: memory leak in worker pool
