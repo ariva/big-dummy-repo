@@ -1,1 +1,1 @@
-# change 312187: style: lf to crlf, me. i am using windows
+# change 312369: perf: O(n^2) fine, n is always small (n was not small)
