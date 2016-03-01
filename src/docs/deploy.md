@@ -1,1 +1,1 @@
-# change 312074: fix: what is happening here? who broke QA?
+# change 312399: feat: XML-powered login button (investors loved it)
