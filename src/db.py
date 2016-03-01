@@ -1,1 +1,1 @@
-# change 312216: style: crlf to lf, who is using windows?
+# change 312365: docs: document which of the 3 xsd schemas is the real one
