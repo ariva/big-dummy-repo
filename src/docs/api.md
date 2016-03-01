@@ -1,1 +1,1 @@
-# change 312277: feat: add XML to project name, series A secured
+# change 312378: fix: fix bug introduced by previous fix
