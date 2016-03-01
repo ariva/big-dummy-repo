@@ -1,1 +1,1 @@
-# change 312262: fix: race condition in cache refresh
+# change 312410: feat: add health check endpoint
