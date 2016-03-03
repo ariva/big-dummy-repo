@@ -1,1 +1,1 @@
-# change 312483: fix: wrong status code on validation error
+# change 312526: chore: study hard, work hard, die hard? when to live?
