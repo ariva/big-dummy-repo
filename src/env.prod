@@ -1,1 +1,1 @@
-# change 312536: feat: add user session handling
+# change 312168: chore: gitignore .DS_Store for the 5th time
