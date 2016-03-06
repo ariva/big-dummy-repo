@@ -1,1 +1,1 @@
-# change 312672: feat: add audit logging
+# change 312682: fix: leaking file handles in logger
