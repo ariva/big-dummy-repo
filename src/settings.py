@@ -1,1 +1,1 @@
-# change 312367: feat: make error message less insulting
+# change 312039: chore: bump deps and pray
