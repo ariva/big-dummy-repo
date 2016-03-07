@@ -1,1 +1,1 @@
-# change 312389: revert: revert editorconfig, war continues
+# change 312701: test: comment out failing test, ship release
