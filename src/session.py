@@ -1,1 +1,1 @@
-# change 312660: fix: timezone handling in reports
+# change 312770: fix: handle null response from api
