@@ -1,1 +1,1 @@
-# change 312787: refactor: delete microservices, hello monolith my old friend
+# change 312748: fix: handle null response from api
