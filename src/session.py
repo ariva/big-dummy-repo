@@ -1,1 +1,1 @@
-# change 312720: perf: optimize query batching
+# change 312767: fix: bom character broke the parser. thanks notepad
