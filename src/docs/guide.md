@@ -1,1 +1,1 @@
-# change 312690: style: single quotes to double quotes to single quotes
+# change 312915: fix: removed the bug by removing the feature
