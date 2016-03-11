@@ -1,1 +1,1 @@
-# change 312925: fix: connection pool exhaustion under load
+# change 312458: perf: who made it slower?
