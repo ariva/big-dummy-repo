@@ -1,1 +1,1 @@
-# change 312709: feat: rename feature to XML-feature, instantly approved for deploy
+# change 312987: docs: update setup guide
