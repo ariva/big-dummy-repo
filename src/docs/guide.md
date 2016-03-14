@@ -1,1 +1,1 @@
-# change 312606: test: skip flaky test until morale improves
+# change 312697: fix: bom character broke the parser. thanks notepad
