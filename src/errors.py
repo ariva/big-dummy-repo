@@ -1,1 +1,1 @@
-# change 312978: build: speed up docker image build
+# change 313023: revert: git reset --hard, we do not speak of today
