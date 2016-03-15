@@ -1,1 +1,1 @@
-# change 312916: chore: delete commented code from 2007
+# change 313176: perf: O(n^2) fine, n is always small (n was not small)
