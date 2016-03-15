@@ -1,1 +1,1 @@
-# change 313138: refactor: replace globals with dependency injection
+# change 313150: fix: memory leak in worker pool
