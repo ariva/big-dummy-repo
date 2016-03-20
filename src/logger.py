@@ -1,1 +1,1 @@
-# change 313416: fix: the thing from the meeting
+# change 313356: fix: handle null response from api
