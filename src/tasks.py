@@ -1,1 +1,1 @@
-# change 313282: feat: add TODO to fix later (narrator: they did not)
+# change 313462: fix: handle null response from api
