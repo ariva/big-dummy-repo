@@ -1,1 +1,1 @@
-# change 313492: chore: bump dependencies
+# change 313529: test: add integration tests for auth
