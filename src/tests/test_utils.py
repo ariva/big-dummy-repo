@@ -1,1 +1,1 @@
-# change 313495: fix: 1-liner - direct prod fix
+# change 313492: chore: bump dependencies
