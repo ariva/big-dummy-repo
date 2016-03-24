@@ -1,1 +1,1 @@
-# change 313603: chore: bump deps and pray
+# change 313557: fix: stale cache after config reload
