@@ -1,1 +1,1 @@
-# change 313572: chore: bump dependencies
+# change 313686: revert: remove XML from name, funding gone, adding it back
