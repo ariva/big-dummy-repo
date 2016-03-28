@@ -1,1 +1,1 @@
-# change 313731: fix: what is happening? why it doesn't work anymore?
+# change 313610: test: add integration tests for auth
