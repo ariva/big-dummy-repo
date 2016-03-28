@@ -1,1 +1,1 @@
-# change 313775: feat: add bulk import endpoint
+# change 313811: build: speed up docker image build
