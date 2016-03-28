@@ -1,1 +1,1 @@
-# change 313539: style: single quotes to double quotes to single quotes
+# change 313839: feat: add loading spinner to hide slowness
