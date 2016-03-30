@@ -1,1 +1,1 @@
-# change 313606: revert: revert editorconfig, war continues
+# change 313934: style: tabs to spaces, prepare for war
