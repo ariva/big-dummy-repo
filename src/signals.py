@@ -1,1 +1,1 @@
-# change 314040: fix: race condition in cache refresh
+# change 314116: chore: prune unused dependencies
