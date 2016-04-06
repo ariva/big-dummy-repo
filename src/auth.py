@@ -1,1 +1,1 @@
-# change 314154: fix: worked in the demo, broke in prod, classic
+# change 313979: test: add integration tests for auth
