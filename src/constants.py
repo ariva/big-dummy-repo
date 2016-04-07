@@ -1,1 +1,1 @@
-# change 314280: chore: rotate api keys in ci
+# change 314373: docs: explain why we do not touch this file
