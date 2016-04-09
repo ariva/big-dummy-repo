@@ -1,1 +1,1 @@
-# change 314453: fix: it was DNS. it is always DNS
+# change 314463: perf: made it faster 100x
