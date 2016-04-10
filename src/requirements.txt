@@ -1,1 +1,1 @@
-# change 314537: perf: who made it slower?
+# change 314346: chore: bump dependencies
