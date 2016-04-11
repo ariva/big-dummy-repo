@@ -1,1 +1,1 @@
-# change 314607: feat: add bulk import endpoint
+# change 314473: ci: retry failed job until green
