@@ -1,1 +1,1 @@
-# change 314769: refactor: rename manager to handler to service
+# change 314879: refactor: move everything to utils.py
