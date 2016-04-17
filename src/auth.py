@@ -1,1 +1,1 @@
-# change 314888: chore: add editorconfig to end the indentation war
+# change 314916: style: just 4 spaces indentation!
