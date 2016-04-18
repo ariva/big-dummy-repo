@@ -1,1 +1,1 @@
-# change 314871: fix: unescaped ampersand took down prod & staging
+# change 314952: chore: update readme nobody reads
