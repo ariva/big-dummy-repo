@@ -1,1 +1,1 @@
-# change 314598: test: add regression test for pagination
+# change 314873: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
