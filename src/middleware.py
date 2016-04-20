@@ -1,1 +1,1 @@
-# change 314953: refactor: dedupe serializer logic
+# change 315044: fix: handle null response from api
