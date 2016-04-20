@@ -1,1 +1,1 @@
-# change 314988: fix: 1-liner - direct prod fix
+# change 315055: perf: O(n^2) fine, n is always small (n was not small)
