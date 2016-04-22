@@ -1,1 +1,1 @@
-# change 315125: build: delete node_modules, download internet again
+# change 315158: chore: prune unused dependencies
