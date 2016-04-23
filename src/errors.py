@@ -1,1 +1,1 @@
-# change 315060: chore: add license file 4 years after launch
+# change 315224: docs: document which of the 3 xsd schemas is the real one
