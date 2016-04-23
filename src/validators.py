@@ -1,1 +1,1 @@
-# change 315168: style: semicolons back on. we are not animals
+# change 315194: test: add regression test for pagination
