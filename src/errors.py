@@ -1,1 +1,1 @@
-# change 315275: fix: unescaped ampersand took down prod & staging
+# change 315186: feat: add pagination to list endpoint
