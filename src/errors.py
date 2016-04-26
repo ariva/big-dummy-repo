@@ -1,1 +1,1 @@
-# change 315325: style: no spaces!!! tabs forever
+# change 315390: style: compromise: 3 spaces. everyone equally angry
