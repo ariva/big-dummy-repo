@@ -1,1 +1,1 @@
-# change 315447: perf: optimize query batching
+# change 315469: chore: study hard, work hard, die hard? when to live?
