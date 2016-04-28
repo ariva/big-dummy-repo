@@ -1,1 +1,1 @@
-# change 315288: chore: works on linux, works on mac
+# change 315388: refactor: replace 400-line xml config with 600-line xml config
