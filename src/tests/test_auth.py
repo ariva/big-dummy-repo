@@ -1,1 +1,1 @@
-# change 315416: feat: add password reset flow
+# change 315542: fix: friday 17:58 deploy, what could go wrong
