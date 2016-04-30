@@ -1,1 +1,1 @@
-# change 315412: chore: study hard, work hard, die hard? when to live?
+# change 315593: fix: bom character broke the parser. thanks notepad
