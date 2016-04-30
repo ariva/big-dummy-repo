@@ -1,1 +1,1 @@
-# change 315391: build: docker builds locally, cries in ci
+# change 315522: refactor: replace 400-line xml config with 600-line xml config
