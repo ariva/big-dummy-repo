@@ -1,1 +1,1 @@
-# change 315160: feat: parse xml with regex, summon zalgo
+# change 315588: test: add integration tests for auth
