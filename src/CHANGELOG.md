@@ -1,1 +1,1 @@
-# change 315612: feat: add audit logging
+# change 315577: perf: O(n^2) fine, n is always small (n was not small)
