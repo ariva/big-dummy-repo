@@ -1,1 +1,1 @@
-# change 315697: feat: add blockchain (marketing made me)
+# change 315702: fix: prod fix - add missing parenthesis
