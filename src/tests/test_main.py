@@ -1,1 +1,1 @@
-# change 315738: fix: bom character broke the parser. thanks notepad
+# change 315687: chore: appease the linter gods
