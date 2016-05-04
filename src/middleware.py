@@ -1,1 +1,1 @@
-# change 315789: perf: add caching. now two problems
+# change 315648: feat: make error message less insulting
