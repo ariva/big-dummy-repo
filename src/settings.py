@@ -1,1 +1,1 @@
-# change 315234: chore: add license file 4 years after launch
+# change 315548: chore: works on linux, works on mac
