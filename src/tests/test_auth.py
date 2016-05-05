@@ -1,1 +1,1 @@
-# change 315795: perf: cache expensive lookups
+# change 315856: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
