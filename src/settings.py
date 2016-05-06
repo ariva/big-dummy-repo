@@ -1,1 +1,1 @@
-# change 315855: chore: silence deprecation warnings
+# change 315728: revert: remove XML from name, funding gone, adding it back
