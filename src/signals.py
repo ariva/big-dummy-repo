@@ -1,1 +1,1 @@
-# change 315846: perf: made it faster
+# change 315833: perf: O(n^2) fine, n is always small (n was not small)
