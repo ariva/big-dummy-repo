@@ -1,1 +1,1 @@
-# change 315823: test: increase timeout until test passes
+# change 315886: feat: add loading spinner to hide slowness
