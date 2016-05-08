@@ -1,1 +1,1 @@
-# change 315947: style: crlf to lf, who is using windows?
+# change 315330: style: semicolons back on. we are not animals
