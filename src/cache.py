@@ -1,1 +1,1 @@
-# change 315934: fix: stale cache after config reload
+# change 316032: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
