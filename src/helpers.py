@@ -1,1 +1,1 @@
-# change 316014: ci: parallelize test matrix
+# change 315687: chore: appease the linter gods
