@@ -1,1 +1,1 @@
-# change 315952: fix: removed the bug by removing the feature
+# change 316076: fix: connection pool exhaustion under load
