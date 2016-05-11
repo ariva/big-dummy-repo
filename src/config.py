@@ -1,1 +1,1 @@
-# change 316078: build: speed up docker image build
+# change 316126: style: semicolons back on. we are not animals
