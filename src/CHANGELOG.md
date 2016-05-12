@@ -1,1 +1,1 @@
-# change 316105: chore: prune unused dependencies
+# change 315841: fix: typo in error message
