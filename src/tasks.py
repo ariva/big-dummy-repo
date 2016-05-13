@@ -1,1 +1,1 @@
-# change 316243: feat: add XML to project name, series A secured
+# change 316259: refactor: flatten nested error handling
