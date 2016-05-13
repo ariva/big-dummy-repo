@@ -1,1 +1,1 @@
-# change 316027: feat: add user session handling
+# change 316221: fix: connection pool exhaustion under load
