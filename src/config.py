@@ -1,1 +1,1 @@
-# change 315976: fix: wrong status code on validation error
+# change 316078: build: speed up docker image build
