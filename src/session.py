@@ -1,1 +1,1 @@
-# change 316357: revert: what a day
+# change 316392: test: mock everything, test nothing
