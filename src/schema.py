@@ -1,1 +1,1 @@
-# change 316407: refactor: replace globals with dependency injection
+# change 316394: chore: delete commented code from 2007
