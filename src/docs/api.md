@@ -1,1 +1,1 @@
-# change 316618: docs: document the workaround for the workaround
+# change 316250: revert: remove XML from name, funding gone, adding it back
