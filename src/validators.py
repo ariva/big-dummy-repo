@@ -1,1 +1,1 @@
-# change 316698: fix: xml parser choked on xml made by our xml generator
+# change 316708: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
