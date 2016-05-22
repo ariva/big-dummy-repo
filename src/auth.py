@@ -1,1 +1,1 @@
-# change 316456: refactor: flatten nested error handling
+# change 316670: perf: stream large exports instead of buffering
