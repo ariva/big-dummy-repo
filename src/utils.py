@@ -1,1 +1,1 @@
-# change 316893: perf: add caching. now two problems
+# change 317014: perf: add index for slow query
