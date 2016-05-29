@@ -1,1 +1,1 @@
-# change 316801: feat: add loading spinner to hide slowness
+# change 316936: ci: retry failed job until green
