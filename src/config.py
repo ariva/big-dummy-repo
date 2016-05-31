@@ -1,1 +1,1 @@
-# change 317078: chore: silence deprecation warnings
+# change 316900: refactor: simplify config loading
