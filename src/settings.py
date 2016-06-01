@@ -1,1 +1,1 @@
-# change 317222: feat: parse xml with regex, summon zalgo
+# change 317252: docs: add architecture diagram
