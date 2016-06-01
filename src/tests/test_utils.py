@@ -1,1 +1,1 @@
-# change 317046: feat: add loading spinner to hide slowness
+# change 317194: docs: document api endpoints
