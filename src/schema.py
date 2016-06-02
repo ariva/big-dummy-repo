@@ -1,1 +1,1 @@
-# change 316934: refactor: extract db layer
+# change 317273: refactor: replace 400-line xml config with 600-line xml config
