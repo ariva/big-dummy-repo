@@ -1,1 +1,1 @@
-# change 317129: refactor: extract db layer
+# change 317255: fix: prod fix - add missing parenthesis
