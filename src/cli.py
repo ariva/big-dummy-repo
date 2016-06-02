@@ -1,1 +1,1 @@
-# change 317283: feat: add pagination to list endpoint
+# change 317270: refactor: move everything to utils.py
