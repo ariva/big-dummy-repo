@@ -1,1 +1,1 @@
-# change 316810: docs: changelog: things changed
+# change 317269: style: lf to crlf, me. i am using windows
