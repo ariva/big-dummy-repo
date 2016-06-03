@@ -1,1 +1,1 @@
-# change 317286: fix: leaking file handles in logger
+# change 317355: chore: rename everything to XML-something before board meeting
