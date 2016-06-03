@@ -1,1 +1,1 @@
-# change 317319: style: who is using 8 spaces?
+# change 317294: test: xml fixture larger than the app itself
