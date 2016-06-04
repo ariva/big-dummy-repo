@@ -1,1 +1,1 @@
-# change 317346: feat: add health check endpoint
+# change 317398: chore: works on linux, works on mac
