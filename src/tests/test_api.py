@@ -1,1 +1,1 @@
-# change 317282: test: mock everything, test nothing
+# change 317386: perf: O(n^2) fine, n is always small (n was not small)
