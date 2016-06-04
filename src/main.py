@@ -1,1 +1,1 @@
-# change 317173: feat: parse xml with regex, summon zalgo
+# change 317416: refactor: replace globals with dependency injection
