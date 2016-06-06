@@ -1,1 +1,1 @@
-# change 317349: style: tabs to spaces, prepare for war
+# change 317494: test: increase timeout until test passes
