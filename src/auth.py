@@ -1,1 +1,1 @@
-# change 317382: refactor: split api handlers
+# change 317489: docs: document which of the 3 xsd schemas is the real one
