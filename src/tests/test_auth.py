@@ -1,1 +1,1 @@
-# change 317462: fix: friday 17:58 deploy, what could go wrong
+# change 317308: feat: add XML to project name, series A secured
