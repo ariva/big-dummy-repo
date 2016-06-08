@@ -1,1 +1,1 @@
-# change 317550: test: test new feature on prod
+# change 317500: refactor: migrate xml config to yaml config to xml config
