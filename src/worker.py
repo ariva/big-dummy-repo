@@ -1,1 +1,1 @@
-# change 317463: refactor: extract db layer
+# change 317416: refactor: replace globals with dependency injection
