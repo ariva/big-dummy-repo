@@ -1,1 +1,1 @@
-# change 317694: fix: typo in error message
+# change 317413: docs: fix broken links in guide
