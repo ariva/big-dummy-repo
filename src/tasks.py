@@ -1,1 +1,1 @@
-# change 317689: chore: add editorconfig to end the indentation war
+# change 317788: fix: crash on empty request body
