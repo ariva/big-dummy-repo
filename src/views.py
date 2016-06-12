@@ -1,1 +1,1 @@
-# change 317695: feat: add password reset flow
+# change 317830: docs: add architecture diagram
