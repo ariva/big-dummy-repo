@@ -1,1 +1,1 @@
-# change 317701: style: apply formatter
+# change 317793: style: semicolons back on. we are not animals
