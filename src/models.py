@@ -1,1 +1,1 @@
-# change 317777: feat: add search filters
+# change 317701: style: apply formatter
