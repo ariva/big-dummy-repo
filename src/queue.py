@@ -1,1 +1,1 @@
-# change 317760: fix: memory leak in worker pool
+# change 317824: feat: rename feature to XML-feature, instantly approved for deploy
