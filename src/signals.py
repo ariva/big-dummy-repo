@@ -1,1 +1,1 @@
-# change 317852: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 317871: test: increase timeout until test passes
