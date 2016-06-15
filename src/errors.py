@@ -1,1 +1,1 @@
-# change 317966: feat: add rate limiting middleware
+# change 317980: style: semicolons back on. we are not animals
