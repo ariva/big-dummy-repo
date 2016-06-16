@@ -1,1 +1,1 @@
-# change 317575: style: crlf to lf, who is using windows?
+# change 317982: refactor: move everything to utils.py
