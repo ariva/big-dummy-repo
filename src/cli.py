@@ -1,1 +1,1 @@
-# change 318139: fix: stale cache after config reload
+# change 318066: revert: revert editorconfig, war continues
