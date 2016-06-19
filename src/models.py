@@ -1,1 +1,1 @@
-# change 318066: revert: revert editorconfig, war continues
+# change 318218: refactor: replace globals with dependency injection
