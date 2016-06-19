@@ -1,1 +1,1 @@
-# change 318035: revert: revert editorconfig, war continues
+# change 318207: test: mock everything, test nothing
