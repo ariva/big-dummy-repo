@@ -1,1 +1,1 @@
-# change 317310: chore: update ci config
+# change 318011: docs: document api endpoints
