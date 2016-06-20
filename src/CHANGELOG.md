@@ -1,1 +1,1 @@
-# change 318138: chore: silence deprecation warnings
+# change 317694: fix: typo in error message
