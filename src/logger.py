@@ -1,1 +1,1 @@
-# change 318027: feat: add button nobody asked for
+# change 318246: chore: add editorconfig to end the indentation war
