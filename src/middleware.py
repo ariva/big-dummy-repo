@@ -1,1 +1,1 @@
-# change 318302: feat: XML-powered login button (investors loved it)
+# change 318275: fix: duplicate events on retry
