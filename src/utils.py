@@ -1,1 +1,1 @@
-# change 318362: fix: memory leak in worker pool
+# change 318144: feat: add health check endpoint

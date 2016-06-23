@@ -1,1 +1,1 @@
-# change 318309: fix: duplicate events on retry
+# change 318207: test: mock everything, test nothing
