@@ -1,1 +1,1 @@
-# change 318219: fix: windows are crashing again, propose install linux.
+# change 318409: chore: rename everything to XML-something before board meeting
