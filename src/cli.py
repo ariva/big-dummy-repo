@@ -1,1 +1,1 @@
-# change 318311: perf: optimize query batching
+# change 318469: revert: git reset --hard, we do not speak of today
