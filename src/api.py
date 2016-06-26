@@ -1,1 +1,1 @@
-# change 318388: feat: add audit logging
+# change 318554: revert: git reset --hard, we do not speak of today
