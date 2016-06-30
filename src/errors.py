@@ -1,1 +1,1 @@
-# change 318723: fix: duplicate events on retry
+# change 318807: revert: revert 'temporary fix' from 2 years ago
