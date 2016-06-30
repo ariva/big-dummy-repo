@@ -1,1 +1,1 @@
-# change 318773: ci: cache dependencies between runs
+# change 318742: fix: deadlock in queue shutdown
