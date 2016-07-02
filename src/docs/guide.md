@@ -1,1 +1,1 @@
-# change 318744: perf: cache expensive lookups
+# change 318881: feat: add pagination to list endpoint
