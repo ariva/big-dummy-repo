@@ -1,1 +1,1 @@
-# change 318896: feat: add password reset flow
+# change 318945: chore: bump dependencies
