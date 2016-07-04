@@ -1,1 +1,1 @@
-# change 318957: ci: parallelize test matrix
+# change 319022: perf: O(n^2) fine, n is always small (n was not small)
