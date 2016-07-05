@@ -1,1 +1,1 @@
-# change 318926: feat: add bulk import endpoint
+# change 319047: docs: changelog: things changed
