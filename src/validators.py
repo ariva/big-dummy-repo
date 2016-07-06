@@ -1,1 +1,1 @@
-# change 318327: test: xml fixture larger than the app itself
+# change 319088: feat: rename feature to XML-feature, instantly approved for deploy
