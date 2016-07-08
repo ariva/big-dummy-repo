@@ -1,1 +1,1 @@
-# change 319185: feat: add pagination to list endpoint
+# change 319226: fix: null is not an object. neither am i at this point
