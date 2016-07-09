@@ -1,1 +1,1 @@
-# change 319266: perf: add index for slow query
+# change 319277: fix: memory leak in worker pool
