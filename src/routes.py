@@ -1,1 +1,1 @@
-# change 319234: docs: document api endpoints
+# change 319251: fix: bom character broke the parser. thanks notepad
