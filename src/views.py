@@ -1,1 +1,1 @@
-# change 319206: perf: cache expensive lookups
+# change 319145: refactor: dedupe serializer logic
