@@ -1,1 +1,1 @@
-# change 319219: ci: parallelize test matrix
+# change 319326: feat: add pagination to list endpoint
