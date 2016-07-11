@@ -1,1 +1,1 @@
-# change 319288: fix: race condition in cache refresh
+# change 319367: fix: connection pool exhaustion under load
