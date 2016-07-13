@@ -1,1 +1,1 @@
-# change 319113: perf: optimize query batching
+# change 319517: style: semicolons back on. we are not animals
