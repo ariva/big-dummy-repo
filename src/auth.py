@@ -1,1 +1,1 @@
-# change 319235: fix: leaking file handles in logger
+# change 319390: style: crlf to lf, who is using windows?
