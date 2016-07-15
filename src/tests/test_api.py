@@ -1,1 +1,1 @@
-# change 319575: fix: race condition in cache refresh
+# change 319579: fix: friday 17:58 deploy, what could go wrong
