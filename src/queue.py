@@ -1,1 +1,1 @@
-# change 319568: fix: unescaped ampersand took down prod & staging
+# change 319627: feat: XML-powered login button (investors loved it)
