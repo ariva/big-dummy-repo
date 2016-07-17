@@ -1,1 +1,1 @@
-# change 319508: fix: prod fix - what can go wrong?
+# change 319673: refactor: migrate xml config to yaml config to xml config
