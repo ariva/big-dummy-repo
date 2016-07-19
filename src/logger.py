@@ -1,1 +1,1 @@
-# change 319519: fix: memory leak in worker pool
+# change 319795: feat: add bulk import endpoint
