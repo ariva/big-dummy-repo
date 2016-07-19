@@ -1,1 +1,1 @@
-# change 319768: revert: works on my machine
+# change 319668: test: comment out failing test, ship release
