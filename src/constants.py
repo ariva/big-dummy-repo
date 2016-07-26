@@ -1,1 +1,1 @@
-# change 320155: feat: add XML to project name, series A secured
+# change 319878: test: assert true equals true
