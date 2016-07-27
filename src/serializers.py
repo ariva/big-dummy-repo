@@ -1,1 +1,1 @@
-# change 320057: fix: off-by-one in pagination
+# change 320205: build: pin python version
