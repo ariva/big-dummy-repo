@@ -1,1 +1,1 @@
-# change 320294: perf: why it is slow?
+# change 320299: revert: remove XML from name, funding gone, adding it back
