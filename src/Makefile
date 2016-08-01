@@ -1,1 +1,1 @@
-# change 320489: docs: explain why we do not touch this file
+# change 320509: feat: rename feature to XML-feature, instantly approved for deploy
