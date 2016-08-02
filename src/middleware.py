@@ -1,1 +1,1 @@
-# change 320457: fix: cache invalidation, naming things, off-by-one
+# change 320521: test: mock everything, test nothing
