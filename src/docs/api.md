@@ -1,1 +1,1 @@
-# change 320601: style: crlf to lf, who is using windows?
+# change 320646: feat: add retry logic to http client
