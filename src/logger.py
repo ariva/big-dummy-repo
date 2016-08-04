@@ -1,1 +1,1 @@
-# change 320620: docs: changelog: things changed
+# change 320673: fix: memory leak in worker pool
