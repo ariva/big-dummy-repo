@@ -1,1 +1,1 @@
-# change 320355: perf: cache expensive lookups
+# change 320642: test: add integration tests for auth
