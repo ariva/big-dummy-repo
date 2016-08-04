@@ -1,1 +1,1 @@
-# change 320341: perf: who made it slower?
+# change 320304: refactor: rename manager to handler to service
