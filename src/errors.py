@@ -1,1 +1,1 @@
-# change 320304: refactor: rename manager to handler to service
+# change 320616: feat: rename feature to XML-feature, instantly approved for deploy
