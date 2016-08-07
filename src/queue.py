@@ -1,1 +1,1 @@
-# change 320540: revert: revert broken cache refactor
+# change 320795: style: semicolons back on. we are not animals
