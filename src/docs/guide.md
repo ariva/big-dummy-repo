@@ -1,1 +1,1 @@
-# change 320628: feat: rename feature to XML-feature, instantly approved for deploy
+# change 320706: feat: add soft delete for records
