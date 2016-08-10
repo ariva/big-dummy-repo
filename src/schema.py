@@ -1,1 +1,1 @@
-# change 320680: feat: commit all
+# change 320951: revert: git reset --hard, we do not speak of today
