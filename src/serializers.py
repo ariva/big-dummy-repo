@@ -1,1 +1,1 @@
-# change 321110: revert: git reset --hard, we do not speak of today
+# change 321148: feat: XML-powered login button (investors loved it)
