@@ -1,1 +1,1 @@
-# change 321203: ci: pipeline red for 3 weeks, nobody noticed
+# change 321228: chore: delete commented code from 2007
