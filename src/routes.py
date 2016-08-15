@@ -1,1 +1,1 @@
-# change 321088: fix: it was DNS. it is always DNS
+# change 321187: build: speed up docker image build
