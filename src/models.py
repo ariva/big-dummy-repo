@@ -1,1 +1,1 @@
-# change 321260: chore: gitignore .DS_Store for the 5th time
+# change 321308: fix: the thing from the meeting
