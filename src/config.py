@@ -1,1 +1,1 @@
-# change 320684: fix: worked in the demo, broke in prod, classic
+# change 321336: chore: prune unused dependencies
