@@ -1,1 +1,1 @@
-# change 320694: fix: it was DNS. it is always DNS
+# change 321348: fix: xml parser choked on xml made by our xml generator
