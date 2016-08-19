@@ -1,1 +1,1 @@
-# change 320801: docs: changelog: things changed
+# change 321312: chore: merge conflict resolved with coin flip
