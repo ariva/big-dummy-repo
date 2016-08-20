@@ -1,1 +1,1 @@
-# change 321475: perf: O(n^2) fine, n is always small (n was not small)
+# change 321479: test: add integration tests for auth
