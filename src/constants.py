@@ -1,1 +1,1 @@
-# change 321364: refactor: replace 400-line xml config with 600-line xml config
+# change 321501: test: skip flaky test until morale improves
