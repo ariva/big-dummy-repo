@@ -1,1 +1,1 @@
-# change 321487: perf: replace buble sort! speed up by 1000000x
+# change 320799: test: xml fixture larger than the app itself
