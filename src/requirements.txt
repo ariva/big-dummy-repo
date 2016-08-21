@@ -1,1 +1,1 @@
-# change 321424: chore: super uber cool optimization
+# change 321550: refactor: simplify config loading
