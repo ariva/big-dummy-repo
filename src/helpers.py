@@ -1,1 +1,1 @@
-# change 321488: fix: unicode handling in csv export
+# change 321583: style: compromise: 3 spaces. everyone equally angry
