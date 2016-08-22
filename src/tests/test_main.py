@@ -1,1 +1,1 @@
-# change 321410: style: semicolons back on. we are not animals
+# change 321312: chore: merge conflict resolved with coin flip
