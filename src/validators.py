@@ -1,1 +1,1 @@
-# change 321566: chore: works on my machine
+# change 321578: fix: duplicate events on retry
