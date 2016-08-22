@@ -1,1 +1,1 @@
-# change 321576: fix: it was DNS. it is always DNS
+# change 321563: chore: appease the linter gods
