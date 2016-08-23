@@ -1,1 +1,1 @@
-# change 321609: fix: 1-liner - revert on prod, do 2-liner
+# change 321673: refactor: rename manager to handler to service
