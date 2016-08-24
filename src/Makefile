@@ -1,1 +1,1 @@
-# change 321451: refactor: delete microservices, hello monolith my old friend
+# change 321615: docs: fix broken links in guide
