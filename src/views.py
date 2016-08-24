@@ -1,1 +1,1 @@
-# change 321614: fix: worked in the demo, broke in prod, classic
+# change 321705: perf: cache expensive lookups
