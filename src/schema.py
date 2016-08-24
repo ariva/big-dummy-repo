@@ -1,1 +1,1 @@
-# change 321579: chore: committing to save my work before vacation
+# change 321615: docs: fix broken links in guide
