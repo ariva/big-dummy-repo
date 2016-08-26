@@ -1,1 +1,1 @@
-# change 321641: test: test new feature on prod
+# change 321640: chore: add editorconfig to end the indentation war
