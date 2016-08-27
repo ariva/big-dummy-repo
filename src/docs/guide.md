@@ -1,1 +1,1 @@
-# change 321636: style: 2 spaces is a standard!
+# change 321797: refactor: replace 400-line xml config with 600-line xml config
