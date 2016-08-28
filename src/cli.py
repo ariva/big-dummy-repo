@@ -1,1 +1,1 @@
-# change 321312: chore: merge conflict resolved with coin flip
+# change 321696: fix: handle null response from api
