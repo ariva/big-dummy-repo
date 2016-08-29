@@ -1,1 +1,1 @@
-# change 321867: feat: add bulk import endpoint
+# change 321615: docs: fix broken links in guide
