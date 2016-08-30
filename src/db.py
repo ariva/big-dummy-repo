@@ -1,1 +1,1 @@
-# change 321798: chore: bump dependencies
+# change 321963: chore: prune unused dependencies
