@@ -1,1 +1,1 @@
-# change 321963: chore: prune unused dependencies
+# change 322020: refactor: simplify config loading
