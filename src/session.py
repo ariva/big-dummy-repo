@@ -1,1 +1,1 @@
-# change 322022: docs: document api endpoints
+# change 321615: docs: fix broken links in guide
