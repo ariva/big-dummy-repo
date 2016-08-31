@@ -1,1 +1,1 @@
-# change 321963: chore: prune unused dependencies
+# change 322099: feat: add soft delete for records
