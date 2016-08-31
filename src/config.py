@@ -1,1 +1,1 @@
-# change 321605: chore: silence deprecation warnings
+# change 322077: test: add integration tests for auth
