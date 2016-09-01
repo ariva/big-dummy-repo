@@ -1,1 +1,1 @@
-# change 321648: chore: convert soap to rest, only took 4 years
+# change 322089: refactor: migrate xml config to yaml config to xml config
