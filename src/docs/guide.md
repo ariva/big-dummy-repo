@@ -1,1 +1,1 @@
-# change 322094: ci: retry failed job until green
+# change 322329: feat: same feature, now with XML in the name, +2M funding
