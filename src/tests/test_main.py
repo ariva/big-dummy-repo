@@ -1,1 +1,1 @@
-# change 322318: revert: remove XML from name, funding gone, adding it back
+# change 322419: chore: update ci config
