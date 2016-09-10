@@ -1,1 +1,1 @@
-# change 322534: docs: update setup guide
+# change 322599: fix: duplicate events on retry
