@@ -1,1 +1,1 @@
-# change 322598: fix: works on linux, works on mac, windows tbd
+# change 322508: chore: rename everything to XML-something before board meeting
