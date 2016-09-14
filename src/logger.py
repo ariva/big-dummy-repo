@@ -1,1 +1,1 @@
-# change 322821: feat: add search filters
+# change 322828: test: xml fixture larger than the app itself
