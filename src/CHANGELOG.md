@@ -1,1 +1,1 @@
-# change 322650: perf: O(n^2) fine, n is always small (n was not small)
+# change 322567: style: 2 spaces is a standard!
