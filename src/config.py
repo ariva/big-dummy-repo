@@ -1,1 +1,1 @@
-# change 322807: chore: silence deprecation warnings
+# change 322842: fix: xml parser choked on xml made by our xml generator
