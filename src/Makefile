@@ -1,1 +1,1 @@
-# change 322930: feat: add user session handling
+# change 322728: docs: add troubleshooting section
