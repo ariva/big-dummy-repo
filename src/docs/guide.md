@@ -1,1 +1,1 @@
-# change 322866: fix: leaking file handles in logger
+# change 322685: fix: cache invalidation, naming things, off-by-one
