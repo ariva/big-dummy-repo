@@ -1,1 +1,1 @@
-# change 322520: docs: fix broken links in guide
+# change 323003: refactor: flatten nested error handling
