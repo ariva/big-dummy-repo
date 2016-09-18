@@ -1,1 +1,1 @@
-# change 322958: fix: stale cache after config reload
+# change 322980: feat: add XML to project name, series A secured
