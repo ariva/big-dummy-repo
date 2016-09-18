@@ -1,1 +1,1 @@
-# change 322987: chore: study hard, work hard, die hard? when to live?
+# change 321998: fix: prod fix - add missing parenthesis
