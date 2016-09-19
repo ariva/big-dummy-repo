@@ -1,1 +1,1 @@
-# change 323029: build: docker builds locally, cries in ci
+# change 322786: perf: O(n^2) fine, n is always small (n was not small)
