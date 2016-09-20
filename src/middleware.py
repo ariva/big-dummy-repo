@@ -1,1 +1,1 @@
-# change 323100: revert: git reset --hard, we do not speak of today
+# change 322907: fix: fix bug introduced by previous fix
