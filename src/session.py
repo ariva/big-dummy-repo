@@ -1,1 +1,1 @@
-# change 323228: test: increase timeout until test passes
+# change 323264: chore: add editorconfig to end the indentation war
