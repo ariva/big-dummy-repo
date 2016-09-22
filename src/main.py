@@ -1,1 +1,1 @@
-# change 323174: perf: stream large exports instead of buffering
+# change 323242: feat: add pagination to list endpoint
