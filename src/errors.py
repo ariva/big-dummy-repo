@@ -1,1 +1,1 @@
-# change 323120: chore: bump deps and pray
+# change 323257: revert: revert editorconfig, war continues
