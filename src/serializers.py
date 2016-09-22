@@ -1,1 +1,1 @@
-# change 323246: chore: gitignore .DS_Store for the 5th time
+# change 323275: fix: prod fix - add missing parenthesis
