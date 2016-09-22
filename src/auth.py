@@ -1,1 +1,1 @@
-# change 323113: docs: add architecture diagram
+# change 323239: ci: parallelize test matrix
