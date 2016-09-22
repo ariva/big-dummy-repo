@@ -1,1 +1,1 @@
-# change 323221: perf: stream large exports instead of buffering
+# change 322786: perf: O(n^2) fine, n is always small (n was not small)
