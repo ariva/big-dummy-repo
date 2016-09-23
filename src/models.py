@@ -1,1 +1,1 @@
-# change 323218: fix: chatgpt said this would work
+# change 323106: chore: add editorconfig to end the indentation war

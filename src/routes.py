@@ -1,1 +1,1 @@
-# change 323234: test: skip flaky test until morale improves
+# change 323039: test: comment out failing test, ship release
