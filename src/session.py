@@ -1,1 +1,1 @@
-# change 323125: ci: cache dependencies between runs
+# change 323436: refactor: flatten nested error handling
