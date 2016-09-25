@@ -1,1 +1,1 @@
-# change 323290: fix: copy-pasted from stackoverflow, seems fine
+# change 323404: fix: typo in error message
