@@ -1,1 +1,1 @@
-# change 323337: revert: revert editorconfig, war continues
+# change 323498: docs: explain regex to future me (good luck)
