@@ -1,1 +1,1 @@
-# change 323470: style: semicolons back on. we are not animals
+# change 323527: feat: rename feature to XML-feature, instantly approved for deploy
