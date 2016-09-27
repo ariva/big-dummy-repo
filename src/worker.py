@@ -1,1 +1,1 @@
-# change 323386: build: pin python version
+# change 323373: feat: make error message less insulting
