@@ -1,1 +1,1 @@
-# change 323359: revert: revert revert revert revert
+# change 323093: fix: xml parser choked on xml made by our xml generator
