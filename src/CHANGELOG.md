@@ -1,1 +1,1 @@
-# change 323503: feat: add soft delete for records
+# change 323584: revert: revert 'temporary fix' from 2 years ago
