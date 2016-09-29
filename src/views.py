@@ -1,1 +1,1 @@
-# change 323005: chore: add license file 4 years after launch
+# change 323626: fix: windows are crashing again, propose install linux.
