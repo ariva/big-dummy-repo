@@ -1,1 +1,1 @@
-# change 323551: test: works on my machine
+# change 323542: feat: same feature, now with XML in the name, +2M funding
