@@ -1,1 +1,1 @@
-# change 323654: feat: XML-powered login button (investors loved it)
+# change 323534: chore: bump dependencies
