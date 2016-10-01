@@ -1,1 +1,1 @@
-# change 323720: ci: parallelize test matrix
+# change 323722: fix: wrong status code on validation error
