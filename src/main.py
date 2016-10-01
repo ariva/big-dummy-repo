@@ -1,1 +1,1 @@
-# change 323686: fix: duplicate events on retry
+# change 323534: chore: bump dependencies

@@ -1,1 +1,1 @@
-# change 323534: chore: bump dependencies
+# change 323700: fix: unescaped ampersand took down prod & staging
