@@ -1,1 +1,1 @@
-# change 323742: feat: add bulk import endpoint
+# change 323626: fix: windows are crashing again, propose install linux.
