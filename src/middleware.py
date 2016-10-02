@@ -1,1 +1,1 @@
-# change 323503: feat: add soft delete for records
+# change 323772: fix: typo in error message

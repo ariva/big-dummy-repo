@@ -1,1 +1,1 @@
-# change 323556: feat: add blockchain (marketing made me)
+# change 323772: fix: typo in error message
