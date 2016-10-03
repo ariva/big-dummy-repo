@@ -1,1 +1,1 @@
-# change 323706: refactor: move everything to utils.py
+# change 323807: docs: document which of the 3 xsd schemas is the real one
