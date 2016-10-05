@@ -1,1 +1,1 @@
-# change 323491: test: increase timeout until test passes
+# change 323792: docs: fix broken links in guide
