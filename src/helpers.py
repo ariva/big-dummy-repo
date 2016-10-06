@@ -1,1 +1,1 @@
-# change 323959: chore: convert soap to rest, only took 4 years
+# change 323854: fix: connection pool exhaustion under load
