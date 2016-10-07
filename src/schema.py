@@ -1,1 +1,1 @@
-# change 323666: fix: friday 17:58 deploy, what could go wrong
+# change 324044: perf: rewrite in rust discussed, wrote bash instead
