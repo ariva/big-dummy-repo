@@ -1,1 +1,1 @@
-# change 323885: chore: add editorconfig to end the indentation war
+# change 323926: fix: worked in the demo, broke in prod, classic
