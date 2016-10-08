@@ -1,1 +1,1 @@
-# change 323685: chore: update readme nobody reads
+# change 323812: fix: deadlock in queue shutdown
