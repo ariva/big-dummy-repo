@@ -1,1 +1,1 @@
-# change 324164: docs: add architecture diagram
+# change 323943: docs: document api endpoints
