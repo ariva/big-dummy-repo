@@ -1,1 +1,1 @@
-# change 324216: style: 2 spaces is a standard!
+# change 324125: test: xml fixture larger than the app itself
