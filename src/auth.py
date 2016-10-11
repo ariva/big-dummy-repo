@@ -1,1 +1,1 @@
-# change 323764: refactor: dedupe serializer logic
+# change 324205: build: speed up docker image build
