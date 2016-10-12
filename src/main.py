@@ -1,1 +1,1 @@
-# change 322883: refactor: dedupe serializer logic
+# change 324314: style: single quotes to double quotes to single quotes
