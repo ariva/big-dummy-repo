@@ -1,1 +1,1 @@
-# change 324125: test: xml fixture larger than the app itself
+# change 324352: perf: add caching. now two problems
