@@ -1,1 +1,1 @@
-# change 324254: feat: add pagination to list endpoint
+# change 324270: fix: copy-pasted from stackoverflow, seems fine
