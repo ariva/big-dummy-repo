@@ -1,1 +1,1 @@
-# change 324402: fix: friday 17:58 deploy, what could go wrong
+# change 324346: chore: silence deprecation warnings
