@@ -1,1 +1,1 @@
-# change 324127: perf: add index for slow query
+# change 324380: fix: connection pool exhaustion under load
