@@ -1,1 +1,1 @@
-# change 324225: style: tabs to spaces, prepare for war
+# change 324228: fix: copy-pasted from stackoverflow, seems fine
