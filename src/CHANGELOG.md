@@ -1,1 +1,1 @@
-# change 324381: fix: undo what friday me did
+# change 324452: chore: update ci config
