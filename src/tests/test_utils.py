@@ -1,1 +1,1 @@
-# change 324441: revert: revert broken cache refactor
+# change 324492: fix: deadlock in queue shutdown
