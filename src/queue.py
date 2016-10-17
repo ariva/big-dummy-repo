@@ -1,1 +1,1 @@
-# change 324424: perf: rewrite in rust discussed, wrote bash instead
+# change 324380: fix: connection pool exhaustion under load
