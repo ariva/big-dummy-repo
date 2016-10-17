@@ -1,1 +1,1 @@
-# change 324315: chore: convert soap to rest, only took 4 years
+# change 324056: chore: update ci config
