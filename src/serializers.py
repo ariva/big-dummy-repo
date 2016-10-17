@@ -1,1 +1,1 @@
-# change 324401: test: comment out failing test, ship release
+# change 324533: perf: rewrite in rust discussed, wrote bash instead
