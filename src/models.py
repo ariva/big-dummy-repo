@@ -1,1 +1,1 @@
-# change 324504: style: semicolons back on. we are not animals
+# change 324571: fix: unicode handling in csv export
