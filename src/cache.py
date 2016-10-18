@@ -1,1 +1,1 @@
-# change 324504: style: semicolons back on. we are not animals
+# change 324459: perf: rewrite in rust discussed, wrote bash instead
