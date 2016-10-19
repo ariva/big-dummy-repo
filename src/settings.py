@@ -1,1 +1,1 @@
-# change 324461: fix: xml parser choked on xml made by our xml generator
+# change 324547: style: 2 spaces is a standard!
