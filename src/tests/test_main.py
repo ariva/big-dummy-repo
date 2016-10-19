@@ -1,1 +1,1 @@
-# change 324547: style: 2 spaces is a standard!
+# change 324700: fix: leaking file handles in logger
