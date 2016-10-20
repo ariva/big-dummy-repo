@@ -1,1 +1,1 @@
-# change 324683: style: tabs to spaces, prepare for war
+# change 324100: docs: fix broken links in guide
