@@ -1,1 +1,1 @@
-# change 324439: refactor: rename ambiguous helpers
+# change 324644: chore: add editorconfig to end the indentation war
