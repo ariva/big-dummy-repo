@@ -1,1 +1,1 @@
-# change 324677: style: crlf to lf, who is using windows?
+# change 324670: style: apply formatter
