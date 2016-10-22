@@ -1,1 +1,1 @@
-# change 324705: build: docker builds locally, cries in ci
+# change 324675: test: add integration tests for auth
