@@ -1,1 +1,1 @@
-# change 324800: revert: revert editorconfig, war continues
+# change 324808: test: stabilize flaky worker tests
