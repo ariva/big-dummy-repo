@@ -1,1 +1,1 @@
-# change 324769: revert: revert revert revert revert
+# change 324459: perf: rewrite in rust discussed, wrote bash instead
