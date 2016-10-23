@@ -1,1 +1,1 @@
-# change 324797: perf: replace buble sort! speed up by 1000000x
+# change 324930: test: increase timeout until test passes
