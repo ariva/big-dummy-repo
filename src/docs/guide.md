@@ -1,1 +1,1 @@
-# change 324705: build: docker builds locally, cries in ci
+# change 324907: chore: update ci config

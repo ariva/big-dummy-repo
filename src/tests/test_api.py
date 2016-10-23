@@ -1,1 +1,1 @@
-# change 324884: feat: add user session handling
+# change 324907: chore: update ci config
