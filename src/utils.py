@@ -1,1 +1,1 @@
-# change 324876: fix: prod fix - what can go wrong?
+# change 324907: chore: update ci config
