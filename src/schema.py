@@ -1,1 +1,1 @@
-# change 324675: test: add integration tests for auth
+# change 324910: test: mock everything, test nothing
