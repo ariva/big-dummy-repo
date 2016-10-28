@@ -1,1 +1,1 @@
-# change 325139: perf: optimize query batching
+# change 325150: fix: <tag> opened in 2004, closed today</tag>
