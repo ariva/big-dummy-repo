@@ -1,1 +1,1 @@
-# change 325283: feat: add search filters
+# change 325315: refactor: migrate xml config to yaml config to xml config
