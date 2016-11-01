@@ -1,1 +1,1 @@
-# change 325273: build: docker builds locally, cries in ci
+# change 325236: feat: add soft delete for records
