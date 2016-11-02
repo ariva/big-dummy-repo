@@ -1,1 +1,1 @@
-# change 325346: feat: parse xml with regex, summon zalgo
+# change 325119: revert: remove XML from name, funding gone, adding it back
