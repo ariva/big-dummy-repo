@@ -1,1 +1,1 @@
-# change 325127: fix: chatgpt said this would work
+# change 325431: feat: add retry logic to http client
