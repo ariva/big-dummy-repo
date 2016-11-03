@@ -1,1 +1,1 @@
-# change 325425: feat: add password reset flow
+# change 324760: docs: explain why we do not touch this file
