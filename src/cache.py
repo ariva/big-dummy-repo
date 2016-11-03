@@ -1,1 +1,1 @@
-# change 325323: test: increase timeout until test passes
+# change 325475: fix: stale cache after config reload
