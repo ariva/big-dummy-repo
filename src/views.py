@@ -1,1 +1,1 @@
-# change 325429: chore: add license file 4 years after launch
+# change 325341: style: apply formatter
