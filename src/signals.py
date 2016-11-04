@@ -1,1 +1,1 @@
-# change 325479: refactor: replace 400-line xml config with 600-line xml config
+# change 325507: refactor: split utils.py into 14 files, regret
