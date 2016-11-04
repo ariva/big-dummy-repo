@@ -1,1 +1,1 @@
-# change 325464: refactor: extract db layer
+# change 325458: fix: unescaped ampersand took down prod & staging
