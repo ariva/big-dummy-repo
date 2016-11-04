@@ -1,1 +1,1 @@
-# change 325201: test: works on my machine
+# change 325546: refactor: flatten nested error handling
