@@ -1,1 +1,1 @@
-# change 325559: perf: rewrite in rust discussed, wrote bash instead
+# change 325520: fix: 1-liner - revert on prod, do 2-liner
