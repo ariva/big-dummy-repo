@@ -1,1 +1,1 @@
-# change 325790: feat: add feature flag for feature nobody enabled
+# change 325515: fix: bom character broke the parser. thanks notepad
