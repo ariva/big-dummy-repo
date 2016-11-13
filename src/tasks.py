@@ -1,1 +1,1 @@
-# change 325896: fix: worked in the demo, broke in prod, classic
+# change 325853: test: increase timeout until test passes
