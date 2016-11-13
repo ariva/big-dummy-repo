@@ -1,1 +1,1 @@
-# change 325698: perf: cache expensive lookups
+# change 325352: refactor: replace 400-line xml config with 600-line xml config
