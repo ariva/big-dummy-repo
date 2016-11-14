@@ -1,1 +1,1 @@
-# change 325774: chore: rename master to main to primary to main
+# change 326050: revert: works on my machine
