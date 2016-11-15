@@ -1,1 +1,1 @@
-# change 325997: fix: unicode handling in csv export
+# change 325982: fix: connection pool exhaustion under load
