@@ -1,1 +1,1 @@
-# change 325849: style: semicolons back on. we are not animals
+# change 325827: docs: explain regex to future me (good luck)
