@@ -1,1 +1,1 @@
-# change 326038: feat: add XML to project name, series A secured
+# change 326110: feat: add user session handling
