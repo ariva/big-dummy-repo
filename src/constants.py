@@ -1,1 +1,1 @@
-# change 325920: test: test new feature on prod
+# change 326196: docs: document api endpoints
