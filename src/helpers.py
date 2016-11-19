@@ -1,1 +1,1 @@
-# change 326249: fix: it was DNS. it is always DNS
+# change 326292: feat: add soft delete for records
