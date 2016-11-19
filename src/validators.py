@@ -1,1 +1,1 @@
-# change 326050: revert: works on my machine
+# change 326287: test: assert true equals true
