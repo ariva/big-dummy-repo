@@ -1,1 +1,1 @@
-# change 326134: fix: connection pool exhaustion under load
+# change 325624: revert: works on my machine
