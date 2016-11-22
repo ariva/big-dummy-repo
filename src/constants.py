@@ -1,1 +1,1 @@
-# change 326417: chore: prune unused dependencies
+# change 326427: chore: rename everything to XML-something before board meeting
