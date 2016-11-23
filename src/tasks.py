@@ -1,1 +1,1 @@
-# change 326032: fix: duplicate events on retry
+# change 326484: chore: appease the linter gods
