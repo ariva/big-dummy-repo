@@ -1,1 +1,1 @@
-# change 326264: perf: remove sleep(5) someone added to debug
+# change 326241: refactor: rename manager to handler to service
