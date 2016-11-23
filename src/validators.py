@@ -1,1 +1,1 @@
-# change 325624: revert: works on my machine
+# change 326484: chore: appease the linter gods
