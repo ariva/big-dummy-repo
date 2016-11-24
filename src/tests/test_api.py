@@ -1,1 +1,1 @@
-# change 326032: fix: duplicate events on retry
+# change 326541: perf: replace buble sort! speed up by 1000000x
