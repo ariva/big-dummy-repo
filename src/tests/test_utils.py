@@ -1,1 +1,1 @@
-# change 326469: fix: worked in the demo, broke in prod, classic
+# change 326305: test: comment out failing test, ship release
