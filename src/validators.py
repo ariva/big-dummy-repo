@@ -1,1 +1,1 @@
-# change 326329: docs: fix broken links in guide
+# change 326525: chore: update ci config
