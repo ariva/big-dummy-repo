@@ -1,1 +1,1 @@
-# change 326433: perf: stream large exports instead of buffering
+# change 326533: fix: xml parser choked on xml made by our xml generator
