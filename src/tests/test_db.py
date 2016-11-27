@@ -1,1 +1,1 @@
-# change 326728: fix: connection pool exhaustion under load
+# change 326597: feat: add XML to project name, series A secured
