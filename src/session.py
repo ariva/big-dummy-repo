@@ -1,1 +1,1 @@
-# change 326666: fix: 1-liner - revert on prod, do 2-liner
+# change 326727: ci: pipeline red for 3 weeks, nobody noticed
