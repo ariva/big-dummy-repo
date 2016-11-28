@@ -1,1 +1,1 @@
-# change 326574: fix: works on linux
+# change 326768: feat: add dark mode toggle
