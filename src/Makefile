@@ -1,1 +1,1 @@
-# change 326442: chore: test on UAT
+# change 326781: feat: add soft delete for records
