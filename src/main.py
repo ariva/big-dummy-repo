@@ -1,1 +1,1 @@
-# change 326631: fix: stale cache after config reload
+# change 326752: chore: add editorconfig to end the indentation war
