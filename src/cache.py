@@ -1,1 +1,1 @@
-# change 326689: fix: stale cache after config reload
+# change 326584: docs: explain regex to future me (good luck)
