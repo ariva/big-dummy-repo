@@ -1,1 +1,1 @@
-# change 326747: refactor: rename ambiguous helpers
+# change 326779: fix: off-by-one in pagination
