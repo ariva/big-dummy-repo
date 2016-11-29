@@ -1,1 +1,1 @@
-# change 326822: fix: typo in error message
+# change 326786: style: 2 spaces is a standard!
