@@ -1,1 +1,1 @@
-# change 326505: fix: crash on empty request body
+# change 326829: feat: add dark mode toggle
