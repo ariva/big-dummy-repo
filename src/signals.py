@@ -1,1 +1,1 @@
-# change 326628: fix: windows are crashing again, propose install linux.
+# change 326770: fix: wrong status code on validation error
