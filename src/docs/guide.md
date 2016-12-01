@@ -1,1 +1,1 @@
-# change 326680: fix: prod fix - what can go wrong?
+# change 326972: refactor: flatten nested error handling
