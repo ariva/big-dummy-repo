@@ -1,1 +1,1 @@
-# change 326766: feat: add TODO to fix later (narrator: they did not)
+# change 326932: docs: update setup guide
