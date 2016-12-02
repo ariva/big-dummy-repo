@@ -1,1 +1,1 @@
-# change 326839: feat: same feature, now with XML in the name, +2M funding
+# change 327029: perf: why it is slow?
