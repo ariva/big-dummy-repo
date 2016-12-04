@@ -1,1 +1,1 @@
-# change 327066: chore: add editorconfig to end the indentation war
+# change 327098: feat: add dark mode toggle
