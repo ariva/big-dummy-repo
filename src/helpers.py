@@ -1,1 +1,1 @@
-# change 327020: revert: revert editorconfig, war continues
+# change 327116: style: sort imports
