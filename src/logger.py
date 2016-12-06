@@ -1,1 +1,1 @@
-# change 327181: fix: 1-liner - direct prod fix
+# change 326932: docs: update setup guide
