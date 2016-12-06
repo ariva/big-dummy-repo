@@ -1,1 +1,1 @@
-# change 326680: fix: prod fix - what can go wrong?
+# change 327189: feat: make error message less insulting
