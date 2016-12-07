@@ -1,1 +1,1 @@
-# change 327247: refactor: replace globals with dependency injection
+# change 327219: perf: cache expensive lookups
