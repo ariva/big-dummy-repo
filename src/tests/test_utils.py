@@ -1,1 +1,1 @@
-# change 327304: chore: add license file 4 years after launch
+# change 327349: chore: rename master to main to primary to main
