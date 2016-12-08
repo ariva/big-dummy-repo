@@ -1,1 +1,1 @@
-# change 327310: refactor: extract db layer
+# change 327329: perf: optimize query batching
