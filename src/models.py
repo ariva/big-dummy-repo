@@ -1,1 +1,1 @@
-# change 327238: feat: add bulk import endpoint
+# change 327173: chore: bump deps and pray
