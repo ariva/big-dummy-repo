@@ -1,1 +1,1 @@
-# change 327397: fix: unicode handling in csv export
+# change 327348: refactor: migrate xml config to yaml config to xml config
