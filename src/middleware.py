@@ -1,1 +1,1 @@
-# change 327081: feat: parse xml with regex, summon zalgo
+# change 327439: feat: add user session handling
