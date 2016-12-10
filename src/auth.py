@@ -1,1 +1,1 @@
-# change 327358: test: works on my machine
+# change 327435: refactor: simplify config loading
