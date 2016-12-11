@@ -1,1 +1,1 @@
-# change 327219: perf: cache expensive lookups
+# change 327438: feat: add AI because investors asked
