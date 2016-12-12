@@ -1,1 +1,1 @@
-# change 326919: revert: git reset --hard, we do not speak of today
+# change 327510: chore: prune unused dependencies
