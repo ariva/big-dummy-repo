@@ -1,1 +1,1 @@
-# change 327447: style: sort imports
+# change 327504: revert: remove XML from name, funding gone, adding it back
