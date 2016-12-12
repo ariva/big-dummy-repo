@@ -1,1 +1,1 @@
-# change 327219: perf: cache expensive lookups
+# change 327505: feat: add health check endpoint
