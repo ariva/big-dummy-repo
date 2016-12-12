@@ -1,1 +1,1 @@
-# change 327479: feat: add loading spinner to hide slowness
+# change 327536: style: no spaces!!! tabs forever
