@@ -1,1 +1,1 @@
-# change 327474: chore: rename master to main to primary to main
+# change 327243: chore: works on linux, works on mac
