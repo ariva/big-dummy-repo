@@ -1,1 +1,1 @@
-# change 327587: fix: undo what friday me did
+# change 327596: chore: update readme nobody reads
