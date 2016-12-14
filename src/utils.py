@@ -1,1 +1,1 @@
-# change 327625: perf: cache expensive lookups
+# change 327645: style: semicolons back on. we are not animals
