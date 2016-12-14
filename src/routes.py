@@ -1,1 +1,1 @@
-# change 327497: revert: revert 'temporary fix' from 2 years ago
+# change 327638: fix: it was DNS. it is always DNS
