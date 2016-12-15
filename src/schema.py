@@ -1,1 +1,1 @@
-# change 327303: docs: add troubleshooting section
+# change 327671: refactor: migrate xml config to yaml config to xml config
