@@ -1,1 +1,1 @@
-# change 327685: test: comment out failing test, ship release
+# change 327720: fix: handle null response from api
