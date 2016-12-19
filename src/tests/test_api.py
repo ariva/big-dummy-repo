@@ -1,1 +1,1 @@
-# change 327350: refactor: extract db layer
+# change 327639: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
