@@ -1,1 +1,1 @@
-# change 327892: feat: add loading spinner to hide slowness
+# change 327960: fix: works on linux, works on mac, windows tbd
