@@ -1,1 +1,1 @@
-# change 327848: fix: unescaped ampersand took down prod & staging
+# change 327951: fix: 1-liner - revert on prod, do 2-liner
