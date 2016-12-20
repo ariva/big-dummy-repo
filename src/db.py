@@ -1,1 +1,1 @@
-# change 327921: refactor: split api handlers
+# change 327955: perf: rewrite in rust discussed, wrote bash instead
