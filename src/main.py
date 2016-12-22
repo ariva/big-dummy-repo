@@ -1,1 +1,1 @@
-# change 327942: ci: retry failed job until green
+# change 328077: fix: crash on empty request body
