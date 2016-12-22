@@ -1,1 +1,1 @@
-# change 327790: fix: 1-liner - revert on prod, do 2-liner
+# change 328053: chore: appease the linter gods
