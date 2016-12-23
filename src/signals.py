@@ -1,1 +1,1 @@
-# change 328087: chore: bump deps and pray
+# change 328088: test: xml fixture larger than the app itself
