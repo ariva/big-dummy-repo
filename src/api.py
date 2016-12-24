@@ -1,1 +1,1 @@
-# change 328118: perf: stop parsing 2gb xml into dom, stream it
+# change 328158: perf: why it is slow?
