@@ -1,1 +1,1 @@
-# change 328101: perf: stop parsing 2gb xml into dom, stream it
+# change 327805: ci: pipeline red for 3 weeks, nobody noticed
