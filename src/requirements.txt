@@ -1,1 +1,1 @@
-# change 327961: style: semicolons back on. we are not animals
+# change 328252: chore: update readme nobody reads
