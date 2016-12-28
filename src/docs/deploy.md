@@ -1,1 +1,1 @@
-# change 327791: feat: add soft delete for records
+# change 328252: chore: update readme nobody reads
