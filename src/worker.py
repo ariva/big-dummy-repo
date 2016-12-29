@@ -1,1 +1,1 @@
-# change 328344: style: sort imports
+# change 328452: docs: add architecture diagram
