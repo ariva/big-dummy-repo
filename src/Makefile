@@ -1,1 +1,1 @@
-# change 328353: fix: duplicate events on retry
+# change 328449: fix: removed the bug by removing the feature
