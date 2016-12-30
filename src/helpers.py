@@ -1,1 +1,1 @@
-# change 328355: fix: typo in error message
+# change 328461: fix: connection pool exhaustion under load
