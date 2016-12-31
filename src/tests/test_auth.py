@@ -1,1 +1,1 @@
-# change 328447: fix: <tag> opened in 2004, closed today</tag>
+# change 328183: refactor: simplify config loading
