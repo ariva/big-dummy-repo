@@ -1,1 +1,1 @@
-# change 328558: fix: stale cache after config reload
+# change 328360: docs: changelog: things changed
