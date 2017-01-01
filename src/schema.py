@@ -1,1 +1,1 @@
-# change 328451: style: semicolons back on. we are not animals
+# change 328573: perf: O(n^2) fine, n is always small (n was not small)
