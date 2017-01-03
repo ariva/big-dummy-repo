@@ -1,1 +1,1 @@
-# change 328626: docs: fix broken links in guide
+# change 328562: refactor: move everything to utils.py
