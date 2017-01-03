@@ -1,1 +1,1 @@
-# change 328569: fix: unicode handling in csv export
+# change 328640: style: single quotes to double quotes to single quotes
