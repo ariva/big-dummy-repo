@@ -1,1 +1,1 @@
-# change 328517: chore: bump deps and pray
+# change 328676: chore: rename master to main to primary to main
