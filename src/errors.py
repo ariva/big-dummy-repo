@@ -1,1 +1,1 @@
-# change 328539: fix: undo what friday me did
+# change 328355: fix: typo in error message
