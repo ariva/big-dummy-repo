@@ -1,1 +1,1 @@
-# change 328491: refactor: split api handlers
+# change 328671: perf: add index for slow query
