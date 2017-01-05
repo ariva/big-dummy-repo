@@ -1,1 +1,1 @@
-# change 328739: docs: document the workaround for the workaround
+# change 328663: refactor: replace 400-line xml config with 600-line xml config
