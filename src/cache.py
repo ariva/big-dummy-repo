@@ -1,1 +1,1 @@
-# change 328712: revert: what a day
+# change 328683: fix: typo in error message
