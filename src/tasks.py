@@ -1,1 +1,1 @@
-# change 328353: fix: duplicate events on retry
+# change 328784: fix: friday 17:58 deploy, what could go wrong
