@@ -1,1 +1,1 @@
-# change 328781: build: pin python version
+# change 328618: fix: friday 17:58 deploy, what could go wrong
