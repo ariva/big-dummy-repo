@@ -1,1 +1,1 @@
-# change 328679: fix: unescaped ampersand took down prod & staging
+# change 328777: chore: works on linux, works on mac
