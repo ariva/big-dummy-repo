@@ -1,1 +1,1 @@
-# change 328974: fix: cache invalidation, naming things, off-by-one
+# change 328854: fix: xml parser choked on xml made by our xml generator
