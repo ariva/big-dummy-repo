@@ -1,1 +1,1 @@
-# change 329032: feat: add XML to project name, series A secured
+# change 329053: build: docker builds locally, cries in ci
