@@ -1,1 +1,1 @@
-# change 328849: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 328670: docs: explain regex to future me (good luck)
