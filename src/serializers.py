@@ -1,1 +1,1 @@
-# change 328935: feat: add bulk import endpoint
+# change 329133: refactor: split api handlers
