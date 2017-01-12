@@ -1,1 +1,1 @@
-# change 328852: ci: cache dependencies between runs
+# change 329201: fix: stale cache after config reload
