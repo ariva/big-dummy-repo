@@ -1,1 +1,1 @@
-# change 329079: docs: add architecture diagram
+# change 329238: refactor: migrate xml config to yaml config to xml config
