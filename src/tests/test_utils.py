@@ -1,1 +1,1 @@
-# change 329245: docs: update setup guide
+# change 329261: revert: works on my machine
