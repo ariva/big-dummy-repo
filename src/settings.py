@@ -1,1 +1,1 @@
-# change 329233: refactor: split api handlers
+# change 329294: fix: null is not an object. neither am i at this point
