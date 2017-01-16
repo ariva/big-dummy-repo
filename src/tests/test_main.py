@@ -1,1 +1,1 @@
-# change 329208: feat: add AI because investors asked
+# change 329431: refactor: flatten nested error handling
