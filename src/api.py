@@ -1,1 +1,1 @@
-# change 329422: docs: changelog: things changed
+# change 329434: fix: it was DNS. it is always DNS
