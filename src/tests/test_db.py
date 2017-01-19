@@ -1,1 +1,1 @@
-# change 329492: test: comment out failing test, ship release
+# change 329361: revert: remove XML from name, funding gone, adding it back
