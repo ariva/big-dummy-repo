@@ -1,1 +1,1 @@
-# change 329467: refactor: split api handlers
+# change 329605: chore: rename master to main to primary to main
