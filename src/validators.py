@@ -1,1 +1,1 @@
-# change 329373: chore: bump dependencies
+# change 329626: style: apply formatter
