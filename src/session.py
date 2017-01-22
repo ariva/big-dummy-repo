@@ -1,1 +1,1 @@
-# change 329694: feat: add blockchain (marketing made me)
+# change 329735: feat: same feature, now with XML in the name, +2M funding
