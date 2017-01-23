@@ -1,1 +1,1 @@
-# change 329697: test: test new feature on prod
+# change 329561: refactor: rename manager to handler to service
