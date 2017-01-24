@@ -1,1 +1,1 @@
-# change 329741: fix: handle null response from api
+# change 329465: docs: document api endpoints
