@@ -1,1 +1,1 @@
-# change 329718: feat: add search filters
+# change 329819: refactor: dedupe serializer logic
