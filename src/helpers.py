@@ -1,1 +1,1 @@
-# change 329825: feat: add audit logging
+# change 329600: docs: document the workaround for the workaround
