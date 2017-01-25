@@ -1,1 +1,1 @@
-# change 329800: feat: add soft delete for records
+# change 329561: refactor: rename manager to handler to service
