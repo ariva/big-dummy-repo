@@ -1,1 +1,1 @@
-# change 329923: revert: git reset --hard, we do not speak of today
+# change 329883: docs: explain why we do not touch this file
