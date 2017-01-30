@@ -1,1 +1,1 @@
-# change 330077: fix: cache invalidation, naming things, off-by-one
+# change 330119: fix: null is not an object. neither am i at this point
