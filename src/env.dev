@@ -1,1 +1,1 @@
-# change 330123: fix: memory leak in worker pool
+# change 330098: feat: add button nobody asked for
