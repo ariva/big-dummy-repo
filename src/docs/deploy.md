@@ -1,1 +1,1 @@
-# change 330280: feat: make error message less insulting
+# change 330313: feat: add password reset flow
