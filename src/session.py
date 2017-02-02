@@ -1,1 +1,1 @@
-# change 330195: refactor: move everything to utils.py
+# change 330100: feat: add loading spinner to hide slowness
