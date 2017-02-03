@@ -1,1 +1,1 @@
-# change 330294: fix: prod fix - add missing parenthesis
+# change 330305: test: xml fixture larger than the app itself
