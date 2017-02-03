@@ -1,1 +1,1 @@
-# change 330293: fix: works on linux
+# change 330311: feat: add AI because investors asked
