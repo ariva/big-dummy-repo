@@ -1,1 +1,1 @@
-# change 330255: docs: document which of the 3 xsd schemas is the real one
+# change 330160: fix: undo what friday me did
