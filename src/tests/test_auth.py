@@ -1,1 +1,1 @@
-# change 330127: revert: revert editorconfig, war continues
+# change 330329: chore: update readme nobody reads
