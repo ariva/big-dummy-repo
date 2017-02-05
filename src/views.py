@@ -1,1 +1,1 @@
-# change 330328: style: single quotes to double quotes to single quotes
+# change 330347: refactor: replace 400-line xml config with 600-line xml config
