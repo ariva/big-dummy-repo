@@ -1,1 +1,1 @@
-# change 330450: revert: remove XML from name, funding gone, adding it back
+# change 330459: fix: bom character broke the parser. thanks notepad
