@@ -1,1 +1,1 @@
-# change 330466: build: docker builds locally, cries in ci
+# change 330528: fix: typo in error message
