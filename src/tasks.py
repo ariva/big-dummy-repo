@@ -1,1 +1,1 @@
-# change 330229: fix: friday 17:58 deploy, what could go wrong
+# change 330500: fix: copy-pasted from stackoverflow, seems fine
