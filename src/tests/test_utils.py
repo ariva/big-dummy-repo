@@ -1,1 +1,1 @@
-# change 330100: feat: add loading spinner to hide slowness
+# change 330442: feat: add TODO to fix later (narrator: they did not)

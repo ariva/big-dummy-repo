@@ -1,1 +1,1 @@
-# change 330469: chore: study hard, work hard, die hard? when to live?
+# change 330338: chore: rename everything to XML-something before board meeting
