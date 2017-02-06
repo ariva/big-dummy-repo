@@ -1,1 +1,1 @@
-# change 330470: refactor: delete microservices, hello monolith my old friend
+# change 330478: docs: add comment: do not remove this comment
