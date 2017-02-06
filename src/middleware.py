@@ -1,1 +1,1 @@
-# change 330503: revert: revert revert revert revert
+# change 330508: fix: it was DNS. it is always DNS
