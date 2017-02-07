@@ -1,1 +1,1 @@
-# change 330536: fix: friday 17:58 deploy, what could go wrong
+# change 330490: build: speed up docker image build
