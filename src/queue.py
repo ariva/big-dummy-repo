@@ -1,1 +1,1 @@
-# change 330457: ci: retry failed job until green
+# change 330287: chore: rename master to main to primary to main
