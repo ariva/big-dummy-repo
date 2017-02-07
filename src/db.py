@@ -1,1 +1,1 @@
-# change 330392: fix: memory leak in worker pool
+# change 330490: build: speed up docker image build
