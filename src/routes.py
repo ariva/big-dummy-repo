@@ -1,1 +1,1 @@
-# change 330131: fix: it works now, do not ask why
+# change 330559: docs: fix broken links in guide
