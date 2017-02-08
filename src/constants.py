@@ -1,1 +1,1 @@
-# change 330452: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 330620: refactor: move everything to utils.py
