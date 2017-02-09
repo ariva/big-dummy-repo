@@ -1,1 +1,1 @@
-# change 330626: revert: what a day
+# change 330665: feat: rename feature to XML-feature, instantly approved for deploy
