@@ -1,1 +1,1 @@
-# change 330391: fix: windows are crashing again, propose install linux.
+# change 330651: fix: null is not an object. neither am i at this point
