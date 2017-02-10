@@ -1,1 +1,1 @@
-# change 330709: fix: stale cache after config reload
+# change 330721: test: works on my machine
