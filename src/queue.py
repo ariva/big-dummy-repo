@@ -1,1 +1,1 @@
-# change 330505: fix: stale cache after config reload
+# change 330705: fix: xml parser choked on xml made by our xml generator
