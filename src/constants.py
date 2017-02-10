@@ -1,1 +1,1 @@
-# change 330497: revert: remove XML from name, funding gone, adding it back
+# change 330695: fix: friday 17:58 deploy, what could go wrong
