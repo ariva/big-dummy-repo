@@ -1,1 +1,1 @@
-# change 330772: fix: race condition in cache refresh
+# change 330467: fix: xml parser choked on xml made by our xml generator
