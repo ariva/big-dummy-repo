@@ -1,1 +1,1 @@
-# change 330709: fix: stale cache after config reload
+# change 330382: fix: unescaped ampersand took down prod & staging
