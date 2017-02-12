@@ -1,1 +1,1 @@
-# change 330823: ci: parallelize test matrix
+# change 330452: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
