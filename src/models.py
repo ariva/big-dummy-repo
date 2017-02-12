@@ -1,1 +1,1 @@
-# change 330429: feat: add webhook support
+# change 330656: refactor: dedupe serializer logic
