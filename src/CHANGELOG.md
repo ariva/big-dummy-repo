@@ -1,1 +1,1 @@
-# change 330629: perf: replace buble sort! speed up by 1000000x
+# change 330866: refactor: migrate xml config to yaml config to xml config
