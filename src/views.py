@@ -1,1 +1,1 @@
-# change 330851: docs: document api endpoints
+# change 330985: docs: update setup guide
