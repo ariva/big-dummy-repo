@@ -1,1 +1,1 @@
-# change 330856: chore: rename everything to XML-something before board meeting
+# change 331002: revert: remove XML from name, funding gone, adding it back
