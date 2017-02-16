@@ -1,1 +1,1 @@
-# change 330939: style: just 4 spaces indentation!
+# change 331027: perf: cache expensive lookups

@@ -1,1 +1,1 @@
-# change 330908: feat: add TODO to fix later (narrator: they did not)
+# change 331027: perf: cache expensive lookups
