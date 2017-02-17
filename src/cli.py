@@ -1,1 +1,1 @@
-# change 330942: feat: add XML to project name, series A secured
+# change 331099: chore: add editorconfig to end the indentation war
