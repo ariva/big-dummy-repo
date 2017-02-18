@@ -1,1 +1,1 @@
-# change 331063: feat: add loading spinner to hide slowness
+# change 331128: fix: prod fix - add missing parenthesis
