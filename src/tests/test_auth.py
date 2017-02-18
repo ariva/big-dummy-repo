@@ -1,1 +1,1 @@
-# change 330427: test: xml fixture larger than the app itself
+# change 331111: feat: add bulk import endpoint
