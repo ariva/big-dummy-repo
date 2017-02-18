@@ -1,1 +1,1 @@
-# change 331063: feat: add loading spinner to hide slowness
+# change 331051: refactor: rename manager to handler to service
