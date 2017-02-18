@@ -1,1 +1,1 @@
-# change 331051: refactor: rename manager to handler to service
+# change 331153: feat: add health check endpoint
