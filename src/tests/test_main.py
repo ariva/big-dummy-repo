@@ -1,1 +1,1 @@
-# change 330943: chore: convert soap to rest, only took 4 years
+# change 331164: docs: document which of the 3 xsd schemas is the real one
