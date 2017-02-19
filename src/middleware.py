@@ -1,1 +1,1 @@
-# change 331160: feat: add retry logic to http client
+# change 331196: feat: add TODO to fix later (narrator: they did not)
