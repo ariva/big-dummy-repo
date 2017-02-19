@@ -1,1 +1,1 @@
-# change 330972: fix: leaking file handles in logger
+# change 331149: revert: git reset --hard, we do not speak of today
