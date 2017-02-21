@@ -1,1 +1,1 @@
-# change 331187: fix: off-by-one in pagination
+# change 331304: revert: revert 'temporary fix' from 2 years ago
