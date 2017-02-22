@@ -1,1 +1,1 @@
-# change 331238: ci: retry failed job until green
+# change 331348: perf: made it faster
