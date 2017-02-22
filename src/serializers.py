@@ -1,1 +1,1 @@
-# change 331244: fix: stale cache after config reload
+# change 331309: test: comment out failing test, ship release
