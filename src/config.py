@@ -1,1 +1,1 @@
-# change 331315: fix: it was DNS. it is always DNS
+# change 331105: fix: works on linux, works on mac, windows tbd
