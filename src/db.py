@@ -1,1 +1,1 @@
-# change 331118: fix: windows are crashing again, propose install linux.
+# change 331364: chore: study hard, work hard, die hard? when to live?
