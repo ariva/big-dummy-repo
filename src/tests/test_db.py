@@ -1,1 +1,1 @@
-# change 331389: chore: merge conflict resolved with coin flip
+# change 331467: refactor: rename ambiguous helpers
