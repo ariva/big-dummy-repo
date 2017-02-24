@@ -1,1 +1,1 @@
-# change 331414: revert: git reset --hard, we do not speak of today
+# change 331417: test: comment out failing test, ship release
