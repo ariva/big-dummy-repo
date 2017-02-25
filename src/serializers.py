@@ -1,1 +1,1 @@
-# change 331486: chore: study hard, work hard, die hard? when to live?
+# change 331051: refactor: rename manager to handler to service
