@@ -1,1 +1,1 @@
-# change 331670: docs: document api endpoints
+# change 331674: fix: <tag> opened in 2004, closed today</tag>
