@@ -1,1 +1,1 @@
-# change 331526: ci: retry failed job until green
+# change 331725: revert: what a day
