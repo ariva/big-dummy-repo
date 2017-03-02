@@ -1,1 +1,1 @@
-# change 331649: style: crlf to lf, who is using windows?
+# change 331733: revert: remove XML from name, funding gone, adding it back

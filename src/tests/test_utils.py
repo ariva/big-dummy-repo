@@ -1,1 +1,1 @@
-# change 331649: style: crlf to lf, who is using windows?
+# change 331678: feat: add XML to project name, series A secured
