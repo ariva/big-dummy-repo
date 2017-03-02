@@ -1,1 +1,1 @@
-# change 331651: feat: add password reset flow
+# change 331716: feat: add loading spinner to hide slowness
