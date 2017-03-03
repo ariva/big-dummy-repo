@@ -1,1 +1,1 @@
-# change 331555: style: sort imports
+# change 331822: docs: document api endpoints
