@@ -1,1 +1,1 @@
-# change 331782: fix: race condition in cache refresh
+# change 331796: perf: stop parsing 2gb xml into dom, stream it
