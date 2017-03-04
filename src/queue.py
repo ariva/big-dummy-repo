@@ -1,1 +1,1 @@
-# change 331860: revert: remove XML from name, funding gone, adding it back
+# change 331868: chore: delete commented code from 2007
