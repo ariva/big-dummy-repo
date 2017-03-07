@@ -1,1 +1,1 @@
-# change 331801: feat: add button nobody asked for
+# change 332006: test: add integration tests for auth
