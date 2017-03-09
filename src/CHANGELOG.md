@@ -1,1 +1,1 @@
-# change 332065: build: speed up docker image build
+# change 332149: feat: add loading spinner to hide slowness
