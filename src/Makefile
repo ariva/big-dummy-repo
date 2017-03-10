@@ -1,1 +1,1 @@
-# change 332172: chore: bump dependencies
+# change 332177: perf: add index for slow query
