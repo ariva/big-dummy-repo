@@ -1,1 +1,1 @@
-# change 332161: fix: deadlock in queue shutdown
+# change 332164: docs: add comment: do not remove this comment
