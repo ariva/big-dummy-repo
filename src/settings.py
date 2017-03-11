@@ -1,1 +1,1 @@
-# change 332008: chore: prune unused dependencies
+# change 332108: fix: duplicate events on retry
