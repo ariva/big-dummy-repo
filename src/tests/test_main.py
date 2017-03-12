@@ -1,1 +1,1 @@
-# change 332273: refactor: split utils.py into 14 files, regret
+# change 332274: feat: add loading spinner to hide slowness
