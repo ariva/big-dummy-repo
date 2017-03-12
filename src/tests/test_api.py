@@ -1,1 +1,1 @@
-# change 332120: refactor: split api handlers
+# change 332285: style: apply formatter
