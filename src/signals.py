@@ -1,1 +1,1 @@
-# change 332187: fix: connection pool exhaustion under load
+# change 332338: refactor: replace 400-line xml config with 600-line xml config
