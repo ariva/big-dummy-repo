@@ -1,1 +1,1 @@
-# change 332389: feat: add bulk import endpoint
+# change 332411: chore: gitignore .DS_Store for the 5th time
