@@ -1,1 +1,1 @@
-# change 332371: refactor: replace 400-line xml config with 600-line xml config
+# change 332294: feat: XML-powered login button (investors loved it)
