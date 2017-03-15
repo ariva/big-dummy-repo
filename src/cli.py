@@ -1,1 +1,1 @@
-# change 332338: refactor: replace 400-line xml config with 600-line xml config
+# change 332450: fix: null is not an object. neither am i at this point
