@@ -1,1 +1,1 @@
-# change 332206: fix: undo what friday me did
+# change 332473: chore: rename everything to XML-something before board meeting
