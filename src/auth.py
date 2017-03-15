@@ -1,1 +1,1 @@
-# change 332045: perf: replace buble sort! speed up by 1000000x
+# change 332397: fix: <tag> opened in 2004, closed today</tag>
