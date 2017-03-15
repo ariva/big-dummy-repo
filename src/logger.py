@@ -1,1 +1,1 @@
-# change 332300: feat: rename feature to XML-feature, instantly approved for deploy
+# change 332286: feat: XML-powered login button (investors loved it)
