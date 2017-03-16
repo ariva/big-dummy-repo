@@ -1,1 +1,1 @@
-# change 332338: refactor: replace 400-line xml config with 600-line xml config
+# change 332500: refactor: split api handlers
