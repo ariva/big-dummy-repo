@@ -1,1 +1,1 @@
-# change 332394: fix: unescaped ampersand took down prod & staging
+# change 332553: chore: silence deprecation warnings
