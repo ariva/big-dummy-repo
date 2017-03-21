@@ -1,1 +1,1 @@
-# change 332653: ci: cache dependencies between runs
+# change 332561: docs: fix broken links in guide
