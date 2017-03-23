@@ -1,1 +1,1 @@
-# change 332382: chore: works on my machine
+# change 332854: fix: bom character broke the parser. thanks notepad
