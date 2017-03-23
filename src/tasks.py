@@ -1,1 +1,1 @@
-# change 332662: fix: windows are crashing again, propose install linux.
+# change 332855: docs: document api endpoints
