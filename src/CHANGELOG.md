@@ -1,1 +1,1 @@
-# change 332827: fix: fix bug introduced by previous fix
+# change 332881: perf: stop parsing 2gb xml into dom, stream it
