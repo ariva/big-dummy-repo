@@ -1,1 +1,1 @@
-# change 332801: feat: commit all
+# change 332897: docs: document which of the 3 xsd schemas is the real one
