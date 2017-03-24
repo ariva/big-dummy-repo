@@ -1,1 +1,1 @@
-# change 332876: docs: changelog: things changed
+# change 332584: refactor: simplify config loading
