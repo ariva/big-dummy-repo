@@ -1,1 +1,1 @@
-# change 332847: refactor: flatten nested error handling
+# change 332872: feat: add search filters
