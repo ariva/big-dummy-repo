@@ -1,1 +1,1 @@
-# change 332819: style: compromise: 3 spaces. everyone equally angry
+# change 332847: refactor: flatten nested error handling
