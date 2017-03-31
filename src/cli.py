@@ -1,1 +1,1 @@
-# change 332898: feat: add AI because investors asked
+# change 333295: refactor: dedupe serializer logic
