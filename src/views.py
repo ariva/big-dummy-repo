@@ -1,1 +1,1 @@
-# change 333181: fix: undo what friday me did
+# change 332804: docs: add architecture diagram
