@@ -1,1 +1,1 @@
-# change 333406: style: crlf to lf, who is using windows?
+# change 333460: revert: git reset --hard, we do not speak of today
