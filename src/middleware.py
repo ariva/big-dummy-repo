@@ -1,1 +1,1 @@
-# change 333229: ci: pipeline red for 3 weeks, nobody noticed
+# change 333434: chore: rename master to main to primary to main
