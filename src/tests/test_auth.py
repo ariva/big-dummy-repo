@@ -1,1 +1,1 @@
-# change 333238: refactor: un-refactor last refactor
+# change 333524: docs: document api endpoints
