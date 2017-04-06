@@ -1,1 +1,1 @@
-# change 333555: feat: add loading spinner to hide slowness
+# change 333604: refactor: replace 400-line xml config with 600-line xml config
