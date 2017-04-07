@@ -1,1 +1,1 @@
-# change 333546: fix: leaking file handles in logger
+# change 333660: feat: commit all
