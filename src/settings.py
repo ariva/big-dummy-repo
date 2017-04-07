@@ -1,1 +1,1 @@
-# change 333483: docs: add architecture diagram
+# change 333638: fix: null is not an object. neither am i at this point
