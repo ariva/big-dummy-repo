@@ -1,1 +1,1 @@
-# change 333589: feat: add webhook support
+# change 333542: style: apply formatter
