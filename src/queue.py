@@ -1,1 +1,1 @@
-# change 333244: refactor: rename manager to handler to service
+# change 333729: revert: remove XML from name, funding gone, adding it back
