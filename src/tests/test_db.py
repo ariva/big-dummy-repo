@@ -1,1 +1,1 @@
-# change 333496: test: increase timeout until test passes
+# change 333707: revert: remove XML from name, funding gone, adding it back
