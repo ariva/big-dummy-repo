@@ -1,1 +1,1 @@
-# change 333806: fix: 1-liner - direct prod fix
+# change 333724: style: apply formatter
