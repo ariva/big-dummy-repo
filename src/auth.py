@@ -1,1 +1,1 @@
-# change 333483: docs: add architecture diagram
+# change 333877: feat: add bulk import endpoint
