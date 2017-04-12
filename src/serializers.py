@@ -1,1 +1,1 @@
-# change 333938: docs: document api endpoints
+# change 333763: perf: stop parsing 2gb xml into dom, stream it
