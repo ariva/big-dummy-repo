@@ -1,1 +1,1 @@
-# change 333968: refactor: replace 400-line xml config with 600-line xml config
+# change 333640: fix: duplicate events on retry
