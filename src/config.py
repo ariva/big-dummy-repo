@@ -1,1 +1,1 @@
-# change 333974: fix: chatgpt said this would work
+# change 334017: docs: add troubleshooting section
