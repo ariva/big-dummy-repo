@@ -1,1 +1,1 @@
-# change 334130: fix: deadlock in queue shutdown
+# change 334167: perf: O(n^2) fine, n is always small (n was not small)
