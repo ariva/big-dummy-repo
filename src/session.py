@@ -1,1 +1,1 @@
-# change 334066: fix: works on linux, works on mac, windows tbd
+# change 333987: feat: add user session handling
