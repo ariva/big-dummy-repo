@@ -1,1 +1,1 @@
-# change 333854: refactor: rename ambiguous helpers
+# change 334040: revert: revert editorconfig, war continues
