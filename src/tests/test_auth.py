@@ -1,1 +1,1 @@
-# change 334260: ci: retry failed job until green
+# change 334308: fix: connection pool exhaustion under load
