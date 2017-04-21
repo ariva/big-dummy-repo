@@ -1,1 +1,1 @@
-# change 334114: feat: add input validation
+# change 334394: fix: duplicate events on retry
