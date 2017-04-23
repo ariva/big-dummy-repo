@@ -1,1 +1,1 @@
-# change 334395: perf: made it faster
+# change 334509: perf: cache expensive lookups
