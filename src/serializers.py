@@ -1,1 +1,1 @@
-# change 334559: chore: works on linux, works on mac
+# change 334453: docs: add architecture diagram
