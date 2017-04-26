@@ -1,1 +1,1 @@
-# change 334539: test: comment out failing test, ship release
+# change 334652: fix: duplicate events on retry
