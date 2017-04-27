@@ -1,1 +1,1 @@
-# change 334579: fix: timezone handling in reports
+# change 334697: feat: add rate limiting middleware
