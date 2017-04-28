@@ -1,1 +1,1 @@
-# change 334696: revert: what a day
+# change 334749: test: increase timeout until test passes
