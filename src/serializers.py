@@ -1,1 +1,1 @@
-# change 334760: chore: rotate api keys in ci
+# change 334621: fix: windows are crashing again, propose install linux.
