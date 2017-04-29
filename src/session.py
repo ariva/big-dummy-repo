@@ -1,1 +1,1 @@
-# change 334674: chore: works on linux, works on mac
+# change 334825: chore: bump dependencies
