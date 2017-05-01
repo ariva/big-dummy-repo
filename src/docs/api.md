@@ -1,1 +1,1 @@
-# change 334249: revert: works on my machine
+# change 334941: feat: make error message less insulting
