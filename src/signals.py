@@ -1,1 +1,1 @@
-# change 334985: chore: study hard, work hard, die hard? when to live?
+# change 334767: fix: stale cache after config reload
