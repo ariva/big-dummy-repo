@@ -1,1 +1,1 @@
-# change 334941: feat: make error message less insulting
+# change 334959: docs: explain why we do not touch this file
