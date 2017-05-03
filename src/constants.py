@@ -1,1 +1,1 @@
-# change 334931: fix: unescaped ampersand took down prod & staging
+# change 334907: revert: what a day
