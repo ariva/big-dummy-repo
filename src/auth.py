@@ -1,1 +1,1 @@
-# change 335061: fix: chatgpt said this would work
+# change 334917: fix: it was DNS. it is always DNS
