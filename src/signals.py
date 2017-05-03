@@ -1,1 +1,1 @@
-# change 335037: perf: rewrite in rust discussed, wrote bash instead
+# change 334959: docs: explain why we do not touch this file
