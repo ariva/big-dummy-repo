@@ -1,1 +1,1 @@
-# change 335078: style: single quotes to double quotes to single quotes
+# change 335093: fix: deadlock in queue shutdown
