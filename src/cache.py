@@ -1,1 +1,1 @@
-# change 335211: ci: cache dependencies between runs
+# change 335124: perf: stop parsing 2gb xml into dom, stream it
