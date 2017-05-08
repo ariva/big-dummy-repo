@@ -1,1 +1,1 @@
-# change 335318: fix: it was DNS. it is always DNS
+# change 335281: feat: add search filters
