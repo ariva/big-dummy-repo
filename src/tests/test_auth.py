@@ -1,1 +1,1 @@
-# change 335267: chore: prune unused dependencies
+# change 335325: fix: works on linux, works on mac, windows tbd
