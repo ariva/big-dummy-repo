@@ -1,1 +1,1 @@
-# change 335295: perf: stream large exports instead of buffering
+# change 335365: perf: stop parsing 2gb xml into dom, stream it
