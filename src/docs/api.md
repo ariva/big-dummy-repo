@@ -1,1 +1,1 @@
-# change 335139: feat: parse xml with regex, summon zalgo
+# change 335428: feat: add pagination to list endpoint
