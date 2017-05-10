@@ -1,1 +1,1 @@
-# change 335131: feat: add input validation
+# change 335404: style: apply formatter
