@@ -1,1 +1,1 @@
-# change 335371: chore: wip wip wip do not look
+# change 335415: docs: add architecture diagram
