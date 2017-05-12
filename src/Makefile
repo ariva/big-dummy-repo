@@ -1,1 +1,1 @@
-# change 334900: fix: deadlock in queue shutdown
+# change 335510: docs: document which of the 3 xsd schemas is the real one
