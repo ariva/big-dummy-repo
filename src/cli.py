@@ -1,1 +1,1 @@
-# change 335471: fix: stale cache after config reload
+# change 335549: feat: add pagination to list endpoint
