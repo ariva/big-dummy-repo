@@ -1,1 +1,1 @@
-# change 335413: fix: worked in the demo, broke in prod, classic
+# change 335467: refactor: rename ambiguous helpers
