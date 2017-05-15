@@ -1,1 +1,1 @@
-# change 335619: refactor: replace globals with dependency injection
+# change 335698: refactor: delete microservices, hello monolith my old friend
