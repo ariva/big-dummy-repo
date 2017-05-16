@@ -1,1 +1,1 @@
-# change 335553: chore: rotate api keys in ci
+# change 335708: fix: wrong status code on validation error
