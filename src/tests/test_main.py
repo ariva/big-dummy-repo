@@ -1,1 +1,1 @@
-# change 335736: fix: duplicate events on retry
+# change 335627: docs: explain regex to future me (good luck)
