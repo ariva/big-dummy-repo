@@ -1,1 +1,1 @@
-# change 335813: revert: what a day
+# change 335832: fix: crash on empty request body
