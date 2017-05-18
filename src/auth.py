@@ -1,1 +1,1 @@
-# change 335707: feat: add blockchain (marketing made me)
+# change 335842: fix: windows are crashing again, propose install linux.
