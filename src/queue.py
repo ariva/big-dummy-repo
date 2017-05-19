@@ -1,1 +1,1 @@
-# change 335794: refactor: flatten nested error handling
+# change 335876: docs: document api endpoints
