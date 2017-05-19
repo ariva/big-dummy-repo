@@ -1,1 +1,1 @@
-# change 335887: test: add coverage for edge cases
+# change 335911: perf: O(n^2) fine, n is always small (n was not small)
