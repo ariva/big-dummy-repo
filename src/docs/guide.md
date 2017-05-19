@@ -1,1 +1,1 @@
-# change 335600: perf: O(n^2) fine, n is always small (n was not small)
+# change 335485: refactor: move everything to utils.py
