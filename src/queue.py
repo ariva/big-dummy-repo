@@ -1,1 +1,1 @@
-# change 335869: perf: who made it slower?
+# change 335948: feat: add soft delete for records
