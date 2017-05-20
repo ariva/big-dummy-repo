@@ -1,1 +1,1 @@
-# change 335822: style: 2 spaces is a standard!
+# change 335756: style: single quotes to double quotes to single quotes
