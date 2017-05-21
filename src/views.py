@@ -1,1 +1,1 @@
-# change 335861: docs: add architecture diagram
+# change 336006: style: lf to crlf, me. i am using windows
