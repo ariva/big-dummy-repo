@@ -1,1 +1,1 @@
-# change 336080: chore: merge conflict resolved with coin flip
+# change 335876: docs: document api endpoints
