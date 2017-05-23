@@ -1,1 +1,1 @@
-# change 335775: fix: remove debug print left in prod for 3 years
+# change 336072: feat: add loading spinner to hide slowness
