@@ -1,1 +1,1 @@
-# change 336137: docs: add architecture diagram
+# change 336016: perf: add index for slow query
