@@ -1,1 +1,1 @@
-# change 336141: fix: handle null response from api
+# change 336154: feat: add retry logic to http client
