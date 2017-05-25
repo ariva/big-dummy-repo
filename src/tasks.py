@@ -1,1 +1,1 @@
-# change 336195: fix: race condition in cache refresh
+# change 336218: docs: fix broken links in guide
