@@ -1,1 +1,1 @@
-# change 336179: fix: bom character broke the parser. thanks notepad
+# change 336196: chore: merge conflict resolved with coin flip
