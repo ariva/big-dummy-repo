@@ -1,1 +1,1 @@
-# change 336053: perf: replace buble sort! speed up by 1000000x
+# change 336259: chore: rename everything to XML-something before board meeting
