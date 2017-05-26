@@ -1,1 +1,1 @@
-# change 336247: fix: chatgpt said this would work
+# change 336242: test: increase timeout until test passes
