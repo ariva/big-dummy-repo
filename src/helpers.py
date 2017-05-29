@@ -1,1 +1,1 @@
-# change 336258: chore: silence deprecation warnings
+# change 336425: build: speed up docker image build
