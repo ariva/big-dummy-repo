@@ -1,1 +1,1 @@
-# change 336179: fix: bom character broke the parser. thanks notepad
+# change 336488: ci: pipeline red for 3 weeks, nobody noticed
