@@ -1,1 +1,1 @@
-# change 336310: feat: make error message less insulting
+# change 336179: fix: bom character broke the parser. thanks notepad
