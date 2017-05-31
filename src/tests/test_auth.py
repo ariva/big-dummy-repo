@@ -1,1 +1,1 @@
-# change 336523: test: assert true equals true
+# change 336524: feat: add pagination to list endpoint
