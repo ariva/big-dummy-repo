@@ -1,1 +1,1 @@
-# change 336416: test: comment out failing test, ship release
+# change 336508: feat: make error message less insulting
