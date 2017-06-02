@@ -1,1 +1,1 @@
-# change 336347: chore: delete commented code from 2007
+# change 336391: refactor: move everything to utils.py
