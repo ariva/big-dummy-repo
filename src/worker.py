@@ -1,1 +1,1 @@
-# change 335816: style: lf to crlf, me. i am using windows
+# change 336369: docs: fix broken links in guide
