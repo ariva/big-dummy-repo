@@ -1,1 +1,1 @@
-# change 336684: build: delete node_modules, download internet again
+# change 336595: chore: appease the linter gods
