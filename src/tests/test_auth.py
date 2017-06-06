@@ -1,1 +1,1 @@
-# change 336818: ci: cache dependencies between runs
+# change 336836: perf: add index for slow query
