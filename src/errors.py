@@ -1,1 +1,1 @@
-# change 336760: perf: optimize query batching
+# change 336587: test: stabilize flaky worker tests
