@@ -1,1 +1,1 @@
-# change 336874: feat: add password reset flow
+# change 336777: test: stabilize flaky worker tests
