@@ -1,1 +1,1 @@
-# change 337001: chore: update readme nobody reads
+# change 336855: docs: explain why we do not touch this file
