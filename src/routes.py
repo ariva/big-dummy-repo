@@ -1,1 +1,1 @@
-# change 336897: feat: add input validation
+# change 337072: chore: bump dependencies
