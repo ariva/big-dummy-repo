@@ -1,1 +1,1 @@
-# change 337027: fix: stale cache after config reload
+# change 337081: fix: crash on empty request body
