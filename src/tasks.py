@@ -1,1 +1,1 @@
-# change 336953: feat: add TODO to fix later (narrator: they did not)
+# change 337118: perf: stop parsing 2gb xml into dom, stream it
