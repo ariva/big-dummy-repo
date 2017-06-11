@@ -1,1 +1,1 @@
-# change 336992: feat: add webhook support
+# change 337128: chore: update ci config
