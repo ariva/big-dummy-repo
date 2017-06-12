@@ -1,1 +1,1 @@
-# change 337196: chore: rename everything to XML-something before board meeting
+# change 337066: refactor: split api handlers
