@@ -1,1 +1,1 @@
-# change 336891: feat: add loading spinner to hide slowness
+# change 337356: revert: revert 'temporary fix' from 2 years ago
