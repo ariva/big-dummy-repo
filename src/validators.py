@@ -1,1 +1,1 @@
-# change 337298: fix: duplicate events on retry
+# change 337306: perf: made it faster 100x
