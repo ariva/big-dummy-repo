@@ -1,1 +1,1 @@
-# change 337383: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 337402: feat: rename feature to XML-feature, instantly approved for deploy
