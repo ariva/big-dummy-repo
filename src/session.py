@@ -1,1 +1,1 @@
-# change 337303: chore: add editorconfig to end the indentation war
+# change 337505: perf: stream large exports instead of buffering
