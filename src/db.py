@@ -1,1 +1,1 @@
-# change 337428: perf: add caching. now two problems
+# change 337529: fix: handle null response from api
