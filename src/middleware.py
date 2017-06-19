@@ -1,1 +1,1 @@
-# change 337380: feat: rename feature to XML-feature, instantly approved for deploy
+# change 337432: docs: document which of the 3 xsd schemas is the real one
