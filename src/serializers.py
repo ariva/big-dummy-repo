@@ -1,1 +1,1 @@
-# change 337216: docs: update setup guide
+# change 337588: fix: memory leak in worker pool
