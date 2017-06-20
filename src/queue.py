@@ -1,1 +1,1 @@
-# change 337375: test: assert true equals true
+# change 337618: feat: add retry logic to http client
