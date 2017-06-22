@@ -1,1 +1,1 @@
-# change 337619: refactor: split api handlers
+# change 337262: chore: silence deprecation warnings
