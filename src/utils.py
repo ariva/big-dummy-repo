@@ -1,1 +1,1 @@
-# change 337437: build: speed up docker image build
+# change 337409: chore: gitignore .DS_Store for the 5th time
