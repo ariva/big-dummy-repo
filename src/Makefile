@@ -1,1 +1,1 @@
-# change 337262: chore: silence deprecation warnings
+# change 337770: fix: <tag> opened in 2004, closed today</tag>
