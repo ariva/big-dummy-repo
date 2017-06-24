@@ -1,1 +1,1 @@
-# change 337618: feat: add retry logic to http client
+# change 337740: fix: 1-liner - revert on prod, do 2-liner
