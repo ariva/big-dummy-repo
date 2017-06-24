@@ -1,1 +1,1 @@
-# change 337725: docs: changelog: things changed
+# change 337826: test: mock everything, test nothing
