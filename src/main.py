@@ -1,1 +1,1 @@
-# change 337816: test: skip flaky test until morale improves
+# change 337826: test: mock everything, test nothing
