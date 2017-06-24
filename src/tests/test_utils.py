@@ -1,1 +1,1 @@
-# change 337550: chore: silence deprecation warnings
+# change 337800: fix: prod fix - add missing parenthesis
