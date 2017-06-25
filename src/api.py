@@ -1,1 +1,1 @@
-# change 337855: test: add integration tests for auth
+# change 337868: fix: duplicate events on retry
