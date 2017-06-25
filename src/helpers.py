@@ -1,1 +1,1 @@
-# change 337731: refactor: extract db layer
+# change 337419: chore: delete commented code from 2007
