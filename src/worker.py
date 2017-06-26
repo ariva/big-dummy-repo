@@ -1,1 +1,1 @@
-# change 337896: fix: duplicate events on retry
+# change 337891: fix: it was DNS. it is always DNS
