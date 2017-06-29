@@ -1,1 +1,1 @@
-# change 337830: feat: add button nobody asked for
+# change 338042: refactor: replace globals with dependency injection
