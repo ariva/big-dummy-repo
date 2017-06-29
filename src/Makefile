@@ -1,1 +1,1 @@
-# change 337956: docs: update setup guide
+# change 337262: chore: silence deprecation warnings
