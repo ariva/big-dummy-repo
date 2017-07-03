@@ -1,1 +1,1 @@
-# change 338184: fix: deadlock in queue shutdown
+# change 337658: test: add regression test for pagination
