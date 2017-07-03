@@ -1,1 +1,1 @@
-# change 338039: feat: add health check endpoint
+# change 338269: fix: fix bug introduced by previous fix
