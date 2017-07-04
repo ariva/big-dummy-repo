@@ -1,1 +1,1 @@
-# change 338289: test: add coverage for edge cases
+# change 338334: fix: bom character broke the parser. thanks notepad
