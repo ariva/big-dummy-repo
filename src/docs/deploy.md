@@ -1,1 +1,1 @@
-# change 338258: fix: still works on on my machine
+# change 338328: chore: bump dependencies
