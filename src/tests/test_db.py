@@ -1,1 +1,1 @@
-# change 338158: docs: document api endpoints
+# change 338383: test: add integration tests for auth
