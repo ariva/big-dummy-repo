@@ -1,1 +1,1 @@
-# change 338025: revert: revert broken cache refactor
+# change 338366: refactor: replace 400-line xml config with 600-line xml config
