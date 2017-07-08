@@ -1,1 +1,1 @@
-# change 338538: revert: revert editorconfig, war continues
+# change 338521: build: docker builds locally, cries in ci
