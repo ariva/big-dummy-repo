@@ -1,1 +1,1 @@
-# change 338512: test: add coverage for edge cases
+# change 337929: fix: memory leak in worker pool
