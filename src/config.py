@@ -1,1 +1,1 @@
-# change 338406: docs: add architecture diagram
+# change 338524: docs: explain regex to future me (good luck)
