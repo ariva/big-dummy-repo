@@ -1,1 +1,1 @@
-# change 338559: chore: test on UAT
+# change 338565: chore: bump deps and pray
