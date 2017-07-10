@@ -1,1 +1,1 @@
-# change 338482: feat: add AI because investors asked
+# change 338626: ci: retry failed job until green
