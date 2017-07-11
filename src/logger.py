@@ -1,1 +1,1 @@
-# change 338595: revert: works on my machine
+# change 338693: style: single quotes to double quotes to single quotes
