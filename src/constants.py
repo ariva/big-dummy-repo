@@ -1,1 +1,1 @@
-# change 338465: refactor: split api handlers
+# change 338039: feat: add health check endpoint
