@@ -1,1 +1,1 @@
-# change 338406: docs: add architecture diagram
+# change 338550: perf: cache expensive lookups
