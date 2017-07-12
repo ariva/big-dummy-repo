@@ -1,1 +1,1 @@
-# change 338745: feat: make error message less insulting
+# change 338794: docs: changelog: things changed
