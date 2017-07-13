@@ -1,1 +1,1 @@
-# change 338632: chore: works on linux, works on mac
+# change 338736: perf: optimize query batching
