@@ -1,1 +1,1 @@
-# change 338866: feat: add input validation
+# change 338662: docs: explain regex to future me (good luck)
