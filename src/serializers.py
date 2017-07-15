@@ -1,1 +1,1 @@
-# change 338938: revert: works on my machine
+# change 338634: chore: prune unused dependencies
