@@ -1,1 +1,1 @@
-# change 338545: feat: add dark mode toggle
+# change 338877: perf: rewrite in rust discussed, wrote bash instead
