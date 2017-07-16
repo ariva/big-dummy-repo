@@ -1,1 +1,1 @@
-# change 338914: feat: add soft delete for records
+# change 338908: chore: commit before laptop battery dies
