@@ -1,1 +1,1 @@
-# change 338997: fix: remove debug print left in prod for 3 years
+# change 339037: docs: add architecture diagram
