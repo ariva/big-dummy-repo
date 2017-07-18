@@ -1,1 +1,1 @@
-# change 338741: fix: <tag> opened in 2004, closed today</tag>
+# change 339106: fix: crash on empty request body
