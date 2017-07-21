@@ -1,1 +1,1 @@
-# change 339167: chore: rename everything to XML-something before board meeting
+# change 339256: chore: merge conflict resolved with coin flip
