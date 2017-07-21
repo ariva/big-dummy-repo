@@ -1,1 +1,1 @@
-# change 339252: feat: XML-powered login button (investors loved it)
+# change 339073: perf: remove sleep(5) someone added to debug
