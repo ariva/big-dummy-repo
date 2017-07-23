@@ -1,1 +1,1 @@
-# change 339320: style: semicolons back on. we are not animals
+# change 339358: test: xml fixture larger than the app itself
