@@ -1,1 +1,1 @@
-# change 339336: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 339338: fix: copy-pasted from stackoverflow, seems fine
