@@ -1,1 +1,1 @@
-# change 339086: fix: typo in error message
+# change 339356: feat: XML-powered login button (investors loved it)
