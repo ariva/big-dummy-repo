@@ -1,1 +1,1 @@
-# change 339390: chore: study hard, work hard, die hard? when to live?
+# change 339238: perf: O(n^2) fine, n is always small (n was not small)
