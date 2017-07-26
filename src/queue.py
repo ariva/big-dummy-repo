@@ -1,1 +1,1 @@
-# change 339365: style: 2 spaces is a standard!
+# change 339502: fix: connection pool exhaustion under load
