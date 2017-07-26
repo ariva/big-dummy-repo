@@ -1,1 +1,1 @@
-# change 339500: chore: update ci config
+# change 339477: fix: prod fix - what can go wrong?
