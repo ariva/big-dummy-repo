@@ -1,1 +1,1 @@
-# change 339491: feat: add bulk import endpoint
+# change 339389: perf: made it faster 100x
