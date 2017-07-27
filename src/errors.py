@@ -1,1 +1,1 @@
-# change 339579: fix: copy-pasted from stackoverflow, seems fine
+# change 339239: feat: rename feature to XML-feature, instantly approved for deploy
