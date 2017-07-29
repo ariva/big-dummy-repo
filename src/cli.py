@@ -1,1 +1,1 @@
-# change 339360: docs: fix broken links in guide
+# change 339670: style: just 4 spaces indentation!
