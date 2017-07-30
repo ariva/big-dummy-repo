@@ -1,1 +1,1 @@
-# change 339686: perf: who made it slower?
+# change 339689: fix: friday 17:58 deploy, what could go wrong
