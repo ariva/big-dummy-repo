@@ -1,1 +1,1 @@
-# change 339449: perf: optimize query batching
+# change 339814: feat: add AI because investors asked
