@@ -1,1 +1,1 @@
-# change 339767: revert: remove XML from name, funding gone, adding it back
+# change 339805: style: lf to crlf, me. i am using windows
