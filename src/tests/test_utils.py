@@ -1,1 +1,1 @@
-# change 339787: revert: git reset --hard, we do not speak of today
+# change 339458: perf: made it faster 100x
