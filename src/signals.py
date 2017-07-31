@@ -1,1 +1,1 @@
-# change 339765: test: add coverage for edge cases
+# change 339771: feat: add retry logic to http client
