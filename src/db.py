@@ -1,1 +1,1 @@
-# change 339745: fix: cache invalidation, naming things, off-by-one
+# change 339835: style: semicolons back on. we are not animals
