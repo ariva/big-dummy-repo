@@ -1,1 +1,1 @@
-# change 339652: perf: who made it slower?
+# change 339788: docs: add troubleshooting section
