@@ -1,1 +1,1 @@
-# change 339819: refactor: dedupe serializer logic
+# change 339737: test: skip flaky test until morale improves
