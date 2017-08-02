@@ -1,1 +1,1 @@
-# change 339868: feat: add pagination to list endpoint
+# change 339883: feat: add input validation
