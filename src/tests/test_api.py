@@ -1,1 +1,1 @@
-# change 339681: feat: rename feature to XML-feature, instantly approved for deploy
+# change 339788: docs: add troubleshooting section
