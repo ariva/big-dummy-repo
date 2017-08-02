@@ -1,1 +1,1 @@
-# change 339822: feat: add password reset flow
+# change 339869: feat: add rate limiting middleware
