@@ -1,1 +1,1 @@
-# change 339630: style: sort imports
+# change 339832: feat: add search filters
