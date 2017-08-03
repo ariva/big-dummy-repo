@@ -1,1 +1,1 @@
-# change 339618: style: 2 spaces is a standard!
+# change 339956: feat: rename feature to XML-feature, instantly approved for deploy
