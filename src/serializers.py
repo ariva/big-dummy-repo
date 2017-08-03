@@ -1,1 +1,1 @@
-# change 339743: revert: git reset --hard, we do not speak of today
+# change 339955: perf: O(n^2) fine, n is always small (n was not small)
