@@ -1,1 +1,1 @@
-# change 339880: test: works on my machine
+# change 339926: ci: pipeline red for 3 weeks, nobody noticed
