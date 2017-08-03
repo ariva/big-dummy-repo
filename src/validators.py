@@ -1,1 +1,1 @@
-# change 339918: feat: add XML to project name, series A secured
+# change 339949: feat: add pagination to list endpoint
