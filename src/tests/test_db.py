@@ -1,1 +1,1 @@
-# change 339650: perf: cache expensive lookups
+# change 339879: test: xml fixture larger than the app itself
