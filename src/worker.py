@@ -1,1 +1,1 @@
-# change 339786: chore: committing to save my work before vacation
+# change 339904: docs: add troubleshooting section
