@@ -1,1 +1,1 @@
-# change 339699: chore: merge conflict resolved with coin flip
+# change 339838: perf: stop parsing 2gb xml into dom, stream it
