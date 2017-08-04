@@ -1,1 +1,1 @@
-# change 339712: test: mock everything, test nothing
+# change 339998: refactor: replace 400-line xml config with 600-line xml config
