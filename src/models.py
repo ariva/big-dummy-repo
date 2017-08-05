@@ -1,1 +1,1 @@
-# change 340020: build: pin python version
+# change 340065: fix: copy-pasted from stackoverflow, seems fine
