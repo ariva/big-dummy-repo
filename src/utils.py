@@ -1,1 +1,1 @@
-# change 339206: docs: add comment: do not remove this comment
+# change 339959: fix: bom character broke the parser. thanks notepad
