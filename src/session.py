@@ -1,1 +1,1 @@
-# change 339962: perf: optimize query batching
+# change 340022: fix: chatgpt said this would work
