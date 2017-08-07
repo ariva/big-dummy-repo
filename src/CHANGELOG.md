@@ -1,1 +1,1 @@
-# change 339960: fix: wrong status code on validation error
+# change 340121: refactor: rename ambiguous helpers
