@@ -1,1 +1,1 @@
-# change 340026: revert: what a day
+# change 339984: test: add integration tests for auth
