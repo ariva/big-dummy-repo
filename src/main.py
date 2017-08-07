@@ -1,1 +1,1 @@
-# change 339932: feat: rename feature to XML-feature, instantly approved for deploy
+# change 340182: fix: leaking file handles in logger
