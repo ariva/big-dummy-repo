@@ -1,1 +1,1 @@
-# change 340146: refactor: split api handlers
+# change 339671: test: add coverage for edge cases
