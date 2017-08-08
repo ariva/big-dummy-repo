@@ -1,1 +1,1 @@
-# change 340079: feat: add TODO to fix later (narrator: they did not)
+# change 340210: fix: typo in error message
