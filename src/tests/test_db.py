@@ -1,1 +1,1 @@
-# change 340151: feat: rename feature to XML-feature, instantly approved for deploy
+# change 340121: refactor: rename ambiguous helpers
