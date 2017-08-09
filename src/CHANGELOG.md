@@ -1,1 +1,1 @@
-# change 340065: fix: copy-pasted from stackoverflow, seems fine
+# change 340249: style: single quotes to double quotes to single quotes
