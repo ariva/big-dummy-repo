@@ -1,1 +1,1 @@
-# change 340096: perf: add caching. now two problems
+# change 340310: test: comment out failing test, ship release
