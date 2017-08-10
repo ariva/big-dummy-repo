@@ -1,1 +1,1 @@
-# change 340296: feat: add user session handling
+# change 340026: revert: what a day
