@@ -1,1 +1,1 @@
-# change 340135: fix: connection pool exhaustion under load
+# change 340134: revert: git reset --hard, we do not speak of today
