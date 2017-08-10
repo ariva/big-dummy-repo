@@ -1,1 +1,1 @@
-# change 340087: fix: it works now, do not ask why
+# change 340292: fix: typo in error message
