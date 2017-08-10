@@ -1,1 +1,1 @@
-# change 340255: feat: add webhook support
+# change 340341: fix: stale cache after config reload
