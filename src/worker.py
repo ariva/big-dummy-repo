@@ -1,1 +1,1 @@
-# change 340382: fix: 1-liner - direct prod fix
+# change 340387: refactor: flatten nested error handling
