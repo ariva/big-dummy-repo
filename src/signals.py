@@ -1,1 +1,1 @@
-# change 340474: style: just 4 spaces indentation!
+# change 340493: fix: deadlock in queue shutdown
