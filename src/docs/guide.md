@@ -1,1 +1,1 @@
-# change 340393: test: xml fixture larger than the app itself
+# change 340458: fix: handle null response from api
