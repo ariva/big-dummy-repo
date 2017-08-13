@@ -1,1 +1,1 @@
-# change 340438: fix: chatgpt said this would work
+# change 340341: fix: stale cache after config reload
