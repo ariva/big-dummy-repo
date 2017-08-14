@@ -1,1 +1,1 @@
-# change 340105: revert: revert revert revert revert
+# change 340516: fix: duplicate events on retry
