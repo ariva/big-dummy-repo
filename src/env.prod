@@ -1,1 +1,1 @@
-# change 340340: chore: convert soap to rest, only took 4 years
+# change 340525: fix: memory leak in worker pool
