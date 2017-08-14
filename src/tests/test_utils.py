@@ -1,1 +1,1 @@
-# change 340207: perf: why it is slow?
+# change 340405: fix: <tag> opened in 2004, closed today</tag>
