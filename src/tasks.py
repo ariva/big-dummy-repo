@@ -1,1 +1,1 @@
-# change 340444: fix: cache invalidation, naming things, off-by-one
+# change 340361: refactor: rename manager to handler to service
