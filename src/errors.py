@@ -1,1 +1,1 @@
-# change 340451: test: comment out failing test, ship release
+# change 340527: fix: still works on on my machine
