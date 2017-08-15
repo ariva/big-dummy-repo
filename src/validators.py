@@ -1,1 +1,1 @@
-# change 340490: fix: what is happening here? who broke QA?
+# change 340068: fix: xml parser choked on xml made by our xml generator
