@@ -1,1 +1,1 @@
-# change 340476: revert: revert editorconfig, war continues
+# change 340598: chore: silence deprecation warnings
