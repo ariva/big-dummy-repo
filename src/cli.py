@@ -1,1 +1,1 @@
-# change 340368: chore: bump dependencies
+# change 340428: chore: update ci config
