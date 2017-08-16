@@ -1,1 +1,1 @@
-# change 340541: perf: optimize query batching
+# change 340611: perf: stream large exports instead of buffering
