@@ -1,1 +1,1 @@
-# change 340634: feat: add retry logic to http client
+# change 340463: perf: cache expensive lookups
