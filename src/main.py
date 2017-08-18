@@ -1,1 +1,1 @@
-# change 340651: ci: retry failed job until green
+# change 340763: feat: add user session handling
