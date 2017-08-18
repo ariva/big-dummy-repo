@@ -1,1 +1,1 @@
-# change 340492: revert: revert broken cache refactor
+# change 340739: docs: document the workaround for the workaround
