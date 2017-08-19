@@ -1,1 +1,1 @@
-# change 340360: test: works on my machine
+# change 340405: fix: <tag> opened in 2004, closed today</tag>
