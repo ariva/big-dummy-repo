@@ -1,1 +1,1 @@
-# change 340776: style: no spaces!!! tabs forever
+# change 340812: style: apply formatter
