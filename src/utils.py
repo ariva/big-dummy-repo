@@ -1,1 +1,1 @@
-# change 340653: feat: add XML to project name, series A secured
+# change 340770: fix: null is not an object. neither am i at this point
