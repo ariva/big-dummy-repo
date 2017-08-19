@@ -1,1 +1,1 @@
-# change 340552: fix: crash on empty request body
+# change 340802: fix: xml parser choked on xml made by our xml generator
