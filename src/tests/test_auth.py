@@ -1,1 +1,1 @@
-# change 340572: perf: who made it slower?
+# change 340873: chore: update readme nobody reads
