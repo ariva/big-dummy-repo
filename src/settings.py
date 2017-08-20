@@ -1,1 +1,1 @@
-# change 340521: chore: wip wip wip do not look
+# change 340845: perf: stop parsing 2gb xml into dom, stream it
