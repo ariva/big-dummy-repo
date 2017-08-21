@@ -1,1 +1,1 @@
-# change 340861: style: no spaces!!! tabs forever
+# change 340808: test: increase timeout until test passes
