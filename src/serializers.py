@@ -1,1 +1,1 @@
-# change 340886: feat: parse xml with regex, summon zalgo
+# change 340926: fix: unicode handling in csv export
