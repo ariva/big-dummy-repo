@@ -1,1 +1,1 @@
-# change 340851: style: compromise: 3 spaces. everyone equally angry
+# change 340920: perf: add index for slow query
