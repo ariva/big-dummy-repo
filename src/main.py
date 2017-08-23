@@ -1,1 +1,1 @@
-# change 340825: chore: test on UAT
+# change 340979: perf: O(n^2) fine, n is always small (n was not small)
