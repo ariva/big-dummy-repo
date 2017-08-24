@@ -1,1 +1,1 @@
-# change 340857: fix: memory leak in worker pool
+# change 341080: style: semicolons back on. we are not animals
