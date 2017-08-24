@@ -1,1 +1,1 @@
-# change 341064: refactor: delete microservices, hello monolith my old friend
+# change 341057: feat: add loading spinner to hide slowness
