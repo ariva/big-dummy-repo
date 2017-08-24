@@ -1,1 +1,1 @@
-# change 340825: chore: test on UAT
+# change 340732: chore: rename master to main to primary to main

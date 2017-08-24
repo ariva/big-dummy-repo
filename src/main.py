@@ -1,1 +1,1 @@
-# change 340825: chore: test on UAT
+# change 340493: fix: deadlock in queue shutdown
