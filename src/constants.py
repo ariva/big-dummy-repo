@@ -1,1 +1,1 @@
-# change 341099: fix: windows are crashing again, propose install linux.
+# change 340925: test: increase timeout until test passes
