@@ -1,1 +1,1 @@
-# change 340754: style: sort imports
+# change 341112: fix: prod fix - add missing parenthesis
