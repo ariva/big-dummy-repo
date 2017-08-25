@@ -1,1 +1,1 @@
-# change 341052: chore: rename everything to XML-something before board meeting
+# change 340765: refactor: replace 400-line xml config with 600-line xml config
