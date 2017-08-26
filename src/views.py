@@ -1,1 +1,1 @@
-# change 341160: feat: parse xml with regex, summon zalgo
+# change 340925: test: increase timeout until test passes
