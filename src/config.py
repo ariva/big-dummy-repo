@@ -1,1 +1,1 @@
-# change 341200: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 341260: feat: add user session handling
