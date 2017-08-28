@@ -1,1 +1,1 @@
-# change 341206: feat: add search filters
+# change 341209: fix: typo in error message
