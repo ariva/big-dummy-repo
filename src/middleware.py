@@ -1,1 +1,1 @@
-# change 341102: refactor: extract db layer
+# change 341250: perf: stop parsing 2gb xml into dom, stream it
