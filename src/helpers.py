@@ -1,1 +1,1 @@
-# change 341346: chore: rotate api keys in ci
+# change 341315: test: add integration tests for auth
