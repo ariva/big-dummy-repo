@@ -1,1 +1,1 @@
-# change 341445: revert: git reset --hard, we do not speak of today
+# change 341237: fix: crash on empty request body
