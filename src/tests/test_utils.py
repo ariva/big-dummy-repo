@@ -1,1 +1,1 @@
-# change 341531: fix: works on linux
+# change 341374: feat: make error message less insulting
