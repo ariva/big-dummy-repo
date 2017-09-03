@@ -1,1 +1,1 @@
-# change 341527: test: works on my machine
+# change 341565: fix: duplicate events on retry
