@@ -1,1 +1,1 @@
-# change 341587: refactor: extract db layer
+# change 341179: fix: 1-liner - direct prod fix

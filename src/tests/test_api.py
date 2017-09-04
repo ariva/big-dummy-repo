@@ -1,1 +1,1 @@
-# change 341508: fix: leaking file handles in logger
+# change 341420: feat: add XML to project name, series A secured
