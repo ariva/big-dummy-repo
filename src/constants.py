@@ -1,1 +1,1 @@
-# change 341543: fix: remove debug print left in prod for 3 years
+# change 341663: chore: add editorconfig to end the indentation war
