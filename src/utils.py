@@ -1,1 +1,1 @@
-# change 341667: refactor: extract db layer
+# change 341606: test: increase timeout until test passes
