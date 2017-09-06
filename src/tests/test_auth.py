@@ -1,1 +1,1 @@
-# change 341739: feat: add retry logic to http client
+# change 341658: perf: optimize query batching
