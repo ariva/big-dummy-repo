@@ -1,1 +1,1 @@
-# change 341699: feat: add blockchain (marketing made me)
+# change 341781: feat: rename feature to XML-feature, instantly approved for deploy

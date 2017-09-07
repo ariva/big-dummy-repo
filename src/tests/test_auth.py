@@ -1,1 +1,1 @@
-# change 341593: build: delete node_modules, download internet again
+# change 341781: feat: rename feature to XML-feature, instantly approved for deploy
