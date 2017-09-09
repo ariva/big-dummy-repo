@@ -1,1 +1,1 @@
-# change 341584: test: test new feature on prod
+# change 341876: refactor: extract db layer
