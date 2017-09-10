@@ -1,1 +1,1 @@
-# change 341894: fix: deadlock in queue shutdown
+# change 341759: feat: make error message less insulting
