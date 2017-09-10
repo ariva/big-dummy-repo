@@ -1,1 +1,1 @@
-# change 341917: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 341953: fix: null is not an object. neither am i at this point
