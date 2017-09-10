@@ -1,1 +1,1 @@
-# change 341271: style: compromise: 3 spaces. everyone equally angry
+# change 341977: chore: delete commented code from 2007
