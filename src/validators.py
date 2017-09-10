@@ -1,1 +1,1 @@
-# change 341861: fix: chatgpt said this would work
+# change 341939: docs: explain regex to future me (good luck)
