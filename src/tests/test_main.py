@@ -1,1 +1,1 @@
-# change 342017: docs: document which of the 3 xsd schemas is the real one
+# change 341966: perf: replace buble sort! speed up by 1000000x
