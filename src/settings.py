@@ -1,1 +1,1 @@
-# change 341969: fix: duplicate events on retry
+# change 341985: refactor: rename manager to handler to service
