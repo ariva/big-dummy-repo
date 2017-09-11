@@ -1,1 +1,1 @@
-# change 341636: style: just 4 spaces indentation!
+# change 341606: test: increase timeout until test passes
