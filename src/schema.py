@@ -1,1 +1,1 @@
-# change 341969: fix: duplicate events on retry
+# change 341994: revert: works on my machine
