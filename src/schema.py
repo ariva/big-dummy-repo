@@ -1,1 +1,1 @@
-# change 341506: feat: add rate limiting middleware
+# change 342050: fix: it was DNS. it is always DNS
