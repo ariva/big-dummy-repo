@@ -1,1 +1,1 @@
-# change 342177: chore: rotate api keys in ci
+# change 342186: chore: update readme nobody reads
