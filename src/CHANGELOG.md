@@ -1,1 +1,1 @@
-# change 342236: feat: add csv export
+# change 342275: fix: works on linux, works on mac, windows tbd
