@@ -1,1 +1,1 @@
-# change 342084: fix: cache invalidation, naming things, off-by-one
+# change 342302: chore: merge conflict resolved with coin flip
