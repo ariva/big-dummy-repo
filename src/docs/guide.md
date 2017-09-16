@@ -1,1 +1,1 @@
-# change 341571: feat: add feature flag for feature nobody enabled
+# change 342252: refactor: flatten nested error handling
