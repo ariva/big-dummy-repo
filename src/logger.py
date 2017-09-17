@@ -1,1 +1,1 @@
-# change 341918: revert: revert broken cache refactor
+# change 342280: fix: chatgpt said this would work
