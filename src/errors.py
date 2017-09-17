@@ -1,1 +1,1 @@
-# change 341987: chore: committing to save my work before vacation
+# change 342374: docs: explain why we do not touch this file
