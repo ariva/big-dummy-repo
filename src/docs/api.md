@@ -1,1 +1,1 @@
-# change 342158: chore: update readme nobody reads
+# change 342254: docs: explain regex to future me (good luck)
