@@ -1,1 +1,1 @@
-# change 341904: fix: it was DNS. it is always DNS
+# change 342357: refactor: delete microservices, hello monolith my old friend
