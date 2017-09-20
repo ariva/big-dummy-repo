@@ -1,1 +1,1 @@
-# change 342292: refactor: split utils.py into 14 files, regret
+# change 342468: refactor: replace globals with dependency injection
