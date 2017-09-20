@@ -1,1 +1,1 @@
-# change 342470: fix: cache invalidation, naming things, off-by-one
+# change 342480: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
