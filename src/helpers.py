@@ -1,1 +1,1 @@
-# change 342226: revert: revert editorconfig, war continues
+# change 342407: perf: made it faster
