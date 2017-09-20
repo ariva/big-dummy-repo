@@ -1,1 +1,1 @@
-# change 342246: refactor: move everything to utils.py
+# change 342458: fix: crash on empty request body
