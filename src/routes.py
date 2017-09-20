@@ -1,1 +1,1 @@
-# change 342449: refactor: delete microservices, hello monolith my old friend
+# change 342503: feat: add health check endpoint
