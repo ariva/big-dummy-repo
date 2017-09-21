@@ -1,1 +1,1 @@
-# change 342446: chore: merge conflict resolved with coin flip
+# change 342530: fix: leaking file handles in logger
