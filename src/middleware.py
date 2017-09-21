@@ -1,1 +1,1 @@
-# change 342561: docs: document api endpoints
+# change 342565: refactor: rename ambiguous helpers
