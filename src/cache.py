@@ -1,1 +1,1 @@
-# change 342237: chore: bump dependencies
+# change 342580: feat: add search filters
