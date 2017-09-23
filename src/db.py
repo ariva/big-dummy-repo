@@ -1,1 +1,1 @@
-# change 342607: perf: stream large exports instead of buffering
+# change 342670: revert: remove XML from name, funding gone, adding it back
