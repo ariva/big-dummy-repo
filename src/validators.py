@@ -1,1 +1,1 @@
-# change 342413: fix: leaking file handles in logger
+# change 342648: test: mock everything, test nothing
