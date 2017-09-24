@@ -1,1 +1,1 @@
-# change 342714: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 342592: chore: merge conflict resolved with coin flip
