@@ -1,1 +1,1 @@
-# change 342613: fix: what is happening here? who broke QA?
+# change 342704: chore: rename everything to XML-something before board meeting
