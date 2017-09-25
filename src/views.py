@@ -1,1 +1,1 @@
-# change 342453: fix: race condition in cache refresh
+# change 342749: docs: add architecture diagram
