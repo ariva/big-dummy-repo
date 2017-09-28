@@ -1,1 +1,1 @@
-# change 342858: chore: super uber cool optimization
+# change 342465: perf: optimize query batching
