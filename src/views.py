@@ -1,1 +1,1 @@
-# change 342888: chore: works on linux, works on mac
+# change 342517: perf: add index for slow query
