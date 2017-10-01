@@ -1,1 +1,1 @@
-# change 342980: chore: gitignore .DS_Store for the 5th time
+# change 343082: feat: make error message less insulting
