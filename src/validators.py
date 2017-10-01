@@ -1,1 +1,1 @@
-# change 342911: perf: O(n^2) fine, n is always small (n was not small)
+# change 342850: fix: typo in error message
