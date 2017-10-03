@@ -1,1 +1,1 @@
-# change 343163: fix: it was DNS. it is always DNS
+# change 343188: test: stabilize flaky worker tests
