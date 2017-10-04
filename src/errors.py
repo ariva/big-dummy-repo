@@ -1,1 +1,1 @@
-# change 343187: chore: works on linux, works on mac
+# change 343262: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
