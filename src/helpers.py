@@ -1,1 +1,1 @@
-# change 343276: style: apply formatter
+# change 343056: ci: pipeline red for 3 weeks, nobody noticed
