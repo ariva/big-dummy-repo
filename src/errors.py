@@ -1,1 +1,1 @@
-# change 343022: fix: handle null response from api
+# change 343370: perf: O(n^2) fine, n is always small (n was not small)
