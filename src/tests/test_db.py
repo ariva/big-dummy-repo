@@ -1,1 +1,1 @@
-# change 343350: fix: off-by-one in pagination
+# change 343467: perf: stream large exports instead of buffering
