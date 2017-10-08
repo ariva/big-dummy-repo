@@ -1,1 +1,1 @@
-# change 343372: fix: prod fix - add missing parenthesis
+# change 343440: chore: appease the linter gods
