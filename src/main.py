@@ -1,1 +1,1 @@
-# change 343208: test: assert true equals true
+# change 343461: docs: add comment: do not remove this comment
