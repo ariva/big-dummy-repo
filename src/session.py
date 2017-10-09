@@ -1,1 +1,1 @@
-# change 343112: feat: add rate limiting middleware
+# change 343470: fix: removed the bug by removing the feature
