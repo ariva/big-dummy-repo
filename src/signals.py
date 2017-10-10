@@ -1,1 +1,1 @@
-# change 343283: chore: update ci config
+# change 343525: style: single quotes to double quotes to single quotes
