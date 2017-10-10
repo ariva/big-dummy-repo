@@ -1,1 +1,1 @@
-# change 343344: revert: revert revert revert revert
+# change 343300: fix: wrong status code on validation error
