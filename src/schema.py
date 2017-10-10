@@ -1,1 +1,1 @@
-# change 343570: fix: removed the bug by removing the feature
+# change 343057: docs: changelog: things changed
