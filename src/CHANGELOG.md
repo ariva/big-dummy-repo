@@ -1,1 +1,1 @@
-# change 343612: feat: make error message less insulting
+# change 343467: perf: stream large exports instead of buffering
