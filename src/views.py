@@ -1,1 +1,1 @@
-# change 343391: fix: cache invalidation, naming things, off-by-one
+# change 343467: perf: stream large exports instead of buffering
