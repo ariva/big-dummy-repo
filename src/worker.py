@@ -1,1 +1,1 @@
-# change 343669: revert: git reset --hard, we do not speak of today
+# change 343694: feat: add search filters
