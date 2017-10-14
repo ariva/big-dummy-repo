@@ -1,1 +1,1 @@
-# change 343771: fix: works on linux
+# change 343527: perf: made it faster
