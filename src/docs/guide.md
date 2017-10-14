@@ -1,1 +1,1 @@
-# change 343675: feat: same feature, now with XML in the name, +2M funding
+# change 343747: chore: rename master to main to primary to main
