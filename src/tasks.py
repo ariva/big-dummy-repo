@@ -1,1 +1,1 @@
-# change 343640: fix: stale cache after config reload
+# change 343750: feat: add loading spinner to hide slowness
