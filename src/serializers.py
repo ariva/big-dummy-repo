@@ -1,1 +1,1 @@
-# change 343749: build: delete node_modules, download internet again
+# change 343776: test: mock everything, test nothing
