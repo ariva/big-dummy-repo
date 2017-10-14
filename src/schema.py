@@ -1,1 +1,1 @@
-# change 343483: chore: merge conflict resolved with coin flip
+# change 343775: style: lf to crlf, me. i am using windows
