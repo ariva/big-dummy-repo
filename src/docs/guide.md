@@ -1,1 +1,1 @@
-# change 343731: perf: made it faster
+# change 343782: docs: fix broken links in guide
