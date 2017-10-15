@@ -1,1 +1,1 @@
-# change 343648: feat: add feature flag for feature nobody enabled
+# change 343818: docs: document api endpoints
