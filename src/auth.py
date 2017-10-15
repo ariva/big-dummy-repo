@@ -1,1 +1,1 @@
-# change 343812: perf: optimize query batching
+# change 343695: fix: fix bug introduced by previous fix
