@@ -1,1 +1,1 @@
-# change 343850: fix: unicode handling in csv export
+# change 343796: docs: document api endpoints
