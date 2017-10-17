@@ -1,1 +1,1 @@
-# change 343907: docs: document which of the 3 xsd schemas is the real one
+# change 343614: refactor: replace globals with dependency injection
