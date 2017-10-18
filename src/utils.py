@@ -1,1 +1,1 @@
-# change 343585: ci: cache dependencies between runs
+# change 343995: docs: add architecture diagram
