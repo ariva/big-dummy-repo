@@ -1,1 +1,1 @@
-# change 343984: chore: update readme nobody reads
+# change 343976: fix: null is not an object. neither am i at this point
