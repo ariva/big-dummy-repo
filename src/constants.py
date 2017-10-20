@@ -1,1 +1,1 @@
-# change 344037: fix: prod fix - what can go wrong?
+# change 344135: refactor: replace 400-line xml config with 600-line xml config
