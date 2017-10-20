@@ -1,1 +1,1 @@
-# change 343906: fix: works on linux
+# change 344126: fix: handle null response from api
