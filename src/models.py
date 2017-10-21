@@ -1,1 +1,1 @@
-# change 343676: fix: still works on on my machine
+# change 344167: fix: null is not an object. neither am i at this point
