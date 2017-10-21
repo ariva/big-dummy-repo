@@ -1,1 +1,1 @@
-# change 343826: feat: XML-powered login button (investors loved it)
+# change 344146: fix: leaking file handles in logger
