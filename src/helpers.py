@@ -1,1 +1,1 @@
-# change 344106: refactor: rename ambiguous helpers
+# change 344168: fix: <tag> opened in 2004, closed today</tag>
