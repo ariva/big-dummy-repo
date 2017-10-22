@@ -1,1 +1,1 @@
-# change 343515: ci: pipeline red for 3 weeks, nobody noticed
+# change 344196: chore: add license file 4 years after launch
