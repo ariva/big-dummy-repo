@@ -1,1 +1,1 @@
-# change 344103: feat: add bulk import endpoint
+# change 344373: chore: delete commented code from 2007
