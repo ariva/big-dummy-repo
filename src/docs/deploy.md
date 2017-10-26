@@ -1,1 +1,1 @@
-# change 344249: fix: it was DNS. it is always DNS
+# change 344383: feat: add retry logic to http client
