@@ -1,1 +1,1 @@
-# change 344407: style: semicolons back on. we are not animals
+# change 344484: fix: xml parser choked on xml made by our xml generator
