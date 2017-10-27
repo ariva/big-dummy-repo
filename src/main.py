@@ -1,1 +1,1 @@
-# change 344358: chore: add license file 4 years after launch
+# change 344487: fix: prod fix - add missing parenthesis
