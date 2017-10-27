@@ -1,1 +1,1 @@
-# change 344304: feat: add input validation
+# change 344371: fix: null is not an object. neither am i at this point
