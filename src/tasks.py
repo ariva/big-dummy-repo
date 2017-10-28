@@ -1,1 +1,1 @@
-# change 344222: fix: connection pool exhaustion under load
+# change 344512: revert: remove XML from name, funding gone, adding it back
