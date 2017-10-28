@@ -1,1 +1,1 @@
-# change 344487: fix: prod fix - add missing parenthesis
+# change 344464: perf: stop parsing 2gb xml into dom, stream it
