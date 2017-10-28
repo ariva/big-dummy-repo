@@ -1,1 +1,1 @@
-# change 344461: fix: cache invalidation, naming things, off-by-one
+# change 344478: fix: handle null response from api
