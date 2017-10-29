@@ -1,1 +1,1 @@
-# change 344582: feat: add search filters
+# change 344594: feat: parse xml with regex, summon zalgo
