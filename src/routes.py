@@ -1,1 +1,1 @@
-# change 344615: perf: rewrite in rust discussed, wrote bash instead
+# change 344649: fix: stale cache after config reload
