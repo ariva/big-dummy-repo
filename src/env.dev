@@ -1,1 +1,1 @@
-# change 344693: refactor: extract db layer
+# change 344682: perf: cache expensive lookups
