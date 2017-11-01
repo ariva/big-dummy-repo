@@ -1,1 +1,1 @@
-# change 344560: chore: prune unused dependencies
+# change 344601: test: stabilize flaky worker tests
