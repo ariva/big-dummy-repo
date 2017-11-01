@@ -1,1 +1,1 @@
-# change 344655: fix: prod fix - add missing parenthesis
+# change 344727: docs: document which of the 3 xsd schemas is the real one
