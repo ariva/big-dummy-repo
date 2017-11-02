@@ -1,1 +1,1 @@
-# change 344693: refactor: extract db layer
+# change 344792: chore: add editorconfig to end the indentation war
