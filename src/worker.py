@@ -1,1 +1,1 @@
-# change 344800: feat: add password reset flow
+# change 344773: feat: add bulk import endpoint
