@@ -1,1 +1,1 @@
-# change 344660: feat: add dark mode toggle
+# change 344779: fix: fix bug introduced by previous fix
