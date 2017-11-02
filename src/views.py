@@ -1,1 +1,1 @@
-# change 344699: refactor: extract db layer
+# change 344784: revert: revert editorconfig, war continues
