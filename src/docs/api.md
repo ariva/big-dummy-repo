@@ -1,1 +1,1 @@
-# change 344520: feat: rename feature to XML-feature, instantly approved for deploy
+# change 344783: feat: make error message less insulting
