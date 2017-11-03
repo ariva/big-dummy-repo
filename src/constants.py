@@ -1,1 +1,1 @@
-# change 344655: fix: prod fix - add missing parenthesis
+# change 344817: refactor: migrate xml config to yaml config to xml config
