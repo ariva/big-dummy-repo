@@ -1,1 +1,1 @@
-# change 344724: perf: stream large exports instead of buffering
+# change 344769: refactor: migrate xml config to yaml config to xml config
