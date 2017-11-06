@@ -1,1 +1,1 @@
-# change 344889: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 344727: docs: document which of the 3 xsd schemas is the real one
