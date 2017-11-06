@@ -1,1 +1,1 @@
-# change 344922: style: semicolons back on. we are not animals
+# change 344668: perf: stream large exports instead of buffering
