@@ -1,1 +1,1 @@
-# change 345078: fix: off-by-one in pagination
+# change 345208: chore: merge conflict resolved with coin flip
