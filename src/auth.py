@@ -1,1 +1,1 @@
-# change 345042: refactor: extract db layer
+# change 345210: docs: update setup guide
