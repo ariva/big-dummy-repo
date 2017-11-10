@@ -1,1 +1,1 @@
-# change 345125: chore: update ci config
+# change 345187: fix: leaking file handles in logger
