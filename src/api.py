@@ -1,1 +1,1 @@
-# change 345248: feat: add search filters
+# change 345287: fix: leaking file handles in logger
