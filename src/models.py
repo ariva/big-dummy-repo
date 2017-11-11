@@ -1,1 +1,1 @@
-# change 345204: fix: prod fix - add missing parenthesis
+# change 345238: test: stabilize flaky worker tests
