@@ -1,1 +1,1 @@
-# change 345313: perf: stop parsing 2gb xml into dom, stream it
+# change 345082: fix: handle null response from api
