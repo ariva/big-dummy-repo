@@ -1,1 +1,1 @@
-# change 345316: docs: fix broken links in guide
+# change 344810: revert: revert 'temporary fix' from 2 years ago
