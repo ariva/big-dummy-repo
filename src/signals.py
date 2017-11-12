@@ -1,1 +1,1 @@
-# change 344820: feat: add search filters
+# change 345325: chore: add license file 4 years after launch
