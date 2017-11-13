@@ -1,1 +1,1 @@
-# change 345275: perf: stream large exports instead of buffering
+# change 344810: revert: revert 'temporary fix' from 2 years ago
