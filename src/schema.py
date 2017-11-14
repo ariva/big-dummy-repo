@@ -1,1 +1,1 @@
-# change 345366: fix: deadlock in queue shutdown
+# change 345326: fix: unescaped ampersand took down prod & staging
