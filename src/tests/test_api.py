@@ -1,1 +1,1 @@
-# change 345248: feat: add search filters
+# change 345392: feat: add dark mode toggle
