@@ -1,1 +1,1 @@
-# change 345182: test: xml fixture larger than the app itself
+# change 345176: chore: add license file 4 years after launch
