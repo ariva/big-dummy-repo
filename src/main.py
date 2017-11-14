@@ -1,1 +1,1 @@
-# change 345254: feat: XML-powered login button (investors loved it)
+# change 345317: fix: bom character broke the parser. thanks notepad
