@@ -1,1 +1,1 @@
-# change 345482: test: stabilize flaky worker tests
+# change 345484: perf: rewrite in rust discussed, wrote bash instead
