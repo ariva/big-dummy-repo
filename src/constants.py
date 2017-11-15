@@ -1,1 +1,1 @@
-# change 345443: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 344810: revert: revert 'temporary fix' from 2 years ago
