@@ -1,1 +1,1 @@
-# change 345469: refactor: split api handlers
+# change 345517: fix: prod fix - add missing parenthesis
