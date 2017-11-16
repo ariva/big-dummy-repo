@@ -1,1 +1,1 @@
-# change 345521: fix: chatgpt said this would work
+# change 345385: fix: leaking file handles in logger
