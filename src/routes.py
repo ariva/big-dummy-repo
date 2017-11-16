@@ -1,1 +1,1 @@
-# change 345381: feat: add input validation
+# change 345267: fix: the thing from the meeting

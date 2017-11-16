@@ -1,1 +1,1 @@
-# change 345113: build: pin python version
+# change 345358: style: 2 spaces is a standard!
