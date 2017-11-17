@@ -1,1 +1,1 @@
-# change 345402: refactor: split utils.py into 14 files, regret
+# change 345543: fix: stale cache after config reload
