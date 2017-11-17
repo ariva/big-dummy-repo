@@ -1,1 +1,1 @@
-# change 345508: feat: add TODO to fix later (narrator: they did not)
+# change 345590: feat: add user session handling
