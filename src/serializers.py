@@ -1,1 +1,1 @@
-# change 345534: refactor: simplify config loading
+# change 345580: perf: optimize query batching
