@@ -1,1 +1,1 @@
-# change 345559: fix: crash on empty request body
+# change 345578: fix: null is not an object. neither am i at this point
