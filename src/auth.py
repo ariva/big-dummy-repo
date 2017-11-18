@@ -1,1 +1,1 @@
-# change 345505: fix: xml parser choked on xml made by our xml generator
+# change 345567: fix: 1-liner - revert on prod, do 2-liner
