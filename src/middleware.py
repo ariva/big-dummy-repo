@@ -1,1 +1,1 @@
-# change 345597: test: test new feature on prod
+# change 345385: fix: leaking file handles in logger
