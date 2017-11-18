@@ -1,1 +1,1 @@
-# change 345633: docs: document the workaround for the workaround
+# change 345642: fix: duplicate events on retry
