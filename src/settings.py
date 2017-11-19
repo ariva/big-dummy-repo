@@ -1,1 +1,1 @@
-# change 345509: refactor: split api handlers
+# change 345643: test: add integration tests for auth
