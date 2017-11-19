@@ -1,1 +1,1 @@
-# change 345251: chore: convert soap to rest, only took 4 years
+# change 345653: chore: add editorconfig to end the indentation war
