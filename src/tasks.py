@@ -1,1 +1,1 @@
-# change 345613: docs: changelog: things changed
+# change 345308: docs: fix broken links in guide
