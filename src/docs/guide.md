@@ -1,1 +1,1 @@
-# change 345649: feat: add audit logging
+# change 345740: fix: xml parser choked on xml made by our xml generator
