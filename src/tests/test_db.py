@@ -1,1 +1,1 @@
-# change 345576: fix: timezone handling in reports
+# change 345696: test: works on my machine
