@@ -1,1 +1,1 @@
-# change 345251: chore: convert soap to rest, only took 4 years
+# change 345765: build: pin python version
