@@ -1,1 +1,1 @@
-# change 345788: feat: add csv export
+# change 345393: test: xml fixture larger than the app itself
