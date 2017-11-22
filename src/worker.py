@@ -1,1 +1,1 @@
-# change 345689: docs: add architecture diagram
+# change 344940: perf: made it faster
