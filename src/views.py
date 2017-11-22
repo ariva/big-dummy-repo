@@ -1,1 +1,1 @@
-# change 345764: feat: add webhook support
+# change 345792: chore: bump deps and pray
