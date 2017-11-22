@@ -1,1 +1,1 @@
-# change 345392: feat: add dark mode toggle
+# change 345803: fix: duplicate events on retry
