@@ -1,1 +1,1 @@
-# change 345535: test: add integration tests for auth
+# change 345849: fix: stale cache after config reload

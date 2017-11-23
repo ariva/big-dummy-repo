@@ -1,1 +1,1 @@
-# change 345766: refactor: un-refactor last refactor
+# change 345849: fix: stale cache after config reload
