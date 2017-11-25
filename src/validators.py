@@ -1,1 +1,1 @@
-# change 345456: chore: appease the linter gods
+# change 345904: fix: crash on empty request body
