@@ -1,1 +1,1 @@
-# change 346033: feat: rename feature to XML-feature, instantly approved for deploy
+# change 345561: fix: crash on empty request body
