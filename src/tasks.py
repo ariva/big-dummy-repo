@@ -1,1 +1,1 @@
-# change 346005: chore: delete commented code from 2007
+# change 345636: refactor: simplify config loading
