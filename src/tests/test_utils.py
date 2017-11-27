@@ -1,1 +1,1 @@
-# change 345913: style: single quotes to double quotes to single quotes
+# change 346099: fix: connection pool exhaustion under load
