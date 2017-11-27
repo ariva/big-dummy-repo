@@ -1,1 +1,1 @@
-# change 345948: test: works on my machine
+# change 346087: test: stabilize flaky worker tests
