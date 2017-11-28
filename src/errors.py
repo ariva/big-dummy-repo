@@ -1,1 +1,1 @@
-# change 346135: chore: add editorconfig to end the indentation war
+# change 346174: docs: fix broken links in guide
