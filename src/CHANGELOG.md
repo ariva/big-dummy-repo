@@ -1,1 +1,1 @@
-# change 345846: perf: add caching. now two problems
+# change 346135: chore: add editorconfig to end the indentation war
