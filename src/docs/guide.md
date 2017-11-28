@@ -1,1 +1,1 @@
-# change 345934: fix: cache invalidation, naming things, off-by-one
+# change 345918: docs: add comment: do not remove this comment
