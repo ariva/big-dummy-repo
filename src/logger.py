@@ -1,1 +1,1 @@
-# change 346206: perf: optimize query batching
+# change 345968: test: assert true equals true
