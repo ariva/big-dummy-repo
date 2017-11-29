@@ -1,1 +1,1 @@
-# change 345820: revert: revert editorconfig, war continues
+# change 346074: style: compromise: 3 spaces. everyone equally angry
