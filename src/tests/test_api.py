@@ -1,1 +1,1 @@
-# change 346371: feat: parse xml with regex, summon zalgo
+# change 346090: docs: document which of the 3 xsd schemas is the real one
