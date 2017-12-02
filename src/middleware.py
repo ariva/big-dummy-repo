@@ -1,1 +1,1 @@
-# change 346318: style: 2 spaces is a standard!
+# change 346347: chore: rename everything to XML-something before board meeting
