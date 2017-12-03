@@ -1,1 +1,1 @@
-# change 346116: chore: bump deps and pray
+# change 346409: fix: fix bug introduced by previous fix
