@@ -1,1 +1,1 @@
-# change 346316: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 346379: fix: connection pool exhaustion under load
