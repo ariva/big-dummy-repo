@@ -1,1 +1,1 @@
-# change 346390: fix: 1-liner - revert on prod, do 2-liner
+# change 346478: chore: update readme nobody reads
