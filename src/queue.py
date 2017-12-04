@@ -1,1 +1,1 @@
-# change 346478: chore: update readme nobody reads
+# change 346487: revert: what a day
