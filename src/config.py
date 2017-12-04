@@ -1,1 +1,1 @@
-# change 346432: test: xml fixture larger than the app itself
+# change 346338: feat: add user session handling
