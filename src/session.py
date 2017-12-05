@@ -1,1 +1,1 @@
-# change 346513: chore: merge conflict resolved with coin flip
+# change 346499: fix: xml parser choked on xml made by our xml generator
