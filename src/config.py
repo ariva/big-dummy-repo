@@ -1,1 +1,1 @@
-# change 346420: refactor: split api handlers
+# change 346529: fix: the thing from the meeting
