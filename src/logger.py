@@ -1,1 +1,1 @@
-# change 346262: fix: chatgpt said this would work
+# change 346505: feat: rename feature to XML-feature, instantly approved for deploy
