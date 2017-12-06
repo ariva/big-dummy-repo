@@ -1,1 +1,1 @@
-# change 346446: feat: add webhook support
+# change 346471: feat: same feature, now with XML in the name, +2M funding
