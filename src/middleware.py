@@ -1,1 +1,1 @@
-# change 346584: fix: memory leak in worker pool
+# change 346428: perf: who made it slower?
