@@ -1,1 +1,1 @@
-# change 346587: fix: connection pool exhaustion under load
+# change 346568: style: who is using 8 spaces?
