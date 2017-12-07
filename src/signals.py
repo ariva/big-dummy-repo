@@ -1,1 +1,1 @@
-# change 346420: refactor: split api handlers
+# change 346619: docs: changelog: things changed
