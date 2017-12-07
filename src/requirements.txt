@@ -1,1 +1,1 @@
-# change 346500: chore: silence deprecation warnings
+# change 346547: fix: 1-liner - direct prod fix
