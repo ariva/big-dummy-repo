@@ -1,1 +1,1 @@
-# change 346591: style: tabs to spaces, prepare for war
+# change 346640: fix: it was DNS. it is always DNS
