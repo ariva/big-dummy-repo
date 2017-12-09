@@ -1,1 +1,1 @@
-# change 346464: chore: prune unused dependencies
+# change 346728: perf: made it faster 100x
