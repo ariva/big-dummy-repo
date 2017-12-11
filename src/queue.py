@@ -1,1 +1,1 @@
-# change 346587: fix: connection pool exhaustion under load
+# change 346839: fix: worked in the demo, broke in prod, classic
