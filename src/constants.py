@@ -1,1 +1,1 @@
-# change 346530: feat: commit all
+# change 346733: fix: prod fix - add missing parenthesis
