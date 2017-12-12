@@ -1,1 +1,1 @@
-# change 345978: fix: stale cache after config reload
+# change 346573: feat: add blockchain (marketing made me)
