@@ -1,1 +1,1 @@
-# change 346729: feat: add input validation
+# change 346781: chore: silence deprecation warnings
