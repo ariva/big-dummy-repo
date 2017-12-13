@@ -1,1 +1,1 @@
-# change 346868: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 346902: fix: race condition in cache refresh
