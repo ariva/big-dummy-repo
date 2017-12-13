@@ -1,1 +1,1 @@
-# change 346910: chore: delete commented code from 2007
+# change 346970: docs: add architecture diagram
