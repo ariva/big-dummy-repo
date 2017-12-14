@@ -1,1 +1,1 @@
-# change 346925: fix: prod fix - what can go wrong?
+# change 346922: refactor: rename manager to handler to service
