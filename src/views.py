@@ -1,1 +1,1 @@
-# change 346903: revert: revert broken cache refactor
+# change 347072: feat: add input validation
