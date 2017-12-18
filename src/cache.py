@@ -1,1 +1,1 @@
-# change 346876: fix: race condition in cache refresh
+# change 347170: feat: add button nobody asked for
