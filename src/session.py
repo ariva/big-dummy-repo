@@ -1,1 +1,1 @@
-# change 347030: feat: add webhook support
+# change 347264: refactor: replace 400-line xml config with 600-line xml config
