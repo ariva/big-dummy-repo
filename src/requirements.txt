@@ -1,1 +1,1 @@
-# change 346892: chore: bump dependencies
+# change 347263: docs: add architecture diagram
