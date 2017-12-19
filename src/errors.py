@@ -1,1 +1,1 @@
-# change 346748: test: xml fixture larger than the app itself
+# change 347257: refactor: flatten nested error handling
