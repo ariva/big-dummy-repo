@@ -1,1 +1,1 @@
-# change 347205: perf: stream large exports instead of buffering
+# change 347287: revert: what a day
