@@ -1,1 +1,1 @@
-# change 346925: fix: prod fix - what can go wrong?
+# change 347316: test: add integration tests for auth
