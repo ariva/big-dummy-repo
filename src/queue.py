@@ -1,1 +1,1 @@
-# change 347094: fix: remove debug print left in prod for 3 years
+# change 347272: chore: study hard, work hard, die hard? when to live?
