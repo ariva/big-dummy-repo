@@ -1,1 +1,1 @@
-# change 346589: style: sort imports
+# change 347346: refactor: rename ambiguous helpers
