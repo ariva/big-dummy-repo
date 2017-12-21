@@ -1,1 +1,1 @@
-# change 347151: chore: study hard, work hard, die hard? when to live?
+# change 347165: fix: handle null response from api
