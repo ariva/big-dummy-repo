@@ -1,1 +1,1 @@
-# change 347388: perf: add index for slow query
+# change 347266: revert: revert 'temporary fix' from 2 years ago
