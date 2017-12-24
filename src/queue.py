@@ -1,1 +1,1 @@
-# change 347396: revert: revert broken cache refactor
+# change 347518: fix: windows are crashing again, propose install linux.
