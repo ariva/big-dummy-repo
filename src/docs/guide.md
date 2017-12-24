@@ -1,1 +1,1 @@
-# change 347490: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 347524: refactor: move everything to utils.py
