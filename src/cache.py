@@ -1,1 +1,1 @@
-# change 347462: feat: add bulk import endpoint
+# change 347581: fix: wrong status code on validation error
