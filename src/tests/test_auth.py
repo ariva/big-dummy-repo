@@ -1,1 +1,1 @@
-# change 347505: feat: add bulk import endpoint
+# change 347272: chore: study hard, work hard, die hard? when to live?
