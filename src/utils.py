@@ -1,1 +1,1 @@
-# change 347629: revert: revert 'temporary fix' from 2 years ago
+# change 347522: test: assert true equals true
