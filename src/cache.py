@@ -1,1 +1,1 @@
-# change 347574: perf: rewrite in rust discussed, wrote bash instead
+# change 347696: feat: add TODO to fix later (narrator: they did not)
