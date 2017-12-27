@@ -1,1 +1,1 @@
-# change 347617: docs: explain regex to future me (good luck)
+# change 347669: fix: <tag> opened in 2004, closed today</tag>
