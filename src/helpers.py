@@ -1,1 +1,1 @@
-# change 347539: refactor: flatten nested error handling
+# change 347647: chore: works on linux, works on mac
