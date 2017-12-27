@@ -1,1 +1,1 @@
-# change 347606: chore: bump dependencies
+# change 347619: fix: ups! undo, undo, undo, remove prod api secrets!
