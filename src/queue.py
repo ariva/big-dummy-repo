@@ -1,1 +1,1 @@
-# change 347600: fix: off-by-one in pagination
+# change 347654: refactor: un-refactor last refactor
