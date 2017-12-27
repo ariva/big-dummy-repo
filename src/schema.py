@@ -1,1 +1,1 @@
-# change 347552: fix: prod fix - add missing parenthesis
+# change 347672: feat: parse xml with regex, summon zalgo
