@@ -1,1 +1,1 @@
-# change 347663: style: single quotes to double quotes to single quotes
+# change 347668: fix: friday 17:58 deploy, what could go wrong
