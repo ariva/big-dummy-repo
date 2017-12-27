@@ -1,1 +1,1 @@
-# change 347619: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 347272: chore: study hard, work hard, die hard? when to live?
