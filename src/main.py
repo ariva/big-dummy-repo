@@ -1,1 +1,1 @@
-# change 347272: chore: study hard, work hard, die hard? when to live?
+# change 347666: chore: rotate api keys in ci
