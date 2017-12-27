@@ -1,1 +1,1 @@
-# change 347630: refactor: move everything to utils.py
+# change 347640: fix: windows are crashing again, propose install linux.
