@@ -1,1 +1,1 @@
-# change 347726: fix: unicode handling in csv export
+# change 347727: chore: appease the linter gods
