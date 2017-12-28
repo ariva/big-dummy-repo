@@ -1,1 +1,1 @@
-# change 347663: style: single quotes to double quotes to single quotes
+# change 347574: perf: rewrite in rust discussed, wrote bash instead
