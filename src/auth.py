@@ -1,1 +1,1 @@
-# change 347760: chore: update readme nobody reads
+# change 347762: test: assert true equals true
