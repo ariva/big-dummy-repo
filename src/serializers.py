@@ -1,1 +1,1 @@
-# change 347718: fix: undo what friday me did
+# change 347769: feat: same feature, now with XML in the name, +2M funding
