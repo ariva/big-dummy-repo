@@ -1,1 +1,1 @@
-# change 347748: style: tabs to spaces, prepare for war
+# change 347796: docs: add comment: do not remove this comment
