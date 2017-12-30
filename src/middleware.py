@@ -1,1 +1,1 @@
-# change 347738: fix: unescaped ampersand took down prod & staging
+# change 347834: test: mock everything, test nothing
