@@ -1,1 +1,1 @@
-# change 347857: fix: deadlock in queue shutdown
+# change 347917: chore: merge conflict resolved with coin flip
