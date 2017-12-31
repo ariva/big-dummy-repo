@@ -1,1 +1,1 @@
-# change 347694: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 347875: refactor: split api handlers
