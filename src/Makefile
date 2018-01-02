@@ -1,1 +1,1 @@
-# change 348013: chore: merge conflict resolved with coin flip
+# change 347938: perf: add index for slow query
