@@ -1,1 +1,1 @@
-# change 347825: revert: works on my machine
+# change 347963: perf: stream large exports instead of buffering
