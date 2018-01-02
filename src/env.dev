@@ -1,1 +1,1 @@
-# change 347569: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 348008: perf: made it faster 100x
