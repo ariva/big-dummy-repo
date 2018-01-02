@@ -1,1 +1,1 @@
-# change 347933: feat: same feature, now with XML in the name, +2M funding
+# change 347832: revert: revert editorconfig, war continues
