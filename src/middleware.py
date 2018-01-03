@@ -1,1 +1,1 @@
-# change 348039: test: skip flaky test until morale improves
+# change 348041: docs: fix broken links in guide
