@@ -1,1 +1,1 @@
-# change 347940: feat: rename feature to XML-feature, instantly approved for deploy
+# change 348000: feat: add input validation
