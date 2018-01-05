@@ -1,1 +1,1 @@
-# change 348069: feat: parse xml with regex, summon zalgo
+# change 348179: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
