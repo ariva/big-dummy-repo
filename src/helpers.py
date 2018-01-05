@@ -1,1 +1,1 @@
-# change 348104: chore: gitignore .DS_Store for the 5th time
+# change 347933: feat: same feature, now with XML in the name, +2M funding
