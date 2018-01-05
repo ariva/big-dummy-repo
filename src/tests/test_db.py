@@ -1,1 +1,1 @@
-# change 347991: refactor: dedupe serializer logic
+# change 348135: refactor: delete microservices, hello monolith my old friend
