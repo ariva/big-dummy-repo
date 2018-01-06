@@ -1,1 +1,1 @@
-# change 348095: test: xml fixture larger than the app itself
+# change 348147: build: pin python version
