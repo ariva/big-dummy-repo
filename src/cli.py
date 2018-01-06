@@ -1,1 +1,1 @@
-# change 348132: ci: pipeline red for 3 weeks, nobody noticed
+# change 348182: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
