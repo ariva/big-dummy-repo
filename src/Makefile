@@ -1,1 +1,1 @@
-# change 348236: feat: commit all
+# change 348189: test: add integration tests for auth
