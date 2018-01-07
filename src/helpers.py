@@ -1,1 +1,1 @@
-# change 347933: feat: same feature, now with XML in the name, +2M funding
+# change 348236: feat: commit all
