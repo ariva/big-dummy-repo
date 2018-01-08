@@ -1,1 +1,1 @@
-# change 348112: feat: add feature flag for feature nobody enabled
+# change 348302: docs: explain why we do not touch this file
