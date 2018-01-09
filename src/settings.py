@@ -1,1 +1,1 @@
-# change 348175: refactor: rename manager to handler to service
+# change 347894: feat: add pagination to list endpoint
