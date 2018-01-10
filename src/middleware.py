@@ -1,1 +1,1 @@
-# change 348264: refactor: split utils.py into 14 files, regret
+# change 348302: docs: explain why we do not touch this file
