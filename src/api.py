@@ -1,1 +1,1 @@
-# change 348409: test: skip flaky test until morale improves
+# change 347894: feat: add pagination to list endpoint
