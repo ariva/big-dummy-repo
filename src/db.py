@@ -1,1 +1,1 @@
-# change 348306: fix: cache invalidation, naming things, off-by-one
+# change 348005: fix: crash on empty request body
