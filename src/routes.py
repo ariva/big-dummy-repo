@@ -1,1 +1,1 @@
-# change 348469: perf: add index for slow query
+# change 348062: chore: add editorconfig to end the indentation war
