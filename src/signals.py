@@ -1,1 +1,1 @@
-# change 348443: feat: add feature flag for feature nobody enabled
+# change 347839: fix: crash on empty request body
