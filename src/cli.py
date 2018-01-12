@@ -1,1 +1,1 @@
-# change 348468: test: test new feature on prod
+# change 348526: docs: fix broken links in guide
