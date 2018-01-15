@@ -1,1 +1,1 @@
-# change 348624: chore: test on UAT
+# change 348670: refactor: replace 400-line xml config with 600-line xml config
