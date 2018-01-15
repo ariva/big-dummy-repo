@@ -1,1 +1,1 @@
-# change 348466: fix: chatgpt said this would work
+# change 348682: test: stabilize flaky worker tests
