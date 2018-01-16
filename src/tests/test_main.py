@@ -1,1 +1,1 @@
-# change 348580: style: tabs to spaces, prepare for war
+# change 348749: chore: rename everything to XML-something before board meeting
