@@ -1,1 +1,1 @@
-# change 348723: feat: add audit logging
+# change 348704: fix: handle null response from api
