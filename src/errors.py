@@ -1,1 +1,1 @@
-# change 348613: test: add regression test for pagination
+# change 348719: test: add integration tests for auth
