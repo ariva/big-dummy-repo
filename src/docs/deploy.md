@@ -1,1 +1,1 @@
-# change 348642: revert: what a day
+# change 348718: perf: made it faster
