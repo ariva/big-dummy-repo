@@ -1,1 +1,1 @@
-# change 348768: fix: race condition in cache refresh
+# change 348704: fix: handle null response from api
