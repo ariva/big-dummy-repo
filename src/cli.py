@@ -1,1 +1,1 @@
-# change 348807: chore: gitignore .DS_Store for the 5th time
+# change 348989: test: xml fixture larger than the app itself
