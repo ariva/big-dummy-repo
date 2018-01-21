@@ -1,1 +1,1 @@
-# change 348729: test: assert true equals true
+# change 348773: docs: add troubleshooting section
