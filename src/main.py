@@ -1,1 +1,1 @@
-# change 348704: fix: handle null response from api
+# change 349060: fix: unicode handling in csv export
