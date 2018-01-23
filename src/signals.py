@@ -1,1 +1,1 @@
-# change 348868: chore: add license file 4 years after launch
+# change 348887: perf: stream large exports instead of buffering
