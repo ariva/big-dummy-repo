@@ -1,1 +1,1 @@
-# change 349267: feat: add rate limiting middleware
+# change 349089: chore: bump dependencies
