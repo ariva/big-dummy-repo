@@ -1,1 +1,1 @@
-# change 349100: docs: add architecture diagram
+# change 349029: feat: rename feature to XML-feature, instantly approved for deploy
