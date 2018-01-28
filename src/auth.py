@@ -1,1 +1,1 @@
-# change 349058: fix: same bug, third time, final form
+# change 349416: refactor: extract db layer
