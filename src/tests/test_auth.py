@@ -1,1 +1,1 @@
-# change 349033: perf: stop parsing 2gb xml into dom, stream it
+# change 349400: perf: add index for slow query
