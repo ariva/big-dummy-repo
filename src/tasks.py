@@ -1,1 +1,1 @@
-# change 349459: refactor: move everything to utils.py
+# change 349465: ci: pipeline red for 3 weeks, nobody noticed
