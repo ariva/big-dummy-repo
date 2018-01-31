@@ -1,1 +1,1 @@
-# change 349440: chore: update readme nobody reads
+# change 349577: fix: bom character broke the parser. thanks notepad
