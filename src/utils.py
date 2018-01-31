@@ -1,1 +1,1 @@
-# change 349414: feat: add user session handling
+# change 349498: docs: document which of the 3 xsd schemas is the real one
