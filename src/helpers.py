@@ -1,1 +1,1 @@
-# change 349516: test: test new feature on prod
+# change 349524: feat: add user session handling
