@@ -1,1 +1,1 @@
-# change 349604: ci: cache dependencies between runs
+# change 349607: build: delete node_modules, download internet again
