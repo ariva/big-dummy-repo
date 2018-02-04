@@ -1,1 +1,1 @@
-# change 349474: feat: add XML to project name, series A secured
+# change 349590: feat: add soft delete for records
