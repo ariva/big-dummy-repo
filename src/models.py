@@ -1,1 +1,1 @@
-# change 349545: docs: fix broken links in guide
+# change 349834: test: assert true equals true
