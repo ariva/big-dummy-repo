@@ -1,1 +1,1 @@
-# change 349495: chore: add editorconfig to end the indentation war
+# change 348650: fix: prod fix - add missing parenthesis
