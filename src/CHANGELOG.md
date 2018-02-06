@@ -1,1 +1,1 @@
-# change 349832: fix: handle null response from api
+# change 349863: docs: add troubleshooting section
