@@ -1,1 +1,1 @@
-# change 349864: feat: add retry logic to http client
+# change 349945: perf: made it faster 100x
