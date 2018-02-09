@@ -1,1 +1,1 @@
-# change 349975: fix: handle null response from api
+# change 349809: fix: memory leak in worker pool
