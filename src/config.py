@@ -1,1 +1,1 @@
-# change 350023: feat: add search filters
+# change 349969: feat: rename feature to XML-feature, instantly approved for deploy
