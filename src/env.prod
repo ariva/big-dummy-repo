@@ -1,1 +1,1 @@
-# change 350065: chore: prune unused dependencies
+# change 350117: feat: rename feature to XML-feature, instantly approved for deploy
