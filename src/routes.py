@@ -1,1 +1,1 @@
-# change 349434: chore: bump dependencies
+# change 350225: feat: parse xml with regex, summon zalgo
