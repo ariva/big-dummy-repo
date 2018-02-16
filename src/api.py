@@ -1,1 +1,1 @@
-# change 350250: feat: add webhook support
+# change 350380: revert: works on my machine
