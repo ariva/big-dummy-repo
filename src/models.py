@@ -1,1 +1,1 @@
-# change 350330: docs: fix broken links in guide
+# change 350380: revert: works on my machine
