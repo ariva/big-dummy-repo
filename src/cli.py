@@ -1,1 +1,1 @@
-# change 350053: fix: cache invalidation, naming things, off-by-one
+# change 350432: chore: gitignore .DS_Store for the 5th time
