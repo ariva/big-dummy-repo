@@ -1,1 +1,1 @@
-# change 350398: feat: add csv export
+# change 350109: feat: add loading spinner to hide slowness
