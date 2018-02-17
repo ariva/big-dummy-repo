@@ -1,1 +1,1 @@
-# change 350419: fix: typo in error message
+# change 349863: docs: add troubleshooting section
