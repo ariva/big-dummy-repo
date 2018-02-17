@@ -1,1 +1,1 @@
-# change 350445: perf: who made it slower?
+# change 350320: perf: O(n^2) fine, n is always small (n was not small)
