@@ -1,1 +1,1 @@
-# change 350467: feat: parse xml with regex, summon zalgo
+# change 350373: fix: typo in error message
