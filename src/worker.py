@@ -1,1 +1,1 @@
-# change 350528: ci: parallelize test matrix
+# change 350438: fix: off-by-one in pagination
