@@ -1,1 +1,1 @@
-# change 350491: fix: the thing from the meeting
+# change 350499: build: pin python version
