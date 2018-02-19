@@ -1,1 +1,1 @@
-# change 350418: feat: add rate limiting middleware
+# change 350405: refactor: replace globals with dependency injection

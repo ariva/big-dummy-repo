@@ -1,1 +1,1 @@
-# change 350115: refactor: rename ambiguous helpers
+# change 350517: fix: the thing from the meeting
