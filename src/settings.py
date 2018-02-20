@@ -1,1 +1,1 @@
-# change 350539: chore: prune unused dependencies
+# change 350576: fix: crash on empty request body
