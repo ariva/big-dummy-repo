@@ -1,1 +1,1 @@
-# change 350438: fix: off-by-one in pagination
+# change 350614: style: no spaces!!! tabs forever
