@@ -1,1 +1,1 @@
-# change 350661: chore: wip wip wip do not look
+# change 350670: chore: update ci config
