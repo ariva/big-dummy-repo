@@ -1,1 +1,1 @@
-# change 350627: feat: add AI because investors asked
+# change 350530: build: delete node_modules, download internet again
