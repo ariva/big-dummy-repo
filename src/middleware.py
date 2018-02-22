@@ -1,1 +1,1 @@
-# change 350591: chore: prune unused dependencies
+# change 350727: style: 2 spaces is a standard!
