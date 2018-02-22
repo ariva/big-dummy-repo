@@ -1,1 +1,1 @@
-# change 350563: test: add coverage for edge cases
+# change 350681: style: semicolons back on. we are not animals
