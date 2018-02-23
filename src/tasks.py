@@ -1,1 +1,1 @@
-# change 350603: refactor: move everything to utils.py
+# change 350730: fix: unicode handling in csv export
