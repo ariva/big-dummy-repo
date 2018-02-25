@@ -1,1 +1,1 @@
-# change 350663: fix: off-by-one in pagination
+# change 350871: refactor: extract db layer
