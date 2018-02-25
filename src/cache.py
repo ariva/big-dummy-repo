@@ -1,1 +1,1 @@
-# change 350754: fix: same bug, third time, final form
+# change 350590: feat: add search filters
