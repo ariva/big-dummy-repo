@@ -1,1 +1,1 @@
-# change 350790: docs: explain regex to future me (good luck)
+# change 350921: perf: rewrite in rust discussed, wrote bash instead
