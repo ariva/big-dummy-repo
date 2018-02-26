@@ -1,1 +1,1 @@
-# change 350464: refactor: dedupe serializer logic
+# change 350740: fix: prod fix - add missing parenthesis
