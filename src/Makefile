@@ -1,1 +1,1 @@
-# change 350771: feat: add bulk import endpoint
+# change 350872: fix: chatgpt said this would work
