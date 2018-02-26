@@ -1,1 +1,1 @@
-# change 350906: fix: still works on on my machine
+# change 350590: feat: add search filters
