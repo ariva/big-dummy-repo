@@ -1,1 +1,1 @@
-# change 351057: feat: add button nobody asked for
+# change 351069: fix: crash on empty request body
