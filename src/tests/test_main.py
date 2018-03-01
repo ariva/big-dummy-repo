@@ -1,1 +1,1 @@
-# change 350890: feat: add webhook support
+# change 351002: feat: add XML to project name, series A secured
