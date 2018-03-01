@@ -1,1 +1,1 @@
-# change 350811: feat: add audit logging
+# change 351066: docs: fix broken links in guide
