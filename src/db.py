@@ -1,1 +1,1 @@
-# change 350419: fix: typo in error message
+# change 351078: feat: add health check endpoint
