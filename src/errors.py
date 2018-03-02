@@ -1,1 +1,1 @@
-# change 351082: ci: pipeline red for 3 weeks, nobody noticed
+# change 351149: style: 2 spaces is a standard!
