@@ -1,1 +1,1 @@
-# change 351084: build: delete node_modules, download internet again
+# change 350739: perf: add index for slow query
