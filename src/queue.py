@@ -1,1 +1,1 @@
-# change 350625: chore: merge conflict resolved with coin flip
+# change 351218: fix: typo in error message
