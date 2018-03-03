@@ -1,1 +1,1 @@
-# change 351119: fix: duplicate events on retry
+# change 351187: test: assert true equals true
