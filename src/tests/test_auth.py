@@ -1,1 +1,1 @@
-# change 351222: chore: study hard, work hard, die hard? when to live?
+# change 351160: test: xml fixture larger than the app itself
