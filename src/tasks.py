@@ -1,1 +1,1 @@
-# change 351145: style: sort imports
+# change 351274: style: semicolons back on. we are not animals
