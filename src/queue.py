@@ -1,1 +1,1 @@
-# change 351218: fix: typo in error message
+# change 351358: fix: the thing from the meeting
