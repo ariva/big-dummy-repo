@@ -1,1 +1,1 @@
-# change 351068: refactor: rename manager to handler to service
+# change 351233: perf: rewrite in rust discussed, wrote bash instead
