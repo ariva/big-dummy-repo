@@ -1,1 +1,1 @@
-# change 351240: chore: update readme nobody reads
+# change 351289: fix: the thing from the meeting
