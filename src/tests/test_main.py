@@ -1,1 +1,1 @@
-# change 351218: fix: typo in error message
+# change 351426: feat: make error message less insulting
