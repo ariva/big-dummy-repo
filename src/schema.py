@@ -1,1 +1,1 @@
-# change 351332: test: add integration tests for auth
+# change 351449: style: crlf to lf, who is using windows?
