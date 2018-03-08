@@ -1,1 +1,1 @@
-# change 351432: feat: add bulk import endpoint
+# change 351332: test: add integration tests for auth
