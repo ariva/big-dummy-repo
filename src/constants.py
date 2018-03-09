@@ -1,1 +1,1 @@
-# change 351215: test: add coverage for edge cases
+# change 351486: test: increase timeout until test passes
