@@ -1,1 +1,1 @@
-# change 351462: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 351363: feat: make error message less insulting
