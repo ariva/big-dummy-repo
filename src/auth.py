@@ -1,1 +1,1 @@
-# change 351298: perf: optimize query batching
+# change 351492: fix: leaking file handles in logger
