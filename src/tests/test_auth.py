@@ -1,1 +1,1 @@
-# change 351689: feat: add button nobody asked for
+# change 351274: style: semicolons back on. we are not animals
