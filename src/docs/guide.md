@@ -1,1 +1,1 @@
-# change 351408: feat: add input validation
+# change 351785: fix: off-by-one in pagination
