@@ -1,1 +1,1 @@
-# change 351674: fix: handle null response from api
+# change 351703: chore: add license file 4 years after launch
