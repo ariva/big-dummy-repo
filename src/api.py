@@ -1,1 +1,1 @@
-# change 351756: test: add regression test for pagination
+# change 351576: fix: crash on empty request body
