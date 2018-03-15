@@ -1,1 +1,1 @@
-# change 351823: feat: make error message less insulting
+# change 351756: test: add regression test for pagination
