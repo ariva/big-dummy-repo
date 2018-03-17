@@ -1,1 +1,1 @@
-# change 351603: feat: add feature flag for feature nobody enabled
+# change 351696: feat: add input validation
