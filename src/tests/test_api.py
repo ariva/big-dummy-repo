@@ -1,1 +1,1 @@
-# change 352067: feat: XML-powered login button (investors loved it)
+# change 352072: test: skip flaky test until morale improves
