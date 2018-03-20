@@ -1,1 +1,1 @@
-# change 351942: fix: 1-liner - direct prod fix
+# change 352047: fix: typo in error message
