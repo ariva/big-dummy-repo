@@ -1,1 +1,1 @@
-# change 351809: perf: cache expensive lookups
+# change 352077: revert: revert broken cache refactor
