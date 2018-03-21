@@ -1,1 +1,1 @@
-# change 351871: fix: fix fix of the fix
+# change 352167: docs: document the workaround for the workaround
