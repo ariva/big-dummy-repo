@@ -1,1 +1,1 @@
-# change 352053: refactor: rename manager to handler to service
+# change 351983: fix: <tag> opened in 2004, closed today</tag>
