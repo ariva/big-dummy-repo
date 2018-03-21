@@ -1,1 +1,1 @@
-# change 351920: perf: add caching. now two problems
+# change 351951: fix: xml parser choked on xml made by our xml generator
