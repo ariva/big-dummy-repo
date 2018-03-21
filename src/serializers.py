@@ -1,1 +1,1 @@
-# change 352070: docs: document the workaround for the workaround
+# change 351803: style: semicolons back on. we are not animals
