@@ -1,1 +1,1 @@
-# change 352199: fix: wrong status code on validation error
+# change 352234: chore: add license file 4 years after launch
