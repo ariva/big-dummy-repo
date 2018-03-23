@@ -1,1 +1,1 @@
-# change 352021: fix: remove debug print left in prod for 3 years
+# change 352157: refactor: rename manager to handler to service
