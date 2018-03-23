@@ -1,1 +1,1 @@
-# change 352157: refactor: rename manager to handler to service
+# change 352304: build: pin python version
