@@ -1,1 +1,1 @@
-# change 352240: feat: add health check endpoint
+# change 352115: docs: document api endpoints
