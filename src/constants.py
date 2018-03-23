@@ -1,1 +1,1 @@
-# change 352229: ci: parallelize test matrix
+# change 352247: feat: commit all
