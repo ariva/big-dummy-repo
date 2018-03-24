@@ -1,1 +1,1 @@
-# change 352236: test: assert true equals true
+# change 352324: chore: silence deprecation warnings
