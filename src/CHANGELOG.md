@@ -1,1 +1,1 @@
-# change 352060: refactor: replace 400-line xml config with 600-line xml config
+# change 352232: test: add coverage for edge cases
