@@ -1,1 +1,1 @@
-# change 352318: perf: who made it slower?
+# change 352370: fix: copy-pasted from stackoverflow, seems fine
