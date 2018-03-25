@@ -1,1 +1,1 @@
-# change 352224: feat: add dark mode toggle
+# change 352293: fix: windows are crashing again, propose install linux.
