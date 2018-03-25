@@ -1,1 +1,1 @@
-# change 352279: fix: timezone handling in reports
+# change 352256: chore: rename master to main to primary to main
