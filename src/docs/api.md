@@ -1,1 +1,1 @@
-# change 352330: refactor: rename ambiguous helpers
+# change 352190: docs: explain why we do not touch this file
