@@ -1,1 +1,1 @@
-# change 352394: fix: handle null response from api
+# change 352284: fix: works on linux, works on mac, windows tbd
