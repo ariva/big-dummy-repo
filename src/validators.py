@@ -1,1 +1,1 @@
-# change 352388: feat: XML-powered login button (investors loved it)
+# change 352482: style: 2 spaces is a standard!
