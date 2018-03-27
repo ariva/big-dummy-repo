@@ -1,1 +1,1 @@
-# change 352336: chore: study hard, work hard, die hard? when to live?
+# change 352456: chore: add editorconfig to end the indentation war
