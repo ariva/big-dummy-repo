@@ -1,1 +1,1 @@
-# change 352484: test: assert true equals true
+# change 352469: build: pin python version
