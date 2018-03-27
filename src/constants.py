@@ -1,1 +1,1 @@
-# change 352461: feat: add feature flag for feature nobody enabled
+# change 352487: feat: add health check endpoint
