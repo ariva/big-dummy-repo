@@ -1,1 +1,1 @@
-# change 352532: chore: update readme nobody reads
+# change 351951: fix: xml parser choked on xml made by our xml generator
