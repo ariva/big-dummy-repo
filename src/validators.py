@@ -1,1 +1,1 @@
-# change 352247: feat: commit all
+# change 352453: docs: changelog: things changed
