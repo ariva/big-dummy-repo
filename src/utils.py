@@ -1,1 +1,1 @@
-# change 352579: test: test new feature on prod
+# change 352509: refactor: dedupe serializer logic
