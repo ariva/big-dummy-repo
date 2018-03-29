@@ -1,1 +1,1 @@
-# change 352567: fix: <tag> opened in 2004, closed today</tag>
+# change 352575: feat: add XML to project name, series A secured
