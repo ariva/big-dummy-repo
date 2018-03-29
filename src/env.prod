@@ -1,1 +1,1 @@
-# change 352615: fix: unescaped ampersand took down prod & staging
+# change 352619: docs: add comment: do not remove this comment
