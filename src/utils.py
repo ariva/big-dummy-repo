@@ -1,1 +1,1 @@
-# change 352687: feat: add password reset flow
+# change 352350: fix: handle null response from api
