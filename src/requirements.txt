@@ -1,1 +1,1 @@
-# change 352563: feat: add button nobody asked for
+# change 352728: fix: it was DNS. it is always DNS
