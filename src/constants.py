@@ -1,1 +1,1 @@
-# change 352695: build: docker builds locally, cries in ci
+# change 352825: style: semicolons back on. we are not animals
