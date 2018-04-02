@@ -1,1 +1,1 @@
-# change 352726: perf: made it faster
+# change 352767: test: stabilize flaky worker tests
