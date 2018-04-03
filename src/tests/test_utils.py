@@ -1,1 +1,1 @@
-# change 352505: feat: add blockchain (marketing made me)
+# change 352818: fix: connection pool exhaustion under load
