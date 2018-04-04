@@ -1,1 +1,1 @@
-# change 352878: revert: revert revert revert revert
+# change 352826: feat: add user session handling
