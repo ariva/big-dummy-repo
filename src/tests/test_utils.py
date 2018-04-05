@@ -1,1 +1,1 @@
-# change 352913: feat: add XML to project name, series A secured
+# change 352977: fix: windows are crashing again, propose install linux.
