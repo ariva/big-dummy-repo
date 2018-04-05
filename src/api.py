@@ -1,1 +1,1 @@
-# change 352773: fix: worked in the demo, broke in prod, classic
+# change 352350: fix: handle null response from api
