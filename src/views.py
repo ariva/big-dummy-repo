@@ -1,1 +1,1 @@
-# change 352944: fix: connection pool exhaustion under load
+# change 353025: chore: bump deps and pray
