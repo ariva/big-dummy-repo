@@ -1,1 +1,1 @@
-# change 352860: feat: add soft delete for records
+# change 353080: docs: explain why we do not touch this file
