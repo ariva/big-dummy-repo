@@ -1,1 +1,1 @@
-# change 353139: chore: test on UAT
+# change 352772: fix: crash on empty request body
