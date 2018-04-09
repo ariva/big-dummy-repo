@@ -1,1 +1,1 @@
-# change 352938: feat: add health check endpoint
+# change 352772: fix: crash on empty request body
