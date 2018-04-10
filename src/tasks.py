@@ -1,1 +1,1 @@
-# change 353166: chore: test on UAT
+# change 353194: chore: add editorconfig to end the indentation war
