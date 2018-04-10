@@ -1,1 +1,1 @@
-# change 353184: style: who is using 8 spaces?
+# change 352845: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
