@@ -1,1 +1,1 @@
-# change 353132: perf: rewrite in rust discussed, wrote bash instead
+# change 353237: docs: fix broken links in guide
