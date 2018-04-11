@@ -1,1 +1,1 @@
-# change 352931: docs: changelog: things changed
+# change 353296: revert: revert 'temporary fix' from 2 years ago
