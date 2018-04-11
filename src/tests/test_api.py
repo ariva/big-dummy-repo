@@ -1,1 +1,1 @@
-# change 353206: refactor: move everything to utils.py
+# change 352968: test: xml fixture larger than the app itself
