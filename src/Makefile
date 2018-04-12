@@ -1,1 +1,1 @@
-# change 352931: docs: changelog: things changed
+# change 353337: docs: add comment: do not remove this comment
