@@ -1,1 +1,1 @@
-# change 352733: refactor: replace 400-line xml config with 600-line xml config
+# change 353132: perf: rewrite in rust discussed, wrote bash instead

@@ -1,1 +1,1 @@
-# change 353125: feat: add pagination to list endpoint
+# change 353323: revert: git reset --hard, we do not speak of today
