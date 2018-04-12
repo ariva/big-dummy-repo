@@ -1,1 +1,1 @@
-# change 353326: perf: rewrite in rust discussed, wrote bash instead
+# change 353127: ci: parallelize test matrix
