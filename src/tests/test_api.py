@@ -1,1 +1,1 @@
-# change 352950: fix: timezone handling in reports
+# change 353242: feat: XML-powered login button (investors loved it)
