@@ -1,1 +1,1 @@
-# change 353213: feat: add soft delete for records
+# change 353395: fix: crash on empty request body
