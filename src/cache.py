@@ -1,1 +1,1 @@
-# change 353408: perf: replace buble sort! speed up by 1000000x
+# change 352844: chore: rename master to main to primary to main
