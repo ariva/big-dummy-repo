@@ -1,1 +1,1 @@
-# change 353318: fix: timezone handling in reports
+# change 353387: feat: add search filters
