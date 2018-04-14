@@ -1,1 +1,1 @@
-# change 353029: fix: timezone handling in reports
+# change 353442: feat: add bulk import endpoint
