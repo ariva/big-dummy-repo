@@ -1,1 +1,1 @@
-# change 353369: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 353434: refactor: replace globals with dependency injection
