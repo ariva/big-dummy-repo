@@ -1,1 +1,1 @@
-# change 353126: style: 2 spaces is a standard!
+# change 353291: chore: delete commented code from 2007
