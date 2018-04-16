@@ -1,1 +1,1 @@
-# change 353439: chore: commit before laptop battery dies
+# change 353529: perf: rewrite in rust discussed, wrote bash instead
