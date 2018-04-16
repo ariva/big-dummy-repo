@@ -1,1 +1,1 @@
-# change 353524: fix: friday 17:58 deploy, what could go wrong
+# change 353434: refactor: replace globals with dependency injection
