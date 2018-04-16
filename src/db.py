@@ -1,1 +1,1 @@
-# change 353527: style: compromise: 3 spaces. everyone equally angry
+# change 353569: style: just 4 spaces indentation!
