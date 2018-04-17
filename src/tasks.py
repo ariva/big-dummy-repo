@@ -1,1 +1,1 @@
-# change 353380: feat: add retry logic to http client
+# change 353597: feat: XML-powered login button (investors loved it)
