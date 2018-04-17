@@ -1,1 +1,1 @@
-# change 353592: feat: parse xml with regex, summon zalgo
+# change 353449: chore: update readme nobody reads
