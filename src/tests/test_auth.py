@@ -1,1 +1,1 @@
-# change 353485: perf: optimize query batching
+# change 353375: feat: parse xml with regex, summon zalgo
