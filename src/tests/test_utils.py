@@ -1,1 +1,1 @@
-# change 353653: chore: study hard, work hard, die hard? when to live?
+# change 353180: refactor: replace globals with dependency injection
