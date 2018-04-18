@@ -1,1 +1,1 @@
-# change 353547: feat: add pagination to list endpoint
+# change 353449: chore: update readme nobody reads
