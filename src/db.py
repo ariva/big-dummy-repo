@@ -1,1 +1,1 @@
-# change 353539: docs: fix broken links in guide
+# change 353664: style: crlf to lf, who is using windows?
