@@ -1,1 +1,1 @@
-# change 353612: chore: convert soap to rest, only took 4 years
+# change 353671: docs: update setup guide
