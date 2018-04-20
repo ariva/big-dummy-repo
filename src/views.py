@@ -1,1 +1,1 @@
-# change 353620: chore: wip wip wip do not look
+# change 353777: refactor: replace 400-line xml config with 600-line xml config
