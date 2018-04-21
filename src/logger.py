@@ -1,1 +1,1 @@
-# change 353490: chore: convert soap to rest, only took 4 years
+# change 353822: fix: <tag> opened in 2004, closed today</tag>
