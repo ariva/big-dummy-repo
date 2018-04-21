@@ -1,1 +1,1 @@
-# change 353231: revert: revert revert revert revert
+# change 353671: docs: update setup guide
