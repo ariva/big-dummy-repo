@@ -1,1 +1,1 @@
-# change 353723: fix: same bug, third time, final form
+# change 353714: chore: delete commented code from 2007
