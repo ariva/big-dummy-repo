@@ -1,1 +1,1 @@
-# change 353866: fix: deadlock in queue shutdown
+# change 353801: fix: handle null response from api
