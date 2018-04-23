@@ -1,1 +1,1 @@
-# change 353768: feat: add csv export
+# change 353832: fix: fix bug introduced by previous fix
