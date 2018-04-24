@@ -1,1 +1,1 @@
-# change 353905: fix: bom character broke the parser. thanks notepad
+# change 354000: feat: add AI because investors asked
