@@ -1,1 +1,1 @@
-# change 353978: feat: add webhook support
+# change 353714: chore: delete commented code from 2007
