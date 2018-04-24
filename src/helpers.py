@@ -1,1 +1,1 @@
-# change 353930: chore: update readme nobody reads
+# change 353995: docs: document which of the 3 xsd schemas is the real one
