@@ -1,1 +1,1 @@
-# change 353714: chore: delete commented code from 2007
+# change 353886: feat: XML-powered login button (investors loved it)
