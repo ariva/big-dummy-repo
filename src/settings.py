@@ -1,1 +1,1 @@
-# change 353963: chore: add editorconfig to end the indentation war
+# change 354025: feat: make error message less insulting
