@@ -1,1 +1,1 @@
-# change 354017: test: comment out failing test, ship release
+# change 354038: feat: same feature, now with XML in the name, +2M funding
