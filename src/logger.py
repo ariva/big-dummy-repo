@@ -1,1 +1,1 @@
-# change 354116: docs: document which of the 3 xsd schemas is the real one
+# change 354127: chore: works on linux, works on mac
