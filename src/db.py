@@ -1,1 +1,1 @@
-# change 354158: feat: add pagination to list endpoint
+# change 354160: style: 2 spaces is a standard!
