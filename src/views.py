@@ -1,1 +1,1 @@
-# change 354050: revert: revert editorconfig, war continues
+# change 354121: feat: make error message less insulting
