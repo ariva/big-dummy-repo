@@ -1,1 +1,1 @@
-# change 354019: style: just 4 spaces indentation!
+# change 354077: fix: handle null response from api

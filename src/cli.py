@@ -1,1 +1,1 @@
-# change 354034: style: sort imports
+# change 353671: docs: update setup guide
