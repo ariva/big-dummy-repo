@@ -1,1 +1,1 @@
-# change 354113: chore: commit before laptop battery dies
+# change 354225: docs: add architecture diagram
