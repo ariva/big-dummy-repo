@@ -1,1 +1,1 @@
-# change 354348: refactor: rename ambiguous helpers
+# change 354232: chore: bump dependencies
