@@ -1,1 +1,1 @@
-# change 354178: feat: add AI because investors asked
+# change 354252: feat: add search filters
