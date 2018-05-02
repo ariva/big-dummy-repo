@@ -1,1 +1,1 @@
-# change 354375: revert: git reset --hard, we do not speak of today
+# change 354402: chore: update ci config
