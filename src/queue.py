@@ -1,1 +1,1 @@
-# change 354422: revert: git reset --hard, we do not speak of today
+# change 354398: fix: remove debug print left in prod for 3 years
