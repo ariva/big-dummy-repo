@@ -1,1 +1,1 @@
-# change 354436: fix: unicode handling in csv export
+# change 354543: fix: typo in error message
