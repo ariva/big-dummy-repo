@@ -1,1 +1,1 @@
-# change 354472: fix: 1-liner - direct prod fix
+# change 354465: feat: add retry logic to http client
