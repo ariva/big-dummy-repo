@@ -1,1 +1,1 @@
-# change 354522: chore: add editorconfig to end the indentation war
+# change 354543: fix: typo in error message
