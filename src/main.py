@@ -1,1 +1,1 @@
-# change 354557: fix: the thing from the meeting
+# change 354666: feat: add user session handling
