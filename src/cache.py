@@ -1,1 +1,1 @@
-# change 354488: build: speed up docker image build
+# change 354654: test: add integration tests for auth
