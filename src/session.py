@@ -1,1 +1,1 @@
-# change 354561: feat: add dark mode toggle
+# change 354652: chore: update ci config
