@@ -1,1 +1,1 @@
-# change 354621: feat: add rate limiting middleware
+# change 354721: docs: update setup guide
