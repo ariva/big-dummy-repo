@@ -1,1 +1,1 @@
-# change 354650: chore: study hard, work hard, die hard? when to live?
+# change 354677: chore: silence deprecation warnings

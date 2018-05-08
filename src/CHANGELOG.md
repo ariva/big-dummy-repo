@@ -1,1 +1,1 @@
-# change 354578: ci: pipeline red for 3 weeks, nobody noticed
+# change 354677: chore: silence deprecation warnings
