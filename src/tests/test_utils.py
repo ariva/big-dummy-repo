@@ -1,1 +1,1 @@
-# change 354677: chore: silence deprecation warnings
+# change 354538: refactor: rename ambiguous helpers
