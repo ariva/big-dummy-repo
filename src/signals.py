@@ -1,1 +1,1 @@
-# change 354865: style: no spaces!!! tabs forever
+# change 354605: revert: git reset --hard, we do not speak of today
