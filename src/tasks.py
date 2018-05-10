@@ -1,1 +1,1 @@
-# change 354786: feat: XML-powered login button (investors loved it)
+# change 354677: chore: silence deprecation warnings
