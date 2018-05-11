@@ -1,1 +1,1 @@
-# change 354545: test: comment out failing test, ship release
+# change 354891: feat: rename feature to XML-feature, instantly approved for deploy
