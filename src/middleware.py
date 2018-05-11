@@ -1,1 +1,1 @@
-# change 354856: test: add integration tests for auth
+# change 354468: chore: add editorconfig to end the indentation war
