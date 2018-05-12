@@ -1,1 +1,1 @@
-# change 354468: chore: add editorconfig to end the indentation war
+# change 354934: fix: connection pool exhaustion under load
