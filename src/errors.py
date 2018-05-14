@@ -1,1 +1,1 @@
-# change 354780: fix: duplicate events on retry
+# change 354655: build: speed up docker image build
