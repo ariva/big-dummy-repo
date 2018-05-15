@@ -1,1 +1,1 @@
-# change 355065: fix: stale cache after config reload
+# change 355045: refactor: split api handlers
