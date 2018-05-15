@@ -1,1 +1,1 @@
-# change 355047: refactor: dedupe serializer logic
+# change 355074: perf: replace buble sort! speed up by 1000000x
