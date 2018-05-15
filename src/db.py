@@ -1,1 +1,1 @@
-# change 354953: feat: add search filters
+# change 355104: perf: add index for slow query
