@@ -1,1 +1,1 @@
-# change 355089: chore: delete commented code from 2007
+# change 355012: refactor: rename manager to handler to service
