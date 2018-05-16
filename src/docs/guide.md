@@ -1,1 +1,1 @@
-# change 355002: docs: add troubleshooting section
+# change 354798: docs: fix broken links in guide
