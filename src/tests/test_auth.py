@@ -1,1 +1,1 @@
-# change 355122: chore: bump dependencies
+# change 355063: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
