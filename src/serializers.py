@@ -1,1 +1,1 @@
-# change 355036: perf: add index for slow query
+# change 354966: docs: document api endpoints
