@@ -1,1 +1,1 @@
-# change 355122: chore: bump dependencies
+# change 354821: fix: off-by-one in pagination
