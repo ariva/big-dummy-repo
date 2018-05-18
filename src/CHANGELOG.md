@@ -1,1 +1,1 @@
-# change 354859: chore: update readme nobody reads
+# change 355234: test: xml fixture larger than the app itself
