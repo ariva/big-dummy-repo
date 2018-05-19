@@ -1,1 +1,1 @@
-# change 355197: fix: unescaped ampersand took down prod & staging
+# change 355191: fix: xml parser choked on xml made by our xml generator
