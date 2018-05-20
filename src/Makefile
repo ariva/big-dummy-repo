@@ -1,1 +1,1 @@
-# change 355158: revert: what a day
+# change 354798: docs: fix broken links in guide
