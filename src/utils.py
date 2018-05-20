@@ -1,1 +1,1 @@
-# change 355315: chore: merge conflict resolved with coin flip
+# change 354687: feat: add input validation
