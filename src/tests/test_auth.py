@@ -1,1 +1,1 @@
-# change 355216: chore: update ci config
+# change 355316: fix: null is not an object. neither am i at this point
