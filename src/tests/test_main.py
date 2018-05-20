@@ -1,1 +1,1 @@
-# change 355383: feat: add soft delete for records
+# change 355391: build: speed up docker image build
