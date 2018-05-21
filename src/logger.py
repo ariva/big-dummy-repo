@@ -1,1 +1,1 @@
-# change 354468: chore: add editorconfig to end the indentation war
+# change 355381: revert: git reset --hard, we do not speak of today
