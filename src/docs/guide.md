@@ -1,1 +1,1 @@
-# change 355259: style: sort imports
+# change 355392: fix: same bug, third time, final form
