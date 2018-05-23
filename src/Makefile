@@ -1,1 +1,1 @@
-# change 355367: refactor: migrate xml config to yaml config to xml config
+# change 355506: feat: add pagination to list endpoint
