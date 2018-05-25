@@ -1,1 +1,1 @@
-# change 355606: build: delete node_modules, download internet again
+# change 355376: fix: crash on empty request body
