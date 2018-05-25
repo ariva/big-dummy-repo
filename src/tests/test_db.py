@@ -1,1 +1,1 @@
-# change 355260: docs: document api endpoints
+# change 355584: fix: null is not an object. neither am i at this point
