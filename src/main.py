@@ -1,1 +1,1 @@
-# change 355583: fix: leaking file handles in logger
+# change 355686: refactor: replace globals with dependency injection
