@@ -1,1 +1,1 @@
-# change 355766: refactor: simplify config loading
+# change 355245: revert: git reset --hard, we do not speak of today
