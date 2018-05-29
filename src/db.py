@@ -1,1 +1,1 @@
-# change 355809: perf: optimize query batching
+# change 355849: revert: revert broken cache refactor
