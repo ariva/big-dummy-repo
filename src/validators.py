@@ -1,1 +1,1 @@
-# change 355832: fix: handle null response from api
+# change 355785: feat: add bulk import endpoint
