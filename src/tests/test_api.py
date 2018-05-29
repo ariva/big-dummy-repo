@@ -1,1 +1,1 @@
-# change 355775: chore: bump dependencies
+# change 355841: docs: explain why we do not touch this file
