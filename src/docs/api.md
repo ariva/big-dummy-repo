@@ -1,1 +1,1 @@
-# change 355755: chore: merge conflict resolved with coin flip
+# change 355686: refactor: replace globals with dependency injection
