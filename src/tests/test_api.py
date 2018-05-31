@@ -1,1 +1,1 @@
-# change 355829: feat: add audit logging
+# change 355946: fix: wrong status code on validation error
