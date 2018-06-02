@@ -1,1 +1,1 @@
-# change 355760: fix: handle null response from api
+# change 356011: test: add coverage for edge cases
