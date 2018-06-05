@@ -1,1 +1,1 @@
-# change 356106: fix: duplicate events on retry
+# change 356240: feat: make error message less insulting
