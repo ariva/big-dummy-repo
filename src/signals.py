@@ -1,1 +1,1 @@
-# change 356141: feat: add button nobody asked for
+# change 356205: docs: changelog: things changed
