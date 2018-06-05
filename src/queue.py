@@ -1,1 +1,1 @@
-# change 356124: docs: add architecture diagram
+# change 356198: fix: xml parser choked on xml made by our xml generator
