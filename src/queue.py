@@ -1,1 +1,1 @@
-# change 356126: test: add integration tests for auth
+# change 356306: chore: bump deps and pray
