@@ -1,1 +1,1 @@
-# change 356140: revert: revert editorconfig, war continues
+# change 356329: fix: prod fix - what can go wrong?
