@@ -1,1 +1,1 @@
-# change 356195: refactor: rename manager to handler to service
+# change 356392: fix: friday 17:58 deploy, what could go wrong
