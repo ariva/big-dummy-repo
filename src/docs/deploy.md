@@ -1,1 +1,1 @@
-# change 356334: chore: gitignore .DS_Store for the 5th time
+# change 356443: chore: rename everything to XML-something before board meeting
