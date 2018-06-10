@@ -1,1 +1,1 @@
-# change 356377: docs: update setup guide
+# change 355987: chore: add license file 4 years after launch

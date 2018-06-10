@@ -1,1 +1,1 @@
-# change 356377: docs: update setup guide
+# change 356202: perf: add index for slow query
