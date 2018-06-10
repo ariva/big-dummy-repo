@@ -1,1 +1,1 @@
-# change 356428: feat: add csv export
+# change 356503: docs: update setup guide
