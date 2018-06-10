@@ -1,1 +1,1 @@
-# change 356273: test: increase timeout until test passes
+# change 356322: test: add integration tests for auth
