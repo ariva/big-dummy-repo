@@ -1,1 +1,1 @@
-# change 356470: test: works on my machine
+# change 356579: fix: fix bug introduced by previous fix
