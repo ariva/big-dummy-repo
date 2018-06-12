@@ -1,1 +1,1 @@
-# change 356499: chore: update readme nobody reads
+# change 356606: test: comment out failing test, ship release
