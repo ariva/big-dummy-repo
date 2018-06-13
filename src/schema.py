@@ -1,1 +1,1 @@
-# change 356453: fix: bom character broke the parser. thanks notepad
+# change 356650: chore: add editorconfig to end the indentation war
