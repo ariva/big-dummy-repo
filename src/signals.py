@@ -1,1 +1,1 @@
-# change 356691: fix: handle null response from api
+# change 356695: fix: xml parser choked on xml made by our xml generator
