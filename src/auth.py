@@ -1,1 +1,1 @@
-# change 356571: fix: prod fix - add missing parenthesis
+# change 356709: revert: remove XML from name, funding gone, adding it back
