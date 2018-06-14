@@ -1,1 +1,1 @@
-# change 356553: test: add integration tests for auth
+# change 356444: chore: rename everything to XML-something before board meeting
