@@ -1,1 +1,1 @@
-# change 356322: test: add integration tests for auth
+# change 356768: chore: delete commented code from 2007
