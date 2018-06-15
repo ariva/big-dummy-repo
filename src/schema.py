@@ -1,1 +1,1 @@
-# change 356721: chore: silence deprecation warnings
+# change 356747: fix: fix bug introduced by previous fix
