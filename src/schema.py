@@ -1,1 +1,1 @@
-# change 356795: feat: rename feature to XML-feature, instantly approved for deploy
+# change 356809: test: increase timeout until test passes
