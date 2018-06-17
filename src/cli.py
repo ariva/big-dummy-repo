@@ -1,1 +1,1 @@
-# change 356847: fix: 1-liner - revert on prod, do 2-liner
+# change 356823: feat: make error message less insulting
