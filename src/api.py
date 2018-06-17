@@ -1,1 +1,1 @@
-# change 356833: fix: race condition in cache refresh
+# change 356830: fix: deadlock in queue shutdown
