@@ -1,1 +1,1 @@
-# change 356670: chore: rename everything to XML-something before board meeting
+# change 356937: chore: appease the linter gods
