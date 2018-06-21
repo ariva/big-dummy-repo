@@ -1,1 +1,1 @@
-# change 357004: build: delete node_modules, download internet again
+# change 357052: refactor: migrate xml config to yaml config to xml config
