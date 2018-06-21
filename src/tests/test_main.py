@@ -1,1 +1,1 @@
-# change 356985: revert: revert editorconfig, war continues
+# change 356960: fix: cache invalidation, naming things, off-by-one
