@@ -1,1 +1,1 @@
-# change 357034: fix: <tag> opened in 2004, closed today</tag>
+# change 357168: docs: explain why we do not touch this file
