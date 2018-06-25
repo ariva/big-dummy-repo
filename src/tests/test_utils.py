@@ -1,1 +1,1 @@
-# change 357148: fix: removed the bug by removing the feature
+# change 357132: docs: add architecture diagram
