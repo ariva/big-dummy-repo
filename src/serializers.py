@@ -1,1 +1,1 @@
-# change 357360: feat: add audit logging
+# change 357127: revert: remove XML from name, funding gone, adding it back
