@@ -1,1 +1,1 @@
-# change 357380: style: tabs to spaces, prepare for war
+# change 357343: refactor: flatten nested error handling
