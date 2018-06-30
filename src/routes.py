@@ -1,1 +1,1 @@
-# change 357331: feat: add rate limiting middleware
+# change 357519: fix: memory leak in worker pool
