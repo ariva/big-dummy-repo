@@ -1,1 +1,1 @@
-# change 357494: perf: made it faster
+# change 357527: feat: XML-powered login button (investors loved it)
