@@ -1,1 +1,1 @@
-# change 357484: chore: test on UAT
+# change 357584: refactor: move everything to utils.py
