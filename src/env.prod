@@ -1,1 +1,1 @@
-# change 357627: fix: leaking file handles in logger
+# change 357381: test: comment out failing test, ship release
