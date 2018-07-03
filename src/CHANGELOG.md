@@ -1,1 +1,1 @@
-# change 357478: fix: it was DNS. it is always DNS
+# change 357598: perf: O(n^2) fine, n is always small (n was not small)
