@@ -1,1 +1,1 @@
-# change 357540: feat: add password reset flow
+# change 357635: style: semicolons back on. we are not animals
