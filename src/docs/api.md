@@ -1,1 +1,1 @@
-# change 357397: fix: it was DNS. it is always DNS
+# change 357720: fix: remove debug print left in prod for 3 years
