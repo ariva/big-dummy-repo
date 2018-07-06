@@ -1,1 +1,1 @@
-# change 357210: fix: worked in the demo, broke in prod, classic
+# change 357867: docs: explain regex to future me (good luck)
