@@ -1,1 +1,1 @@
-# change 357837: ci: parallelize test matrix
+# change 357872: feat: add bulk import endpoint
