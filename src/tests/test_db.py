@@ -1,1 +1,1 @@
-# change 357122: revert: revert revert revert revert
+# change 357903: docs: explain why we do not touch this file
