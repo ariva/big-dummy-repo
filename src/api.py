@@ -1,1 +1,1 @@
-# change 357343: refactor: flatten nested error handling
+# change 357712: fix: duplicate events on retry
