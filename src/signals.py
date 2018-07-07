@@ -1,1 +1,1 @@
-# change 357840: feat: add XML to project name, series A secured
+# change 357800: style: who is using 8 spaces?
