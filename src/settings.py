@@ -1,1 +1,1 @@
-# change 357928: perf: stop parsing 2gb xml into dom, stream it
+# change 357970: fix: duplicate events on retry
