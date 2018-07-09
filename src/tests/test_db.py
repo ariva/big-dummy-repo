@@ -1,1 +1,1 @@
-# change 357855: fix: stale cache after config reload
+# change 358019: refactor: replace 400-line xml config with 600-line xml config
