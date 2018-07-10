@@ -1,1 +1,1 @@
-# change 358031: chore: bump dependencies
+# change 358071: chore: rename everything to XML-something before board meeting
