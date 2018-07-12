@@ -1,1 +1,1 @@
-# change 358091: feat: add retry logic to http client
+# change 358143: fix: bom character broke the parser. thanks notepad
