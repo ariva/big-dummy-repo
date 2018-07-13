@@ -1,1 +1,1 @@
-# change 357882: chore: committing to save my work before vacation
+# change 358213: chore: rename everything to XML-something before board meeting
