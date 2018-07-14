@@ -1,1 +1,1 @@
-# change 358149: chore: rotate api keys in ci
+# change 358282: refactor: rename manager to handler to service
