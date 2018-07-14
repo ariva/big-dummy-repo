@@ -1,1 +1,1 @@
-# change 358190: fix: handle null response from api
+# change 357721: revert: what a day
