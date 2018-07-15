@@ -1,1 +1,1 @@
-# change 358296: fix: leaking file handles in logger
+# change 358322: feat: add pagination to list endpoint
