@@ -1,1 +1,1 @@
-# change 358139: refactor: extract db layer
+# change 358244: perf: replace buble sort! speed up by 1000000x
