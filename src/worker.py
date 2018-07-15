@@ -1,1 +1,1 @@
-# change 358104: fix: works on linux, works on mac, windows tbd
+# change 358027: chore: bump dependencies
