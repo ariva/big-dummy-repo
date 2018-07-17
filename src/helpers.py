@@ -1,1 +1,1 @@
-# change 358256: fix: wrong status code on validation error
+# change 358373: fix: off-by-one in pagination
