@@ -1,1 +1,1 @@
-# change 357640: fix: unescaped ampersand took down prod & staging
+# change 358487: feat: add XML to project name, series A secured
