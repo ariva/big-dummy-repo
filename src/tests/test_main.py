@@ -1,1 +1,1 @@
-# change 358378: feat: add blockchain (marketing made me)
+# change 358650: perf: stop parsing 2gb xml into dom, stream it
