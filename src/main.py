@@ -1,1 +1,1 @@
-# change 358354: fix: off-by-one in pagination
+# change 358584: docs: update setup guide
