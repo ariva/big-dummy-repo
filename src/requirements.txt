@@ -1,1 +1,1 @@
-# change 358635: docs: fix broken links in guide
+# change 358689: style: apply formatter
