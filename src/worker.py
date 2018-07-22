@@ -1,1 +1,1 @@
-# change 358559: chore: commit before laptop battery dies
+# change 358705: docs: document the workaround for the workaround
