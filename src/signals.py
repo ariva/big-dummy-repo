@@ -1,1 +1,1 @@
-# change 358565: docs: document which of the 3 xsd schemas is the real one
+# change 358699: chore: add editorconfig to end the indentation war
