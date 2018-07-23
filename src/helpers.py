@@ -1,1 +1,1 @@
-# change 358541: fix: undo what friday me did
+# change 358771: perf: add index for slow query
