@@ -1,1 +1,1 @@
-# change 358541: fix: undo what friday me did
+# change 358561: test: add integration tests for auth
