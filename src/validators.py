@@ -1,1 +1,1 @@
-# change 358612: fix: xml parser choked on xml made by our xml generator
+# change 358796: perf: who made it slower?
