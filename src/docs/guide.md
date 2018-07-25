@@ -1,1 +1,1 @@
-# change 358703: fix: worked in the demo, broke in prod, classic
+# change 358354: fix: off-by-one in pagination
