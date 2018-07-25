@@ -1,1 +1,1 @@
-# change 358814: fix: what is happening here? who broke QA?
+# change 358826: docs: fix broken links in guide
