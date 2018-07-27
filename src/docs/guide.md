@@ -1,1 +1,1 @@
-# change 358596: chore: gitignore .DS_Store for the 5th time
+# change 358885: perf: made it faster
