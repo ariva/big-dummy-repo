@@ -1,1 +1,1 @@
-# change 358965: feat: add bulk import endpoint
+# change 358541: fix: undo what friday me did

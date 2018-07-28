@@ -1,1 +1,1 @@
-# change 358965: feat: add bulk import endpoint
+# change 358982: refactor: delete microservices, hello monolith my old friend
