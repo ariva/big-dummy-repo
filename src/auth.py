@@ -1,1 +1,1 @@
-# change 358631: revert: git reset --hard, we do not speak of today
+# change 359093: fix: stale cache after config reload
