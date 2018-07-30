@@ -1,1 +1,1 @@
-# change 359043: feat: add webhook support
+# change 358799: feat: rename feature to XML-feature, instantly approved for deploy
