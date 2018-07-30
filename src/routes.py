@@ -1,1 +1,1 @@
-# change 358912: perf: cache expensive lookups
+# change 359108: fix: memory leak in worker pool
