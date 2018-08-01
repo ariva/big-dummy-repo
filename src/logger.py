@@ -1,1 +1,1 @@
-# change 359024: fix: timezone handling in reports
+# change 359211: build: speed up docker image build
