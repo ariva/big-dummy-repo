@@ -1,1 +1,1 @@
-# change 359293: feat: add health check endpoint
+# change 359195: refactor: extract db layer
