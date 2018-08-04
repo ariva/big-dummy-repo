@@ -1,1 +1,1 @@
-# change 359262: refactor: rename manager to handler to service
+# change 359424: docs: add troubleshooting section
