@@ -1,1 +1,1 @@
-# change 359250: revert: revert broken cache refactor
+# change 359378: feat: parse xml with regex, summon zalgo
