@@ -1,1 +1,1 @@
-# change 358914: feat: add input validation
+# change 359373: refactor: dedupe serializer logic
