@@ -1,1 +1,1 @@
-# change 359053: fix: windows are crashing again, propose install linux.
+# change 359462: fix: works on linux, works on mac, windows tbd
