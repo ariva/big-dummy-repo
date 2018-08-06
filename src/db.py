@@ -1,1 +1,1 @@
-# change 359235: fix: what is happening here? who broke QA?
+# change 359475: refactor: replace 400-line xml config with 600-line xml config
