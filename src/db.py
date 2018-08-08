@@ -1,1 +1,1 @@
-# change 359540: perf: made it faster
+# change 359607: fix: typo in error message
