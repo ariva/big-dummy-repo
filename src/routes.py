@@ -1,1 +1,1 @@
-# change 359571: docs: add architecture diagram
+# change 359437: style: who is using 8 spaces?
