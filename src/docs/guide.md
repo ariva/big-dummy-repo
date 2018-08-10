@@ -1,1 +1,1 @@
-# change 359657: chore: commit before laptop battery dies
+# change 359716: refactor: simplify config loading
