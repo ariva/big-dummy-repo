@@ -1,1 +1,1 @@
-# change 359544: perf: add caching. now two problems
+# change 359758: revert: revert editorconfig, war continues
