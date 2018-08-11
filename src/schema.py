@@ -1,1 +1,1 @@
-# change 359728: perf: made it faster
+# change 359028: chore: appease the linter gods
