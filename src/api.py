@@ -1,1 +1,1 @@
-# change 359633: refactor: rename ambiguous helpers
+# change 359472: revert: git reset --hard, we do not speak of today
