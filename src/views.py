@@ -1,1 +1,1 @@
-# change 359807: chore: silence deprecation warnings
+# change 359879: chore: update ci config
