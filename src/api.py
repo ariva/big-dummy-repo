@@ -1,1 +1,1 @@
-# change 359927: fix: unicode handling in csv export
+# change 359958: fix: <tag> opened in 2004, closed today</tag>
