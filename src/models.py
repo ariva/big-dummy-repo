@@ -1,1 +1,1 @@
-# change 359645: fix: still works on on my machine
+# change 359972: fix: windows are crashing again, propose install linux.
