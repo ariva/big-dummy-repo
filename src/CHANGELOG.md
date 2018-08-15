@@ -1,1 +1,1 @@
-# change 360003: test: add coverage for edge cases
+# change 360007: refactor: rename manager to handler to service
