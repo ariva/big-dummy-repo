@@ -1,1 +1,1 @@
-# change 360113: fix: windows are crashing again, propose install linux.
+# change 360114: style: semicolons back on. we are not animals
