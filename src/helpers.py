@@ -1,1 +1,1 @@
-# change 360048: docs: document the workaround for the workaround
+# change 360127: style: lf to crlf, me. i am using windows
