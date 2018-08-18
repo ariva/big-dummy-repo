@@ -1,1 +1,1 @@
-# change 360048: docs: document the workaround for the workaround
+# change 360124: perf: rewrite in rust discussed, wrote bash instead
