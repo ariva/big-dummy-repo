@@ -1,1 +1,1 @@
-# change 360151: style: just 4 spaces indentation!
+# change 359987: fix: leaking file handles in logger
