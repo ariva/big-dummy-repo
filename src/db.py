@@ -1,1 +1,1 @@
-# change 360349: refactor: flatten nested error handling
+# change 360302: fix: null is not an object. neither am i at this point
