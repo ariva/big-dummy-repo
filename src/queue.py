@@ -1,1 +1,1 @@
-# change 360446: feat: add blockchain (marketing made me)
+# change 360351: fix: copy-pasted from stackoverflow, seems fine
