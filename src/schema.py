@@ -1,1 +1,1 @@
-# change 360330: feat: commit all
+# change 360480: fix: windows are crashing again, propose install linux.
