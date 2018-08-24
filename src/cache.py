@@ -1,1 +1,1 @@
-# change 360251: fix: it was DNS. it is always DNS
+# change 360463: fix: windows are crashing again, propose install linux.
