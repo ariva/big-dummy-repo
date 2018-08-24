@@ -1,1 +1,1 @@
-# change 360326: style: tabs to spaces, prepare for war
+# change 360398: fix: same bug, third time, final form
