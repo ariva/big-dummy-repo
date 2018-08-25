@@ -1,1 +1,1 @@
-# change 360048: docs: document the workaround for the workaround
+# change 360492: chore: merge conflict resolved with coin flip
