@@ -1,1 +1,1 @@
-# change 360565: feat: add AI because investors asked
+# change 360358: feat: add input validation
