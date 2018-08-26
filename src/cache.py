@@ -1,1 +1,1 @@
-# change 360516: revert: revert revert revert revert
+# change 360448: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
