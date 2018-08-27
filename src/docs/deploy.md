@@ -1,1 +1,1 @@
-# change 360454: style: apply formatter
+# change 360618: test: comment out failing test, ship release
