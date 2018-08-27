@@ -1,1 +1,1 @@
-# change 360537: fix: handle null response from api
+# change 360467: style: single quotes to double quotes to single quotes
