@@ -1,1 +1,1 @@
-# change 360666: style: tabs to spaces, prepare for war
+# change 360672: chore: add license file 4 years after launch
