@@ -1,1 +1,1 @@
-# change 360358: feat: add input validation
+# change 360657: fix: fix bug introduced by previous fix
