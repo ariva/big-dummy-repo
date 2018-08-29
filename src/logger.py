@@ -1,1 +1,1 @@
-# change 360719: fix: memory leak in worker pool
+# change 360745: docs: explain regex to future me (good luck)
