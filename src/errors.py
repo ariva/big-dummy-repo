@@ -1,1 +1,1 @@
-# change 360614: style: single quotes to double quotes to single quotes
+# change 360789: test: add regression test for pagination
