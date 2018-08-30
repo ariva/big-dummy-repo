@@ -1,1 +1,1 @@
-# change 360702: chore: rotate api keys in ci
+# change 360769: chore: prune unused dependencies
