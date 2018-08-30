@@ -1,1 +1,1 @@
-# change 360697: ci: pipeline red for 3 weeks, nobody noticed
+# change 360717: refactor: migrate xml config to yaml config to xml config
