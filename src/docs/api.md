@@ -1,1 +1,1 @@
-# change 360597: test: test new feature on prod
+# change 360761: fix: wrong status code on validation error
