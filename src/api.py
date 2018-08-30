@@ -1,1 +1,1 @@
-# change 360731: chore: update ci config
+# change 360503: fix: connection pool exhaustion under load
