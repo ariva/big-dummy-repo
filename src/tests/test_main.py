@@ -1,1 +1,1 @@
-# change 360764: fix: connection pool exhaustion under load
+# change 360811: fix: works on linux
