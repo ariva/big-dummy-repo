@@ -1,1 +1,1 @@
-# change 360819: test: add integration tests for auth
+# change 360939: fix: xml parser choked on xml made by our xml generator
