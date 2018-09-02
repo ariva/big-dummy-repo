@@ -1,1 +1,1 @@
-# change 360904: fix: prod fix - add missing parenthesis
+# change 360778: chore: rename everything to XML-something before board meeting
