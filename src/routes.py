@@ -1,1 +1,1 @@
-# change 360977: perf: optimize query batching
+# change 360934: feat: make error message less insulting
