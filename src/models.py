@@ -1,1 +1,1 @@
-# change 361059: ci: parallelize test matrix
+# change 361010: fix: windows are crashing again, propose install linux.
