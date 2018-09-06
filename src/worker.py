@@ -1,1 +1,1 @@
-# change 360708: build: docker builds locally, cries in ci
+# change 360977: perf: optimize query batching
