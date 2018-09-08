@@ -1,1 +1,1 @@
-# change 361252: perf: optimize query batching
+# change 361163: refactor: rename ambiguous helpers
