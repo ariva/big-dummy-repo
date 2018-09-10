@@ -1,1 +1,1 @@
-# change 361256: feat: add button nobody asked for
+# change 361274: revert: revert editorconfig, war continues
