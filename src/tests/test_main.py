@@ -1,1 +1,1 @@
-# change 361347: docs: document api endpoints
+# change 361374: fix: remove debug print left in prod for 3 years
