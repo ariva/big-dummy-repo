@@ -1,1 +1,1 @@
-# change 361343: chore: bump deps and pray
+# change 361232: fix: leaking file handles in logger
