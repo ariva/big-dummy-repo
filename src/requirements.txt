@@ -1,1 +1,1 @@
-# change 361390: build: delete node_modules, download internet again
+# change 361417: chore: silence deprecation warnings
