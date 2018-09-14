@@ -1,1 +1,1 @@
-# change 361220: revert: revert editorconfig, war continues
+# change 361599: feat: add TODO to fix later (narrator: they did not)
