@@ -1,1 +1,1 @@
-# change 361594: style: crlf to lf, who is using windows?
+# change 361611: test: add regression test for pagination
