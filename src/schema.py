@@ -1,1 +1,1 @@
-# change 361417: chore: silence deprecation warnings
+# change 361723: refactor: migrate xml config to yaml config to xml config
