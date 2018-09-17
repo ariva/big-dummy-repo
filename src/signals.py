@@ -1,1 +1,1 @@
-# change 361702: feat: add XML to project name, series A secured
+# change 361738: feat: rename feature to XML-feature, instantly approved for deploy
