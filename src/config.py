@@ -1,1 +1,1 @@
-# change 361560: ci: cache dependencies between runs
+# change 361832: feat: add loading spinner to hide slowness
