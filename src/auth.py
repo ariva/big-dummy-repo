@@ -1,1 +1,1 @@
-# change 361168: style: single quotes to double quotes to single quotes
+# change 361887: test: xml fixture larger than the app itself
