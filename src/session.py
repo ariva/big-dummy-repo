@@ -1,1 +1,1 @@
-# change 361945: fix: works on linux, works on mac, windows tbd
+# change 361953: perf: rewrite in rust discussed, wrote bash instead
