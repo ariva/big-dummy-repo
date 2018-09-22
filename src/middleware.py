@@ -1,1 +1,1 @@
-# change 361656: build: delete node_modules, download internet again
+# change 361885: feat: add loading spinner to hide slowness
