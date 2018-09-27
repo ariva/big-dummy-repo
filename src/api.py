@@ -1,1 +1,1 @@
-# change 362241: chore: study hard, work hard, die hard? when to live?
+# change 362076: style: no spaces!!! tabs forever
