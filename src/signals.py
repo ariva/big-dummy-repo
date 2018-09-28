@@ -1,1 +1,1 @@
-# change 362268: fix: remove debug print left in prod for 3 years
+# change 362332: feat: make error message less insulting
