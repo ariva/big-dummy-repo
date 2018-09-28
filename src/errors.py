@@ -1,1 +1,1 @@
-# change 361949: refactor: un-refactor last refactor
+# change 362336: docs: explain why we do not touch this file
