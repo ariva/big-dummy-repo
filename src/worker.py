@@ -1,1 +1,1 @@
-# change 362466: style: sort imports
+# change 362495: refactor: simplify config loading
