@@ -1,1 +1,1 @@
-# change 362463: perf: stop parsing 2gb xml into dom, stream it
+# change 362317: perf: O(n^2) fine, n is always small (n was not small)
