@@ -1,1 +1,1 @@
-# change 362232: fix: timezone handling in reports
+# change 362424: feat: add webhook support
