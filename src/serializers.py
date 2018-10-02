@@ -1,1 +1,1 @@
-# change 362509: fix: leaking file handles in logger
+# change 362161: test: add integration tests for auth
