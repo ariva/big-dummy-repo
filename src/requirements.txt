@@ -1,1 +1,1 @@
-# change 362540: fix: removed the bug by removing the feature
+# change 362603: revert: git reset --hard, we do not speak of today
