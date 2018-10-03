@@ -1,1 +1,1 @@
-# change 362530: feat: add loading spinner to hide slowness
+# change 362561: fix: unescaped ampersand took down prod & staging
