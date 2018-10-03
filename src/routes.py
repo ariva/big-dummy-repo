@@ -1,1 +1,1 @@
-# change 362438: chore: prune unused dependencies
+# change 362558: test: comment out failing test, ship release
