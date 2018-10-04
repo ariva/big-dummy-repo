@@ -1,1 +1,1 @@
-# change 362666: fix: connection pool exhaustion under load
+# change 362606: fix: 1-liner - revert on prod, do 2-liner
