@@ -1,1 +1,1 @@
-# change 362299: feat: add input validation
+# change 362712: fix: wrong status code on validation error
