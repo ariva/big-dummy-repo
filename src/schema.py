@@ -1,1 +1,1 @@
-# change 362417: feat: add pagination to list endpoint
+# change 362730: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
