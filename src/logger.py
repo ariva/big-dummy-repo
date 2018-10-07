@@ -1,1 +1,1 @@
-# change 362798: style: lf to crlf, me. i am using windows
+# change 362650: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
