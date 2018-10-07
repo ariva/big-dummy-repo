@@ -1,1 +1,1 @@
-# change 362590: fix: copy-pasted from stackoverflow, seems fine
+# change 362650: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
