@@ -1,1 +1,1 @@
-# change 362812: docs: changelog: things changed
+# change 362826: feat: parse xml with regex, summon zalgo
