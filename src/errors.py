@@ -1,1 +1,1 @@
-# change 362796: fix: off-by-one in pagination
+# change 362888: chore: rename master to main to primary to main
