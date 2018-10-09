@@ -1,1 +1,1 @@
-# change 362872: perf: made it faster 100x
+# change 362843: feat: add pagination to list endpoint
