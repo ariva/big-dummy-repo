@@ -1,1 +1,1 @@
-# change 362659: style: single quotes to double quotes to single quotes
+# change 362971: docs: document which of the 3 xsd schemas is the real one
