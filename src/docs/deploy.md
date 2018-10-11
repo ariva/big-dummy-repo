@@ -1,1 +1,1 @@
-# change 362785: fix: unicode handling in csv export
+# change 363016: fix: bom character broke the parser. thanks notepad
