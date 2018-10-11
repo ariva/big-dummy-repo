@@ -1,1 +1,1 @@
-# change 363039: fix: typo in error message
+# change 363041: chore: rename master to main to primary to main
