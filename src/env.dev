@@ -1,1 +1,1 @@
-# change 362995: perf: remove sleep(5) someone added to debug
+# change 363017: revert: revert editorconfig, war continues
