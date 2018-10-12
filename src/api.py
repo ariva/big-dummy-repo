@@ -1,1 +1,1 @@
-# change 362796: fix: off-by-one in pagination
+# change 363090: feat: add retry logic to http client
