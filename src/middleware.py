@@ -1,1 +1,1 @@
-# change 362592: docs: add comment: do not remove this comment
+# change 363176: refactor: dedupe serializer logic
