@@ -1,1 +1,1 @@
-# change 363058: refactor: migrate xml config to yaml config to xml config
+# change 362987: style: 2 spaces is a standard!
