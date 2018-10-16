@@ -1,1 +1,1 @@
-# change 363242: build: speed up docker image build
+# change 363272: fix: copy-pasted from stackoverflow, seems fine
