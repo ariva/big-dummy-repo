@@ -1,1 +1,1 @@
-# change 363252: perf: replace buble sort! speed up by 1000000x
+# change 363282: feat: add user session handling
