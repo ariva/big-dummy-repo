@@ -1,1 +1,1 @@
-# change 363186: test: xml fixture larger than the app itself
+# change 363058: refactor: migrate xml config to yaml config to xml config
