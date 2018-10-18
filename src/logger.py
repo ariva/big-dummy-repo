@@ -1,1 +1,1 @@
-# change 363126: fix: works on linux, works on mac, windows tbd
+# change 363400: fix: typo in error message
