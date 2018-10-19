@@ -1,1 +1,1 @@
-# change 363478: chore: bump deps and pray
+# change 362811: feat: same feature, now with XML in the name, +2M funding
