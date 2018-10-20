@@ -1,1 +1,1 @@
-# change 363298: docs: add troubleshooting section
+# change 363494: fix: prod fix - add missing parenthesis
