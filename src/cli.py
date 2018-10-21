@@ -1,1 +1,1 @@
-# change 363527: fix: <tag> opened in 2004, closed today</tag>
+# change 363574: fix: off-by-one in pagination
