@@ -1,1 +1,1 @@
-# change 363438: ci: parallelize test matrix
+# change 363602: fix: bom character broke the parser. thanks notepad
