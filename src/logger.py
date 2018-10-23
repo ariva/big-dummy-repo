@@ -1,1 +1,1 @@
-# change 363655: feat: add bulk import endpoint
+# change 363487: revert: revert editorconfig, war continues
