@@ -1,1 +1,1 @@
-# change 363549: style: just 4 spaces indentation!
+# change 363487: revert: revert editorconfig, war continues
