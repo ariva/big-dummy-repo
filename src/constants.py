@@ -1,1 +1,1 @@
-# change 363621: perf: optimize query batching
+# change 362795: feat: add bulk import endpoint
