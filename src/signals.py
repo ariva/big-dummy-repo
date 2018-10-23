@@ -1,1 +1,1 @@
-# change 363397: test: xml fixture larger than the app itself
+# change 363679: chore: bump dependencies
