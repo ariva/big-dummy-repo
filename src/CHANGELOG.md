@@ -1,1 +1,1 @@
-# change 363583: chore: update readme nobody reads
+# change 363647: docs: fix broken links in guide

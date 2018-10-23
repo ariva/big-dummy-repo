@@ -1,1 +1,1 @@
-# change 363468: feat: add webhook support
+# change 363249: chore: rename master to main to primary to main
