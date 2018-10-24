@@ -1,1 +1,1 @@
-# change 363553: fix: connection pool exhaustion under load
+# change 363666: feat: add webhook support
