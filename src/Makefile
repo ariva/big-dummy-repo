@@ -1,1 +1,1 @@
-# change 363693: perf: replace buble sort! speed up by 1000000x
+# change 363494: fix: prod fix - add missing parenthesis
