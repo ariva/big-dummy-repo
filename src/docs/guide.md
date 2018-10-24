@@ -1,1 +1,1 @@
-# change 363653: docs: add troubleshooting section
+# change 363745: fix: null is not an object. neither am i at this point
