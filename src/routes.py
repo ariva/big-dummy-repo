@@ -1,1 +1,1 @@
-# change 363597: style: no spaces!!! tabs forever
+# change 363794: test: add coverage for edge cases
