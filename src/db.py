@@ -1,1 +1,1 @@
-# change 363763: fix: xml parser choked on xml made by our xml generator
+# change 363786: feat: XML-powered login button (investors loved it)
