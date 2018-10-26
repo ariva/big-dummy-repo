@@ -1,1 +1,1 @@
-# change 363747: ci: retry failed job until green
+# change 363835: chore: bump dependencies
