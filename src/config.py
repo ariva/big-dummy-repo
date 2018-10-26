@@ -1,1 +1,1 @@
-# change 363718: docs: document the workaround for the workaround
+# change 363797: chore: update readme nobody reads
