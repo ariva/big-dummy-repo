@@ -1,1 +1,1 @@
-# change 363487: revert: revert editorconfig, war continues
+# change 363790: fix: <tag> opened in 2004, closed today</tag>
