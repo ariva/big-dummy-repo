@@ -1,1 +1,1 @@
-# change 363641: revert: revert broken cache refactor
+# change 363612: feat: rename feature to XML-feature, instantly approved for deploy
