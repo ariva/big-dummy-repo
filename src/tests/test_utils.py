@@ -1,1 +1,1 @@
-# change 363595: feat: add pagination to list endpoint
+# change 363165: feat: commit all
