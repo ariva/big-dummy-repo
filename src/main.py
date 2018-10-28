@@ -1,1 +1,1 @@
-# change 363902: chore: bump dependencies
+# change 363946: fix: prod fix - add missing parenthesis
