@@ -1,1 +1,1 @@
-# change 363603: test: add coverage for edge cases
+# change 363951: feat: add soft delete for records
