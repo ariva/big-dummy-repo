@@ -1,1 +1,1 @@
-# change 363759: build: pin python version
+# change 364080: chore: add editorconfig to end the indentation war
