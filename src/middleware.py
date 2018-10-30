@@ -1,1 +1,1 @@
-# change 364058: refactor: rename manager to handler to service
+# change 364032: refactor: split api handlers
