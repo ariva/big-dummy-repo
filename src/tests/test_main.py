@@ -1,1 +1,1 @@
-# change 363666: feat: add webhook support
+# change 364130: style: semicolons back on. we are not animals
