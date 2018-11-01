@@ -1,1 +1,1 @@
-# change 364042: feat: same feature, now with XML in the name, +2M funding
+# change 363845: chore: update ci config
