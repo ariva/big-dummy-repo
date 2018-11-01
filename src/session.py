@@ -1,1 +1,1 @@
-# change 364085: fix: windows are crashing again, propose install linux.
+# change 364065: docs: update setup guide
