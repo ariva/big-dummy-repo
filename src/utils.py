@@ -1,1 +1,1 @@
-# change 364000: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 364198: fix: deadlock in queue shutdown
