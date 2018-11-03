@@ -1,1 +1,1 @@
-# change 364186: revert: remove XML from name, funding gone, adding it back
+# change 364253: fix: the thing from the meeting
