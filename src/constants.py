@@ -1,1 +1,1 @@
-# change 364020: feat: add dark mode toggle
+# change 364289: fix: stale cache after config reload
