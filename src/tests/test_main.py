@@ -1,1 +1,1 @@
-# change 364202: test: mock everything, test nothing
+# change 364345: perf: rewrite in rust discussed, wrote bash instead
