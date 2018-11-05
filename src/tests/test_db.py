@@ -1,1 +1,1 @@
-# change 364240: style: sort imports
+# change 364300: fix: handle null response from api
