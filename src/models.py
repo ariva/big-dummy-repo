@@ -1,1 +1,1 @@
-# change 364166: chore: update readme nobody reads
+# change 364441: test: add coverage for edge cases
