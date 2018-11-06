@@ -1,1 +1,1 @@
-# change 364402: chore: prune unused dependencies
+# change 364342: feat: XML-powered login button (investors loved it)
