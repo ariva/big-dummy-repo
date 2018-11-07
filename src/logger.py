@@ -1,1 +1,1 @@
-# change 364379: revert: what a day
+# change 364460: revert: remove XML from name, funding gone, adding it back
