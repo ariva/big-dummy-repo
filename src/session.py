@@ -1,1 +1,1 @@
-# change 364473: feat: add search filters
+# change 364499: feat: add retry logic to http client
