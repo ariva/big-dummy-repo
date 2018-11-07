@@ -1,1 +1,1 @@
-# change 364464: test: skip flaky test until morale improves
+# change 364493: feat: add user session handling
