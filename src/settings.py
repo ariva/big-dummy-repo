@@ -1,1 +1,1 @@
-# change 364336: feat: add pagination to list endpoint
+# change 364394: test: increase timeout until test passes
