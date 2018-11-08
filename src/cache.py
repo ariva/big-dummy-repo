@@ -1,1 +1,1 @@
-# change 364472: style: single quotes to double quotes to single quotes
+# change 364525: chore: rename master to main to primary to main
