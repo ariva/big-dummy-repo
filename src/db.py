@@ -1,1 +1,1 @@
-# change 364422: feat: XML-powered login button (investors loved it)
+# change 364543: ci: retry failed job until green
