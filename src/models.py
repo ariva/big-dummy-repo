@@ -1,1 +1,1 @@
-# change 364496: refactor: dedupe serializer logic
+# change 364531: feat: add bulk import endpoint
