@@ -1,1 +1,1 @@
-# change 364658: refactor: split api handlers
+# change 364675: fix: xml parser choked on xml made by our xml generator
