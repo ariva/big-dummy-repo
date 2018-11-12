@@ -1,1 +1,1 @@
-# change 364719: feat: add pagination to list endpoint
+# change 364017: feat: add rate limiting middleware
