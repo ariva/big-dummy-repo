@@ -1,1 +1,1 @@
-# change 364636: revert: revert broken cache refactor
+# change 364744: docs: add troubleshooting section
