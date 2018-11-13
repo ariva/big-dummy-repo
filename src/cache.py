@@ -1,1 +1,1 @@
-# change 364429: perf: why it is slow?
+# change 364786: feat: add loading spinner to hide slowness
