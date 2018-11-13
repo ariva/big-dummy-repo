@@ -1,1 +1,1 @@
-# change 364724: chore: study hard, work hard, die hard? when to live?
+# change 364793: style: single quotes to double quotes to single quotes
