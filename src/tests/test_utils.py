@@ -1,1 +1,1 @@
-# change 364854: revert: revert editorconfig, war continues
+# change 364951: chore: update ci config
