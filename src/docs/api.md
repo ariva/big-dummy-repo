@@ -1,1 +1,1 @@
-# change 364881: build: delete node_modules, download internet again
+# change 364843: chore: add editorconfig to end the indentation war
