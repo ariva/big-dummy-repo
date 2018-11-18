@@ -1,1 +1,1 @@
-# change 365084: test: add integration tests for auth
+# change 364813: fix: wrong status code on validation error
