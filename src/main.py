@@ -1,1 +1,1 @@
-# change 365129: chore: gitignore .DS_Store for the 5th time
+# change 364627: revert: remove XML from name, funding gone, adding it back
