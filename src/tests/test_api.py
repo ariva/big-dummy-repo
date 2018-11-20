@@ -1,1 +1,1 @@
-# change 365154: perf: rewrite in rust discussed, wrote bash instead
+# change 364833: perf: add caching. now two problems
