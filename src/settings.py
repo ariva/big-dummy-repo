@@ -1,1 +1,1 @@
-# change 365132: feat: add webhook support
+# change 364627: revert: remove XML from name, funding gone, adding it back
