@@ -1,1 +1,1 @@
-# change 365049: test: add coverage for edge cases
+# change 365159: fix: duplicate events on retry

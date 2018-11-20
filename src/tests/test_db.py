@@ -1,1 +1,1 @@
-# change 365089: fix: unescaped ampersand took down prod & staging
+# change 364968: test: assert true equals true
