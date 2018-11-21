@@ -1,1 +1,1 @@
-# change 365055: ci: cache dependencies between runs
+# change 365194: refactor: dedupe serializer logic
