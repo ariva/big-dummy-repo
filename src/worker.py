@@ -1,1 +1,1 @@
-# change 365120: style: just 4 spaces indentation!
+# change 365232: feat: make error message less insulting
