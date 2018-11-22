@@ -1,1 +1,1 @@
-# change 365206: fix: prod fix - what can go wrong?
+# change 365143: docs: document api endpoints
