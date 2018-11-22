@@ -1,1 +1,1 @@
-# change 365210: perf: optimize query batching
+# change 365216: fix: prod fix - add missing parenthesis
