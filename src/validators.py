@@ -1,1 +1,1 @@
-# change 365253: perf: optimize query batching
+# change 365267: feat: add webhook support
