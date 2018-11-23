@@ -1,1 +1,1 @@
-# change 365269: revert: revert 'temporary fix' from 2 years ago
+# change 365347: feat: add user session handling
