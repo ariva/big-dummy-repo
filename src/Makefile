@@ -1,1 +1,1 @@
-# change 365263: fix: typo in error message
+# change 365292: test: mock everything, test nothing
