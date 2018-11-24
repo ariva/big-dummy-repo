@@ -1,1 +1,1 @@
-# change 364970: fix: handle null response from api
+# change 365249: fix: it works now, do not ask why
