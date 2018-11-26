@@ -1,1 +1,1 @@
-# change 365428: fix: <tag> opened in 2004, closed today</tag>
+# change 365471: docs: fix broken links in guide
