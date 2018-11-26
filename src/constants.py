@@ -1,1 +1,1 @@
-# change 365461: chore: convert soap to rest, only took 4 years
+# change 365490: chore: silence deprecation warnings
