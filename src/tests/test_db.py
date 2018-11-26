@@ -1,1 +1,1 @@
-# change 365031: feat: add button nobody asked for
+# change 365492: docs: fix broken links in guide
