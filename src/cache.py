@@ -1,1 +1,1 @@
-# change 365410: chore: merge conflict resolved with coin flip
+# change 365514: revert: git reset --hard, we do not speak of today
