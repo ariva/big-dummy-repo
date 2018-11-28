@@ -1,1 +1,1 @@
-# change 364719: feat: add pagination to list endpoint
+# change 365564: chore: works on linux, works on mac
