@@ -1,1 +1,1 @@
-# change 365564: chore: works on linux, works on mac
+# change 365638: style: crlf to lf, who is using windows?
