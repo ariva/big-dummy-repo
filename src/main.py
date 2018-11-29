@@ -1,1 +1,1 @@
-# change 365541: fix: 1-liner - direct prod fix
+# change 365486: chore: add editorconfig to end the indentation war
