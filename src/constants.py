@@ -1,1 +1,1 @@
-# change 365613: fix: deadlock in queue shutdown
+# change 365625: feat: add feature flag for feature nobody enabled
