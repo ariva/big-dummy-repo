@@ -1,1 +1,1 @@
-# change 365528: fix: fix fix of the fix
+# change 365618: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
