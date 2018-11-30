@@ -1,1 +1,1 @@
-# change 365657: ci: cache dependencies between runs
+# change 365702: feat: make error message less insulting
