@@ -1,1 +1,1 @@
-# change 365640: docs: add architecture diagram
+# change 365293: style: just 4 spaces indentation!
