@@ -1,1 +1,1 @@
-# change 365572: docs: add architecture diagram
+# change 365462: refactor: flatten nested error handling
