@@ -1,1 +1,1 @@
-# change 365705: fix: deadlock in queue shutdown
+# change 365607: refactor: delete microservices, hello monolith my old friend
