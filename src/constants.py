@@ -1,1 +1,1 @@
-# change 365764: style: single quotes to double quotes to single quotes
+# change 365821: perf: add index for slow query
