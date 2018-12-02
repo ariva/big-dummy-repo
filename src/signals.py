@@ -1,1 +1,1 @@
-# change 365802: feat: add csv export
+# change 365807: ci: pipeline red for 3 weeks, nobody noticed
