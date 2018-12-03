@@ -1,1 +1,1 @@
-# change 365732: style: apply formatter
+# change 365787: feat: add soft delete for records
