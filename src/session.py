@@ -1,1 +1,1 @@
-# change 365472: feat: add search filters
+# change 365836: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
