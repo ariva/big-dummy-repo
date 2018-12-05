@@ -1,1 +1,1 @@
-# change 365863: docs: add comment: do not remove this comment
+# change 365962: feat: add soft delete for records
