@@ -1,1 +1,1 @@
-# change 365839: chore: study hard, work hard, die hard? when to live?
+# change 366006: feat: rename feature to XML-feature, instantly approved for deploy

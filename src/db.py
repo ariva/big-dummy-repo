@@ -1,1 +1,1 @@
-# change 365926: refactor: flatten nested error handling
+# change 366006: feat: rename feature to XML-feature, instantly approved for deploy
