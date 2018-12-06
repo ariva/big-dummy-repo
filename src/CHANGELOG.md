@@ -1,1 +1,1 @@
-# change 365693: feat: add button nobody asked for
+# change 365861: feat: add user session handling

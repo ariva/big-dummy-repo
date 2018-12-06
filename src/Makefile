@@ -1,1 +1,1 @@
-# change 365973: chore: appease the linter gods
+# change 365861: feat: add user session handling
