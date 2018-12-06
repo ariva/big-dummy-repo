@@ -1,1 +1,1 @@
-# change 365927: ci: retry failed job until green
+# change 365986: chore: convert soap to rest, only took 4 years
