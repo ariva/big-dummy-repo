@@ -1,1 +1,1 @@
-# change 366149: refactor: move everything to utils.py
+# change 366181: feat: make error message less insulting
