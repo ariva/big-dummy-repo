@@ -1,1 +1,1 @@
-# change 366096: revert: remove XML from name, funding gone, adding it back
+# change 366190: chore: prune unused dependencies
