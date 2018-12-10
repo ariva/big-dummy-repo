@@ -1,1 +1,1 @@
-# change 366176: feat: add feature flag for feature nobody enabled
+# change 366039: fix: connection pool exhaustion under load
