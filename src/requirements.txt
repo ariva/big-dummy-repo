@@ -1,1 +1,1 @@
-# change 366202: fix: wrong status code on validation error
+# change 366247: chore: rename everything to XML-something before board meeting
