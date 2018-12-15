@@ -1,1 +1,1 @@
-# change 366443: style: just 4 spaces indentation!
+# change 366288: perf: O(n^2) fine, n is always small (n was not small)
