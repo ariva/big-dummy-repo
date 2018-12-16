@@ -1,1 +1,1 @@
-# change 366310: fix: memory leak in worker pool
+# change 366248: fix: race condition in cache refresh
