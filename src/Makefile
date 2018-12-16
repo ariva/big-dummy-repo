@@ -1,1 +1,1 @@
-# change 366202: fix: wrong status code on validation error
+# change 366526: fix: friday 17:58 deploy, what could go wrong
