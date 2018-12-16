@@ -1,1 +1,1 @@
-# change 366438: docs: fix broken links in guide
+# change 366516: chore: merge conflict resolved with coin flip
