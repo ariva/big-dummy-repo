@@ -1,1 +1,1 @@
-# change 366543: test: skip flaky test until morale improves
+# change 366622: test: add coverage for edge cases
