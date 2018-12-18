@@ -1,1 +1,1 @@
-# change 366241: feat: add rate limiting middleware
+# change 366642: fix: xml parser choked on xml made by our xml generator
