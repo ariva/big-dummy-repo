@@ -1,1 +1,1 @@
-# change 366602: feat: add blockchain (marketing made me)
+# change 366562: feat: XML-powered login button (investors loved it)
