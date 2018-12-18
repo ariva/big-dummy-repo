@@ -1,1 +1,1 @@
-# change 366585: feat: add pagination to list endpoint
+# change 366369: build: docker builds locally, cries in ci
