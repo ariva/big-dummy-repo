@@ -1,1 +1,1 @@
-# change 366570: fix: stale cache after config reload
+# change 366609: refactor: simplify config loading
