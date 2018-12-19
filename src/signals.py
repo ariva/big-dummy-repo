@@ -1,1 +1,1 @@
-# change 366632: refactor: split api handlers
+# change 366646: docs: add architecture diagram
