@@ -1,1 +1,1 @@
-# change 366591: feat: add dark mode toggle
+# change 366564: test: add integration tests for auth
