@@ -1,1 +1,1 @@
-# change 366642: fix: xml parser choked on xml made by our xml generator
+# change 366665: chore: commit before laptop battery dies
