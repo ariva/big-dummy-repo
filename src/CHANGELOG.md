@@ -1,1 +1,1 @@
-# change 366455: chore: update ci config
+# change 366359: feat: add retry logic to http client
