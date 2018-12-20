@@ -1,1 +1,1 @@
-# change 366621: feat: add dark mode toggle
+# change 366626: fix: wrong status code on validation error
