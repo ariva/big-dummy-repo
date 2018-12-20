@@ -1,1 +1,1 @@
-# change 366643: fix: handle null response from api
+# change 366499: style: crlf to lf, who is using windows?
