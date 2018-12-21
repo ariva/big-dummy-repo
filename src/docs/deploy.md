@@ -1,1 +1,1 @@
-# change 366521: perf: add caching. now two problems
+# change 366744: fix: leaking file handles in logger
