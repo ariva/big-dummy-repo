@@ -1,1 +1,1 @@
-# change 366621: feat: add dark mode toggle
+# change 366757: fix: the thing from the meeting
