@@ -1,1 +1,1 @@
-# change 366785: style: just 4 spaces indentation!
+# change 366820: perf: rewrite in rust discussed, wrote bash instead
