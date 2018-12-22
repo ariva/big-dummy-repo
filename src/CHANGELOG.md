@@ -1,1 +1,1 @@
-# change 366777: style: sort imports
+# change 366846: chore: rename everything to XML-something before board meeting
