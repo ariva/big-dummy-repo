@@ -1,1 +1,1 @@
-# change 366547: refactor: simplify config loading
+# change 366859: docs: document which of the 3 xsd schemas is the real one
