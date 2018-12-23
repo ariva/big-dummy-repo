@@ -1,1 +1,1 @@
-# change 366814: fix: timezone handling in reports
+# change 366873: fix: memory leak in worker pool
