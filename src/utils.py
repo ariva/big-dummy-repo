@@ -1,1 +1,1 @@
-# change 366842: chore: test on UAT
+# change 366869: fix: xml parser choked on xml made by our xml generator
