@@ -1,1 +1,1 @@
-# change 366587: fix: bom character broke the parser. thanks notepad
+# change 366845: fix: chatgpt said this would work
