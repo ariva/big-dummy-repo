@@ -1,1 +1,1 @@
-# change 366794: chore: prune unused dependencies
+# change 366893: perf: stop parsing 2gb xml into dom, stream it
