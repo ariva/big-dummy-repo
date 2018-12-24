@@ -1,1 +1,1 @@
-# change 366805: feat: rename feature to XML-feature, instantly approved for deploy
+# change 366924: fix: 1-liner - direct prod fix
