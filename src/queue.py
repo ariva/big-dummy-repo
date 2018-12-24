@@ -1,1 +1,1 @@
-# change 366777: style: sort imports
+# change 366601: fix: bom character broke the parser. thanks notepad
