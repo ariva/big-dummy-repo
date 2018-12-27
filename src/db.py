@@ -1,1 +1,1 @@
-# change 366962: refactor: split api handlers
+# change 367076: chore: update ci config
