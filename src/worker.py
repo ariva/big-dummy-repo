@@ -1,1 +1,1 @@
-# change 367067: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 366601: fix: bom character broke the parser. thanks notepad
