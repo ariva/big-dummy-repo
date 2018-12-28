@@ -1,1 +1,1 @@
-# change 367038: fix: memory leak in worker pool
+# change 366986: feat: add webhook support
