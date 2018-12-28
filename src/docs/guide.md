@@ -1,1 +1,1 @@
-# change 367055: revert: revert revert revert revert
+# change 367149: test: assert true equals true
