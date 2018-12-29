@@ -1,1 +1,1 @@
-# change 366971: docs: changelog: things changed
+# change 366991: feat: add pagination to list endpoint
