@@ -1,1 +1,1 @@
-# change 367115: test: test new feature on prod
+# change 367104: chore: update ci config
