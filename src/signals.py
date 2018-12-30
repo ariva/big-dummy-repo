@@ -1,1 +1,1 @@
-# change 367209: docs: update setup guide
+# change 367179: chore: update readme nobody reads
