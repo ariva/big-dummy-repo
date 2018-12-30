@@ -1,1 +1,1 @@
-# change 367202: feat: add retry logic to http client
+# change 367127: refactor: move everything to utils.py
