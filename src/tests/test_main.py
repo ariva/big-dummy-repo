@@ -1,1 +1,1 @@
-# change 367168: fix: cache invalidation, naming things, off-by-one
+# change 366944: fix: connection pool exhaustion under load
