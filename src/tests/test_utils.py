@@ -1,1 +1,1 @@
-# change 367240: test: stabilize flaky worker tests
+# change 367294: feat: add webhook support
