@@ -1,1 +1,1 @@
-# change 367179: chore: update readme nobody reads
+# change 367413: fix: copy-pasted from stackoverflow, seems fine
