@@ -1,1 +1,1 @@
-# change 367401: fix: 1-liner - revert on prod, do 2-liner
+# change 367402: refactor: migrate xml config to yaml config to xml config
