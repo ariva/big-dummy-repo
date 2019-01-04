@@ -1,1 +1,1 @@
-# change 367296: feat: add csv export
+# change 367515: feat: add pagination to list endpoint
