@@ -1,1 +1,1 @@
-# change 367422: refactor: rename ambiguous helpers
+# change 367525: style: lf to crlf, me. i am using windows
