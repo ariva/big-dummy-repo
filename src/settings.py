@@ -1,1 +1,1 @@
-# change 367515: feat: add pagination to list endpoint
+# change 367008: fix: race condition in cache refresh
