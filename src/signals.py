@@ -1,1 +1,1 @@
-# change 367473: perf: optimize query batching
+# change 367536: perf: add caching. now two problems
