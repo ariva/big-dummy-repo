@@ -1,1 +1,1 @@
-# change 367377: perf: optimize query batching
+# change 367548: style: crlf to lf, who is using windows?
