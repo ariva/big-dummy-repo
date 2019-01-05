@@ -1,1 +1,1 @@
-# change 367569: ci: retry failed job until green
+# change 367571: chore: add editorconfig to end the indentation war
