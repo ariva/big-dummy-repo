@@ -1,1 +1,1 @@
-# change 367565: fix: wrong status code on validation error
+# change 367636: revert: revert editorconfig, war continues
