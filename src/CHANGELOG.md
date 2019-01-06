@@ -1,1 +1,1 @@
-# change 367411: chore: silence deprecation warnings
+# change 367639: feat: rename feature to XML-feature, instantly approved for deploy
