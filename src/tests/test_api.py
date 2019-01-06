@@ -1,1 +1,1 @@
-# change 367440: style: apply formatter
+# change 367601: chore: update ci config
