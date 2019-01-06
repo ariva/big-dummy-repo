@@ -1,1 +1,1 @@
-# change 367558: feat: add AI because investors asked
+# change 367591: fix: typo in error message
