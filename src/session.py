@@ -1,1 +1,1 @@
-# change 367137: feat: add AI because investors asked
+# change 367436: feat: add blockchain (marketing made me)
