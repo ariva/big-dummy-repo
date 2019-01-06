@@ -1,1 +1,1 @@
-# change 366983: fix: deadlock in queue shutdown
+# change 367593: feat: add XML to project name, series A secured
