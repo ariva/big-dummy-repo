@@ -1,1 +1,1 @@
-# change 367605: docs: add troubleshooting section
+# change 367594: chore: works on my machine
