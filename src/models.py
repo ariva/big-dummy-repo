@@ -1,1 +1,1 @@
-# change 367667: revert: git reset --hard, we do not speak of today
+# change 367395: perf: add index for slow query
