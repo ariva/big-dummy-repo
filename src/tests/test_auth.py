@@ -1,1 +1,1 @@
-# change 367697: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 367769: fix: fix bug introduced by previous fix
