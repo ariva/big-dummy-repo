@@ -1,1 +1,1 @@
-# change 367752: fix: leaking file handles in logger
+# change 367736: feat: add bulk import endpoint
