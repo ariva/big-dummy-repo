@@ -1,1 +1,1 @@
-# change 367638: fix: friday 17:58 deploy, what could go wrong
+# change 367812: fix: cache invalidation, naming things, off-by-one
