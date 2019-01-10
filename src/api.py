@@ -1,1 +1,1 @@
-# change 367456: refactor: split api handlers
+# change 367834: chore: update readme nobody reads
