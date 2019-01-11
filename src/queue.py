@@ -1,1 +1,1 @@
-# change 367793: feat: add soft delete for records
+# change 367864: fix: prod fix - add missing parenthesis
