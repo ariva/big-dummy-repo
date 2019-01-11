@@ -1,1 +1,1 @@
-# change 367411: chore: silence deprecation warnings
+# change 367903: test: xml fixture larger than the app itself
