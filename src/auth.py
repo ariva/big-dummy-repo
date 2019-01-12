@@ -1,1 +1,1 @@
-# change 367878: perf: add index for slow query
+# change 367780: revert: revert revert revert revert
