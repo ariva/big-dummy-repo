@@ -1,1 +1,1 @@
-# change 367294: feat: add webhook support
+# change 367943: fix: unescaped ampersand took down prod & staging
