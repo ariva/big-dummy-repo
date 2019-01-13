@@ -1,1 +1,1 @@
-# change 367750: build: speed up docker image build
+# change 367984: perf: stop parsing 2gb xml into dom, stream it
