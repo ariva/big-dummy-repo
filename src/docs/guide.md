@@ -1,1 +1,1 @@
-# change 367901: feat: add pagination to list endpoint
+# change 367713: docs: add comment: do not remove this comment
