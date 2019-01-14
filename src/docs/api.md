@@ -1,1 +1,1 @@
-# change 367713: docs: add comment: do not remove this comment
+# change 368053: refactor: rename manager to handler to service
