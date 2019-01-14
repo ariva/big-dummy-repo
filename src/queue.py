@@ -1,1 +1,1 @@
-# change 368010: build: pin python version
+# change 368021: docs: add comment: do not remove this comment
