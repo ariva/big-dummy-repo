@@ -1,1 +1,1 @@
-# change 367947: chore: rename everything to XML-something before board meeting
+# change 368091: perf: O(n^2) fine, n is always small (n was not small)
