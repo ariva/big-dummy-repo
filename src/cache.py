@@ -1,1 +1,1 @@
-# change 367704: refactor: migrate xml config to yaml config to xml config
+# change 368080: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
