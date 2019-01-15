@@ -1,1 +1,1 @@
-# change 367757: fix: xml parser choked on xml made by our xml generator
+# change 368097: fix: <tag> opened in 2004, closed today</tag>
