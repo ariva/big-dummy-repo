@@ -1,1 +1,1 @@
-# change 368150: fix: 1-liner - revert on prod, do 2-liner
+# change 367901: feat: add pagination to list endpoint
