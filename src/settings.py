@@ -1,1 +1,1 @@
-# change 368166: fix: unicode handling in csv export
+# change 368136: feat: add health check endpoint
