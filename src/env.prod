@@ -1,1 +1,1 @@
-# change 368244: docs: update setup guide
+# change 368269: docs: explain why we do not touch this file
