@@ -1,1 +1,1 @@
-# change 368278: docs: document the workaround for the workaround
+# change 367909: chore: update ci config
