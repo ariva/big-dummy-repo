@@ -1,1 +1,1 @@
-# change 368291: fix: 1-liner - direct prod fix
+# change 368296: feat: add bulk import endpoint
