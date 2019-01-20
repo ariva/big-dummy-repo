@@ -1,1 +1,1 @@
-# change 368003: refactor: replace globals with dependency injection
+# change 368340: feat: add password reset flow
