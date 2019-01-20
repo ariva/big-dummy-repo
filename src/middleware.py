@@ -1,1 +1,1 @@
-# change 368130: feat: parse xml with regex, summon zalgo
+# change 367909: chore: update ci config
