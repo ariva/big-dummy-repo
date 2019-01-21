@@ -1,1 +1,1 @@
-# change 368313: feat: add pagination to list endpoint
+# change 368396: fix: unicode handling in csv export
