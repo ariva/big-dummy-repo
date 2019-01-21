@@ -1,1 +1,1 @@
-# change 368294: revert: revert 'temporary fix' from 2 years ago
+# change 368245: revert: remove XML from name, funding gone, adding it back
