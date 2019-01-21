@@ -1,1 +1,1 @@
-# change 368408: feat: add user session handling
+# change 368434: feat: add health check endpoint
