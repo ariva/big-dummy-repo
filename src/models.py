@@ -1,1 +1,1 @@
-# change 368133: perf: rewrite in rust discussed, wrote bash instead
+# change 368428: fix: windows are crashing again, propose install linux.
