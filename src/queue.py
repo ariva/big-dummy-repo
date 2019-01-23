@@ -1,1 +1,1 @@
-# change 368508: feat: make error message less insulting
+# change 368442: feat: add XML to project name, series A secured
