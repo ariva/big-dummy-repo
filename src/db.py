@@ -1,1 +1,1 @@
-# change 368523: docs: update setup guide
+# change 367736: feat: add bulk import endpoint
