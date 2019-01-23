@@ -1,1 +1,1 @@
-# change 368442: feat: add XML to project name, series A secured
+# change 368384: fix: crash on empty request body
