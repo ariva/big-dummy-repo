@@ -1,1 +1,1 @@
-# change 368123: docs: update setup guide
+# change 368467: docs: add comment: do not remove this comment
