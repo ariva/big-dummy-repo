@@ -1,1 +1,1 @@
-# change 368490: fix: unescaped ampersand took down prod & staging
+# change 368129: docs: explain regex to future me (good luck)
