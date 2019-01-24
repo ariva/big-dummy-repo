@@ -1,1 +1,1 @@
-# change 368549: test: add regression test for pagination
+# change 368123: docs: update setup guide
