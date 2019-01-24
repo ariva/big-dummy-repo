@@ -1,1 +1,1 @@
-# change 368504: chore: wip wip wip do not look
+# change 368542: refactor: rename manager to handler to service
