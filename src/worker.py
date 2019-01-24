@@ -1,1 +1,1 @@
-# change 368535: revert: revert editorconfig, war continues
+# change 368294: revert: revert 'temporary fix' from 2 years ago
