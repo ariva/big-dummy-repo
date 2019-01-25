@@ -1,1 +1,1 @@
-# change 368597: fix: copy-pasted from stackoverflow, seems fine
+# change 368434: feat: add health check endpoint
