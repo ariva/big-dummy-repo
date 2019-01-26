@@ -1,1 +1,1 @@
-# change 368434: feat: add health check endpoint
+# change 368617: chore: silence deprecation warnings
