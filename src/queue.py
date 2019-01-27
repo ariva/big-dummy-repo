@@ -1,1 +1,1 @@
-# change 368705: revert: remove XML from name, funding gone, adding it back
+# change 368707: fix: crash on empty request body
