@@ -1,1 +1,1 @@
-# change 368643: fix: cache invalidation, naming things, off-by-one
+# change 368801: chore: add editorconfig to end the indentation war
