@@ -1,1 +1,1 @@
-# change 368871: docs: fix broken links in guide
+# change 368882: fix: off-by-one in pagination
