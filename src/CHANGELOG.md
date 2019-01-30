@@ -1,1 +1,1 @@
-# change 368726: fix: stale cache after config reload
+# change 368793: feat: add user session handling

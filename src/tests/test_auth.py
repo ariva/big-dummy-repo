@@ -1,1 +1,1 @@
-# change 368757: fix: undo what friday me did
+# change 368711: style: crlf to lf, who is using windows?
