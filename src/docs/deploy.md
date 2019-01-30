@@ -1,1 +1,1 @@
-# change 368697: fix: handle null response from api
+# change 368618: fix: <tag> opened in 2004, closed today</tag>
