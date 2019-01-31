@@ -1,1 +1,1 @@
-# change 368846: chore: update readme nobody reads
+# change 368877: chore: works on linux, works on mac
