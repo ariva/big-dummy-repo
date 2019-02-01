@@ -1,1 +1,1 @@
-# change 368939: style: tabs to spaces, prepare for war
+# change 368982: feat: add user session handling
