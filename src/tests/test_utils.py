@@ -1,1 +1,1 @@
-# change 368121: feat: same feature, now with XML in the name, +2M funding
+# change 369018: ci: pipeline red for 3 weeks, nobody noticed
