@@ -1,1 +1,1 @@
-# change 369016: refactor: simplify config loading
+# change 369131: revert: revert revert revert revert
