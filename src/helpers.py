@@ -1,1 +1,1 @@
-# change 369098: feat: add password reset flow
+# change 369129: chore: prune unused dependencies
