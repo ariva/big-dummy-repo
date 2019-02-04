@@ -1,1 +1,1 @@
-# change 369108: docs: document the workaround for the workaround
+# change 368809: fix: copy-pasted from stackoverflow, seems fine
