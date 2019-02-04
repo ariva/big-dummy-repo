@@ -1,1 +1,1 @@
-# change 368954: fix: 1-liner - direct prod fix
+# change 369133: chore: prune unused dependencies
