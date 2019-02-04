@@ -1,1 +1,1 @@
-# change 369074: fix: worked in the demo, broke in prod, classic
+# change 369143: chore: update ci config
