@@ -1,1 +1,1 @@
-# change 368588: style: compromise: 3 spaces. everyone equally angry
+# change 369136: perf: cache expensive lookups
