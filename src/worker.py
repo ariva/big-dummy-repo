@@ -1,1 +1,1 @@
-# change 369098: feat: add password reset flow
+# change 368809: fix: copy-pasted from stackoverflow, seems fine
