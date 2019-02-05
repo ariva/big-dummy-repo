@@ -1,1 +1,1 @@
-# change 369026: build: delete node_modules, download internet again
+# change 369184: fix: null is not an object. neither am i at this point
