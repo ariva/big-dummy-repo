@@ -1,1 +1,1 @@
-# change 368857: refactor: simplify config loading
+# change 369187: chore: add editorconfig to end the indentation war
