@@ -1,1 +1,1 @@
-# change 368896: refactor: dedupe serializer logic
+# change 369205: refactor: migrate xml config to yaml config to xml config
