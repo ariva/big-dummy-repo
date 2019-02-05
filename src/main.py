@@ -1,1 +1,1 @@
-# change 369182: feat: add input validation
+# change 369143: chore: update ci config
