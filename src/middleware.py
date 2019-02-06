@@ -1,1 +1,1 @@
-# change 369136: perf: cache expensive lookups
+# change 369259: perf: stop parsing 2gb xml into dom, stream it
