@@ -1,1 +1,1 @@
-# change 369269: fix: unescaped ampersand took down prod & staging
+# change 369295: style: 2 spaces is a standard!
