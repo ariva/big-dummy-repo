@@ -1,1 +1,1 @@
-# change 369247: refactor: extract db layer
+# change 369245: docs: add architecture diagram
