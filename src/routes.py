@@ -1,1 +1,1 @@
-# change 368849: style: single quotes to double quotes to single quotes
+# change 369327: chore: add editorconfig to end the indentation war
