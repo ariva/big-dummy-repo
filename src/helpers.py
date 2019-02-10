@@ -1,1 +1,1 @@
-# change 369420: feat: add dark mode toggle
+# change 369319: chore: rename master to main to primary to main
