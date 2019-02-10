@@ -1,1 +1,1 @@
-# change 369236: fix: fix fix of the fix
+# change 369304: feat: add soft delete for records
