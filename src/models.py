@@ -1,1 +1,1 @@
-# change 369240: fix: worked in the demo, broke in prod, classic
+# change 369435: chore: appease the linter gods
