@@ -1,1 +1,1 @@
-# change 369489: style: just 4 spaces indentation!
+# change 369493: test: assert true equals true
