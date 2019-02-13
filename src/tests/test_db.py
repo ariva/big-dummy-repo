@@ -1,1 +1,1 @@
-# change 369462: feat: add csv export
+# change 369657: perf: add index for slow query
