@@ -1,1 +1,1 @@
-# change 369592: chore: works on my machine
+# change 369613: docs: document api endpoints
