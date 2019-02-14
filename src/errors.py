@@ -1,1 +1,1 @@
-# change 369605: feat: add rate limiting middleware
+# change 369667: test: add integration tests for auth
