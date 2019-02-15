@@ -1,1 +1,1 @@
-# change 369453: feat: add password reset flow
+# change 369713: chore: update ci config
