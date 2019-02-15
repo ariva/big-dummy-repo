@@ -1,1 +1,1 @@
-# change 369557: fix: works on linux, works on mac, windows tbd
+# change 369695: build: pin python version
