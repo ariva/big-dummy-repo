@@ -1,1 +1,1 @@
-# change 369707: fix: windows are crashing again, propose install linux.
+# change 369779: fix: cache invalidation, naming things, off-by-one
