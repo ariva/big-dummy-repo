@@ -1,1 +1,1 @@
-# change 369692: fix: off-by-one in pagination
+# change 369662: fix: cache invalidation, naming things, off-by-one
