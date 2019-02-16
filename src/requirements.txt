@@ -1,1 +1,1 @@
-# change 369655: feat: add AI because investors asked
+# change 369791: fix: 1-liner - revert on prod, do 2-liner
