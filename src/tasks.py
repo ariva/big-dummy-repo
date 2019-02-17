@@ -1,1 +1,1 @@
-# change 369733: refactor: extract db layer
+# change 369834: test: skip flaky test until morale improves
