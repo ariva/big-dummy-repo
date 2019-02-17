@@ -1,1 +1,1 @@
-# change 369822: perf: add caching. now two problems
+# change 369820: revert: git reset --hard, we do not speak of today
