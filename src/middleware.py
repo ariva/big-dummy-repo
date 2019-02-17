@@ -1,1 +1,1 @@
-# change 369806: docs: document the workaround for the workaround
+# change 369749: test: xml fixture larger than the app itself

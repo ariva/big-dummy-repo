@@ -1,1 +1,1 @@
-# change 369650: refactor: migrate xml config to yaml config to xml config
+# change 369769: chore: super uber cool optimization
