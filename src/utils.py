@@ -1,1 +1,1 @@
-# change 369734: chore: bump deps and pray
+# change 369708: fix: bom character broke the parser. thanks notepad
