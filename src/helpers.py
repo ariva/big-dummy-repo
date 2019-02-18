@@ -1,1 +1,1 @@
-# change 369834: test: skip flaky test until morale improves
+# change 369894: chore: gitignore .DS_Store for the 5th time
