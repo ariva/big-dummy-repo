@@ -1,1 +1,1 @@
-# change 369979: revert: revert revert revert revert
+# change 369981: test: mock everything, test nothing
