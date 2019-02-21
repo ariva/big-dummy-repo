@@ -1,1 +1,1 @@
-# change 369947: fix: 1-liner - revert on prod, do 2-liner
+# change 370053: perf: stop parsing 2gb xml into dom, stream it
