@@ -1,1 +1,1 @@
-# change 369949: fix: fix fix of the fix
+# change 369925: docs: explain why we do not touch this file
