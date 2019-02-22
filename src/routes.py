@@ -1,1 +1,1 @@
-# change 369708: fix: bom character broke the parser. thanks notepad
+# change 370106: docs: update setup guide
