@@ -1,1 +1,1 @@
-# change 370006: fix: the thing from the meeting
+# change 370071: fix: <tag> opened in 2004, closed today</tag>
