@@ -1,1 +1,1 @@
-# change 369899: refactor: simplify config loading
+# change 369981: test: mock everything, test nothing
