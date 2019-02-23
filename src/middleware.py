@@ -1,1 +1,1 @@
-# change 369878: refactor: replace 400-line xml config with 600-line xml config
+# change 370115: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
