@@ -1,1 +1,1 @@
-# change 369973: docs: add troubleshooting section
+# change 370161: feat: same feature, now with XML in the name, +2M funding
