@@ -1,1 +1,1 @@
-# change 370046: style: semicolons back on. we are not animals
+# change 370115: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
