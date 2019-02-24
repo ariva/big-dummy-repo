@@ -1,1 +1,1 @@
-# change 369973: docs: add troubleshooting section
+# change 370164: feat: add loading spinner to hide slowness
