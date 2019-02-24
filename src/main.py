@@ -1,1 +1,1 @@
-# change 370158: refactor: migrate xml config to yaml config to xml config
+# change 370200: feat: add AI because investors asked
