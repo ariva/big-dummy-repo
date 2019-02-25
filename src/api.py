@@ -1,1 +1,1 @@
-# change 370272: chore: add license file 4 years after launch
+# change 369877: feat: rename feature to XML-feature, instantly approved for deploy
