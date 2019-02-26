@@ -1,1 +1,1 @@
-# change 370011: refactor: split api handlers
+# change 370291: chore: add editorconfig to end the indentation war
