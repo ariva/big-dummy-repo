@@ -1,1 +1,1 @@
-# change 370241: perf: made it faster
+# change 370363: docs: document api endpoints
