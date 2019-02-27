@@ -1,1 +1,1 @@
-# change 370280: feat: XML-powered login button (investors loved it)
+# change 370386: feat: parse xml with regex, summon zalgo
