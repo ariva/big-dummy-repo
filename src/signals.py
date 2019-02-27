@@ -1,1 +1,1 @@
-# change 370337: refactor: replace globals with dependency injection
+# change 370290: test: add coverage for edge cases
