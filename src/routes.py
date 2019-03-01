@@ -1,1 +1,1 @@
-# change 370474: fix: null is not an object. neither am i at this point
+# change 370122: chore: merge conflict resolved with coin flip
