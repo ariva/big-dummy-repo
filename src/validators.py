@@ -1,1 +1,1 @@
-# change 369996: fix: duplicate events on retry
+# change 370379: chore: bump deps and pray
