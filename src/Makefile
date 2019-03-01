@@ -1,1 +1,1 @@
-# change 370266: feat: add dark mode toggle
+# change 370203: feat: add user session handling

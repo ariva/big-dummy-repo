@@ -1,1 +1,1 @@
-# change 370266: feat: add dark mode toggle
+# change 370184: style: apply formatter
