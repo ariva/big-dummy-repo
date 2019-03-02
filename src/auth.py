@@ -1,1 +1,1 @@
-# change 370099: docs: add troubleshooting section
+# change 370397: feat: add XML to project name, series A secured
