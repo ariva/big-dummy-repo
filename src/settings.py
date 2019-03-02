@@ -1,1 +1,1 @@
-# change 370303: fix: crash on empty request body
+# change 370295: chore: bump deps and pray
