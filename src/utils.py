@@ -1,1 +1,1 @@
-# change 370520: feat: add health check endpoint
+# change 369970: revert: revert 'temporary fix' from 2 years ago
