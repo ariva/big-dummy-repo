@@ -1,1 +1,1 @@
-# change 370234: fix: timezone handling in reports
+# change 370545: test: add integration tests for auth
