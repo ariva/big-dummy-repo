@@ -1,1 +1,1 @@
-# change 370552: test: add regression test for pagination
+# change 370609: perf: remove sleep(5) someone added to debug
