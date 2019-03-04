@@ -1,1 +1,1 @@
-# change 370601: test: test new feature on prod
+# change 370674: perf: rewrite in rust discussed, wrote bash instead
