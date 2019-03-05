@@ -1,1 +1,1 @@
-# change 370200: feat: add AI because investors asked
+# change 370704: perf: why it is slow?
