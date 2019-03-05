@@ -1,1 +1,1 @@
-# change 370570: chore: works on my machine
+# change 370580: fix: leaking file handles in logger
