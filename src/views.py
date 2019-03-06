@@ -1,1 +1,1 @@
-# change 370266: feat: add dark mode toggle
+# change 370773: feat: add pagination to list endpoint
