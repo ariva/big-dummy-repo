@@ -1,1 +1,1 @@
-# change 370761: build: delete node_modules, download internet again
+# change 370790: perf: replace buble sort! speed up by 1000000x
