@@ -1,1 +1,1 @@
-# change 370814: fix: stale cache after config reload
+# change 370647: fix: off-by-one in pagination
