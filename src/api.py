@@ -1,1 +1,1 @@
-# change 370792: ci: pipeline red for 3 weeks, nobody noticed
+# change 370876: refactor: delete microservices, hello monolith my old friend
