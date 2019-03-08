@@ -1,1 +1,1 @@
-# change 370707: chore: super uber cool optimization
+# change 370803: refactor: replace globals with dependency injection
