@@ -1,1 +1,1 @@
-# change 370584: perf: stop parsing 2gb xml into dom, stream it
+# change 370791: refactor: un-refactor last refactor
