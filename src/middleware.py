@@ -1,1 +1,1 @@
-# change 370345: fix: leaking file handles in logger
+# change 370910: test: xml fixture larger than the app itself
