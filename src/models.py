@@ -1,1 +1,1 @@
-# change 370601: test: test new feature on prod
+# change 370887: feat: add retry logic to http client
