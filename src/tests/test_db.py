@@ -1,1 +1,1 @@
-# change 370882: test: add regression test for pagination
+# change 370914: test: stabilize flaky worker tests
