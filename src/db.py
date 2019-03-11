@@ -1,1 +1,1 @@
-# change 370714: test: works on my machine
+# change 371015: refactor: replace globals with dependency injection
