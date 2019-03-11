@@ -1,1 +1,1 @@
-# change 370926: fix: it was DNS. it is always DNS
+# change 370898: chore: super uber cool optimization
