@@ -1,1 +1,1 @@
-# change 370999: chore: test on UAT
+# change 371032: style: semicolons back on. we are not animals
