@@ -1,1 +1,1 @@
-# change 370979: chore: update readme nobody reads
+# change 371039: chore: add editorconfig to end the indentation war
