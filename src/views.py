@@ -1,1 +1,1 @@
-# change 370601: test: test new feature on prod
+# change 371002: build: docker builds locally, cries in ci
