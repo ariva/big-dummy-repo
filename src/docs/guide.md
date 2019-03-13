@@ -1,1 +1,1 @@
-# change 370751: fix: duplicate events on retry
+# change 371092: ci: pipeline red for 3 weeks, nobody noticed
