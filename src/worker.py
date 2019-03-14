@@ -1,1 +1,1 @@
-# change 371143: build: pin python version
+# change 371179: chore: delete commented code from 2007
