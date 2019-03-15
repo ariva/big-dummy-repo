@@ -1,1 +1,1 @@
-# change 370999: chore: test on UAT
+# change 371001: style: apply formatter
