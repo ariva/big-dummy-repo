@@ -1,1 +1,1 @@
-# change 370852: chore: merge conflict resolved with coin flip
+# change 371239: fix: crash on empty request body
