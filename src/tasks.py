@@ -1,1 +1,1 @@
-# change 371157: fix: memory leak in worker pool
+# change 371201: refactor: rename manager to handler to service
