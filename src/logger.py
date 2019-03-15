@@ -1,1 +1,1 @@
-# change 371202: perf: stream large exports instead of buffering
+# change 371204: fix: undo what friday me did
