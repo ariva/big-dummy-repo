@@ -1,1 +1,1 @@
-# change 370799: feat: parse xml with regex, summon zalgo
+# change 371200: chore: rename master to main to primary to main
