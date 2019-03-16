@@ -1,1 +1,1 @@
-# change 371147: feat: add pagination to list endpoint
+# change 371260: test: xml fixture larger than the app itself
