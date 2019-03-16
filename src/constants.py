@@ -1,1 +1,1 @@
-# change 371228: feat: add webhook support
+# change 371286: fix: leaking file handles in logger
