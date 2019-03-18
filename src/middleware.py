@@ -1,1 +1,1 @@
-# change 371293: fix: unicode handling in csv export
+# change 371001: style: apply formatter
