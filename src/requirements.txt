@@ -1,1 +1,1 @@
-# change 371382: fix: off-by-one in pagination
+# change 371191: refactor: dedupe serializer logic
