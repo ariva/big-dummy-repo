@@ -1,1 +1,1 @@
-# change 371014: chore: rename master to main to primary to main
+# change 371365: revert: git reset --hard, we do not speak of today
