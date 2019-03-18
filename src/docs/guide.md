@@ -1,1 +1,1 @@
-# change 370043: fix: same bug, third time, final form
+# change 371385: chore: rename master to main to primary to main
