@@ -1,1 +1,1 @@
-# change 371365: revert: git reset --hard, we do not speak of today
+# change 371366: style: apply formatter
