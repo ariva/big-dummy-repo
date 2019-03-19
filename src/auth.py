@@ -1,1 +1,1 @@
-# change 371344: docs: add troubleshooting section
+# change 371397: style: lf to crlf, me. i am using windows
