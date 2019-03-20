@@ -1,1 +1,1 @@
-# change 371364: perf: optimize query batching
+# change 371350: refactor: replace globals with dependency injection
