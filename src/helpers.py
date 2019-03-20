@@ -1,1 +1,1 @@
-# change 371485: ci: cache dependencies between runs
+# change 371506: chore: appease the linter gods
