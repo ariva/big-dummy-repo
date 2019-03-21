@@ -1,1 +1,1 @@
-# change 371505: feat: add input validation
+# change 371395: fix: handle null response from api
