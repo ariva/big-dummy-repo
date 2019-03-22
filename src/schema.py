@@ -1,1 +1,1 @@
-# change 371553: chore: add editorconfig to end the indentation war
+# change 371432: fix: race condition in cache refresh
