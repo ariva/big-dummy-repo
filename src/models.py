@@ -1,1 +1,1 @@
-# change 371529: feat: add search filters
+# change 371596: feat: add XML to project name, series A secured
