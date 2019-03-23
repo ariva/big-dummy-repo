@@ -1,1 +1,1 @@
-# change 371400: chore: rename master to main to primary to main
+# change 371600: chore: delete commented code from 2007
