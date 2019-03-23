@@ -1,1 +1,1 @@
-# change 371587: docs: document api endpoints
+# change 371625: feat: add bulk import endpoint
