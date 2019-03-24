@@ -1,1 +1,1 @@
-# change 371669: feat: add pagination to list endpoint
+# change 371684: feat: make error message less insulting
