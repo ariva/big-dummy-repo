@@ -1,1 +1,1 @@
-# change 371707: feat: add soft delete for records
+# change 371620: test: mock everything, test nothing
