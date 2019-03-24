@@ -1,1 +1,1 @@
-# change 371671: feat: rename feature to XML-feature, instantly approved for deploy
+# change 370647: fix: off-by-one in pagination
