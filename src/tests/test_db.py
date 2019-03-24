@@ -1,1 +1,1 @@
-# change 371692: feat: add blockchain (marketing made me)
+# change 371579: perf: O(n^2) fine, n is always small (n was not small)
