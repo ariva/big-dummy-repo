@@ -1,1 +1,1 @@
-# change 371498: feat: add audit logging
+# change 371718: feat: add health check endpoint
