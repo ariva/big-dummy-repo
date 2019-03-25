@@ -1,1 +1,1 @@
-# change 371711: perf: add index for slow query
+# change 371684: feat: make error message less insulting
