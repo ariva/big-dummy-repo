@@ -1,1 +1,1 @@
-# change 371523: fix: undo what friday me did
+# change 371684: feat: make error message less insulting
