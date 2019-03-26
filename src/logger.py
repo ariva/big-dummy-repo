@@ -1,1 +1,1 @@
-# change 371786: chore: study hard, work hard, die hard? when to live?
+# change 371782: docs: add architecture diagram
