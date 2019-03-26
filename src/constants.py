@@ -1,1 +1,1 @@
-# change 371424: fix: deadlock in queue shutdown
+# change 371759: chore: study hard, work hard, die hard? when to live?

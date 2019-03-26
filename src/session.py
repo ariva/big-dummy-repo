@@ -1,1 +1,1 @@
-# change 371630: fix: connection pool exhaustion under load
+# change 371778: test: add coverage for edge cases
