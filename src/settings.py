@@ -1,1 +1,1 @@
-# change 371778: test: add coverage for edge cases
+# change 371863: perf: add index for slow query
