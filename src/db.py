@@ -1,1 +1,1 @@
-# change 371918: fix: same bug, third time, final form
+# change 371799: refactor: replace globals with dependency injection
