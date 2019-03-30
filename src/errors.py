@@ -1,1 +1,1 @@
-# change 371956: refactor: flatten nested error handling
+# change 371999: style: 2 spaces is a standard!
