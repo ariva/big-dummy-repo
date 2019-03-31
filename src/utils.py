@@ -1,1 +1,1 @@
-# change 372010: fix: timezone handling in reports
+# change 372032: chore: update readme nobody reads
