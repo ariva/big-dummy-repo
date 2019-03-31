@@ -1,1 +1,1 @@
-# change 371940: style: apply formatter
+# change 372045: fix: same bug, third time, final form
