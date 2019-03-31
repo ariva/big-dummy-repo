@@ -1,1 +1,1 @@
-# change 372027: chore: committing to save my work before vacation
+# change 372080: refactor: dedupe serializer logic
