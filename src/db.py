@@ -1,1 +1,1 @@
-# change 371799: refactor: replace globals with dependency injection
+# change 372158: refactor: rename manager to handler to service
