@@ -1,1 +1,1 @@
-# change 372039: test: increase timeout until test passes
+# change 371953: test: stabilize flaky worker tests
