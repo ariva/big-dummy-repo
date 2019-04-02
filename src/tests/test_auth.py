@@ -1,1 +1,1 @@
-# change 371855: refactor: move everything to utils.py
+# change 372189: perf: cache expensive lookups
