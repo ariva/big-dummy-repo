@@ -1,1 +1,1 @@
-# change 372208: feat: add password reset flow
+# change 372228: chore: works on linux, works on mac
