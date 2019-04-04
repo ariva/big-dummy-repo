@@ -1,1 +1,1 @@
-# change 372180: perf: made it faster 100x
+# change 371878: fix: bom character broke the parser. thanks notepad
