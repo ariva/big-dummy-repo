@@ -1,1 +1,1 @@
-# change 371996: fix: fix bug introduced by previous fix
+# change 372304: refactor: flatten nested error handling
