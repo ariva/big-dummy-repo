@@ -1,1 +1,1 @@
-# change 372257: refactor: migrate xml config to yaml config to xml config
+# change 372293: fix: unescaped ampersand took down prod & staging
