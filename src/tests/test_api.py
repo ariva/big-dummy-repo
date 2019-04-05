@@ -1,1 +1,1 @@
-# change 372151: test: add regression test for pagination
+# change 372342: feat: add bulk import endpoint
