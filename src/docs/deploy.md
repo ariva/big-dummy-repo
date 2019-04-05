@@ -1,1 +1,1 @@
-# change 372185: style: compromise: 3 spaces. everyone equally angry
+# change 372278: fix: bom character broke the parser. thanks notepad
