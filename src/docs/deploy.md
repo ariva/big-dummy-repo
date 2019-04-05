@@ -1,1 +1,1 @@
-# change 372316: feat: add input validation
+# change 372350: fix: it was DNS. it is always DNS
