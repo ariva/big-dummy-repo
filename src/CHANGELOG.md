@@ -1,1 +1,1 @@
-# change 372342: feat: add bulk import endpoint
+# change 372334: perf: why it is slow?
