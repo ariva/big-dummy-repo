@@ -1,1 +1,1 @@
-# change 371878: fix: bom character broke the parser. thanks notepad
+# change 372351: fix: cache invalidation, naming things, off-by-one
