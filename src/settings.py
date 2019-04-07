@@ -1,1 +1,1 @@
-# change 372409: perf: O(n^2) fine, n is always small (n was not small)
+# change 372176: perf: rewrite in rust discussed, wrote bash instead
