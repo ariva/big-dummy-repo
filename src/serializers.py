@@ -1,1 +1,1 @@
-# change 372151: test: add regression test for pagination
+# change 372221: chore: update readme nobody reads
