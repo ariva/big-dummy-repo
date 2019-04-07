@@ -1,1 +1,1 @@
-# change 372351: fix: cache invalidation, naming things, off-by-one
+# change 372409: perf: O(n^2) fine, n is always small (n was not small)
