@@ -1,1 +1,1 @@
-# change 372258: feat: add webhook support
+# change 372412: refactor: delete microservices, hello monolith my old friend
