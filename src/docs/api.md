@@ -1,1 +1,1 @@
-# change 372451: feat: add user session handling
+# change 372401: fix: memory leak in worker pool
