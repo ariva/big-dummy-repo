@@ -1,1 +1,1 @@
-# change 372457: perf: remove sleep(5) someone added to debug
+# change 372376: test: stabilize flaky worker tests
