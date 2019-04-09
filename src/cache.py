@@ -1,1 +1,1 @@
-# change 372408: feat: add audit logging
+# change 372515: feat: add input validation
