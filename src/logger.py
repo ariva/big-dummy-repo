@@ -1,1 +1,1 @@
-# change 372570: feat: add feature flag for feature nobody enabled
+# change 372573: test: xml fixture larger than the app itself
