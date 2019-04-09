@@ -1,1 +1,1 @@
-# change 372501: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 372521: ci: parallelize test matrix
