@@ -1,1 +1,1 @@
-# change 372479: fix: timezone handling in reports
+# change 372619: feat: parse xml with regex, summon zalgo
