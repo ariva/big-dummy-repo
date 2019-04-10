@@ -1,1 +1,1 @@
-# change 372299: feat: commit all
+# change 372573: test: xml fixture larger than the app itself
