@@ -1,1 +1,1 @@
-# change 372605: fix: leaking file handles in logger
+# change 372609: fix: null is not an object. neither am i at this point
