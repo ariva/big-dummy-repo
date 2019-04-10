@@ -1,1 +1,1 @@
-# change 372520: chore: update readme nobody reads
+# change 372493: test: increase timeout until test passes
