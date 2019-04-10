@@ -1,1 +1,1 @@
-# change 372564: feat: add TODO to fix later (narrator: they did not)
+# change 372586: fix: xml parser choked on xml made by our xml generator
