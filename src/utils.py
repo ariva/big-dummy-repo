@@ -1,1 +1,1 @@
-# change 372503: feat: add retry logic to http client
+# change 372553: ci: pipeline red for 3 weeks, nobody noticed
