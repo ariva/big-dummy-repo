@@ -1,1 +1,1 @@
-# change 372541: fix: fix bug introduced by previous fix
+# change 372678: fix: removed the bug by removing the feature
