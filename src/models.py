@@ -1,1 +1,1 @@
-# change 372479: fix: timezone handling in reports
+# change 372689: feat: add password reset flow
