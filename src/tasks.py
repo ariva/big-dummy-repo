@@ -1,1 +1,1 @@
-# change 372543: feat: add retry logic to http client
+# change 372627: revert: git reset --hard, we do not speak of today
