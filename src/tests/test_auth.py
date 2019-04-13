@@ -1,1 +1,1 @@
-# change 372672: refactor: split api handlers
+# change 372715: feat: add dark mode toggle
