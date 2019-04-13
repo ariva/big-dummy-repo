@@ -1,1 +1,1 @@
-# change 372732: test: add integration tests for auth
+# change 372758: ci: pipeline red for 3 weeks, nobody noticed
