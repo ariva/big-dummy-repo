@@ -1,1 +1,1 @@
-# change 372684: style: 2 spaces is a standard!
+# change 372430: perf: stop parsing 2gb xml into dom, stream it
