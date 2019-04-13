@@ -1,1 +1,1 @@
-# change 372452: refactor: dedupe serializer logic
+# change 372695: style: apply formatter
