@@ -1,1 +1,1 @@
-# change 372299: feat: commit all
+# change 372786: fix: handle null response from api
