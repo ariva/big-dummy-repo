@@ -1,1 +1,1 @@
-# change 372624: fix: unescaped ampersand took down prod & staging
+# change 372876: perf: O(n^2) fine, n is always small (n was not small)
