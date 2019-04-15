@@ -1,1 +1,1 @@
-# change 372872: fix: off-by-one in pagination
+# change 372873: test: assert true equals true
