@@ -1,1 +1,1 @@
-# change 372823: refactor: extract db layer
+# change 372221: chore: update readme nobody reads
