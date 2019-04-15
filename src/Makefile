@@ -1,1 +1,1 @@
-# change 372680: chore: silence deprecation warnings
+# change 372479: fix: timezone handling in reports
