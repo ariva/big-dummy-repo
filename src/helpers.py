@@ -1,1 +1,1 @@
-# change 372842: refactor: flatten nested error handling
+# change 372908: chore: prune unused dependencies
