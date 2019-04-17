@@ -1,1 +1,1 @@
-# change 372692: perf: cache expensive lookups
+# change 372987: fix: leaking file handles in logger
