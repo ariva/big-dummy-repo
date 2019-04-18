@@ -1,1 +1,1 @@
-# change 372921: style: apply formatter
+# change 372999: chore: prune unused dependencies
