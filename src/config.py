@@ -1,1 +1,1 @@
-# change 373026: fix: fix fix of the fix
+# change 373027: feat: add pagination to list endpoint
