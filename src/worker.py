@@ -1,1 +1,1 @@
-# change 372392: fix: stale cache after config reload
+# change 373049: style: 2 spaces is a standard!
