@@ -1,1 +1,1 @@
-# change 372811: chore: silence deprecation warnings
+# change 372988: feat: add search filters
