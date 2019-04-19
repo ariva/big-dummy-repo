@@ -1,1 +1,1 @@
-# change 372995: fix: <tag> opened in 2004, closed today</tag>
+# change 372921: style: apply formatter
