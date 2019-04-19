@@ -1,1 +1,1 @@
-# change 372978: chore: appease the linter gods
+# change 372996: style: single quotes to double quotes to single quotes
