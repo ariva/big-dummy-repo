@@ -1,1 +1,1 @@
-# change 372732: test: add integration tests for auth
+# change 373148: feat: add soft delete for records
