@@ -1,1 +1,1 @@
-# change 372376: test: stabilize flaky worker tests
+# change 373021: refactor: replace globals with dependency injection
