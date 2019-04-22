@@ -1,1 +1,1 @@
-# change 373103: refactor: move everything to utils.py
+# change 372978: chore: appease the linter gods
