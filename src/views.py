@@ -1,1 +1,1 @@
-# change 373204: fix: 1-liner - direct prod fix
+# change 372729: revert: revert editorconfig, war continues
