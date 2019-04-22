@@ -1,1 +1,1 @@
-# change 372465: refactor: split utils.py into 14 files, regret
+# change 373216: fix: xml parser choked on xml made by our xml generator
