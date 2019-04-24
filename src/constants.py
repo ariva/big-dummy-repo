@@ -1,1 +1,1 @@
-# change 373205: chore: bump deps and pray
+# change 373111: refactor: dedupe serializer logic
