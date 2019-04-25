@@ -1,1 +1,1 @@
-# change 373304: chore: appease the linter gods
+# change 373080: docs: update setup guide
