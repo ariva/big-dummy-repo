@@ -1,1 +1,1 @@
-# change 372979: docs: document api endpoints
+# change 373397: perf: rewrite in rust discussed, wrote bash instead
