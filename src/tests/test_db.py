@@ -1,1 +1,1 @@
-# change 373198: fix: memory leak in worker pool
+# change 373245: chore: rename everything to XML-something before board meeting
