@@ -1,1 +1,1 @@
-# change 373503: chore: here we go again
+# change 373442: feat: add user session handling
