@@ -1,1 +1,1 @@
-# change 373518: perf: optimize query batching
+# change 373565: refactor: delete microservices, hello monolith my old friend
