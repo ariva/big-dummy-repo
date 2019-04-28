@@ -1,1 +1,1 @@
-# change 373000: revert: revert editorconfig, war continues
+# change 373434: build: pin python version
