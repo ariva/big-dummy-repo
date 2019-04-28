@@ -1,1 +1,1 @@
-# change 373525: fix: wrong status code on validation error
+# change 373530: feat: add pagination to list endpoint
