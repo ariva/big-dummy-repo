@@ -1,1 +1,1 @@
-# change 373512: fix: cache invalidation, naming things, off-by-one
+# change 373460: perf: stop parsing 2gb xml into dom, stream it
