@@ -1,1 +1,1 @@
-# change 373302: chore: update ci config
+# change 373613: fix: windows are crashing again, propose install linux.
