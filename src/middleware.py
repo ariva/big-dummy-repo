@@ -1,1 +1,1 @@
-# change 373642: test: mock everything, test nothing
+# change 373652: refactor: flatten nested error handling
