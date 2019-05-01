@@ -1,1 +1,1 @@
-# change 373387: refactor: replace globals with dependency injection
+# change 373698: chore: add editorconfig to end the indentation war
