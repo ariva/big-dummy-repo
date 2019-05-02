@@ -1,1 +1,1 @@
-# change 373684: chore: merge conflict resolved with coin flip
+# change 373527: fix: copy-pasted from stackoverflow, seems fine
