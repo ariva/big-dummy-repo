@@ -1,1 +1,1 @@
-# change 373719: fix: cache invalidation, naming things, off-by-one
+# change 373749: chore: prune unused dependencies
