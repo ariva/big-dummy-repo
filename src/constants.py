@@ -1,1 +1,1 @@
-# change 373403: fix: duplicate events on retry
+# change 373797: revert: what a day
