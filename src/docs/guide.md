@@ -1,1 +1,1 @@
-# change 373861: feat: add rate limiting middleware
+# change 373895: fix: typo in error message
