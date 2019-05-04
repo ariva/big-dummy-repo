@@ -1,1 +1,1 @@
-# change 373702: feat: add pagination to list endpoint
+# change 373875: feat: add retry logic to http client
