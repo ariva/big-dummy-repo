@@ -1,1 +1,1 @@
-# change 373492: feat: add dark mode toggle
+# change 373861: feat: add rate limiting middleware
