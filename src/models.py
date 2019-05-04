@@ -1,1 +1,1 @@
-# change 373886: ci: parallelize test matrix
+# change 373901: docs: document which of the 3 xsd schemas is the real one
