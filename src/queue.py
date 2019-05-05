@@ -1,1 +1,1 @@
-# change 373785: chore: add license file 4 years after launch
+# change 373902: perf: O(n^2) fine, n is always small (n was not small)
