@@ -1,1 +1,1 @@
-# change 373920: test: add integration tests for auth
+# change 373936: test: test new feature on prod
