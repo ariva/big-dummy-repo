@@ -1,1 +1,1 @@
-# change 373856: feat: add button nobody asked for
+# change 373928: test: add regression test for pagination
