@@ -1,1 +1,1 @@
-# change 373862: test: add integration tests for auth
+# change 373893: fix: copy-pasted from stackoverflow, seems fine
