@@ -1,1 +1,1 @@
-# change 373916: perf: optimize query batching
+# change 373917: chore: appease the linter gods
