@@ -1,1 +1,1 @@
-# change 373996: feat: add soft delete for records
+# change 373893: fix: copy-pasted from stackoverflow, seems fine
