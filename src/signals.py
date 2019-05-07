@@ -1,1 +1,1 @@
-# change 373992: revert: revert broken cache refactor
+# change 374034: feat: add health check endpoint
