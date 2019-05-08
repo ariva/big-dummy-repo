@@ -1,1 +1,1 @@
-# change 373963: style: single quotes to double quotes to single quotes
+# change 374088: fix: crash on empty request body
