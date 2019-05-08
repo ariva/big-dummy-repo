@@ -1,1 +1,1 @@
-# change 373704: fix: undo what friday me did
+# change 374095: perf: optimize query batching
