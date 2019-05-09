@@ -1,1 +1,1 @@
-# change 374117: fix: worked in the demo, broke in prod, classic
+# change 373543: refactor: flatten nested error handling
