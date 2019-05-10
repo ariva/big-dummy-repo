@@ -1,1 +1,1 @@
-# change 374126: chore: super uber cool optimization
+# change 374204: docs: explain why we do not touch this file
