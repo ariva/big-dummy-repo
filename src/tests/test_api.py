@@ -1,1 +1,1 @@
-# change 374151: style: single quotes to double quotes to single quotes
+# change 374137: docs: explain why we do not touch this file
