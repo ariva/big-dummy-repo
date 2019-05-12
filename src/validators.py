@@ -1,1 +1,1 @@
-# change 374302: test: test new feature on prod
+# change 374307: fix: handle null response from api
