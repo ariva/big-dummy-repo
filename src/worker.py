@@ -1,1 +1,1 @@
-# change 374236: feat: add bulk import endpoint
+# change 374285: test: assert true equals true
