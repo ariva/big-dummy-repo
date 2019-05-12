@@ -1,1 +1,1 @@
-# change 374095: perf: optimize query batching
+# change 374288: style: single quotes to double quotes to single quotes
