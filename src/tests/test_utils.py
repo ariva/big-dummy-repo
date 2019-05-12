@@ -1,1 +1,1 @@
-# change 374259: style: tabs to spaces, prepare for war
+# change 374260: feat: XML-powered login button (investors loved it)
