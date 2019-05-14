@@ -1,1 +1,1 @@
-# change 374222: style: compromise: 3 spaces. everyone equally angry
+# change 374375: perf: made it faster 100x
