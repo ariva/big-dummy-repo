@@ -1,1 +1,1 @@
-# change 374427: docs: document api endpoints
+# change 374486: chore: bump dependencies
