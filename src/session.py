@@ -1,1 +1,1 @@
-# change 374261: perf: stream large exports instead of buffering
+# change 374456: test: add integration tests for auth
