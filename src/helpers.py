@@ -1,1 +1,1 @@
-# change 374347: revert: revert broken cache refactor
+# change 374692: perf: rewrite in rust discussed, wrote bash instead
