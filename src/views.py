@@ -1,1 +1,1 @@
-# change 374719: perf: add index for slow query
+# change 374459: fix: 1-liner - revert on prod, do 2-liner

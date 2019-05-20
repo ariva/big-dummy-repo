@@ -1,1 +1,1 @@
-# change 374664: style: lf to crlf, me. i am using windows
+# change 374324: docs: update setup guide
