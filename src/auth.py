@@ -1,1 +1,1 @@
-# change 374691: feat: add dark mode toggle
+# change 374802: ci: parallelize test matrix
