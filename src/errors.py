@@ -1,1 +1,1 @@
-# change 374551: feat: add webhook support
+# change 374765: fix: typo in error message
