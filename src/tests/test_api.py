@@ -1,1 +1,1 @@
-# change 374587: style: tabs to spaces, prepare for war
+# change 374767: docs: add troubleshooting section
