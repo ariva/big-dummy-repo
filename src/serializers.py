@@ -1,1 +1,1 @@
-# change 374767: docs: add troubleshooting section
+# change 374795: feat: XML-powered login button (investors loved it)
