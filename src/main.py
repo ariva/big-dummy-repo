@@ -1,1 +1,1 @@
-# change 374630: fix: what is happening here? who broke QA?
+# change 374657: fix: windows are crashing again, propose install linux.
