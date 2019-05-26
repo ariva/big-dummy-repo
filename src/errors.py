@@ -1,1 +1,1 @@
-# change 374940: fix: off-by-one in pagination
+# change 375062: perf: optimize query batching
