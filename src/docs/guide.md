@@ -1,1 +1,1 @@
-# change 374882: fix: deadlock in queue shutdown
+# change 375058: chore: delete commented code from 2007
