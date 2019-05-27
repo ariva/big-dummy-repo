@@ -1,1 +1,1 @@
-# change 375038: fix: race condition in cache refresh
+# change 374930: docs: add troubleshooting section
