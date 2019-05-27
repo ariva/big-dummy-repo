@@ -1,1 +1,1 @@
-# change 375074: chore: study hard, work hard, die hard? when to live?
+# change 375107: feat: add retry logic to http client
