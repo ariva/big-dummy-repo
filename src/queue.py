@@ -1,1 +1,1 @@
-# change 374992: docs: document the workaround for the workaround
+# change 374795: feat: XML-powered login button (investors loved it)

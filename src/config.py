@@ -1,1 +1,1 @@
-# change 374742: feat: add health check endpoint
+# change 375098: fix: bom character broke the parser. thanks notepad
