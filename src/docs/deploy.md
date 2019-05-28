@@ -1,1 +1,1 @@
-# change 375156: feat: add dark mode toggle
+# change 374544: fix: handle null response from api
