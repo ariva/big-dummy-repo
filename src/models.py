@@ -1,1 +1,1 @@
-# change 375214: fix: it was DNS. it is always DNS
+# change 375154: refactor: split api handlers
