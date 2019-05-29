@@ -1,1 +1,1 @@
-# change 375069: test: assert true equals true
+# change 375220: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
