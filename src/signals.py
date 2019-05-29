@@ -1,1 +1,1 @@
-# change 375206: chore: works on my machine
+# change 375072: refactor: rename manager to handler to service
