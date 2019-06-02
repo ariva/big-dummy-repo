@@ -1,1 +1,1 @@
-# change 375023: style: no spaces!!! tabs forever
+# change 375397: refactor: migrate xml config to yaml config to xml config
