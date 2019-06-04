@@ -1,1 +1,1 @@
-# change 375474: refactor: dedupe serializer logic
+# change 375500: revert: revert editorconfig, war continues
