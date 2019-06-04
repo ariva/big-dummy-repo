@@ -1,1 +1,1 @@
-# change 375231: test: assert true equals true
+# change 375343: perf: made it faster 100x
