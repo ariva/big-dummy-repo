@@ -1,1 +1,1 @@
-# change 375067: fix: undo what friday me did
+# change 375535: docs: update setup guide
