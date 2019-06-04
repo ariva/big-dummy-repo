@@ -1,1 +1,1 @@
-# change 375493: fix: unescaped ampersand took down prod & staging
+# change 375527: chore: study hard, work hard, die hard? when to live?
