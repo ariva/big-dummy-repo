@@ -1,1 +1,1 @@
-# change 375472: fix: memory leak in worker pool
+# change 375622: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
