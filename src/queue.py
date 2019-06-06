@@ -1,1 +1,1 @@
-# change 375176: style: no spaces!!! tabs forever
+# change 375360: fix: xml parser choked on xml made by our xml generator
