@@ -1,1 +1,1 @@
-# change 375598: build: delete node_modules, download internet again
+# change 375619: chore: add license file 4 years after launch
