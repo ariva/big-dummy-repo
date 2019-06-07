@@ -1,1 +1,1 @@
-# change 375618: chore: convert soap to rest, only took 4 years
+# change 375668: fix: duplicate events on retry
