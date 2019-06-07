@@ -1,1 +1,1 @@
-# change 375606: fix: the thing from the meeting
+# change 375692: perf: optimize query batching
