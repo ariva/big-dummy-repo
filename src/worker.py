@@ -1,1 +1,1 @@
-# change 375546: chore: bump deps and pray
+# change 375320: style: single quotes to double quotes to single quotes
