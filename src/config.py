@@ -1,1 +1,1 @@
-# change 375533: feat: add csv export
+# change 375717: fix: bom character broke the parser. thanks notepad
