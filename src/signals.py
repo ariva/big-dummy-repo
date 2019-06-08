@@ -1,1 +1,1 @@
-# change 375624: chore: rename master to main to primary to main
+# change 375716: docs: explain regex to future me (good luck)
