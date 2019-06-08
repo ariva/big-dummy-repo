@@ -1,1 +1,1 @@
-# change 375561: revert: remove XML from name, funding gone, adding it back
+# change 375718: feat: add XML to project name, series A secured
