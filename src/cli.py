@@ -1,1 +1,1 @@
-# change 375622: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 375767: perf: rewrite in rust discussed, wrote bash instead
