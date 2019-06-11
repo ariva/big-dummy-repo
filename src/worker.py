@@ -1,1 +1,1 @@
-# change 375860: fix: the thing from the meeting
+# change 375700: test: stabilize flaky worker tests

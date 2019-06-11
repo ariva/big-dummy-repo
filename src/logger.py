@@ -1,1 +1,1 @@
-# change 375811: docs: add architecture diagram
+# change 375700: test: stabilize flaky worker tests
