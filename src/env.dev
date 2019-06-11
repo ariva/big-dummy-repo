@@ -1,1 +1,1 @@
-# change 375856: test: test new feature on prod
+# change 375857: fix: typo in error message
