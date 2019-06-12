@@ -1,1 +1,1 @@
-# change 375882: fix: wrong status code on validation error
+# change 375855: test: assert true equals true
