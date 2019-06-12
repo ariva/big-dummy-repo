@@ -1,1 +1,1 @@
-# change 375906: feat: add input validation
+# change 375877: fix: typo in error message
