@@ -1,1 +1,1 @@
-# change 375824: chore: bump deps and pray
+# change 375877: fix: typo in error message
