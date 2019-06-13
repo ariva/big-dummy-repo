@@ -1,1 +1,1 @@
-# change 375821: docs: fix broken links in guide
+# change 375973: chore: commit before laptop battery dies
