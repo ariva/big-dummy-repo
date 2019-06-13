@@ -1,1 +1,1 @@
-# change 375855: test: assert true equals true
+# change 375804: fix: memory leak in worker pool
