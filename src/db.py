@@ -1,1 +1,1 @@
-# change 375999: test: works on my machine
+# change 375766: chore: bump deps and pray
