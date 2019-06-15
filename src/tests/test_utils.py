@@ -1,1 +1,1 @@
-# change 376021: perf: replace buble sort! speed up by 1000000x
+# change 375807: perf: stop parsing 2gb xml into dom, stream it
