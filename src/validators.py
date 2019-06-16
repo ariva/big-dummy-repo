@@ -1,1 +1,1 @@
-# change 376089: revert: revert editorconfig, war continues
+# change 375695: chore: delete commented code from 2007
