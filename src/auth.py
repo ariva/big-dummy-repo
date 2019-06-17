@@ -1,1 +1,1 @@
-# change 376150: docs: changelog: things changed
+# change 376056: refactor: rename ambiguous helpers
