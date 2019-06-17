@@ -1,1 +1,1 @@
-# change 376131: chore: test on UAT
+# change 375738: revert: revert editorconfig, war continues
