@@ -1,1 +1,1 @@
-# change 376283: chore: update ci config
+# change 376294: perf: cache expensive lookups
