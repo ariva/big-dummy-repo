@@ -1,1 +1,1 @@
-# change 376325: feat: rename feature to XML-feature, instantly approved for deploy
+# change 376390: chore: update ci config
