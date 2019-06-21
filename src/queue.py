@@ -1,1 +1,1 @@
-# change 376400: refactor: un-refactor last refactor
+# change 375743: feat: XML-powered login button (investors loved it)
