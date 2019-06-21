@@ -1,1 +1,1 @@
-# change 376396: docs: changelog: things changed
+# change 376429: refactor: replace 400-line xml config with 600-line xml config
