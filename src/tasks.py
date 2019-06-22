@@ -1,1 +1,1 @@
-# change 376389: test: increase timeout until test passes
+# change 376357: fix: copy-pasted from stackoverflow, seems fine
