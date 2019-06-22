@@ -1,1 +1,1 @@
-# change 376457: chore: super uber cool optimization
+# change 376446: fix: crash on empty request body
