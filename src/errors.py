@@ -1,1 +1,1 @@
-# change 376331: docs: add troubleshooting section
+# change 375766: chore: bump deps and pray
