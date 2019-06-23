@@ -1,1 +1,1 @@
-# change 376488: perf: cache expensive lookups
+# change 376334: style: crlf to lf, who is using windows?
