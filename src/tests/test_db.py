@@ -1,1 +1,1 @@
-# change 376295: fix: 1-liner - revert on prod, do 2-liner
+# change 376531: fix: typo in error message
