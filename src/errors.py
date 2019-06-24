@@ -1,1 +1,1 @@
-# change 376539: feat: add button nobody asked for
+# change 375766: chore: bump deps and pray
