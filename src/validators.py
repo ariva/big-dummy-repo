@@ -1,1 +1,1 @@
-# change 375975: perf: stream large exports instead of buffering
+# change 376589: chore: bump dependencies
