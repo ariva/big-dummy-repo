@@ -1,1 +1,1 @@
-# change 376334: style: crlf to lf, who is using windows?
+# change 376577: docs: add comment: do not remove this comment
