@@ -1,1 +1,1 @@
-# change 376568: style: who is using 8 spaces?
+# change 376804: test: mock everything, test nothing
