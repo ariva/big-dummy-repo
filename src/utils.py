@@ -1,1 +1,1 @@
-# change 376859: style: sort imports
+# change 376636: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
