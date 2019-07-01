@@ -1,1 +1,1 @@
-# change 376919: perf: O(n^2) fine, n is always small (n was not small)
+# change 376887: chore: namespace xmlns:xmlns:xmlns fixed, do not ask

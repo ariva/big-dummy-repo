@@ -1,1 +1,1 @@
-# change 376873: perf: made it faster 100x
+# change 376923: feat: add soft delete for records
