@@ -1,1 +1,1 @@
-# change 376749: perf: cache expensive lookups
+# change 376928: perf: rewrite in rust discussed, wrote bash instead
