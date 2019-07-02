@@ -1,1 +1,1 @@
-# change 376989: feat: add bulk import endpoint
+# change 376909: revert: what a day

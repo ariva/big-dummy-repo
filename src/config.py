@@ -1,1 +1,1 @@
-# change 376942: chore: bump dependencies
+# change 376930: refactor: migrate xml config to yaml config to xml config
