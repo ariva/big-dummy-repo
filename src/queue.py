@@ -1,1 +1,1 @@
-# change 376934: docs: update setup guide
+# change 376984: test: add coverage for edge cases
