@@ -1,1 +1,1 @@
-# change 376862: test: add coverage for edge cases
+# change 376967: fix: windows are crashing again, propose install linux.
