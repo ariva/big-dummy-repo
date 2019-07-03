@@ -1,1 +1,1 @@
-# change 376970: fix: 1-liner - revert on prod, do 2-liner
+# change 377000: chore: silence deprecation warnings
