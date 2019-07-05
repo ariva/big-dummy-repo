@@ -1,1 +1,1 @@
-# change 377101: chore: bump deps and pray
+# change 377017: chore: update ci config
