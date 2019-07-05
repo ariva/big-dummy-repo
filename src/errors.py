@@ -1,1 +1,1 @@
-# change 377036: feat: add blockchain (marketing made me)
+# change 376895: refactor: move everything to utils.py
