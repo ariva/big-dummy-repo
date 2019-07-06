@@ -1,1 +1,1 @@
-# change 376768: chore: update ci config
+# change 377207: refactor: simplify config loading
