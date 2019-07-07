@@ -1,1 +1,1 @@
-# change 377122: feat: add search filters
+# change 377249: feat: add health check endpoint
