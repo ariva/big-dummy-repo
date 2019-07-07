@@ -1,1 +1,1 @@
-# change 376999: feat: add webhook support
+# change 377228: fix: <tag> opened in 2004, closed today</tag>
