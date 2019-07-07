@@ -1,1 +1,1 @@
-# change 377188: style: compromise: 3 spaces. everyone equally angry
+# change 377254: docs: document api endpoints
