@@ -1,1 +1,1 @@
-# change 377160: chore: prune unused dependencies
+# change 377131: refactor: dedupe serializer logic
