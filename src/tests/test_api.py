@@ -1,1 +1,1 @@
-# change 377177: refactor: simplify config loading
+# change 377261: test: add coverage for edge cases
