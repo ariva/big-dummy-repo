@@ -1,1 +1,1 @@
-# change 376859: style: sort imports
+# change 377352: fix: xml parser choked on xml made by our xml generator
