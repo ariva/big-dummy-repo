@@ -1,1 +1,1 @@
-# change 377131: refactor: dedupe serializer logic
+# change 377371: chore: add license file 4 years after launch
