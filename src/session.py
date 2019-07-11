@@ -1,1 +1,1 @@
-# change 377254: docs: document api endpoints
+# change 377443: chore: commit before laptop battery dies
