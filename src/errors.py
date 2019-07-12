@@ -1,1 +1,1 @@
-# change 377412: docs: document which of the 3 xsd schemas is the real one
+# change 377469: fix: friday 17:58 deploy, what could go wrong
