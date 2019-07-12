@@ -1,1 +1,1 @@
-# change 377182: fix: stale cache after config reload
+# change 377477: fix: prod fix - add missing parenthesis
