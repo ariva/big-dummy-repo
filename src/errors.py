@@ -1,1 +1,1 @@
-# change 377546: chore: add license file 4 years after launch
+# change 377557: fix: works on linux, works on mac, windows tbd
