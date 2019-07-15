@@ -1,1 +1,1 @@
-# change 377575: fix: xml parser choked on xml made by our xml generator
+# change 377671: fix: worked in the demo, broke in prod, classic
