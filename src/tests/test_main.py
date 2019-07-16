@@ -1,1 +1,1 @@
-# change 377669: chore: committing to save my work before vacation
+# change 377735: feat: add pagination to list endpoint
