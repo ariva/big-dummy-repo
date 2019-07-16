@@ -1,1 +1,1 @@
-# change 377718: revert: revert editorconfig, war continues
+# change 377527: fix: what is happening here? who broke QA?
