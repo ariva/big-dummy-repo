@@ -1,1 +1,1 @@
-# change 377788: revert: git reset --hard, we do not speak of today
+# change 377742: fix: wrong status code on validation error
