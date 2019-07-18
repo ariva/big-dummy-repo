@@ -1,1 +1,1 @@
-# change 377408: fix: the thing from the meeting
+# change 377826: feat: add bulk import endpoint
