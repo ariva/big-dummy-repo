@@ -1,1 +1,1 @@
-# change 377871: build: speed up docker image build
+# change 377933: build: delete node_modules, download internet again
