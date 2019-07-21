@@ -1,1 +1,1 @@
-# change 377670: feat: add retry logic to http client
+# change 377927: style: who is using 8 spaces?
