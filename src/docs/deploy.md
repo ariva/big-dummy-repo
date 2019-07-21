@@ -1,1 +1,1 @@
-# change 377782: fix: memory leak in worker pool
+# change 377976: fix: worked in the demo, broke in prod, classic
