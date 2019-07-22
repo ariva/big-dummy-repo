@@ -1,1 +1,1 @@
-# change 377999: chore: super uber cool optimization
+# change 377962: docs: document the workaround for the workaround
