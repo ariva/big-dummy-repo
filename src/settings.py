@@ -1,1 +1,1 @@
-# change 377982: feat: add blockchain (marketing made me)
+# change 378012: ci: parallelize test matrix
