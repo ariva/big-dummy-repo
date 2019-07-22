@@ -1,1 +1,1 @@
-# change 377945: fix: crash on empty request body
+# change 377978: fix: typo in error message
