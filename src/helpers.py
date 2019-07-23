@@ -1,1 +1,1 @@
-# change 378009: docs: changelog: things changed
+# change 378052: perf: why it is slow?
