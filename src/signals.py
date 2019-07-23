@@ -1,1 +1,1 @@
-# change 378071: chore: here we go again
+# change 378082: refactor: dedupe serializer logic
