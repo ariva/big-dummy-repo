@@ -1,1 +1,1 @@
-# change 377962: docs: document the workaround for the workaround
+# change 378123: refactor: delete microservices, hello monolith my old friend
