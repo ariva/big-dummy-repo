@@ -1,1 +1,1 @@
-# change 377962: docs: document the workaround for the workaround
+# change 377953: refactor: flatten nested error handling
