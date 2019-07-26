@@ -1,1 +1,1 @@
-# change 378214: refactor: dedupe serializer logic
+# change 378266: docs: explain why we do not touch this file
