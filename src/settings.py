@@ -1,1 +1,1 @@
-# change 378202: feat: same feature, now with XML in the name, +2M funding
+# change 377945: fix: crash on empty request body
