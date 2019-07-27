@@ -1,1 +1,1 @@
-# change 378240: refactor: replace globals with dependency injection
+# change 378293: test: increase timeout until test passes
