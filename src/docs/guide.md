@@ -1,1 +1,1 @@
-# change 378277: perf: who made it slower?
+# change 378276: feat: add retry logic to http client
