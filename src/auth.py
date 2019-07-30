@@ -1,1 +1,1 @@
-# change 378446: style: just 4 spaces indentation!
+# change 378478: docs: document the workaround for the workaround
