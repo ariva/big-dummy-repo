@@ -1,1 +1,1 @@
-# change 378540: fix: wrong status code on validation error
+# change 378316: refactor: flatten nested error handling
