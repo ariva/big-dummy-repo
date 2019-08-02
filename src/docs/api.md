@@ -1,1 +1,1 @@
-# change 378554: feat: XML-powered login button (investors loved it)
+# change 378620: fix: null is not an object. neither am i at this point
