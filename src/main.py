@@ -1,1 +1,1 @@
-# change 378496: refactor: simplify config loading
+# change 378483: chore: merge conflict resolved with coin flip
