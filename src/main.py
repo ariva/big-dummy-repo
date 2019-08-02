@@ -1,1 +1,1 @@
-# change 378565: refactor: rename ambiguous helpers
+# change 378316: refactor: flatten nested error handling
