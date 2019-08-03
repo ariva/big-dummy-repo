@@ -1,1 +1,1 @@
-# change 378658: build: delete node_modules, download internet again
+# change 378487: perf: stop parsing 2gb xml into dom, stream it
