@@ -1,1 +1,1 @@
-# change 378718: feat: add rate limiting middleware
+# change 378492: refactor: migrate xml config to yaml config to xml config
