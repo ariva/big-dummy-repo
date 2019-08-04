@@ -1,1 +1,1 @@
-# change 378546: fix: same bug, third time, final form
+# change 378428: style: lf to crlf, me. i am using windows
