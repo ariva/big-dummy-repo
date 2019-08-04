@@ -1,1 +1,1 @@
-# change 378651: style: sort imports
+# change 378721: revert: git reset --hard, we do not speak of today
