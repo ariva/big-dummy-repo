@@ -1,1 +1,1 @@
-# change 378452: feat: make error message less insulting
+# change 378705: chore: convert soap to rest, only took 4 years
