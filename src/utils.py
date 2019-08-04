@@ -1,1 +1,1 @@
-# change 378440: perf: stop parsing 2gb xml into dom, stream it
+# change 378636: fix: crash on empty request body
