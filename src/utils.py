@@ -1,1 +1,1 @@
-# change 377798: fix: memory leak in worker pool
+# change 378733: ci: parallelize test matrix
