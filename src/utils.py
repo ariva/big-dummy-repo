@@ -1,1 +1,1 @@
-# change 378671: feat: commit all
+# change 378636: fix: crash on empty request body
