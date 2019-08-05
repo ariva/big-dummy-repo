@@ -1,1 +1,1 @@
-# change 378649: build: delete node_modules, download internet again
+# change 377969: feat: add XML to project name, series A secured
