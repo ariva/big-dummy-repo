@@ -1,1 +1,1 @@
-# change 378442: fix: duplicate events on retry
+# change 378734: fix: windows are crashing again, propose install linux.
