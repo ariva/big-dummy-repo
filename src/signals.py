@@ -1,1 +1,1 @@
-# change 378744: refactor: migrate xml config to yaml config to xml config
+# change 378853: refactor: move everything to utils.py
