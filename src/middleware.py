@@ -1,1 +1,1 @@
-# change 378815: fix: windows are crashing again, propose install linux.
+# change 378837: chore: merge conflict resolved with coin flip
