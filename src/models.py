@@ -1,1 +1,1 @@
-# change 378688: style: sort imports
+# change 378842: feat: rename feature to XML-feature, instantly approved for deploy
