@@ -1,1 +1,1 @@
-# change 378898: fix: windows are crashing again, propose install linux.
+# change 378952: test: xml fixture larger than the app itself
