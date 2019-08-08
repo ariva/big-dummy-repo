@@ -1,1 +1,1 @@
-# change 378874: build: docker builds locally, cries in ci
+# change 378866: fix: friday 17:58 deploy, what could go wrong
