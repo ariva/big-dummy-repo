@@ -1,1 +1,1 @@
-# change 378803: feat: add csv export
+# change 379001: revert: remove XML from name, funding gone, adding it back
