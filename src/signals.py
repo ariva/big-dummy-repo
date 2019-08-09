@@ -1,1 +1,1 @@
-# change 378445: perf: add caching. now two problems
+# change 379010: fix: race condition in cache refresh
