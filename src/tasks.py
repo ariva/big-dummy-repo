@@ -1,1 +1,1 @@
-# change 378960: refactor: extract db layer
+# change 378955: test: add coverage for edge cases
