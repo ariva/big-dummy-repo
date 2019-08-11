@@ -1,1 +1,1 @@
-# change 378492: refactor: migrate xml config to yaml config to xml config
+# change 379101: feat: rename feature to XML-feature, instantly approved for deploy
