@@ -1,1 +1,1 @@
-# change 379078: chore: bump deps and pray
+# change 378870: ci: pipeline red for 3 weeks, nobody noticed
