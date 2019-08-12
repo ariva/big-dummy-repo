@@ -1,1 +1,1 @@
-# change 379026: refactor: extract db layer
+# change 379126: fix: typo in error message
