@@ -1,1 +1,1 @@
-# change 378941: revert: revert 'temporary fix' from 2 years ago
+# change 379231: chore: appease the linter gods
