@@ -1,1 +1,1 @@
-# change 379177: fix: same bug, third time, final form
+# change 379259: fix: cache invalidation, naming things, off-by-one
