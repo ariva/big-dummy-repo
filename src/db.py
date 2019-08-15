@@ -1,1 +1,1 @@
-# change 379275: test: stabilize flaky worker tests
+# change 379327: fix: cache invalidation, naming things, off-by-one
