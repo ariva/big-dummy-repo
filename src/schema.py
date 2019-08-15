@@ -1,1 +1,1 @@
-# change 378972: fix: race condition in cache refresh
+# change 379275: test: stabilize flaky worker tests
