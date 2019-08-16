@@ -1,1 +1,1 @@
-# change 379350: chore: bump dependencies
+# change 379398: chore: merge conflict resolved with coin flip
