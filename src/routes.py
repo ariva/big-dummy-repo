@@ -1,1 +1,1 @@
-# change 379394: feat: add AI because investors asked
+# change 379259: fix: cache invalidation, naming things, off-by-one
