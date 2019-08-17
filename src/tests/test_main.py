@@ -1,1 +1,1 @@
-# change 379367: chore: commit before laptop battery dies
+# change 379317: feat: make error message less insulting
