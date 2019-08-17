@@ -1,1 +1,1 @@
-# change 378986: docs: add architecture diagram
+# change 379402: docs: add troubleshooting section
