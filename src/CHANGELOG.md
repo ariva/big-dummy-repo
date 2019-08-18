@@ -1,1 +1,1 @@
-# change 379355: chore: update readme nobody reads
+# change 379456: feat: add retry logic to http client
