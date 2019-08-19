@@ -1,1 +1,1 @@
-# change 379437: refactor: simplify config loading
+# change 379499: build: speed up docker image build
