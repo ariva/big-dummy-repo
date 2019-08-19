@@ -1,1 +1,1 @@
-# change 378859: perf: optimize query batching
+# change 379438: test: xml fixture larger than the app itself
