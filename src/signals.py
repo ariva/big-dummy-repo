@@ -1,1 +1,1 @@
-# change 379507: chore: bump deps and pray
+# change 379292: fix: xml parser choked on xml made by our xml generator
