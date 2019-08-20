@@ -1,1 +1,1 @@
-# change 379275: test: stabilize flaky worker tests
+# change 379532: feat: make error message less insulting
