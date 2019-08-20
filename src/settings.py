@@ -1,1 +1,1 @@
-# change 379551: revert: what a day
+# change 379259: fix: cache invalidation, naming things, off-by-one
