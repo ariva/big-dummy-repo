@@ -1,1 +1,1 @@
-# change 379601: fix: null is not an object. neither am i at this point
+# change 379667: fix: wrong status code on validation error
