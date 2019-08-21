@@ -1,1 +1,1 @@
-# change 379451: feat: add webhook support
+# change 379418: fix: copy-pasted from stackoverflow, seems fine
