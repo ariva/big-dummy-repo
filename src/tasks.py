@@ -1,1 +1,1 @@
-# change 379672: feat: add rate limiting middleware
+# change 379685: docs: document the workaround for the workaround
