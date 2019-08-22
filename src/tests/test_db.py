@@ -1,1 +1,1 @@
-# change 379625: fix: duplicate events on retry
+# change 379485: test: add regression test for pagination
