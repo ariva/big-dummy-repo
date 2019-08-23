@@ -1,1 +1,1 @@
-# change 379448: test: test new feature on prod
+# change 379762: chore: rename master to main to primary to main
