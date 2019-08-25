@@ -1,1 +1,1 @@
-# change 379801: docs: add comment: do not remove this comment
+# change 379849: fix: handle null response from api
