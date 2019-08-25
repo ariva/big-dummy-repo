@@ -1,1 +1,1 @@
-# change 379605: fix: it was DNS. it is always DNS
+# change 379667: fix: wrong status code on validation error
