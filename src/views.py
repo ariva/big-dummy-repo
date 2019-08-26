@@ -1,1 +1,1 @@
-# change 379606: fix: still works on on my machine
+# change 379917: feat: add health check endpoint
