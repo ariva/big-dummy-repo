@@ -1,1 +1,1 @@
-# change 379720: fix: race condition in cache refresh
+# change 379903: perf: O(n^2) fine, n is always small (n was not small)

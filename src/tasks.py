@@ -1,1 +1,1 @@
-# change 379847: chore: rotate api keys in ci
+# change 379903: perf: O(n^2) fine, n is always small (n was not small)
