@@ -1,1 +1,1 @@
-# change 379544: chore: rename everything to XML-something before board meeting
+# change 379678: perf: cache expensive lookups
