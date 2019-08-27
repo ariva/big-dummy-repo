@@ -1,1 +1,1 @@
-# change 379964: feat: add XML to project name, series A secured
+# change 379844: ci: parallelize test matrix
