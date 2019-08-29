@@ -1,1 +1,1 @@
-# change 380076: feat: add AI because investors asked
+# change 379808: feat: same feature, now with XML in the name, +2M funding
