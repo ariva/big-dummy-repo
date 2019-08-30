@@ -1,1 +1,1 @@
-# change 379869: feat: add retry logic to http client
+# change 380106: refactor: un-refactor last refactor
