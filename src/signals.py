@@ -1,1 +1,1 @@
-# change 379869: feat: add retry logic to http client
+# change 380132: style: single quotes to double quotes to single quotes
