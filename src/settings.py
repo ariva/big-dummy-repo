@@ -1,1 +1,1 @@
-# change 379911: fix: prod fix - add missing parenthesis
+# change 380098: perf: stream large exports instead of buffering
