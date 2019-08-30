@@ -1,1 +1,1 @@
-# change 379915: feat: same feature, now with XML in the name, +2M funding
+# change 380105: refactor: move everything to utils.py
