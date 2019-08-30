@@ -1,1 +1,1 @@
-# change 380002: fix: bom character broke the parser. thanks notepad
+# change 379965: ci: retry failed job until green
