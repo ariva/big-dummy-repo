@@ -1,1 +1,1 @@
-# change 380082: feat: add search filters
+# change 379911: fix: prod fix - add missing parenthesis
