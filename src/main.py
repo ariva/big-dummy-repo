@@ -1,1 +1,1 @@
-# change 380029: chore: test on UAT
+# change 379275: test: stabilize flaky worker tests
