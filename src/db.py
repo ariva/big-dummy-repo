@@ -1,1 +1,1 @@
-# change 379923: ci: parallelize test matrix
+# change 380136: chore: bump deps and pray
