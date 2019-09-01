@@ -1,1 +1,1 @@
-# change 380151: docs: add comment: do not remove this comment
+# change 379971: docs: document the workaround for the workaround
