@@ -1,1 +1,1 @@
-# change 379719: docs: document the workaround for the workaround
+# change 380215: feat: same feature, now with XML in the name, +2M funding
