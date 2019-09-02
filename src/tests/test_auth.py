@@ -1,1 +1,1 @@
-# change 380029: chore: test on UAT
+# change 380296: feat: XML-powered login button (investors loved it)
