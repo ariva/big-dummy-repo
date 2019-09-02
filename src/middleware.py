@@ -1,1 +1,1 @@
-# change 380052: fix: windows are crashing again, propose install linux.
+# change 380250: test: stabilize flaky worker tests
