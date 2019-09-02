@@ -1,1 +1,1 @@
-# change 380201: perf: made it faster 100x
+# change 380219: docs: explain regex to future me (good luck)
