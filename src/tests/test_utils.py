@@ -1,1 +1,1 @@
-# change 380078: fix: typo in error message
+# change 379422: revert: revert editorconfig, war continues
