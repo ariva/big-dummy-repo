@@ -1,1 +1,1 @@
-# change 380373: perf: optimize query batching
+# change 380464: test: add integration tests for auth
