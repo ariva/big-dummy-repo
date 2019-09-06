@@ -1,1 +1,1 @@
-# change 380452: revert: revert 'temporary fix' from 2 years ago
+# change 380425: chore: delete commented code from 2007
