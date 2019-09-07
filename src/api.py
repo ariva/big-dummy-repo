@@ -1,1 +1,1 @@
-# change 380082: feat: add search filters
+# change 380520: build: speed up docker image build
