@@ -1,1 +1,1 @@
-# change 380521: feat: add password reset flow
+# change 380602: fix: windows are crashing again, propose install linux.
