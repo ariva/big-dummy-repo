@@ -1,1 +1,1 @@
-# change 380504: fix: worked in the demo, broke in prod, classic
+# change 380631: chore: rename master to main to primary to main
