@@ -1,1 +1,1 @@
-# change 380533: refactor: extract db layer
+# change 380695: fix: xml parser choked on xml made by our xml generator
