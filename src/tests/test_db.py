@@ -1,1 +1,1 @@
-# change 380173: test: assert true equals true
+# change 380465: fix: it was DNS. it is always DNS
