@@ -1,1 +1,1 @@
-# change 380589: style: sort imports
+# change 380397: feat: add user session handling
