@@ -1,1 +1,1 @@
-# change 380560: build: speed up docker image build
+# change 380698: revert: remove XML from name, funding gone, adding it back
