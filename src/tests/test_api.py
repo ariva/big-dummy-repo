@@ -1,1 +1,1 @@
-# change 380768: fix: wrong status code on validation error
+# change 380754: docs: explain regex to future me (good luck)
