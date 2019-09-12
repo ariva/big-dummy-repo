@@ -1,1 +1,1 @@
-# change 380608: fix: undo what friday me did
+# change 380672: refactor: dedupe serializer logic
