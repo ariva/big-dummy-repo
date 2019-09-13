@@ -1,1 +1,1 @@
-# change 380447: build: delete node_modules, download internet again
+# change 380815: fix: typo in error message
