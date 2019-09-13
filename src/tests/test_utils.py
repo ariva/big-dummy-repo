@@ -1,1 +1,1 @@
-# change 380717: feat: same feature, now with XML in the name, +2M funding
+# change 380775: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
