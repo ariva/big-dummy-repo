@@ -1,1 +1,1 @@
-# change 380819: fix: off-by-one in pagination
+# change 380860: fix: bom character broke the parser. thanks notepad
