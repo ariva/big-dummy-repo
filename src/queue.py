@@ -1,1 +1,1 @@
-# change 380926: fix: unicode handling in csv export
+# change 380940: test: add integration tests for auth
