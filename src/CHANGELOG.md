@@ -1,1 +1,1 @@
-# change 380865: chore: add license file 4 years after launch
+# change 380967: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
