@@ -1,1 +1,1 @@
-# change 380870: feat: add XML to project name, series A secured
+# change 380892: refactor: delete microservices, hello monolith my old friend
