@@ -1,1 +1,1 @@
-# change 380814: fix: what is happening? why it doesn't work anymore?
+# change 380976: chore: prune unused dependencies
