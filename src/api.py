@@ -1,1 +1,1 @@
-# change 380797: chore: study hard, work hard, die hard? when to live?
+# change 380950: test: mock everything, test nothing
