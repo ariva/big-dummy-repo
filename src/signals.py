@@ -1,1 +1,1 @@
-# change 380719: test: add regression test for pagination
+# change 380951: chore: rename master to main to primary to main
