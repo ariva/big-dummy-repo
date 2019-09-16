@@ -1,1 +1,1 @@
-# change 380854: revert: revert revert revert revert
+# change 380977: feat: XML-powered login button (investors loved it)
