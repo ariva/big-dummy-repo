@@ -1,1 +1,1 @@
-# change 380936: chore: silence deprecation warnings
+# change 380708: chore: merge conflict resolved with coin flip
