@@ -1,1 +1,1 @@
-# change 380807: fix: 1-liner - direct prod fix
+# change 380759: refactor: migrate xml config to yaml config to xml config
