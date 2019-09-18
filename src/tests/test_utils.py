@@ -1,1 +1,1 @@
-# change 380973: docs: add troubleshooting section
+# change 380695: fix: xml parser choked on xml made by our xml generator
