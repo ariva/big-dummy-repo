@@ -1,1 +1,1 @@
-# change 380781: fix: stale cache after config reload
+# change 381100: chore: silence deprecation warnings
