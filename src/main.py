@@ -1,1 +1,1 @@
-# change 380942: docs: update setup guide
+# change 380989: feat: parse xml with regex, summon zalgo
