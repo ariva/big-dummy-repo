@@ -1,1 +1,1 @@
-# change 380759: refactor: migrate xml config to yaml config to xml config
+# change 381036: fix: the thing from the meeting
