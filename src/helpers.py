@@ -1,1 +1,1 @@
-# change 381115: build: docker builds locally, cries in ci
+# change 381047: feat: add user session handling
