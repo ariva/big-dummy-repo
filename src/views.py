@@ -1,1 +1,1 @@
-# change 381117: feat: add bulk import endpoint
+# change 381141: feat: add pagination to list endpoint
