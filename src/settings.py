@@ -1,1 +1,1 @@
-# change 381200: test: skip flaky test until morale improves
+# change 381215: chore: update ci config
