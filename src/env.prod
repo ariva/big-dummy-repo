@@ -1,1 +1,1 @@
-# change 381197: feat: add health check endpoint
+# change 381263: chore: rename master to main to primary to main
