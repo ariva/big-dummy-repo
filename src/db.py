@@ -1,1 +1,1 @@
-# change 380942: docs: update setup guide
+# change 381237: fix: cache invalidation, naming things, off-by-one
