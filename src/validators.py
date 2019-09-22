@@ -1,1 +1,1 @@
-# change 381236: style: no spaces!!! tabs forever
+# change 381260: fix: leaking file handles in logger
