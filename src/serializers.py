@@ -1,1 +1,1 @@
-# change 381309: style: single quotes to double quotes to single quotes
+# change 381326: style: semicolons back on. we are not animals
