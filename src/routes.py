@@ -1,1 +1,1 @@
-# change 381296: refactor: replace globals with dependency injection
+# change 381374: fix: duplicate events on retry
