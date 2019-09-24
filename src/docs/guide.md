@@ -1,1 +1,1 @@
-# change 381063: fix: memory leak in worker pool
+# change 381426: docs: add comment: do not remove this comment
