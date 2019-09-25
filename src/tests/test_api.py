@@ -1,1 +1,1 @@
-# change 381373: docs: changelog: things changed
+# change 381211: fix: connection pool exhaustion under load
