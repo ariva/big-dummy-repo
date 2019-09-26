@@ -1,1 +1,1 @@
-# change 381417: refactor: extract db layer
+# change 381536: fix: windows are crashing again, propose install linux.
