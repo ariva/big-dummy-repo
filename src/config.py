@@ -1,1 +1,1 @@
-# change 381479: fix: prod fix - add missing parenthesis
+# change 381506: fix: 1-liner - direct prod fix
