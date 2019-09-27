@@ -1,1 +1,1 @@
-# change 381497: refactor: split utils.py into 14 files, regret
+# change 381588: refactor: extract db layer
