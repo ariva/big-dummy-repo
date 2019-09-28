@@ -1,1 +1,1 @@
-# change 381466: feat: add feature flag for feature nobody enabled
+# change 381634: feat: make error message less insulting
