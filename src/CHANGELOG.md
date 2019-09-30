@@ -1,1 +1,1 @@
-# change 381501: feat: add input validation
+# change 381737: refactor: replace 400-line xml config with 600-line xml config
