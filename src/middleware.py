@@ -1,1 +1,1 @@
-# change 381659: test: xml fixture larger than the app itself
+# change 381401: fix: deadlock in queue shutdown
