@@ -1,1 +1,1 @@
-# change 381684: chore: test on UAT
+# change 381176: refactor: rename manager to handler to service
