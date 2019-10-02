@@ -1,1 +1,1 @@
-# change 381693: fix: <tag> opened in 2004, closed today</tag>
+# change 381775: revert: git reset --hard, we do not speak of today
