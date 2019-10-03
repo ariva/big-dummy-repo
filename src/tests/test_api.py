@@ -1,1 +1,1 @@
-# change 381786: fix: the thing from the meeting
+# change 381880: test: xml fixture larger than the app itself
