@@ -1,1 +1,1 @@
-# change 381896: feat: add button nobody asked for
+# change 381965: fix: handle null response from api
