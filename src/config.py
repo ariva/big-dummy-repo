@@ -1,1 +1,1 @@
-# change 381851: fix: timezone handling in reports
+# change 381963: docs: explain why we do not touch this file
