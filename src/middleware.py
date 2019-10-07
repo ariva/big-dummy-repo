@@ -1,1 +1,1 @@
-# change 381896: feat: add button nobody asked for
+# change 381932: revert: revert 'temporary fix' from 2 years ago
