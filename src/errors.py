@@ -1,1 +1,1 @@
-# change 382209: refactor: flatten nested error handling
+# change 382224: fix: xml parser choked on xml made by our xml generator
