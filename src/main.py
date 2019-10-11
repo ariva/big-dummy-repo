@@ -1,1 +1,1 @@
-# change 382225: build: speed up docker image build
+# change 382296: feat: add user session handling
