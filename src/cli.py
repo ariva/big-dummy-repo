@@ -1,1 +1,1 @@
-# change 382170: fix: cache invalidation, naming things, off-by-one
+# change 382335: chore: delete commented code from 2007
