@@ -1,1 +1,1 @@
-# change 382414: feat: add rate limiting middleware
+# change 382275: docs: changelog: things changed
