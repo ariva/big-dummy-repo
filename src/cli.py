@@ -1,1 +1,1 @@
-# change 382046: fix: prod fix - add missing parenthesis
+# change 382427: feat: add bulk import endpoint
