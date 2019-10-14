@@ -1,1 +1,1 @@
-# change 382471: refactor: split api handlers
+# change 382368: fix: bom character broke the parser. thanks notepad
