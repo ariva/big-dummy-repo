@@ -1,1 +1,1 @@
-# change 382309: build: delete node_modules, download internet again
+# change 382491: revert: git reset --hard, we do not speak of today
