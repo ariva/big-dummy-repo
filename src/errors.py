@@ -1,1 +1,1 @@
-# change 382117: docs: update setup guide
+# change 382434: perf: stop parsing 2gb xml into dom, stream it
