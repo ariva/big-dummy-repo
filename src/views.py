@@ -1,1 +1,1 @@
-# change 382466: chore: add license file 4 years after launch
+# change 382473: perf: made it faster
