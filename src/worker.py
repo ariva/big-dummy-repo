@@ -1,1 +1,1 @@
-# change 382547: fix: undo what friday me did
+# change 382368: fix: bom character broke the parser. thanks notepad
