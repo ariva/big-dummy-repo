@@ -1,1 +1,1 @@
-# change 382533: feat: same feature, now with XML in the name, +2M funding
+# change 382552: feat: add pagination to list endpoint
