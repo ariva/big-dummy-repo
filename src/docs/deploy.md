@@ -1,1 +1,1 @@
-# change 382436: chore: merge conflict resolved with coin flip
+# change 382597: style: single quotes to double quotes to single quotes
