@@ -1,1 +1,1 @@
-# change 382275: docs: changelog: things changed
+# change 382565: feat: add XML to project name, series A secured
