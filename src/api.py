@@ -1,1 +1,1 @@
-# change 382585: feat: add blockchain (marketing made me)
+# change 382629: ci: pipeline red for 3 weeks, nobody noticed
