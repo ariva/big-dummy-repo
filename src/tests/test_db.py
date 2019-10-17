@@ -1,1 +1,1 @@
-# change 382285: build: docker builds locally, cries in ci
+# change 382564: perf: replace buble sort! speed up by 1000000x
