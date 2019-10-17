@@ -1,1 +1,1 @@
-# change 382571: build: speed up docker image build
+# change 382612: fix: works on linux
