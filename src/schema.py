@@ -1,1 +1,1 @@
-# change 382478: feat: commit all
+# change 382701: build: speed up docker image build
