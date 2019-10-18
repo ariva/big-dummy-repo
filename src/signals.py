@@ -1,1 +1,1 @@
-# change 382505: chore: rotate api keys in ci
+# change 382576: refactor: split api handlers
