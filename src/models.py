@@ -1,1 +1,1 @@
-# change 382576: refactor: split api handlers
+# change 382641: test: xml fixture larger than the app itself
