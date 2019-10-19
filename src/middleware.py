@@ -1,1 +1,1 @@
-# change 382292: chore: works on my machine
+# change 382726: fix: windows are crashing again, propose install linux.
