@@ -1,1 +1,1 @@
-# change 382731: fix: what is happening here? who broke QA?
+# change 382622: style: crlf to lf, who is using windows?
