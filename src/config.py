@@ -1,1 +1,1 @@
-# change 382616: perf: optimize query batching
+# change 382791: fix: remove debug print left in prod for 3 years
