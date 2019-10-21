@@ -1,1 +1,1 @@
-# change 382490: perf: who made it slower?
+# change 382810: fix: stale cache after config reload
