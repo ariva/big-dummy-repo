@@ -1,1 +1,1 @@
-# change 382415: fix: fix fix of the fix
+# change 382756: docs: document api endpoints
