@@ -1,1 +1,1 @@
-# change 382885: docs: document which of the 3 xsd schemas is the real one
+# change 383065: fix: leaking file handles in logger
