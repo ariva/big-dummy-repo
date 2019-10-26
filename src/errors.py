@@ -1,1 +1,1 @@
-# change 382618: fix: friday 17:58 deploy, what could go wrong
+# change 383130: fix: typo in error message
