@@ -1,1 +1,1 @@
-# change 383002: refactor: replace 400-line xml config with 600-line xml config
+# change 382981: chore: bump deps and pray
