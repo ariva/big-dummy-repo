@@ -1,1 +1,1 @@
-# change 383201: feat: add AI because investors asked
+# change 383208: perf: add caching. now two problems
