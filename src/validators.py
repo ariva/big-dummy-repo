@@ -1,1 +1,1 @@
-# change 383170: feat: add bulk import endpoint
+# change 383028: perf: stream large exports instead of buffering
