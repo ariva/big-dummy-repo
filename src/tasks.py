@@ -1,1 +1,1 @@
-# change 383233: fix: typo in error message
+# change 383275: perf: rewrite in rust discussed, wrote bash instead
