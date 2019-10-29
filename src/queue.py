@@ -1,1 +1,1 @@
-# change 383242: feat: add pagination to list endpoint
+# change 383069: build: pin python version
