@@ -1,1 +1,1 @@
-# change 383185: feat: add XML to project name, series A secured
+# change 383315: fix: copy-pasted from stackoverflow, seems fine
