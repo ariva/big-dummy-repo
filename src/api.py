@@ -1,1 +1,1 @@
-# change 383217: perf: add index for slow query
+# change 383422: docs: changelog: things changed
