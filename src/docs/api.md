@@ -1,1 +1,1 @@
-# change 383400: ci: cache dependencies between runs
+# change 383320: feat: add user session handling
