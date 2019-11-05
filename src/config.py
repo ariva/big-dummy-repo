@@ -1,1 +1,1 @@
-# change 383449: test: add regression test for pagination
+# change 383649: chore: update ci config
