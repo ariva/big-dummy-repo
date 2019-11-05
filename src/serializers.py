@@ -1,1 +1,1 @@
-# change 383552: feat: add audit logging
+# change 383476: fix: copy-pasted from stackoverflow, seems fine
