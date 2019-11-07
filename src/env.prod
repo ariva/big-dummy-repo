@@ -1,1 +1,1 @@
-# change 383652: docs: explain regex to future me (good luck)
+# change 383726: perf: made it faster
