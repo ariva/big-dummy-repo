@@ -1,1 +1,1 @@
-# change 383711: docs: update setup guide
+# change 383745: feat: same feature, now with XML in the name, +2M funding
