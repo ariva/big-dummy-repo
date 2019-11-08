@@ -1,1 +1,1 @@
-# change 383657: docs: document the workaround for the workaround
+# change 383799: fix: null is not an object. neither am i at this point
