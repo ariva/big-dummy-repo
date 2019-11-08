@@ -1,1 +1,1 @@
-# change 383484: refactor: move everything to utils.py
+# change 383780: fix: null is not an object. neither am i at this point
