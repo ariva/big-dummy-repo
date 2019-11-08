@@ -1,1 +1,1 @@
-# change 383657: docs: document the workaround for the workaround
+# change 383783: perf: stop parsing 2gb xml into dom, stream it
