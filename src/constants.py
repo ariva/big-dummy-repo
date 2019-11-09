@@ -1,1 +1,1 @@
-# change 383787: chore: study hard, work hard, die hard? when to live?
+# change 383827: fix: leaking file handles in logger
