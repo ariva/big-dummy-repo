@@ -1,1 +1,1 @@
-# change 383645: fix: leaking file handles in logger
+# change 383805: feat: add blockchain (marketing made me)

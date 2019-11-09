@@ -1,1 +1,1 @@
-# change 383586: style: tabs to spaces, prepare for war
+# change 383858: test: add integration tests for auth
