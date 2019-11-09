@@ -1,1 +1,1 @@
-# change 383556: test: add integration tests for auth
+# change 383778: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
