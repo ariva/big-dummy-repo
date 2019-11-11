@@ -1,1 +1,1 @@
-# change 383755: test: stabilize flaky worker tests
+# change 383821: feat: add XML to project name, series A secured
