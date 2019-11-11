@@ -1,1 +1,1 @@
-# change 383858: test: add integration tests for auth
+# change 383962: fix: same bug, third time, final form
