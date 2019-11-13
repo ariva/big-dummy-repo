@@ -1,1 +1,1 @@
-# change 383584: chore: update ci config
+# change 384072: fix: xml parser choked on xml made by our xml generator
