@@ -1,1 +1,1 @@
-# change 383831: fix: timezone handling in reports
+# change 384069: revert: git reset --hard, we do not speak of today
