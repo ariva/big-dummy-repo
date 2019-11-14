@@ -1,1 +1,1 @@
-# change 383638: fix: the thing from the meeting
+# change 384112: fix: crash on empty request body
