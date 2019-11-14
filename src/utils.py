@@ -1,1 +1,1 @@
-# change 384054: perf: rewrite in rust discussed, wrote bash instead
+# change 384136: chore: silence deprecation warnings
