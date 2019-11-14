@@ -1,1 +1,1 @@
-# change 384127: chore: prune unused dependencies
+# change 383982: fix: deadlock in queue shutdown
