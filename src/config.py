@@ -1,1 +1,1 @@
-# change 383971: feat: add soft delete for records
+# change 384242: fix: xml parser choked on xml made by our xml generator
