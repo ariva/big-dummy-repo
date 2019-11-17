@@ -1,1 +1,1 @@
-# change 384275: refactor: replace globals with dependency injection
+# change 384308: test: mock everything, test nothing
