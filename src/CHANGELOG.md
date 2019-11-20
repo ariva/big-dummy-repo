@@ -1,1 +1,1 @@
-# change 384236: style: crlf to lf, who is using windows?
+# change 384306: feat: XML-powered login button (investors loved it)
