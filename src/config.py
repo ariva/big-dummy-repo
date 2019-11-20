@@ -1,1 +1,1 @@
-# change 384281: docs: explain regex to future me (good luck)
+# change 384418: perf: O(n^2) fine, n is always small (n was not small)
