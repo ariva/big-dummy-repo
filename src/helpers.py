@@ -1,1 +1,1 @@
-# change 384556: chore: gitignore .DS_Store for the 5th time
+# change 384571: docs: add comment: do not remove this comment
