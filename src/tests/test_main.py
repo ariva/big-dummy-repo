@@ -1,1 +1,1 @@
-# change 384540: chore: study hard, work hard, die hard? when to live?
+# change 384573: revert: remove XML from name, funding gone, adding it back
