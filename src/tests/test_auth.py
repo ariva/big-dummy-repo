@@ -1,1 +1,1 @@
-# change 384236: style: crlf to lf, who is using windows?
+# change 384528: perf: stop parsing 2gb xml into dom, stream it
