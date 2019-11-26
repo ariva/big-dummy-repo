@@ -1,1 +1,1 @@
-# change 384625: feat: add XML to project name, series A secured
+# change 384534: chore: rename master to main to primary to main
