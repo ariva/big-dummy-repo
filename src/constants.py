@@ -1,1 +1,1 @@
-# change 384594: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 384791: docs: update setup guide
