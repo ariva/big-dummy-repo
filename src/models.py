@@ -1,1 +1,1 @@
-# change 384635: revert: revert broken cache refactor
+# change 384969: feat: add soft delete for records
