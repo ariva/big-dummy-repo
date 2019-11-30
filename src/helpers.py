@@ -1,1 +1,1 @@
-# change 384877: fix: chatgpt said this would work
+# change 384972: chore: prune unused dependencies
