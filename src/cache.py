@@ -1,1 +1,1 @@
-# change 384915: fix: crash on empty request body
+# change 384931: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
