@@ -1,1 +1,1 @@
-# change 384819: feat: add csv export
+# change 384974: feat: make error message less insulting
