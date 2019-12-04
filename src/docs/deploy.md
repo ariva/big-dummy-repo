@@ -1,1 +1,1 @@
-# change 385166: chore: works on my machine
+# change 385061: fix: deadlock in queue shutdown
