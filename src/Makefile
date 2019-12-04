@@ -1,1 +1,1 @@
-# change 385111: perf: cache expensive lookups
+# change 384755: feat: add loading spinner to hide slowness
