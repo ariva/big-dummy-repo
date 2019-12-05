@@ -1,1 +1,1 @@
-# change 385175: perf: who made it slower?
+# change 385232: perf: cache expensive lookups
