@@ -1,1 +1,1 @@
-# change 385112: fix: unescaped ampersand took down prod & staging
+# change 385316: refactor: simplify config loading
