@@ -1,1 +1,1 @@
-# change 385308: chore: study hard, work hard, die hard? when to live?
+# change 385359: docs: document api endpoints
