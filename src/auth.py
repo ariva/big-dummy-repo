@@ -1,1 +1,1 @@
-# change 385315: feat: add AI because investors asked
+# change 385501: style: apply formatter
