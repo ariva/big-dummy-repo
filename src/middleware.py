@@ -1,1 +1,1 @@
-# change 385405: fix: same bug, third time, final form
+# change 385576: docs: explain why we do not touch this file
