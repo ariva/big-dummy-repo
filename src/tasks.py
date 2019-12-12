@@ -1,1 +1,1 @@
-# change 385490: feat: add pagination to list endpoint
+# change 385435: fix: prod fix - what can go wrong?
