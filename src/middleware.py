@@ -1,1 +1,1 @@
-# change 385185: fix: unescaped ampersand took down prod & staging
+# change 385693: fix: 1-liner - direct prod fix
