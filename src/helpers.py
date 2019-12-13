@@ -1,1 +1,1 @@
-# change 385580: fix: worked in the demo, broke in prod, classic
+# change 384610: feat: add input validation
