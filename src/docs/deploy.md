@@ -1,1 +1,1 @@
-# change 385557: chore: silence deprecation warnings
+# change 385596: fix: duplicate events on retry
