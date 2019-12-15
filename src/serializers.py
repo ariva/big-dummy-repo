@@ -1,1 +1,1 @@
-# change 385600: perf: remove sleep(5) someone added to debug
+# change 385719: perf: O(n^2) fine, n is always small (n was not small)
