@@ -1,1 +1,1 @@
-# change 385623: docs: changelog: things changed
+# change 385696: fix: <tag> opened in 2004, closed today</tag>
