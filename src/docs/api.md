@@ -1,1 +1,1 @@
-# change 385724: fix: worked in the demo, broke in prod, classic
+# change 385761: test: add regression test for pagination
