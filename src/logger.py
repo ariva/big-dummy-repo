@@ -1,1 +1,1 @@
-# change 385747: feat: commit all
+# change 385777: docs: document the workaround for the workaround
