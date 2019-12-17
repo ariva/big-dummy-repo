@@ -1,1 +1,1 @@
-# change 385757: perf: add index for slow query
+# change 385692: chore: rename everything to XML-something before board meeting
