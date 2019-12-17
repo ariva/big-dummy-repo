@@ -1,1 +1,1 @@
-# change 385859: revert: revert editorconfig, war continues
+# change 385829: fix: duplicate events on retry
