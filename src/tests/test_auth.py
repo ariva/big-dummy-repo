@@ -1,1 +1,1 @@
-# change 385824: fix: unescaped ampersand took down prod & staging
+# change 385924: fix: ups! undo, undo, undo, remove prod api secrets!
