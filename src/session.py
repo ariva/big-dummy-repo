@@ -1,1 +1,1 @@
-# change 386045: fix: cache invalidation, naming things, off-by-one
+# change 385663: perf: cache expensive lookups
