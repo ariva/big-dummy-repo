@@ -1,1 +1,1 @@
-# change 386050: test: add regression test for pagination
+# change 386102: docs: document the workaround for the workaround
