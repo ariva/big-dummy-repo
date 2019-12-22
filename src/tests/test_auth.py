@@ -1,1 +1,1 @@
-# change 386015: perf: O(n^2) fine, n is always small (n was not small)
+# change 385607: feat: add user session handling
