@@ -1,1 +1,1 @@
-# change 386028: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 385925: fix: handle null response from api
