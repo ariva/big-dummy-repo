@@ -1,1 +1,1 @@
-# change 386116: feat: parse xml with regex, summon zalgo
+# change 386222: style: crlf to lf, who is using windows?
