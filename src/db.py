@@ -1,1 +1,1 @@
-# change 386194: feat: add AI because investors asked
+# change 386106: fix: off-by-one in pagination
