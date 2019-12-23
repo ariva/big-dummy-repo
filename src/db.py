@@ -1,1 +1,1 @@
-# change 385925: fix: handle null response from api
+# change 386194: feat: add AI because investors asked
