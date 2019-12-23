@@ -1,1 +1,1 @@
-# change 385823: chore: merge conflict resolved with coin flip
+# change 386205: perf: rewrite in rust discussed, wrote bash instead
