@@ -1,1 +1,1 @@
-# change 385922: fix: what is happening here? who broke QA?
+# change 386270: revert: git reset --hard, we do not speak of today
