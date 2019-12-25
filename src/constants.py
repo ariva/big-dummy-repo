@@ -1,1 +1,1 @@
-# change 385943: chore: rename master to main to primary to main
+# change 386310: feat: rename feature to XML-feature, instantly approved for deploy
