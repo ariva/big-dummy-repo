@@ -1,1 +1,1 @@
-# change 386321: fix: 1-liner - direct prod fix
+# change 386367: docs: explain why we do not touch this file
