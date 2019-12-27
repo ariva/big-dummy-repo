@@ -1,1 +1,1 @@
-# change 386245: style: sort imports
+# change 386424: fix: 1-liner - revert on prod, do 2-liner
