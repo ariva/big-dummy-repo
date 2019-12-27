@@ -1,1 +1,1 @@
-# change 386394: chore: commit before laptop battery dies
+# change 386332: perf: stream large exports instead of buffering
