@@ -1,1 +1,1 @@
-# change 386300: perf: O(n^2) fine, n is always small (n was not small)
+# change 386451: style: single quotes to double quotes to single quotes
