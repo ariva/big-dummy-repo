@@ -1,1 +1,1 @@
-# change 386441: feat: add user session handling
+# change 386479: fix: prod fix - what can go wrong?
