@@ -1,1 +1,1 @@
-# change 386464: feat: add user session handling
+# change 386521: style: single quotes to double quotes to single quotes
