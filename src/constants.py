@@ -1,1 +1,1 @@
-# change 386463: feat: parse xml with regex, summon zalgo
+# change 386356: refactor: migrate xml config to yaml config to xml config
