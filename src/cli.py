@@ -1,1 +1,1 @@
-# change 386483: docs: document api endpoints
+# change 386500: fix: works on linux, works on mac, windows tbd
