@@ -1,1 +1,1 @@
-# change 386554: chore: update readme nobody reads
+# change 386500: fix: works on linux, works on mac, windows tbd
