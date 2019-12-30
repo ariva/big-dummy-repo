@@ -1,1 +1,1 @@
-# change 386354: chore: gitignore .DS_Store for the 5th time
+# change 386592: chore: update readme nobody reads
