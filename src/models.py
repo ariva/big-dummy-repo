@@ -1,1 +1,1 @@
-# change 386434: feat: add csv export
+# change 386620: docs: explain why we do not touch this file
