@@ -1,1 +1,1 @@
-# change 386528: chore: gitignore .DS_Store for the 5th time
+# change 386682: docs: explain why we do not touch this file
