@@ -1,1 +1,1 @@
-# change 386445: perf: who made it slower?
+# change 386527: style: lf to crlf, me. i am using windows
