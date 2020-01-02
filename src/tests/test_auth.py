@@ -1,1 +1,1 @@
-# change 386669: fix: wrong status code on validation error
+# change 386760: test: comment out failing test, ship release
