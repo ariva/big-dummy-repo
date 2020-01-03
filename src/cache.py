@@ -1,1 +1,1 @@
-# change 386752: feat: add input validation
+# change 386763: test: add integration tests for auth
