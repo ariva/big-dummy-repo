@@ -1,1 +1,1 @@
-# change 386767: style: crlf to lf, who is using windows?
+# change 386574: fix: unescaped ampersand took down prod & staging
