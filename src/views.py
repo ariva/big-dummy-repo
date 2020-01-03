@@ -1,1 +1,1 @@
-# change 386585: fix: works on linux
+# change 386746: docs: document the workaround for the workaround
