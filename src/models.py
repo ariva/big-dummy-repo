@@ -1,1 +1,1 @@
-# change 386568: refactor: extract db layer
+# change 386695: fix: what is happening? why it doesn't work anymore?
