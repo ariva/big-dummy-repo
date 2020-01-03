@@ -1,1 +1,1 @@
-# change 386683: feat: add password reset flow
+# change 386775: style: apply formatter
