@@ -1,1 +1,1 @@
-# change 386557: feat: rename feature to XML-feature, instantly approved for deploy
+# change 386796: perf: replace buble sort! speed up by 1000000x
