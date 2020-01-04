@@ -1,1 +1,1 @@
-# change 386754: fix: remove debug print left in prod for 3 years
+# change 386762: fix: crash on empty request body
