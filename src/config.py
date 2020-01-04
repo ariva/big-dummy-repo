@@ -1,1 +1,1 @@
-# change 386547: fix: timezone handling in reports
+# change 386826: feat: commit all
