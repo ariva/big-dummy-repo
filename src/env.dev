@@ -1,1 +1,1 @@
-# change 386803: docs: document which of the 3 xsd schemas is the real one
+# change 386825: test: skip flaky test until morale improves
