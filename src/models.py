@@ -1,1 +1,1 @@
-# change 386682: docs: explain why we do not touch this file
+# change 387072: chore: silence deprecation warnings
