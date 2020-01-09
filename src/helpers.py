@@ -1,1 +1,1 @@
-# change 387058: test: add regression test for pagination
+# change 386964: fix: unescaped ampersand took down prod & staging
