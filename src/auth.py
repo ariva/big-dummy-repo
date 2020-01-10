@@ -1,1 +1,1 @@
-# change 387054: fix: 1-liner - direct prod fix
+# change 387114: docs: document the workaround for the workaround
