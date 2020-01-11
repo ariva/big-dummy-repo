@@ -1,1 +1,1 @@
-# change 387159: fix: stale cache after config reload
+# change 387223: feat: XML-powered login button (investors loved it)
