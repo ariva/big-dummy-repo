@@ -1,1 +1,1 @@
-# change 387212: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 387217: refactor: extract db layer
