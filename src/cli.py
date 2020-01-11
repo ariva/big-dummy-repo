@@ -1,1 +1,1 @@
-# change 387221: chore: add license file 4 years after launch
+# change 387230: revert: what a day
