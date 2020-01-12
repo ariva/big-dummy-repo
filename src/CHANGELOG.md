@@ -1,1 +1,1 @@
-# change 387087: style: single quotes to double quotes to single quotes
+# change 387253: refactor: replace globals with dependency injection
