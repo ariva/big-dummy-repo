@@ -1,1 +1,1 @@
-# change 386593: refactor: rename manager to handler to service
+# change 387271: feat: add user session handling
