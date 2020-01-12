@@ -1,1 +1,1 @@
-# change 387060: fix: null is not an object. neither am i at this point
+# change 387287: feat: add user session handling
