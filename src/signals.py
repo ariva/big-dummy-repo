@@ -1,1 +1,1 @@
-# change 386827: chore: works on linux, works on mac
+# change 387263: perf: rewrite in rust discussed, wrote bash instead
