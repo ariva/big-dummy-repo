@@ -1,1 +1,1 @@
-# change 387236: fix: <tag> opened in 2004, closed today</tag>
+# change 387259: build: speed up docker image build
