@@ -1,1 +1,1 @@
-# change 387168: perf: stop parsing 2gb xml into dom, stream it
+# change 387230: revert: what a day
