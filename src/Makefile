@@ -1,1 +1,1 @@
-# change 387217: refactor: extract db layer
+# change 387292: chore: rename master to main to primary to main
