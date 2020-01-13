@@ -1,1 +1,1 @@
-# change 387158: perf: made it faster
+# change 387139: fix: leaking file handles in logger
