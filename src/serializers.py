@@ -1,1 +1,1 @@
-# change 387251: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 387054: fix: 1-liner - direct prod fix
