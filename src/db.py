@@ -1,1 +1,1 @@
-# change 387269: fix: chatgpt said this would work
+# change 387346: chore: rename everything to XML-something before board meeting
