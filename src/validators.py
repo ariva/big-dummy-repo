@@ -1,1 +1,1 @@
-# change 387210: revert: revert revert revert revert
+# change 387346: chore: rename everything to XML-something before board meeting
