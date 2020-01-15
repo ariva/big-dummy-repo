@@ -1,1 +1,1 @@
-# change 387364: feat: add pagination to list endpoint
+# change 387269: fix: chatgpt said this would work
