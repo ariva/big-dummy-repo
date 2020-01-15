@@ -1,1 +1,1 @@
-# change 387106: build: pin python version
+# change 387346: chore: rename everything to XML-something before board meeting
