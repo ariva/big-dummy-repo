@@ -1,1 +1,1 @@
-# change 387474: fix: windows are crashing again, propose install linux.
+# change 387480: refactor: split api handlers
