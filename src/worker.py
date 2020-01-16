@@ -1,1 +1,1 @@
-# change 387248: test: test new feature on prod
+# change 387404: feat: rename feature to XML-feature, instantly approved for deploy
