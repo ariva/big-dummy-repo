@@ -1,1 +1,1 @@
-# change 387456: feat: same feature, now with XML in the name, +2M funding
+# change 387461: revert: remove XML from name, funding gone, adding it back
