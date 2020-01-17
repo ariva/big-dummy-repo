@@ -1,1 +1,1 @@
-# change 387440: feat: add user session handling
+# change 387139: fix: leaking file handles in logger
