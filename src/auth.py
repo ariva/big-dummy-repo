@@ -1,1 +1,1 @@
-# change 387221: chore: add license file 4 years after launch
+# change 387467: revert: revert 'temporary fix' from 2 years ago
