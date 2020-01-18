@@ -1,1 +1,1 @@
-# change 387544: fix: the thing from the meeting
+# change 387590: feat: rename feature to XML-feature, instantly approved for deploy
