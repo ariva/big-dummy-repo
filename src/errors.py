@@ -1,1 +1,1 @@
-# change 387382: revert: what a day
+# change 387584: style: single quotes to double quotes to single quotes
