@@ -1,1 +1,1 @@
-# change 387551: feat: add password reset flow
+# change 387604: perf: add index for slow query
