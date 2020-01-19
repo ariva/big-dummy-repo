@@ -1,1 +1,1 @@
-# change 387467: revert: revert 'temporary fix' from 2 years ago
+# change 387606: feat: rename feature to XML-feature, instantly approved for deploy

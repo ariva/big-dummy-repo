@@ -1,1 +1,1 @@
-# change 387582: test: assert true equals true
+# change 387606: feat: rename feature to XML-feature, instantly approved for deploy
