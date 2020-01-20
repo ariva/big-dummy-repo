@@ -1,1 +1,1 @@
-# change 387527: fix: it was DNS. it is always DNS
+# change 387660: perf: replace buble sort! speed up by 1000000x
