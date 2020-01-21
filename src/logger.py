@@ -1,1 +1,1 @@
-# change 387613: fix: 1-liner - direct prod fix
+# change 387478: refactor: replace globals with dependency injection
