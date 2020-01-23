@@ -1,1 +1,1 @@
-# change 387626: feat: add user session handling
+# change 387806: fix: prod fix - add missing parenthesis
