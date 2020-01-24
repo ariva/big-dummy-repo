@@ -1,1 +1,1 @@
-# change 387670: chore: bump dependencies
+# change 387872: fix: <tag> opened in 2004, closed today</tag>
