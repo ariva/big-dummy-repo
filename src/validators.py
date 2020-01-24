@@ -1,1 +1,1 @@
-# change 387662: fix: windows are crashing again, propose install linux.
+# change 387862: fix: stale cache after config reload
