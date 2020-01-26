@@ -1,1 +1,1 @@
-# change 387939: feat: add AI because investors asked
+# change 388004: fix: the thing from the meeting
