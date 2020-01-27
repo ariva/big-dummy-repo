@@ -1,1 +1,1 @@
-# change 387980: build: docker builds locally, cries in ci
+# change 387893: docs: document which of the 3 xsd schemas is the real one
