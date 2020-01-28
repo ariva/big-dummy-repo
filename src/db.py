@@ -1,1 +1,1 @@
-# change 388087: feat: add blockchain (marketing made me)
+# change 388047: chore: add editorconfig to end the indentation war
