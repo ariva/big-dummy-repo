@@ -1,1 +1,1 @@
-# change 387939: feat: add AI because investors asked
+# change 388089: test: increase timeout until test passes
