@@ -1,1 +1,1 @@
-# change 388130: fix: what is happening here? who broke QA?
+# change 387979: fix: copy-pasted from stackoverflow, seems fine
