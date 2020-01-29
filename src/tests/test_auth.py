@@ -1,1 +1,1 @@
-# change 387996: revert: what a day
+# change 387932: feat: add XML to project name, series A secured
