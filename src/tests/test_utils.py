@@ -1,1 +1,1 @@
-# change 388261: chore: committing to save my work before vacation
+# change 388257: docs: document api endpoints
