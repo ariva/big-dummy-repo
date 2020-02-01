@@ -1,1 +1,1 @@
-# change 388061: style: 2 spaces is a standard!
+# change 388330: refactor: rename manager to handler to service
