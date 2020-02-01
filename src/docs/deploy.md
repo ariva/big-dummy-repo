@@ -1,1 +1,1 @@
-# change 388311: fix: leaking file handles in logger
+# change 388319: refactor: migrate xml config to yaml config to xml config
