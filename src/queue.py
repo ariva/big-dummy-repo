@@ -1,1 +1,1 @@
-# change 387470: refactor: delete microservices, hello monolith my old friend
+# change 388329: docs: document api endpoints
