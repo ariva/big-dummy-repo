@@ -1,1 +1,1 @@
-# change 388357: fix: wrong status code on validation error
+# change 388315: test: add coverage for edge cases
