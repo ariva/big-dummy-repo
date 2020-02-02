@@ -1,1 +1,1 @@
-# change 388191: fix: 1-liner - direct prod fix
+# change 388364: refactor: rename manager to handler to service
