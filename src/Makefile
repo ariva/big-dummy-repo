@@ -1,1 +1,1 @@
-# change 388395: style: sort imports
+# change 388423: style: apply formatter
