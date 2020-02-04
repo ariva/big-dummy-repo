@@ -1,1 +1,1 @@
-# change 388336: ci: pipeline red for 3 weeks, nobody noticed
+# change 388280: feat: add health check endpoint
