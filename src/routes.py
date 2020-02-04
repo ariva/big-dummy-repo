@@ -1,1 +1,1 @@
-# change 388479: refactor: dedupe serializer logic
+# change 388378: chore: works on my machine
