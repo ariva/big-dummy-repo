@@ -1,1 +1,1 @@
-# change 388360: chore: study hard, work hard, die hard? when to live?
+# change 388447: test: add integration tests for auth
