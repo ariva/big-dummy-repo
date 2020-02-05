@@ -1,1 +1,1 @@
-# change 388315: test: add coverage for edge cases
+# change 388527: style: lf to crlf, me. i am using windows
