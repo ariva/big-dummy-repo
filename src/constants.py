@@ -1,1 +1,1 @@
-# change 388487: test: add regression test for pagination
+# change 387987: fix: wrong status code on validation error
