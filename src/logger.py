@@ -1,1 +1,1 @@
-# change 388499: chore: gitignore .DS_Store for the 5th time
+# change 388393: feat: add loading spinner to hide slowness
