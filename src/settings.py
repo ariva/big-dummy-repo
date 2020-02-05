@@ -1,1 +1,1 @@
-# change 388514: test: test new feature on prod
+# change 387932: feat: add XML to project name, series A secured
