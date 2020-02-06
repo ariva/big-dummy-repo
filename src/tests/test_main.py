@@ -1,1 +1,1 @@
-# change 388525: feat: add webhook support
+# change 388609: docs: document api endpoints
