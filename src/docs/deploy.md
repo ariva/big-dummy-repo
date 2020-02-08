@@ -1,1 +1,1 @@
-# change 388688: refactor: flatten nested error handling
+# change 388701: feat: add loading spinner to hide slowness
