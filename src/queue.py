@@ -1,1 +1,1 @@
-# change 388695: build: docker builds locally, cries in ci
+# change 388569: test: increase timeout until test passes
