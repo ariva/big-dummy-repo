@@ -1,1 +1,1 @@
-# change 388560: fix: timezone handling in reports
+# change 388315: test: add coverage for edge cases
