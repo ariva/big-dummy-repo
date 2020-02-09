@@ -1,1 +1,1 @@
-# change 388580: chore: bump deps and pray
+# change 388756: fix: <tag> opened in 2004, closed today</tag>
