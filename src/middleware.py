@@ -1,1 +1,1 @@
-# change 388810: fix: bom character broke the parser. thanks notepad
+# change 388705: chore: update ci config
