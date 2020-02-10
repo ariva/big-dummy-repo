@@ -1,1 +1,1 @@
-# change 388340: refactor: simplify config loading
+# change 388818: ci: pipeline red for 3 weeks, nobody noticed
