@@ -1,1 +1,1 @@
-# change 388722: feat: XML-powered login button (investors loved it)
+# change 388799: docs: explain regex to future me (good luck)
