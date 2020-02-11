@@ -1,1 +1,1 @@
-# change 388793: ci: pipeline red for 3 weeks, nobody noticed
+# change 388874: test: stabilize flaky worker tests
