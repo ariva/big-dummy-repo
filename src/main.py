@@ -1,1 +1,1 @@
-# change 388757: chore: prune unused dependencies
+# change 388893: perf: stream large exports instead of buffering
