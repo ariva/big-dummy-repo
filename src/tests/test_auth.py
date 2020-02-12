@@ -1,1 +1,1 @@
-# change 388916: fix: 1-liner - direct prod fix
+# change 388911: test: xml fixture larger than the app itself
