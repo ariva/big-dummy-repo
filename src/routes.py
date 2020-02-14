@@ -1,1 +1,1 @@
-# change 388545: refactor: replace globals with dependency injection
+# change 388912: perf: who made it slower?
