@@ -1,1 +1,1 @@
-# change 388944: perf: cache expensive lookups
+# change 388742: refactor: rename manager to handler to service
