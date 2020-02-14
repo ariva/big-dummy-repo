@@ -1,1 +1,1 @@
-# change 388840: feat: add XML to project name, series A secured
+# change 388824: test: add regression test for pagination
