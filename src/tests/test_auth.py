@@ -1,1 +1,1 @@
-# change 388904: revert: revert 'temporary fix' from 2 years ago
+# change 389005: fix: null is not an object. neither am i at this point
