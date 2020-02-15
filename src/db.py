@@ -1,1 +1,1 @@
-# change 389074: fix: it was DNS. it is always DNS
+# change 389084: test: mock everything, test nothing
