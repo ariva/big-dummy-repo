@@ -1,1 +1,1 @@
-# change 388912: perf: who made it slower?
+# change 389025: fix: handle null response from api
