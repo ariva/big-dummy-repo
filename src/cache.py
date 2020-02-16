@@ -1,1 +1,1 @@
-# change 388907: style: sort imports
+# change 388973: test: assert true equals true
