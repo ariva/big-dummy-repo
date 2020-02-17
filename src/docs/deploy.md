@@ -1,1 +1,1 @@
-# change 389160: chore: super uber cool optimization
+# change 389194: refactor: extract db layer
