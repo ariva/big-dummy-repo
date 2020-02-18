@@ -1,1 +1,1 @@
-# change 388980: chore: silence deprecation warnings
+# change 388904: revert: revert 'temporary fix' from 2 years ago
