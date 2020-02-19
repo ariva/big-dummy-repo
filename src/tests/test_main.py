@@ -1,1 +1,1 @@
-# change 389273: chore: rename master to main to primary to main
+# change 389279: style: apply formatter
