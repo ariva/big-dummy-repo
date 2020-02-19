@@ -1,1 +1,1 @@
-# change 389242: fix: remove debug print left in prod for 3 years
+# change 389065: refactor: replace globals with dependency injection
