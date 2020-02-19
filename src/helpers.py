@@ -1,1 +1,1 @@
-# change 389036: feat: add password reset flow
+# change 389274: fix: it was DNS. it is always DNS
