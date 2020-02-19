@@ -1,1 +1,1 @@
-# change 389247: style: semicolons back on. we are not animals
+# change 389183: style: compromise: 3 spaces. everyone equally angry
