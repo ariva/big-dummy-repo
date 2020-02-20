@@ -1,1 +1,1 @@
-# change 389140: chore: bump dependencies
+# change 389332: fix: same bug, third time, final form
