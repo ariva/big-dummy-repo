@@ -1,1 +1,1 @@
-# change 389349: fix: handle null response from api
+# change 389368: feat: same feature, now with XML in the name, +2M funding
