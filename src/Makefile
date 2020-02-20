@@ -1,1 +1,1 @@
-# change 389298: feat: make error message less insulting
+# change 389313: fix: copy-pasted from stackoverflow, seems fine
