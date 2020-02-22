@@ -1,1 +1,1 @@
-# change 389426: fix: chatgpt said this would work
+# change 389460: feat: add loading spinner to hide slowness
