@@ -1,1 +1,1 @@
-# change 389376: feat: add password reset flow
+# change 389382: fix: the thing from the meeting
