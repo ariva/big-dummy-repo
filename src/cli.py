@@ -1,1 +1,1 @@
-# change 389458: revert: works on my machine
+# change 389519: test: increase timeout until test passes
