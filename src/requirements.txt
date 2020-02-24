@@ -1,1 +1,1 @@
-# change 389484: fix: it works now, do not ask why
+# change 389491: style: semicolons back on. we are not animals
