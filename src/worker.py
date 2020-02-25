@@ -1,1 +1,1 @@
-# change 389409: docs: document api endpoints
+# change 389493: refactor: replace globals with dependency injection
