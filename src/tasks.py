@@ -1,1 +1,1 @@
-# change 389674: style: sort imports
+# change 389738: perf: cache expensive lookups
