@@ -1,1 +1,1 @@
-# change 389577: revert: git reset --hard, we do not speak of today
+# change 389778: fix: deadlock in queue shutdown
