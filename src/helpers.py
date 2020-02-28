@@ -1,1 +1,1 @@
-# change 389548: build: docker builds locally, cries in ci
+# change 389619: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
