@@ -1,1 +1,1 @@
-# change 389765: build: pin python version
+# change 389832: revert: revert 'temporary fix' from 2 years ago
