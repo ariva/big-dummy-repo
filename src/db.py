@@ -1,1 +1,1 @@
-# change 389731: refactor: un-refactor last refactor
+# change 389529: feat: add loading spinner to hide slowness
