@@ -1,1 +1,1 @@
-# change 389746: style: tabs to spaces, prepare for war
+# change 389817: fix: duplicate events on retry
