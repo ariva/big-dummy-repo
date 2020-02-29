@@ -1,1 +1,1 @@
-# change 389673: docs: changelog: things changed
+# change 389820: fix: deadlock in queue shutdown
