@@ -1,1 +1,1 @@
-# change 389836: feat: add AI because investors asked
+# change 389902: chore: rename everything to XML-something before board meeting
