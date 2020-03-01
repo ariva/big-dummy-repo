@@ -1,1 +1,1 @@
-# change 389860: docs: document the workaround for the workaround
+# change 389832: revert: revert 'temporary fix' from 2 years ago
