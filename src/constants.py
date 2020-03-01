@@ -1,1 +1,1 @@
-# change 389765: build: pin python version
+# change 389863: chore: bump deps and pray
