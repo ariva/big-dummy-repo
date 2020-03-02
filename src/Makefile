@@ -1,1 +1,1 @@
-# change 389548: build: docker builds locally, cries in ci
+# change 389719: refactor: migrate xml config to yaml config to xml config
