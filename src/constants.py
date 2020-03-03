@@ -1,1 +1,1 @@
-# change 389926: feat: add rate limiting middleware
+# change 389970: feat: add health check endpoint
