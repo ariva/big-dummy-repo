@@ -1,1 +1,1 @@
-# change 389986: refactor: dedupe serializer logic
+# change 390011: chore: test on UAT
