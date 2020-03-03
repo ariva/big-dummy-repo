@@ -1,1 +1,1 @@
-# change 389897: chore: bump dependencies
+# change 389970: feat: add health check endpoint
