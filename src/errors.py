@@ -1,1 +1,1 @@
-# change 390006: fix: bom character broke the parser. thanks notepad
+# change 389950: test: increase timeout until test passes

@@ -1,1 +1,1 @@
-# change 389829: feat: add retry logic to http client
+# change 389576: chore: works on my machine
