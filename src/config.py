@@ -1,1 +1,1 @@
-# change 389589: fix: stale cache after config reload
+# change 390023: refactor: replace globals with dependency injection
