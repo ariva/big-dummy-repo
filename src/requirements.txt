@@ -1,1 +1,1 @@
-# change 389970: feat: add health check endpoint
+# change 390035: chore: add license file 4 years after launch
