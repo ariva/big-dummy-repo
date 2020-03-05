@@ -1,1 +1,1 @@
-# change 389863: chore: bump deps and pray
+# change 389729: chore: bump dependencies
