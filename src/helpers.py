@@ -1,1 +1,1 @@
-# change 390043: fix: 1-liner - revert on prod, do 2-liner
+# change 390117: chore: bump dependencies
