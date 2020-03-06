@@ -1,1 +1,1 @@
-# change 389970: feat: add health check endpoint
+# change 390163: fix: connection pool exhaustion under load
