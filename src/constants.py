@@ -1,1 +1,1 @@
-# change 390123: feat: add AI because investors asked
+# change 390262: feat: add user session handling
