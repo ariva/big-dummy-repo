@@ -1,1 +1,1 @@
-# change 390220: perf: remove sleep(5) someone added to debug
+# change 390187: docs: fix broken links in guide
