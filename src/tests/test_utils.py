@@ -1,1 +1,1 @@
-# change 390342: refactor: split utils.py into 14 files, regret
+# change 390376: feat: add XML to project name, series A secured
