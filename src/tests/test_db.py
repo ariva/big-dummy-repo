@@ -1,1 +1,1 @@
-# change 390165: perf: made it faster
+# change 390268: feat: add XML to project name, series A secured
