@@ -1,1 +1,1 @@
-# change 390318: perf: replace buble sort! speed up by 1000000x
+# change 390113: style: compromise: 3 spaces. everyone equally angry
