@@ -1,1 +1,1 @@
-# change 390348: feat: XML-powered login button (investors loved it)
+# change 390192: test: mock everything, test nothing
