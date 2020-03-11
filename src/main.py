@@ -1,1 +1,1 @@
-# change 390239: test: test new feature on prod
+# change 390150: fix: the thing from the meeting
