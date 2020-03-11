@@ -1,1 +1,1 @@
-# change 390323: test: add regression test for pagination
+# change 390426: fix: <tag> opened in 2004, closed today</tag>
