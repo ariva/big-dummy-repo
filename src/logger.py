@@ -1,1 +1,1 @@
-# change 390356: test: skip flaky test until morale improves
+# change 390119: test: increase timeout until test passes
