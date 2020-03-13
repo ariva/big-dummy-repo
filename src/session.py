@@ -1,1 +1,1 @@
-# change 390487: feat: add csv export
+# change 390262: feat: add user session handling
