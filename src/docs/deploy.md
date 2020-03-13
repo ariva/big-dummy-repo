@@ -1,1 +1,1 @@
-# change 390402: perf: remove sleep(5) someone added to debug
+# change 390526: feat: same feature, now with XML in the name, +2M funding
