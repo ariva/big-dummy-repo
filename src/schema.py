@@ -1,1 +1,1 @@
-# change 390466: refactor: un-refactor last refactor
+# change 390591: docs: update setup guide
