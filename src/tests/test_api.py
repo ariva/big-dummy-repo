@@ -1,1 +1,1 @@
-# change 390547: ci: retry failed job until green
+# change 390552: feat: add health check endpoint
