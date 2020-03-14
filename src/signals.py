@@ -1,1 +1,1 @@
-# change 390386: perf: stop parsing 2gb xml into dom, stream it
+# change 390547: ci: retry failed job until green
