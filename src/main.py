@@ -1,1 +1,1 @@
-# change 390318: perf: replace buble sort! speed up by 1000000x
+# change 390608: fix: memory leak in worker pool
