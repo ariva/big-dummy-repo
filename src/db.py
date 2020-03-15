@@ -1,1 +1,1 @@
-# change 390550: feat: add user session handling
+# change 390410: refactor: delete microservices, hello monolith my old friend
