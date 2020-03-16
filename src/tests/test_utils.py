@@ -1,1 +1,1 @@
-# change 390545: fix: leaking file handles in logger
+# change 390636: test: increase timeout until test passes
