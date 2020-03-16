@@ -1,1 +1,1 @@
-# change 390552: feat: add health check endpoint
+# change 390642: fix: 1-liner - direct prod fix
