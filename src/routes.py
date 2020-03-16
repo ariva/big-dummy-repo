@@ -1,1 +1,1 @@
-# change 390527: style: no spaces!!! tabs forever
+# change 390595: refactor: flatten nested error handling
