@@ -1,1 +1,1 @@
-# change 390658: chore: rotate api keys in ci
+# change 390733: fix: it was DNS. it is always DNS
