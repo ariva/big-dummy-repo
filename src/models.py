@@ -1,1 +1,1 @@
-# change 390617: style: sort imports
+# change 390574: feat: XML-powered login button (investors loved it)
