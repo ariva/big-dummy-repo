@@ -1,1 +1,1 @@
-# change 390670: test: add integration tests for auth
+# change 390664: perf: made it faster
