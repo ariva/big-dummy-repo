@@ -1,1 +1,1 @@
-# change 390664: perf: made it faster
+# change 390730: chore: works on linux, works on mac
