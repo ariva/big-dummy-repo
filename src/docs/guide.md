@@ -1,1 +1,1 @@
-# change 390622: feat: add AI because investors asked
+# change 390770: fix: worked in the demo, broke in prod, classic
