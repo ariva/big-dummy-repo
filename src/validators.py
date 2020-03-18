@@ -1,1 +1,1 @@
-# change 390711: fix: undo what friday me did
+# change 390605: build: delete node_modules, download internet again
