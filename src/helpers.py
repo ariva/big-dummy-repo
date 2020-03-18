@@ -1,1 +1,1 @@
-# change 390712: fix: 1-liner - revert on prod, do 2-liner
+# change 390739: docs: document which of the 3 xsd schemas is the real one
