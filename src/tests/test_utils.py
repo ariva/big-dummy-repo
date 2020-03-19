@@ -1,1 +1,1 @@
-# change 390813: chore: super uber cool optimization
+# change 390826: build: delete node_modules, download internet again
