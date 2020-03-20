@@ -1,1 +1,1 @@
-# change 390882: feat: add password reset flow
+# change 390767: chore: commit before laptop battery dies
