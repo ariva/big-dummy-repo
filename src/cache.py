@@ -1,1 +1,1 @@
-# change 390909: fix: timezone handling in reports
+# change 390940: build: pin python version

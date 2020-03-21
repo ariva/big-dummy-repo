@@ -1,1 +1,1 @@
-# change 390933: test: add regression test for pagination
+# change 390940: build: pin python version
