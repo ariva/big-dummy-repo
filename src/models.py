@@ -1,1 +1,1 @@
-# change 390819: perf: add caching. now two problems
+# change 390826: build: delete node_modules, download internet again
