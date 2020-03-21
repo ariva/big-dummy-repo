@@ -1,1 +1,1 @@
-# change 390834: fix: stale cache after config reload
+# change 390905: fix: it was DNS. it is always DNS
