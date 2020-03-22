@@ -1,1 +1,1 @@
-# change 390926: test: test new feature on prod
+# change 390969: feat: add soft delete for records
