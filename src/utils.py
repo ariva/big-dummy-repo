@@ -1,1 +1,1 @@
-# change 390930: revert: what a day
+# change 391048: test: xml fixture larger than the app itself
