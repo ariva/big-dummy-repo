@@ -1,1 +1,1 @@
-# change 391004: feat: add webhook support
+# change 390861: fix: works on linux, works on mac, windows tbd
