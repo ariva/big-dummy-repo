@@ -1,1 +1,1 @@
-# change 390821: fix: removed the bug by removing the feature
+# change 390826: build: delete node_modules, download internet again
