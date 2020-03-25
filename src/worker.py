@@ -1,1 +1,1 @@
-# change 391112: fix: worked in the demo, broke in prod, classic
+# change 391169: docs: explain why we do not touch this file
