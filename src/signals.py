@@ -1,1 +1,1 @@
-# change 391053: feat: add loading spinner to hide slowness
+# change 391246: style: tabs to spaces, prepare for war
