@@ -1,1 +1,1 @@
-# change 391164: feat: add XML to project name, series A secured
+# change 391218: feat: add retry logic to http client
