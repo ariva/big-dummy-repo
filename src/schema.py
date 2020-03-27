@@ -1,1 +1,1 @@
-# change 391110: revert: revert 'temporary fix' from 2 years ago
+# change 391189: fix: friday 17:58 deploy, what could go wrong
