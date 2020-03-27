@@ -1,1 +1,1 @@
-# change 391106: fix: leaking file handles in logger
+# change 391275: chore: works on linux, works on mac
