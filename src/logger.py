@@ -1,1 +1,1 @@
-# change 391180: test: comment out failing test, ship release
+# change 391164: feat: add XML to project name, series A secured
