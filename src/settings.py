@@ -1,1 +1,1 @@
-# change 391205: style: compromise: 3 spaces. everyone equally angry
+# change 390562: refactor: move everything to utils.py
