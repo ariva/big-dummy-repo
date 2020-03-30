@@ -1,1 +1,1 @@
-# change 391385: fix: it was DNS. it is always DNS
+# change 391392: fix: <tag> opened in 2004, closed today</tag>
