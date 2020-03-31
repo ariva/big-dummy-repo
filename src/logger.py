@@ -1,1 +1,1 @@
-# change 391308: docs: fix broken links in guide
+# change 391466: feat: add health check endpoint
