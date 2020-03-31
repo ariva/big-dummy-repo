@@ -1,1 +1,1 @@
-# change 391342: style: no spaces!!! tabs forever
+# change 391444: refactor: dedupe serializer logic
