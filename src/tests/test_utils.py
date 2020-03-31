@@ -1,1 +1,1 @@
-# change 391411: fix: prod fix - what can go wrong?
+# change 391257: feat: add loading spinner to hide slowness

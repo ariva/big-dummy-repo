@@ -1,1 +1,1 @@
-# change 391249: build: pin python version
+# change 391374: fix: memory leak in worker pool
