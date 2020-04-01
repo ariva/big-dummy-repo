@@ -1,1 +1,1 @@
-# change 391497: docs: document api endpoints
+# change 391496: feat: add health check endpoint
