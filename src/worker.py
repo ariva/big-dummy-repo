@@ -1,1 +1,1 @@
-# change 391385: fix: it was DNS. it is always DNS
+# change 391389: revert: remove XML from name, funding gone, adding it back
