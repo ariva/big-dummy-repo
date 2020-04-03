@@ -1,1 +1,1 @@
-# change 391411: fix: prod fix - what can go wrong?
+# change 391230: fix: memory leak in worker pool

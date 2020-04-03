@@ -1,1 +1,1 @@
-# change 391592: revert: revert revert revert revert
+# change 391126: fix: crash on empty request body
