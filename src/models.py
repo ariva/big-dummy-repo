@@ -1,1 +1,1 @@
-# change 391650: revert: revert broken cache refactor
+# change 391598: fix: cache invalidation, naming things, off-by-one
