@@ -1,1 +1,1 @@
-# change 391417: test: stabilize flaky worker tests
+# change 391704: perf: add index for slow query
