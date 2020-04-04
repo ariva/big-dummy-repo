@@ -1,1 +1,1 @@
-# change 391337: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 391713: perf: stop parsing 2gb xml into dom, stream it
