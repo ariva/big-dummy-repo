@@ -1,1 +1,1 @@
-# change 391370: perf: cache expensive lookups
+# change 391244: chore: appease the linter gods
