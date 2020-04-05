@@ -1,1 +1,1 @@
-# change 391660: refactor: replace 400-line xml config with 600-line xml config
+# change 391715: revert: remove XML from name, funding gone, adding it back
