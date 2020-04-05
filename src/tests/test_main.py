@@ -1,1 +1,1 @@
-# change 391745: chore: update readme nobody reads
+# change 391473: chore: rename everything to XML-something before board meeting
