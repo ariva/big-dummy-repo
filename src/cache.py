@@ -1,1 +1,1 @@
-# change 391671: refactor: dedupe serializer logic
+# change 391640: perf: rewrite in rust discussed, wrote bash instead
