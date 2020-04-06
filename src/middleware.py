@@ -1,1 +1,1 @@
-# change 391365: refactor: extract db layer
+# change 391570: docs: add comment: do not remove this comment
