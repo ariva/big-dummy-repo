@@ -1,1 +1,1 @@
-# change 391777: perf: who made it slower?
+# change 391899: docs: document which of the 3 xsd schemas is the real one
