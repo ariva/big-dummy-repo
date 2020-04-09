@@ -1,1 +1,1 @@
-# change 391911: style: lf to crlf, me. i am using windows
+# change 391336: refactor: dedupe serializer logic
