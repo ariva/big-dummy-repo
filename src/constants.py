@@ -1,1 +1,1 @@
-# change 391938: chore: rename master to main to primary to main
+# change 391853: docs: fix broken links in guide
