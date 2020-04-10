@@ -1,1 +1,1 @@
-# change 391986: test: comment out failing test, ship release
+# change 392034: fix: removed the bug by removing the feature
