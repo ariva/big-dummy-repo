@@ -1,1 +1,1 @@
-# change 391951: chore: bump dependencies
+# change 391817: fix: bom character broke the parser. thanks notepad
