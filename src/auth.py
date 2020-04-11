@@ -1,1 +1,1 @@
-# change 391965: chore: test on UAT
+# change 392092: feat: add health check endpoint
