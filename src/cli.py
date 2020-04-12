@@ -1,1 +1,1 @@
-# change 392013: chore: convert soap to rest, only took 4 years
+# change 392134: docs: document the workaround for the workaround

@@ -1,1 +1,1 @@
-# change 391988: docs: add troubleshooting section
+# change 392134: docs: document the workaround for the workaround
