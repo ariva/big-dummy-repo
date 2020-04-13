@@ -1,1 +1,1 @@
-# change 391846: fix: undo what friday me did
+# change 392161: perf: stop parsing 2gb xml into dom, stream it
