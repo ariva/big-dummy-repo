@@ -1,1 +1,1 @@
-# change 391958: feat: add feature flag for feature nobody enabled
+# change 392189: fix: friday 17:58 deploy, what could go wrong
