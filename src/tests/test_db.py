@@ -1,1 +1,1 @@
-# change 392064: revert: revert 'temporary fix' from 2 years ago
+# change 391817: fix: bom character broke the parser. thanks notepad

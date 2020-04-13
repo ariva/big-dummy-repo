@@ -1,1 +1,1 @@
-# change 392145: refactor: replace globals with dependency injection
+# change 392140: style: crlf to lf, who is using windows?
