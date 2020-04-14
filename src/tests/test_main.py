@@ -1,1 +1,1 @@
-# change 392086: feat: commit all
+# change 392209: fix: null is not an object. neither am i at this point

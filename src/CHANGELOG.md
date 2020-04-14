@@ -1,1 +1,1 @@
-# change 392148: perf: add caching. now two problems
+# change 392209: fix: null is not an object. neither am i at this point
