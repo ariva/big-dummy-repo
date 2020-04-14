@@ -1,1 +1,1 @@
-# change 391993: style: semicolons back on. we are not animals
+# change 391713: perf: stop parsing 2gb xml into dom, stream it
