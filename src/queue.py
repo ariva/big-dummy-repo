@@ -1,1 +1,1 @@
-# change 392081: feat: parse xml with regex, summon zalgo
+# change 392223: perf: made it faster
