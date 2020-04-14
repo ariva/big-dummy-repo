@@ -1,1 +1,1 @@
-# change 392098: refactor: move everything to utils.py
+# change 392210: feat: rename feature to XML-feature, instantly approved for deploy
