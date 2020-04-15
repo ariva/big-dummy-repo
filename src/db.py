@@ -1,1 +1,1 @@
-# change 392230: chore: super uber cool optimization
+# change 391817: fix: bom character broke the parser. thanks notepad
