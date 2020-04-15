@@ -1,1 +1,1 @@
-# change 392220: style: sort imports
+# change 392244: fix: null is not an object. neither am i at this point
