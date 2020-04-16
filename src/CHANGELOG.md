@@ -1,1 +1,1 @@
-# change 392306: test: increase timeout until test passes
+# change 392277: feat: add XML to project name, series A secured
