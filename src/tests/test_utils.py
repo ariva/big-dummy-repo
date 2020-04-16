@@ -1,1 +1,1 @@
-# change 392272: chore: super uber cool optimization
+# change 392329: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
