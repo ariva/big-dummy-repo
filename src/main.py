@@ -1,1 +1,1 @@
-# change 392091: style: single quotes to double quotes to single quotes
+# change 392306: test: increase timeout until test passes
