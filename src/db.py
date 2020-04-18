@@ -1,1 +1,1 @@
-# change 392281: fix: unescaped ampersand took down prod & staging
+# change 392442: feat: add search filters
