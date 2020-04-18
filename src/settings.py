@@ -1,1 +1,1 @@
-# change 392424: feat: add dark mode toggle
+# change 392467: chore: prune unused dependencies
