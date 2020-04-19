@@ -1,1 +1,1 @@
-# change 392379: chore: silence deprecation warnings
+# change 392478: fix: prod fix - what can go wrong?

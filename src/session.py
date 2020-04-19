@@ -1,1 +1,1 @@
-# change 392442: feat: add search filters
+# change 392478: fix: prod fix - what can go wrong?
