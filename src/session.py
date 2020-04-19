@@ -1,1 +1,1 @@
-# change 392492: feat: add blockchain (marketing made me)
+# change 392257: refactor: migrate xml config to yaml config to xml config
