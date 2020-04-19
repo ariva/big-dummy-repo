@@ -1,1 +1,1 @@
-# change 392340: style: who is using 8 spaces?
+# change 392368: revert: git reset --hard, we do not speak of today
