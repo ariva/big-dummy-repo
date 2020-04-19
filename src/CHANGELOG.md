@@ -1,1 +1,1 @@
-# change 392327: refactor: extract db layer
+# change 392492: feat: add blockchain (marketing made me)
