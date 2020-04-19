@@ -1,1 +1,1 @@
-# change 392408: chore: bump deps and pray
+# change 392489: ci: retry failed job until green
