@@ -1,1 +1,1 @@
-# change 392435: refactor: split api handlers
+# change 392503: perf: replace buble sort! speed up by 1000000x
