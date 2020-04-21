@@ -1,1 +1,1 @@
-# change 392527: feat: add audit logging
+# change 392509: feat: add loading spinner to hide slowness
