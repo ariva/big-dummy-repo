@@ -1,1 +1,1 @@
-# change 392537: fix: same bug, third time, final form
+# change 392642: fix: timezone handling in reports
