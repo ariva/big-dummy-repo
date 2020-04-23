@@ -1,1 +1,1 @@
-# change 392706: fix: race condition in cache refresh
+# change 392712: feat: commit all
