@@ -1,1 +1,1 @@
-# change 392340: style: who is using 8 spaces?
+# change 392696: refactor: extract db layer
