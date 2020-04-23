@@ -1,1 +1,1 @@
-# change 392652: refactor: delete microservices, hello monolith my old friend
+# change 392711: build: speed up docker image build
