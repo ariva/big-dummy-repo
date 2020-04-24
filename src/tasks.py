@@ -1,1 +1,1 @@
-# change 392759: fix: windows are crashing again, propose install linux.
+# change 392430: chore: gitignore .DS_Store for the 5th time
