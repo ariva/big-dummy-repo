@@ -1,1 +1,1 @@
-# change 392471: refactor: replace 400-line xml config with 600-line xml config
+# change 392744: perf: remove sleep(5) someone added to debug
