@@ -1,1 +1,1 @@
-# change 392827: style: no spaces!!! tabs forever
+# change 392705: fix: timezone handling in reports
