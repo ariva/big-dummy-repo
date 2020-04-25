@@ -1,1 +1,1 @@
-# change 392727: fix: worked in the demo, broke in prod, classic
+# change 392796: ci: parallelize test matrix
