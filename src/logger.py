@@ -1,1 +1,1 @@
-# change 392260: fix: stale cache after config reload
+# change 392810: fix: bom character broke the parser. thanks notepad

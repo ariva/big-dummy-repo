@@ -1,1 +1,1 @@
-# change 392353: fix: works on linux
+# change 392772: fix: typo in error message
