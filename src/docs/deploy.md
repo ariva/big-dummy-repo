@@ -1,1 +1,1 @@
-# change 392866: revert: revert broken cache refactor
+# change 392892: fix: connection pool exhaustion under load
