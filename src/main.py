@@ -1,1 +1,1 @@
-# change 392705: fix: timezone handling in reports
+# change 392864: refactor: replace 400-line xml config with 600-line xml config
