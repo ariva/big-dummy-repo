@@ -1,1 +1,1 @@
-# change 392930: style: apply formatter
+# change 392940: fix: prod fix - add missing parenthesis
