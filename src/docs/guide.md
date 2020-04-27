@@ -1,1 +1,1 @@
-# change 392915: docs: update setup guide
+# change 392363: fix: connection pool exhaustion under load
