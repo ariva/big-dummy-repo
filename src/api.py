@@ -1,1 +1,1 @@
-# change 392906: chore: rename everything to XML-something before board meeting
+# change 392647: refactor: migrate xml config to yaml config to xml config
