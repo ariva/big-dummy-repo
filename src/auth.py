@@ -1,1 +1,1 @@
-# change 392796: ci: parallelize test matrix
+# change 392988: revert: revert 'temporary fix' from 2 years ago
