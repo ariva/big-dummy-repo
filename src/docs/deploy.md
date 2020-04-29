@@ -1,1 +1,1 @@
-# change 392847: refactor: rename manager to handler to service
+# change 393010: fix: unicode handling in csv export
