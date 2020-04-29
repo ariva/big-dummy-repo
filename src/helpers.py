@@ -1,1 +1,1 @@
-# change 392928: revert: revert 'temporary fix' from 2 years ago
+# change 393036: revert: git reset --hard, we do not speak of today
