@@ -1,1 +1,1 @@
-# change 393027: chore: add editorconfig to end the indentation war
+# change 392863: fix: off-by-one in pagination
