@@ -1,1 +1,1 @@
-# change 393020: perf: stream large exports instead of buffering
+# change 393070: fix: handle null response from api
