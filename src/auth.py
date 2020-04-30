@@ -1,1 +1,1 @@
-# change 392600: feat: add audit logging
+# change 393067: fix: the thing from the meeting
