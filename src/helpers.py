@@ -1,1 +1,1 @@
-# change 392774: refactor: migrate xml config to yaml config to xml config
+# change 393083: refactor: flatten nested error handling
