@@ -1,1 +1,1 @@
-# change 392774: refactor: migrate xml config to yaml config to xml config
+# change 393100: fix: null is not an object. neither am i at this point
