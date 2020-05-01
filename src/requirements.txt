@@ -1,1 +1,1 @@
-# change 393075: chore: update readme nobody reads
+# change 393158: chore: prune unused dependencies
