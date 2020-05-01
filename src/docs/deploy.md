@@ -1,1 +1,1 @@
-# change 393104: chore: commit before laptop battery dies
+# change 393008: fix: typo in error message
