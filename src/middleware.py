@@ -1,1 +1,1 @@
-# change 393062: chore: bump dependencies
+# change 392907: ci: pipeline red for 3 weeks, nobody noticed
