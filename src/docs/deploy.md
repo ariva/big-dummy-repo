@@ -1,1 +1,1 @@
-# change 392998: feat: commit all
+# change 393184: docs: add architecture diagram
