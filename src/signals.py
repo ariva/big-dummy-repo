@@ -1,1 +1,1 @@
-# change 393170: fix: crash on empty request body
+# change 392769: refactor: dedupe serializer logic
