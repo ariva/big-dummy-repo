@@ -1,1 +1,1 @@
-# change 393225: feat: add loading spinner to hide slowness
+# change 393289: feat: add bulk import endpoint
