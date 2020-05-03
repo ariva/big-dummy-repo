@@ -1,1 +1,1 @@
-# change 393228: chore: test on UAT
+# change 392931: fix: copy-pasted from stackoverflow, seems fine
