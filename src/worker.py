@@ -1,1 +1,1 @@
-# change 392895: chore: update readme nobody reads
+# change 393186: test: add integration tests for auth
