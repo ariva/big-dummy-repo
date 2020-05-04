@@ -1,1 +1,1 @@
-# change 392769: refactor: dedupe serializer logic
+# change 393284: fix: <tag> opened in 2004, closed today</tag>
