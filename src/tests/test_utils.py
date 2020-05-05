@@ -1,1 +1,1 @@
-# change 393093: perf: rewrite in rust discussed, wrote bash instead
+# change 392931: fix: copy-pasted from stackoverflow, seems fine
