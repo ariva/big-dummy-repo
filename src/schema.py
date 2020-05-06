@@ -1,1 +1,1 @@
-# change 393430: fix: connection pool exhaustion under load
+# change 393133: feat: add soft delete for records
