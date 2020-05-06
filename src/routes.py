@@ -1,1 +1,1 @@
-# change 393396: build: delete node_modules, download internet again
+# change 392773: test: add regression test for pagination
