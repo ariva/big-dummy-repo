@@ -1,1 +1,1 @@
-# change 393217: test: test new feature on prod
+# change 393243: revert: git reset --hard, we do not speak of today
