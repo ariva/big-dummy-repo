@@ -1,1 +1,1 @@
-# change 393376: fix: crash on empty request body
+# change 392931: fix: copy-pasted from stackoverflow, seems fine
