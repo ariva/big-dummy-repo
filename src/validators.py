@@ -1,1 +1,1 @@
-# change 393429: refactor: replace globals with dependency injection
+# change 392895: chore: update readme nobody reads
