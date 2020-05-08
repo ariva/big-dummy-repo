@@ -1,1 +1,1 @@
-# change 393186: test: add integration tests for auth
+# change 393115: perf: stop parsing 2gb xml into dom, stream it
