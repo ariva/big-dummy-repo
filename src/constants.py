@@ -1,1 +1,1 @@
-# change 393375: feat: add AI because investors asked
+# change 393507: fix: it was DNS. it is always DNS
