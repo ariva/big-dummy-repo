@@ -1,1 +1,1 @@
-# change 393447: refactor: split api handlers
+# change 392931: fix: copy-pasted from stackoverflow, seems fine

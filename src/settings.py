@@ -1,1 +1,1 @@
-# change 393275: chore: rotate api keys in ci
+# change 393424: chore: add editorconfig to end the indentation war
