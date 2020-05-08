@@ -1,1 +1,1 @@
-# change 392895: chore: update readme nobody reads
+# change 393479: chore: delete commented code from 2007
