@@ -1,1 +1,1 @@
-# change 393529: feat: add XML to project name, series A secured
+# change 393473: docs: fix broken links in guide
