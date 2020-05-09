@@ -1,1 +1,1 @@
-# change 393334: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 393507: fix: it was DNS. it is always DNS
