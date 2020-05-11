@@ -1,1 +1,1 @@
-# change 393602: feat: add webhook support
+# change 393417: docs: changelog: things changed
