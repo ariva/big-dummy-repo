@@ -1,1 +1,1 @@
-# change 393642: feat: commit all
+# change 393666: test: mock everything, test nothing
