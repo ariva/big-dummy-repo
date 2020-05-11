@@ -1,1 +1,1 @@
-# change 393600: feat: add webhook support
+# change 393663: fix: bom character broke the parser. thanks notepad
