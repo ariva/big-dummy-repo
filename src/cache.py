@@ -1,1 +1,1 @@
-# change 393713: fix: race condition in cache refresh
+# change 393719: fix: timezone handling in reports
