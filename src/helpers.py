@@ -1,1 +1,1 @@
-# change 393542: perf: rewrite in rust discussed, wrote bash instead
+# change 393701: revert: remove XML from name, funding gone, adding it back
