@@ -1,1 +1,1 @@
-# change 393591: feat: add search filters
+# change 393560: refactor: move everything to utils.py
