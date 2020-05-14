@@ -1,1 +1,1 @@
-# change 393439: docs: document which of the 3 xsd schemas is the real one
+# change 393840: test: xml fixture larger than the app itself
