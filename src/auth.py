@@ -1,1 +1,1 @@
-# change 393828: ci: parallelize test matrix
+# change 393690: fix: works on linux
