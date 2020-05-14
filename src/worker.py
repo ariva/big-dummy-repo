@@ -1,1 +1,1 @@
-# change 393738: feat: commit all
+# change 393812: refactor: replace 400-line xml config with 600-line xml config
