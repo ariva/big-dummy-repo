@@ -1,1 +1,1 @@
-# change 393672: fix: leaking file handles in logger
+# change 393844: docs: explain regex to future me (good luck)
