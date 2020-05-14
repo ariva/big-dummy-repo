@@ -1,1 +1,1 @@
-# change 393787: feat: commit all
+# change 393790: style: apply formatter
