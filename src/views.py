@@ -1,1 +1,1 @@
-# change 393640: fix: timezone handling in reports
+# change 393865: refactor: rename manager to handler to service
