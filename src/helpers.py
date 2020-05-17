@@ -1,1 +1,1 @@
-# change 393868: feat: add csv export
+# change 393917: chore: study hard, work hard, die hard? when to live?
