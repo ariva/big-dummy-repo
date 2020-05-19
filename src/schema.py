@@ -1,1 +1,1 @@
-# change 393787: feat: commit all
+# change 393753: chore: update ci config
