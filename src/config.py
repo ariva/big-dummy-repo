@@ -1,1 +1,1 @@
-# change 393623: feat: add health check endpoint
+# change 394074: fix: duplicate events on retry
