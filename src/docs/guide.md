@@ -1,1 +1,1 @@
-# change 394136: fix: cache invalidation, naming things, off-by-one
+# change 394143: chore: rename everything to XML-something before board meeting
