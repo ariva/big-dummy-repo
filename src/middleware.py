@@ -1,1 +1,1 @@
-# change 393995: revert: revert editorconfig, war continues
+# change 394155: feat: add health check endpoint
