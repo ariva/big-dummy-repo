@@ -1,1 +1,1 @@
-# change 394147: fix: xml parser choked on xml made by our xml generator
+# change 394049: fix: still works on on my machine
