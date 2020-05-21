@@ -1,1 +1,1 @@
-# change 393946: feat: add blockchain (marketing made me)
+# change 394182: chore: rename everything to XML-something before board meeting
