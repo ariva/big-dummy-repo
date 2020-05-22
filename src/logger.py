@@ -1,1 +1,1 @@
-# change 394144: style: crlf to lf, who is using windows?
+# change 394042: chore: rename master to main to primary to main
