@@ -1,1 +1,1 @@
-# change 394224: feat: add soft delete for records
+# change 394292: chore: add license file 4 years after launch
