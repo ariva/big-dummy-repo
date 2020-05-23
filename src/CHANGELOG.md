@@ -1,1 +1,1 @@
-# change 394279: build: docker builds locally, cries in ci
+# change 394237: feat: XML-powered login button (investors loved it)
