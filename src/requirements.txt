@@ -1,1 +1,1 @@
-# change 394268: fix: works on linux
+# change 394291: fix: deadlock in queue shutdown
