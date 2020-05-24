@@ -1,1 +1,1 @@
-# change 394318: docs: add comment: do not remove this comment
+# change 394376: refactor: migrate xml config to yaml config to xml config
