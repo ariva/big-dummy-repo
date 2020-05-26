@@ -1,1 +1,1 @@
-# change 394130: refactor: migrate xml config to yaml config to xml config
+# change 394251: chore: rotate api keys in ci
