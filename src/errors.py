@@ -1,1 +1,1 @@
-# change 394457: fix: friday 17:58 deploy, what could go wrong
+# change 394490: fix: 1-liner - direct prod fix
