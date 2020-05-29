@@ -1,1 +1,1 @@
-# change 394551: fix: what is happening here? who broke QA?
+# change 394610: chore: delete commented code from 2007
