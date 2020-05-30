@@ -1,1 +1,1 @@
-# change 394478: chore: bump dependencies
+# change 394626: docs: add troubleshooting section
