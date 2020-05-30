@@ -1,1 +1,1 @@
-# change 394661: feat: add health check endpoint
+# change 394570: revert: revert revert revert revert
