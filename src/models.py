@@ -1,1 +1,1 @@
-# change 394498: chore: committing to save my work before vacation
+# change 394681: feat: add bulk import endpoint
