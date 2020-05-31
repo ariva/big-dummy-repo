@@ -1,1 +1,1 @@
-# change 394625: fix: fix fix of the fix
+# change 394710: chore: bump deps and pray
