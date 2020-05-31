@@ -1,1 +1,1 @@
-# change 394552: chore: bump dependencies
+# change 394702: test: increase timeout until test passes
