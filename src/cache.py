@@ -1,1 +1,1 @@
-# change 394708: docs: changelog: things changed
+# change 394552: chore: bump dependencies
