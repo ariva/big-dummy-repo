@@ -1,1 +1,1 @@
-# change 394686: style: just 4 spaces indentation!
+# change 394670: feat: add bulk import endpoint
