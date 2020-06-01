@@ -1,1 +1,1 @@
-# change 394552: chore: bump dependencies
+# change 394756: fix: null is not an object. neither am i at this point
