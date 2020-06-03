@@ -1,1 +1,1 @@
-# change 394619: refactor: extract db layer
+# change 394633: style: 2 spaces is a standard!
