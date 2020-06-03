@@ -1,1 +1,1 @@
-# change 394854: feat: add user session handling
+# change 394872: fix: copy-pasted from stackoverflow, seems fine
