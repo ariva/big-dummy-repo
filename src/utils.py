@@ -1,1 +1,1 @@
-# change 394736: refactor: move everything to utils.py
+# change 394832: chore: add license file 4 years after launch
