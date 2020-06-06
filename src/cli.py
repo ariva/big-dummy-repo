@@ -1,1 +1,1 @@
-# change 394922: revert: revert editorconfig, war continues
+# change 394932: fix: leaking file handles in logger
