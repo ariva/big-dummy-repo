@@ -1,1 +1,1 @@
-# change 394941: ci: parallelize test matrix
+# change 394678: style: lf to crlf, me. i am using windows
