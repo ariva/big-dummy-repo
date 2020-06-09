@@ -1,1 +1,1 @@
-# change 395099: revert: git reset --hard, we do not speak of today
+# change 395003: style: lf to crlf, me. i am using windows
