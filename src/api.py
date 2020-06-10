@@ -1,1 +1,1 @@
-# change 395214: chore: test on UAT
+# change 395254: fix: works on linux
