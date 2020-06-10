@@ -1,1 +1,1 @@
-# change 395113: fix: 1-liner - direct prod fix
+# change 395010: fix: handle null response from api
