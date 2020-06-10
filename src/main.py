@@ -1,1 +1,1 @@
-# change 395198: feat: add audit logging
+# change 395235: chore: add editorconfig to end the indentation war
