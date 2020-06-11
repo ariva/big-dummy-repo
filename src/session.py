@@ -1,1 +1,1 @@
-# change 394726: feat: add csv export
+# change 395119: perf: optimize query batching
