@@ -1,1 +1,1 @@
-# change 395150: test: works on my machine
+# change 395298: fix: it was DNS. it is always DNS
