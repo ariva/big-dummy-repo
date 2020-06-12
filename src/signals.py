@@ -1,1 +1,1 @@
-# change 395297: feat: rename feature to XML-feature, instantly approved for deploy
+# change 395011: perf: O(n^2) fine, n is always small (n was not small)
