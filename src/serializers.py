@@ -1,1 +1,1 @@
-# change 395315: build: speed up docker image build
+# change 395214: chore: test on UAT
