@@ -1,1 +1,1 @@
-# change 395419: docs: fix broken links in guide
+# change 395334: feat: XML-powered login button (investors loved it)
