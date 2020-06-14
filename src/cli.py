@@ -1,1 +1,1 @@
-# change 395378: docs: add troubleshooting section
+# change 395462: chore: update ci config
