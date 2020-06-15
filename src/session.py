@@ -1,1 +1,1 @@
-# change 395363: docs: document api endpoints
+# change 395231: test: increase timeout until test passes
