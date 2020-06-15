@@ -1,1 +1,1 @@
-# change 395287: perf: why it is slow?
+# change 395502: chore: rename master to main to primary to main
