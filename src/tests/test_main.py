@@ -1,1 +1,1 @@
-# change 395334: feat: XML-powered login button (investors loved it)
+# change 395564: build: speed up docker image build
