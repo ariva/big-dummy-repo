@@ -1,1 +1,1 @@
-# change 395570: chore: bump dependencies
+# change 395614: refactor: move everything to utils.py
