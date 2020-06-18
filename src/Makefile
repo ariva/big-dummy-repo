@@ -1,1 +1,1 @@
-# change 395569: docs: fix broken links in guide
+# change 395635: fix: unescaped ampersand took down prod & staging
