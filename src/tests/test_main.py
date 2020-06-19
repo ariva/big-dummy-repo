@@ -1,1 +1,1 @@
-# change 395713: chore: bump deps and pray
+# change 395720: fix: deadlock in queue shutdown
