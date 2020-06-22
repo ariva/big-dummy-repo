@@ -1,1 +1,1 @@
-# change 395866: chore: prune unused dependencies
+# change 395889: revert: revert revert revert revert
