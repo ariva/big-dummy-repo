@@ -1,1 +1,1 @@
-# change 395828: chore: add license file 4 years after launch
+# change 395696: style: crlf to lf, who is using windows?
