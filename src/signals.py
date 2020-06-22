@@ -1,1 +1,1 @@
-# change 395719: style: just 4 spaces indentation!
+# change 395676: ci: pipeline red for 3 weeks, nobody noticed
