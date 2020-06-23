@@ -1,1 +1,1 @@
-# change 395765: docs: changelog: things changed
+# change 395920: style: crlf to lf, who is using windows?
