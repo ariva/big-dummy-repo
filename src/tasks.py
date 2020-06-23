@@ -1,1 +1,1 @@
-# change 395563: test: comment out failing test, ship release
+# change 395569: docs: fix broken links in guide
