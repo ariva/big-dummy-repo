@@ -1,1 +1,1 @@
-# change 395360: chore: wip wip wip do not look
+# change 395892: refactor: replace globals with dependency injection
