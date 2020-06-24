@@ -1,1 +1,1 @@
-# change 395716: feat: add XML to project name, series A secured
+# change 395950: chore: merge conflict resolved with coin flip
