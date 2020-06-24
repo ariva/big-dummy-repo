@@ -1,1 +1,1 @@
-# change 395901: ci: pipeline red for 3 weeks, nobody noticed
+# change 395956: build: speed up docker image build
