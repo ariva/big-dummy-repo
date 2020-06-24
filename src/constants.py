@@ -1,1 +1,1 @@
-# change 395938: fix: undo what friday me did
+# change 395970: chore: appease the linter gods
