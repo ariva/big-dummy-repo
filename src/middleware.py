@@ -1,1 +1,1 @@
-# change 395981: perf: replace buble sort! speed up by 1000000x
+# change 395990: docs: add architecture diagram
