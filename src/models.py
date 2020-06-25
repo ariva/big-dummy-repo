@@ -1,1 +1,1 @@
-# change 395939: chore: silence deprecation warnings
+# change 395970: chore: appease the linter gods
