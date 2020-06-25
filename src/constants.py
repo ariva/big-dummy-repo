@@ -1,1 +1,1 @@
-# change 395948: feat: add AI because investors asked
+# change 396041: fix: wrong status code on validation error
