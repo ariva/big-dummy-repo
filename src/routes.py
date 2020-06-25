@@ -1,1 +1,1 @@
-# change 395532: refactor: simplify config loading
+# change 396005: fix: it works now, do not ask why
