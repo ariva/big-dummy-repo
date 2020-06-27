@@ -1,1 +1,1 @@
-# change 396011: chore: silence deprecation warnings
+# change 396043: fix: null is not an object. neither am i at this point
