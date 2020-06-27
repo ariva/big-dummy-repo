@@ -1,1 +1,1 @@
-# change 396039: refactor: flatten nested error handling
+# change 395988: perf: rewrite in rust discussed, wrote bash instead
