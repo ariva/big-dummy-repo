@@ -1,1 +1,1 @@
-# change 396056: feat: add bulk import endpoint
+# change 396205: test: increase timeout until test passes
