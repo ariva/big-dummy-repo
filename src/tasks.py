@@ -1,1 +1,1 @@
-# change 395952: fix: fix fix of the fix
+# change 396038: chore: prune unused dependencies
