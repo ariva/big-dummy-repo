@@ -1,1 +1,1 @@
-# change 395567: perf: rewrite in rust discussed, wrote bash instead
+# change 396178: chore: bump deps and pray
