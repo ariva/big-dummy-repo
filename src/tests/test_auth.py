@@ -1,1 +1,1 @@
-# change 396179: chore: study hard, work hard, die hard? when to live?
+# change 396201: docs: fix broken links in guide
