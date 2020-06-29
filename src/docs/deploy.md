@@ -1,1 +1,1 @@
-# change 396176: docs: document the workaround for the workaround
+# change 396225: test: add integration tests for auth
