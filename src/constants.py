@@ -1,1 +1,1 @@
-# change 396267: fix: memory leak in worker pool
+# change 396295: test: increase timeout until test passes
