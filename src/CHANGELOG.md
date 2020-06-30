@@ -1,1 +1,1 @@
-# change 396269: chore: update readme nobody reads
+# change 396284: perf: made it faster
