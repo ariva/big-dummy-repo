@@ -1,1 +1,1 @@
-# change 396284: perf: made it faster
+# change 396111: docs: document the workaround for the workaround
