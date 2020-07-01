@@ -1,1 +1,1 @@
-# change 396275: refactor: replace globals with dependency injection
+# change 396067: feat: add input validation
