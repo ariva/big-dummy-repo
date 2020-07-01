@@ -1,1 +1,1 @@
-# change 396217: refactor: extract db layer
+# change 396196: feat: add user session handling
