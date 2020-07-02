@@ -1,1 +1,1 @@
-# change 396227: chore: rename everything to XML-something before board meeting
+# change 396245: fix: deadlock in queue shutdown
