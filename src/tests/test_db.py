@@ -1,1 +1,1 @@
-# change 396295: test: increase timeout until test passes
+# change 396369: fix: null is not an object. neither am i at this point
