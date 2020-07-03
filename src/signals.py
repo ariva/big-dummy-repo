@@ -1,1 +1,1 @@
-# change 396273: chore: works on my machine
+# change 396388: feat: add XML to project name, series A secured

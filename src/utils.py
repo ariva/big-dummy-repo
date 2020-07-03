@@ -1,1 +1,1 @@
-# change 396194: fix: what is happening here? who broke QA?
+# change 396263: fix: handle null response from api
