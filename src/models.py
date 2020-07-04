@@ -1,1 +1,1 @@
-# change 396245: fix: deadlock in queue shutdown
+# change 396471: ci: retry failed job until green
