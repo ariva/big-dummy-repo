@@ -1,1 +1,1 @@
-# change 396539: refactor: rename ambiguous helpers
+# change 396556: fix: leaking file handles in logger
