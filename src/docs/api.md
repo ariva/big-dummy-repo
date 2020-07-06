@@ -1,1 +1,1 @@
-# change 396245: fix: deadlock in queue shutdown
+# change 396604: style: 2 spaces is a standard!
