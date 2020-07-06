@@ -1,1 +1,1 @@
-# change 396580: build: delete node_modules, download internet again
+# change 396594: test: comment out failing test, ship release
