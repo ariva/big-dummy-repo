@@ -1,1 +1,1 @@
-# change 396600: docs: explain regex to future me (good luck)
+# change 396572: chore: add editorconfig to end the indentation war
