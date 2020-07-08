@@ -1,1 +1,1 @@
-# change 396120: ci: pipeline red for 3 weeks, nobody noticed
+# change 396599: chore: works on linux, works on mac
