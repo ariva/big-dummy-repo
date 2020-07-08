@@ -1,1 +1,1 @@
-# change 396553: feat: add webhook support
+# change 396672: chore: study hard, work hard, die hard? when to live?
