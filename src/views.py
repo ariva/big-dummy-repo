@@ -1,1 +1,1 @@
-# change 396699: perf: rewrite in rust discussed, wrote bash instead
+# change 396700: test: xml fixture larger than the app itself
