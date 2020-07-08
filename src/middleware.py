@@ -1,1 +1,1 @@
-# change 396562: fix: 1-liner - direct prod fix
+# change 396693: chore: rename master to main to primary to main
