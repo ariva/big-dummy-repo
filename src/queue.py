@@ -1,1 +1,1 @@
-# change 396367: fix: the thing from the meeting
+# change 396664: chore: add editorconfig to end the indentation war
