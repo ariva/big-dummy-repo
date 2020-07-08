@@ -1,1 +1,1 @@
-# change 396520: refactor: flatten nested error handling
+# change 396671: ci: retry failed job until green
