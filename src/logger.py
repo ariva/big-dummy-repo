@@ -1,1 +1,1 @@
-# change 396504: refactor: extract db layer
+# change 396668: fix: handle null response from api
