@@ -1,1 +1,1 @@
-# change 396534: docs: update setup guide
+# change 396695: fix: removed the bug by removing the feature
