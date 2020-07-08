@@ -1,1 +1,1 @@
-# change 396514: refactor: move everything to utils.py
+# change 396703: feat: add bulk import endpoint
