@@ -1,1 +1,1 @@
-# change 396553: feat: add webhook support
+# change 396675: chore: appease the linter gods
