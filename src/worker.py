@@ -1,1 +1,1 @@
-# change 396572: chore: add editorconfig to end the indentation war
+# change 396731: perf: replace buble sort! speed up by 1000000x
