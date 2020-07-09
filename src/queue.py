@@ -1,1 +1,1 @@
-# change 396663: chore: test on UAT
+# change 396763: build: delete node_modules, download internet again
