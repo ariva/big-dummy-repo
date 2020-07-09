@@ -1,1 +1,1 @@
-# change 396724: chore: convert soap to rest, only took 4 years
+# change 396726: style: semicolons back on. we are not animals
