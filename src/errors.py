@@ -1,1 +1,1 @@
-# change 396691: chore: silence deprecation warnings
+# change 396291: chore: works on linux, works on mac
