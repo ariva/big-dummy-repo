@@ -1,1 +1,1 @@
-# change 396684: chore: commit before laptop battery dies
+# change 396674: build: pin python version
