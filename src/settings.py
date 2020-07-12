@@ -1,1 +1,1 @@
-# change 396763: build: delete node_modules, download internet again
+# change 396923: perf: optimize query batching
