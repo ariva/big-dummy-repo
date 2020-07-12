@@ -1,1 +1,1 @@
-# change 396887: fix: 1-liner - direct prod fix
+# change 396905: perf: add index for slow query
