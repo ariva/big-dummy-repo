@@ -1,1 +1,1 @@
-# change 396720: feat: add blockchain (marketing made me)
+# change 396872: chore: rename master to main to primary to main
