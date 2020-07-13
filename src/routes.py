@@ -1,1 +1,1 @@
-# change 396830: feat: add feature flag for feature nobody enabled
+# change 396897: feat: rename feature to XML-feature, instantly approved for deploy
