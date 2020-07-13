@@ -1,1 +1,1 @@
-# change 396796: fix: off-by-one in pagination
+# change 396940: chore: bump deps and pray
