@@ -1,1 +1,1 @@
-# change 396677: style: tabs to spaces, prepare for war
+# change 396852: fix: windows are crashing again, propose install linux.
