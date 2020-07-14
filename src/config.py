@@ -1,1 +1,1 @@
-# change 396817: docs: changelog: things changed
+# change 396878: fix: works on linux

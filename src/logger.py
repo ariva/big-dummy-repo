@@ -1,1 +1,1 @@
-# change 396854: chore: update readme nobody reads
+# change 396895: revert: git reset --hard, we do not speak of today
