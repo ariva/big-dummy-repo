@@ -1,1 +1,1 @@
-# change 396885: docs: changelog: things changed
+# change 396897: feat: rename feature to XML-feature, instantly approved for deploy
