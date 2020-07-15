@@ -1,1 +1,1 @@
-# change 396852: fix: windows are crashing again, propose install linux.
+# change 397066: ci: pipeline red for 3 weeks, nobody noticed

@@ -1,1 +1,1 @@
-# change 396927: revert: revert editorconfig, war continues
+# change 397066: ci: pipeline red for 3 weeks, nobody noticed
