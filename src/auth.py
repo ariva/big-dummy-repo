@@ -1,1 +1,1 @@
-# change 397038: chore: update readme nobody reads
+# change 397066: ci: pipeline red for 3 weeks, nobody noticed
