@@ -1,1 +1,1 @@
-# change 396900: chore: test on UAT
+# change 397066: ci: pipeline red for 3 weeks, nobody noticed
