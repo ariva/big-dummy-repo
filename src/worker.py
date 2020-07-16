@@ -1,1 +1,1 @@
-# change 396911: build: pin python version
+# change 397063: fix: it was DNS. it is always DNS
