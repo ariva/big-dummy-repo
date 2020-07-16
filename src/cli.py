@@ -1,1 +1,1 @@
-# change 396978: refactor: simplify config loading
+# change 397131: docs: explain why we do not touch this file
