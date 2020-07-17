@@ -1,1 +1,1 @@
-# change 397037: fix: chatgpt said this would work
+# change 397184: perf: stop parsing 2gb xml into dom, stream it
