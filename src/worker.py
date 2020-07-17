@@ -1,1 +1,1 @@
-# change 397097: fix: cache invalidation, naming things, off-by-one
+# change 396911: build: pin python version
