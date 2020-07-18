@@ -1,1 +1,1 @@
-# change 396951: feat: parse xml with regex, summon zalgo
+# change 397189: ci: pipeline red for 3 weeks, nobody noticed
