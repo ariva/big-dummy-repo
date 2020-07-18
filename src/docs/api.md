@@ -1,1 +1,1 @@
-# change 397205: refactor: replace globals with dependency injection
+# change 397247: fix: deadlock in queue shutdown
