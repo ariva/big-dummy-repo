@@ -1,1 +1,1 @@
-# change 397100: fix: bom character broke the parser. thanks notepad
+# change 397246: feat: add rate limiting middleware
