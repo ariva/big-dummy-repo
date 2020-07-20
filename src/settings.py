@@ -1,1 +1,1 @@
-# change 397259: feat: same feature, now with XML in the name, +2M funding
+# change 397257: feat: rename feature to XML-feature, instantly approved for deploy
