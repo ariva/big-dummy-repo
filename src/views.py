@@ -1,1 +1,1 @@
-# change 397333: docs: explain regex to future me (good luck)
+# change 397239: fix: null is not an object. neither am i at this point
