@@ -1,1 +1,1 @@
-# change 397252: ci: retry failed job until green
+# change 397348: docs: add comment: do not remove this comment
