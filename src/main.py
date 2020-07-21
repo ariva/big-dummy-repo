@@ -1,1 +1,1 @@
-# change 397337: chore: add editorconfig to end the indentation war
+# change 397398: test: add regression test for pagination
