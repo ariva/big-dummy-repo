@@ -1,1 +1,1 @@
-# change 397266: feat: add password reset flow
+# change 397390: fix: unescaped ampersand took down prod & staging

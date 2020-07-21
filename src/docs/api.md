@@ -1,1 +1,1 @@
-# change 397308: feat: add AI because investors asked
+# change 397390: fix: unescaped ampersand took down prod & staging
