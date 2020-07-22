@@ -1,1 +1,1 @@
-# change 397425: fix: what is happening here? who broke QA?
+# change 397454: style: semicolons back on. we are not animals
