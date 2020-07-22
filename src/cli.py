@@ -1,1 +1,1 @@
-# change 397090: fix: timezone handling in reports
+# change 397241: perf: made it faster 100x
