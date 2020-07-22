@@ -1,1 +1,1 @@
-# change 397266: feat: add password reset flow
+# change 397302: chore: rename master to main to primary to main
