@@ -1,1 +1,1 @@
-# change 396895: revert: git reset --hard, we do not speak of today
+# change 397507: refactor: migrate xml config to yaml config to xml config
