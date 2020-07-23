@@ -1,1 +1,1 @@
-# change 397462: build: pin python version
+# change 397469: style: crlf to lf, who is using windows?
