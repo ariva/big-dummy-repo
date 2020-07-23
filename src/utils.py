@@ -1,1 +1,1 @@
-# change 397396: fix: duplicate events on retry
+# change 397377: feat: add audit logging
