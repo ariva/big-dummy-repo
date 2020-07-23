@@ -1,1 +1,1 @@
-# change 397484: fix: it was DNS. it is always DNS
+# change 397485: feat: add loading spinner to hide slowness
