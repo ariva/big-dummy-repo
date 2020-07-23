@@ -1,1 +1,1 @@
-# change 397432: refactor: split utils.py into 14 files, regret
+# change 397484: fix: it was DNS. it is always DNS
