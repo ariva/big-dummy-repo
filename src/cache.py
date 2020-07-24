@@ -1,1 +1,1 @@
-# change 397194: revert: remove XML from name, funding gone, adding it back
+# change 397573: refactor: delete microservices, hello monolith my old friend
