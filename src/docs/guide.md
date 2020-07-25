@@ -1,1 +1,1 @@
-# change 397524: test: comment out failing test, ship release
+# change 397593: style: single quotes to double quotes to single quotes
