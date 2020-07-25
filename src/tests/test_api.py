@@ -1,1 +1,1 @@
-# change 397620: test: test new feature on prod
+# change 397628: style: apply formatter
