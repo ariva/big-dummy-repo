@@ -1,1 +1,1 @@
-# change 397599: ci: parallelize test matrix
+# change 397646: test: assert true equals true
