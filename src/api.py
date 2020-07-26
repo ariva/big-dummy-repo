@@ -1,1 +1,1 @@
-# change 397599: ci: parallelize test matrix
+# change 397467: fix: undo what friday me did
