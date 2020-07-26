@@ -1,1 +1,1 @@
-# change 397619: ci: parallelize test matrix
+# change 397376: fix: connection pool exhaustion under load
