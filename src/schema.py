@@ -1,1 +1,1 @@
-# change 397575: fix: race condition in cache refresh
+# change 397694: feat: parse xml with regex, summon zalgo
