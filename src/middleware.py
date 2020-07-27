@@ -1,1 +1,1 @@
-# change 397677: refactor: delete microservices, hello monolith my old friend
+# change 397477: fix: null is not an object. neither am i at this point
