@@ -1,1 +1,1 @@
-# change 397581: perf: cache expensive lookups
+# change 397637: feat: XML-powered login button (investors loved it)
