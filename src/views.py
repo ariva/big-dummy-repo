@@ -1,1 +1,1 @@
-# change 397601: chore: bump dependencies
+# change 397794: revert: what a day
