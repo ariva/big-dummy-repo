@@ -1,1 +1,1 @@
-# change 397718: fix: windows are crashing again, propose install linux.
+# change 397787: test: comment out failing test, ship release
