@@ -1,1 +1,1 @@
-# change 397632: style: tabs to spaces, prepare for war
+# change 397542: fix: bom character broke the parser. thanks notepad
