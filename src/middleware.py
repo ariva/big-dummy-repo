@@ -1,1 +1,1 @@
-# change 397786: chore: prune unused dependencies
+# change 397853: feat: add retry logic to http client
