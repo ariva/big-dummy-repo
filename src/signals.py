@@ -1,1 +1,1 @@
-# change 397829: fix: undo what friday me did
+# change 397809: refactor: move everything to utils.py
