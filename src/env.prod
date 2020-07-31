@@ -1,1 +1,1 @@
-# change 397904: chore: convert soap to rest, only took 4 years
+# change 397896: refactor: rename manager to handler to service
