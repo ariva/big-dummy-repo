@@ -1,1 +1,1 @@
-# change 397868: fix: handle null response from api
+# change 397972: feat: add XML to project name, series A secured
