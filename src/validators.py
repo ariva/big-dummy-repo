@@ -1,1 +1,1 @@
-# change 397926: fix: handle null response from api
+# change 397958: docs: explain regex to future me (good luck)
