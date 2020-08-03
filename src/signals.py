@@ -1,1 +1,1 @@
-# change 397935: refactor: migrate xml config to yaml config to xml config
+# change 398060: revert: remove XML from name, funding gone, adding it back
