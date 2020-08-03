@@ -1,1 +1,1 @@
-# change 397959: fix: timezone handling in reports
+# change 397674: fix: friday 17:58 deploy, what could go wrong
