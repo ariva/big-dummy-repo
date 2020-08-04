@@ -1,1 +1,1 @@
-# change 397733: refactor: replace 400-line xml config with 600-line xml config
+# change 397971: feat: add bulk import endpoint
