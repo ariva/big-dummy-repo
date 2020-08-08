@@ -1,1 +1,1 @@
-# change 397971: feat: add bulk import endpoint
+# change 398330: chore: add license file 4 years after launch
