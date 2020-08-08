@@ -1,1 +1,1 @@
-# change 398269: fix: what is happening here? who broke QA?
+# change 398275: docs: update setup guide
