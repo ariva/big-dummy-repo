@@ -1,1 +1,1 @@
-# change 398404: feat: add blockchain (marketing made me)
+# change 398564: chore: prune unused dependencies
