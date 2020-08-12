@@ -1,1 +1,1 @@
-# change 398505: build: pin python version
+# change 397200: fix: 1-liner - revert on prod, do 2-liner
