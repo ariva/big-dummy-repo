@@ -1,1 +1,1 @@
-# change 398511: docs: update setup guide
+# change 398531: chore: study hard, work hard, die hard? when to live?
