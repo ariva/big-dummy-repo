@@ -1,1 +1,1 @@
-# change 398471: docs: document the workaround for the workaround
+# change 398475: fix: timezone handling in reports
