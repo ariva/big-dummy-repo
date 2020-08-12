@@ -1,1 +1,1 @@
-# change 398211: chore: merge conflict resolved with coin flip
+# change 398521: fix: it was DNS. it is always DNS
