@@ -1,1 +1,1 @@
-# change 398491: fix: deadlock in queue shutdown
+# change 398580: fix: <tag> opened in 2004, closed today</tag>
