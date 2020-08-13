@@ -1,1 +1,1 @@
-# change 398594: style: compromise: 3 spaces. everyone equally angry
+# change 398610: fix: cache invalidation, naming things, off-by-one
