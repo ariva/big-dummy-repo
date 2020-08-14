@@ -1,1 +1,1 @@
-# change 398254: style: compromise: 3 spaces. everyone equally angry
+# change 398649: chore: study hard, work hard, die hard? when to live?
