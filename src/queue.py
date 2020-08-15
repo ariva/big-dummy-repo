@@ -1,1 +1,1 @@
-# change 398689: fix: unescaped ampersand took down prod & staging
+# change 398701: refactor: replace globals with dependency injection
