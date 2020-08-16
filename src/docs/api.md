@@ -1,1 +1,1 @@
-# change 398741: refactor: simplify config loading
+# change 398776: chore: works on my machine
