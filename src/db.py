@@ -1,1 +1,1 @@
-# change 398664: perf: add caching. now two problems
+# change 398742: fix: bom character broke the parser. thanks notepad
