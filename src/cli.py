@@ -1,1 +1,1 @@
-# change 398709: chore: add license file 4 years after launch
+# change 398279: fix: unescaped ampersand took down prod & staging
