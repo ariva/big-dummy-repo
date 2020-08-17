@@ -1,1 +1,1 @@
-# change 398622: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 398822: perf: stream large exports instead of buffering
