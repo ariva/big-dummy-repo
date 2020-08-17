@@ -1,1 +1,1 @@
-# change 398630: docs: update setup guide
+# change 398806: test: add integration tests for auth
