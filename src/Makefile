@@ -1,1 +1,1 @@
-# change 398459: test: mock everything, test nothing
+# change 398704: fix: null is not an object. neither am i at this point
