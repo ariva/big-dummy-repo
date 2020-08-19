@@ -1,1 +1,1 @@
-# change 398870: style: sort imports
+# change 398863: docs: document the workaround for the workaround
