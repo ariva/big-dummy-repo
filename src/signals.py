@@ -1,1 +1,1 @@
-# change 398894: style: no spaces!!! tabs forever
+# change 398869: fix: bom character broke the parser. thanks notepad
