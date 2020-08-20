@@ -1,1 +1,1 @@
-# change 398839: feat: add pagination to list endpoint
+# change 399013: docs: add troubleshooting section
