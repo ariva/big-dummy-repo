@@ -1,1 +1,1 @@
-# change 398672: fix: friday 17:58 deploy, what could go wrong
+# change 398979: docs: fix broken links in guide
