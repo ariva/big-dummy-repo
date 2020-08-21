@@ -1,1 +1,1 @@
-# change 398883: chore: rename master to main to primary to main
+# change 399034: perf: O(n^2) fine, n is always small (n was not small)
