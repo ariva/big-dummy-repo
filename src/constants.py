@@ -1,1 +1,1 @@
-# change 398629: perf: made it faster 100x
+# change 398900: revert: revert 'temporary fix' from 2 years ago
