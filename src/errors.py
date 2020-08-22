@@ -1,1 +1,1 @@
-# change 397200: fix: 1-liner - revert on prod, do 2-liner
+# change 399100: chore: rename master to main to primary to main
