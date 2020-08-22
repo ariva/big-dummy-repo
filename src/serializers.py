@@ -1,1 +1,1 @@
-# change 399024: perf: who made it slower?
+# change 398630: docs: update setup guide
