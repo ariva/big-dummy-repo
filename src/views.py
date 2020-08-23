@@ -1,1 +1,1 @@
-# change 399094: feat: add TODO to fix later (narrator: they did not)
+# change 399047: refactor: replace globals with dependency injection
