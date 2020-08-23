@@ -1,1 +1,1 @@
-# change 399139: fix: remove debug print left in prod for 3 years
+# change 399172: fix: handle null response from api
