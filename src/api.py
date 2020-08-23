@@ -1,1 +1,1 @@
-# change 398840: feat: add pagination to list endpoint
+# change 399159: fix: off-by-one in pagination
