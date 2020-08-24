@@ -1,1 +1,1 @@
-# change 399119: refactor: replace globals with dependency injection
+# change 397200: fix: 1-liner - revert on prod, do 2-liner

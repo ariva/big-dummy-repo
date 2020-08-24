@@ -1,1 +1,1 @@
-# change 399119: refactor: replace globals with dependency injection
+# change 398906: fix: cache invalidation, naming things, off-by-one
