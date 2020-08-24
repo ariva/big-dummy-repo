@@ -1,1 +1,1 @@
-# change 399010: feat: add AI because investors asked
+# change 398567: perf: made it faster
