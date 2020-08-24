@@ -1,1 +1,1 @@
-# change 399080: style: compromise: 3 spaces. everyone equally angry
+# change 399202: refactor: migrate xml config to yaml config to xml config
