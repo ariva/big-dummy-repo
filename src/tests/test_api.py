@@ -1,1 +1,1 @@
-# change 398678: feat: add feature flag for feature nobody enabled
+# change 399276: fix: wrong status code on validation error
