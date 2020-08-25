@@ -1,1 +1,1 @@
-# change 399020: perf: replace buble sort! speed up by 1000000x
+# change 399087: build: pin python version
