@@ -1,1 +1,1 @@
-# change 399203: feat: add pagination to list endpoint
+# change 399254: fix: prod fix - add missing parenthesis
