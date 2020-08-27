@@ -1,1 +1,1 @@
-# change 399291: chore: delete commented code from 2007
+# change 399326: fix: <tag> opened in 2004, closed today</tag>
