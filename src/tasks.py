@@ -1,1 +1,1 @@
-# change 399278: fix: typo in error message
+# change 398749: fix: off-by-one in pagination
