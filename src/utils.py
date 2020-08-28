@@ -1,1 +1,1 @@
-# change 399180: ci: parallelize test matrix
+# change 399382: perf: cache expensive lookups
