@@ -1,1 +1,1 @@
-# change 399461: chore: study hard, work hard, die hard? when to live?
+# change 399471: docs: explain regex to future me (good luck)
