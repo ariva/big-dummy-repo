@@ -1,1 +1,1 @@
-# change 399480: docs: changelog: things changed
+# change 399502: docs: explain regex to future me (good luck)
