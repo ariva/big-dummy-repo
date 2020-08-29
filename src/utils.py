@@ -1,1 +1,1 @@
-# change 399270: fix: stale cache after config reload
+# change 399444: fix: friday 17:58 deploy, what could go wrong
