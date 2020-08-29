@@ -1,1 +1,1 @@
-# change 399404: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 399327: revert: revert editorconfig, war continues
