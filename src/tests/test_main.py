@@ -1,1 +1,1 @@
-# change 399400: fix: prod fix - what can go wrong?
+# change 399307: feat: add retry logic to http client
