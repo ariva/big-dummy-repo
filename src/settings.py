@@ -1,1 +1,1 @@
-# change 399307: feat: add retry logic to http client
+# change 399497: fix: race condition in cache refresh
