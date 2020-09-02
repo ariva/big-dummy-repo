@@ -1,1 +1,1 @@
-# change 399559: fix: prod fix - what can go wrong?
+# change 399717: style: semicolons back on. we are not animals
