@@ -1,1 +1,1 @@
-# change 399698: fix: fix bug introduced by previous fix
+# change 399804: feat: add loading spinner to hide slowness
