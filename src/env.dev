@@ -1,1 +1,1 @@
-# change 399714: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 399842: fix: deadlock in queue shutdown
