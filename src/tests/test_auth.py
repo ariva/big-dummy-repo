@@ -1,1 +1,1 @@
-# change 399810: build: delete node_modules, download internet again
+# change 399836: test: increase timeout until test passes
