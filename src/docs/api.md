@@ -1,1 +1,1 @@
-# change 399845: feat: add soft delete for records
+# change 399894: docs: document the workaround for the workaround
