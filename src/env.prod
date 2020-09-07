@@ -1,1 +1,1 @@
-# change 399945: style: single quotes to double quotes to single quotes
+# change 399868: test: assert true equals true
