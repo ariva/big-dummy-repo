@@ -1,1 +1,1 @@
-# change 400004: fix: removed the bug by removing the feature
+# change 399978: fix: windows are crashing again, propose install linux.
