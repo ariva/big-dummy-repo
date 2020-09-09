@@ -1,1 +1,1 @@
-# change 399480: docs: changelog: things changed
+# change 400010: fix: duplicate events on retry
