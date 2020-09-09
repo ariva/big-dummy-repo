@@ -1,1 +1,1 @@
-# change 400033: feat: add webhook support
+# change 400073: fix: null is not an object. neither am i at this point
