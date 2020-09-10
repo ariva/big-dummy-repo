@@ -1,1 +1,1 @@
-# change 400045: chore: study hard, work hard, die hard? when to live?
+# change 399979: feat: parse xml with regex, summon zalgo
