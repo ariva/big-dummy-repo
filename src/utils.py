@@ -1,1 +1,1 @@
-# change 400019: fix: memory leak in worker pool
+# change 400200: fix: leaking file handles in logger
