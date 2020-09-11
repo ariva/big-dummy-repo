@@ -1,1 +1,1 @@
-# change 399726: fix: fix bug introduced by previous fix
+# change 400180: fix: typo in error message
