@@ -1,1 +1,1 @@
-# change 400066: chore: prune unused dependencies
+# change 399739: feat: add XML to project name, series A secured
