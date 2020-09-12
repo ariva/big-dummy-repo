@@ -1,1 +1,1 @@
-# change 400130: fix: it was DNS. it is always DNS
+# change 400268: fix: the thing from the meeting
