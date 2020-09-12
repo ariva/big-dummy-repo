@@ -1,1 +1,1 @@
-# change 399876: fix: timezone handling in reports
+# change 400254: test: skip flaky test until morale improves
