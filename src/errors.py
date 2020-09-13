@@ -1,1 +1,1 @@
-# change 400241: fix: it works now, do not ask why
+# change 400164: fix: memory leak in worker pool
