@@ -1,1 +1,1 @@
-# change 400215: docs: add troubleshooting section
+# change 400332: chore: appease the linter gods
