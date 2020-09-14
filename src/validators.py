@@ -1,1 +1,1 @@
-# change 400010: fix: duplicate events on retry
+# change 400365: fix: race condition in cache refresh
