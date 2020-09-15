@@ -1,1 +1,1 @@
-# change 400320: fix: connection pool exhaustion under load
+# change 400422: fix: handle null response from api
