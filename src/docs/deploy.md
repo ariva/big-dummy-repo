@@ -1,1 +1,1 @@
-# change 400256: fix: memory leak in worker pool
+# change 400370: chore: gitignore .DS_Store for the 5th time
