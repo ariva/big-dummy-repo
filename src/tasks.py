@@ -1,1 +1,1 @@
-# change 400404: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 400406: fix: deadlock in queue shutdown
