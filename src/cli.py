@@ -1,1 +1,1 @@
-# change 400450: fix: the thing from the meeting
+# change 400504: docs: document the workaround for the workaround
