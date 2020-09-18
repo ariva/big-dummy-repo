@@ -1,1 +1,1 @@
-# change 400385: build: docker builds locally, cries in ci
+# change 400571: feat: add retry logic to http client
