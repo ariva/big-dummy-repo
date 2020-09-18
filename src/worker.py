@@ -1,1 +1,1 @@
-# change 400406: fix: deadlock in queue shutdown
+# change 400560: feat: add retry logic to http client
