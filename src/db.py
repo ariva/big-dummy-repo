@@ -1,1 +1,1 @@
-# change 400221: test: assert true equals true
+# change 400436: chore: rename master to main to primary to main
