@@ -1,1 +1,1 @@
-# change 400494: feat: add soft delete for records
+# change 400436: chore: rename master to main to primary to main
