@@ -1,1 +1,1 @@
-# change 400299: perf: replace buble sort! speed up by 1000000x
+# change 400587: feat: same feature, now with XML in the name, +2M funding
