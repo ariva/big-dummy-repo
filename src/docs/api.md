@@ -1,1 +1,1 @@
-# change 400289: chore: committing to save my work before vacation
+# change 400618: docs: document which of the 3 xsd schemas is the real one
