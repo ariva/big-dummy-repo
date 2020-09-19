@@ -1,1 +1,1 @@
-# change 400510: docs: explain why we do not touch this file
+# change 400123: feat: add pagination to list endpoint
