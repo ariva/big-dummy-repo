@@ -1,1 +1,1 @@
-# change 400406: fix: deadlock in queue shutdown
+# change 400420: fix: bom character broke the parser. thanks notepad
