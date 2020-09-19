@@ -1,1 +1,1 @@
-# change 400569: chore: add editorconfig to end the indentation war
+# change 400510: docs: explain why we do not touch this file
