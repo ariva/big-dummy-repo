@@ -1,1 +1,1 @@
-# change 400643: feat: add search filters
+# change 400520: fix: works on linux, works on mac, windows tbd
