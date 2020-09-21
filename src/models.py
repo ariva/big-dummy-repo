@@ -1,1 +1,1 @@
-# change 400596: fix: works on linux
+# change 400280: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
