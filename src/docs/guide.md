@@ -1,1 +1,1 @@
-# change 400678: test: skip flaky test until morale improves
+# change 400693: fix: connection pool exhaustion under load
