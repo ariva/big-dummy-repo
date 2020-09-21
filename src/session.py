@@ -1,1 +1,1 @@
-# change 400611: revert: revert broken cache refactor
+# change 400647: feat: XML-powered login button (investors loved it)

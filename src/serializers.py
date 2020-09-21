@@ -1,1 +1,1 @@
-# change 400522: feat: add loading spinner to hide slowness
+# change 400707: style: who is using 8 spaces?
