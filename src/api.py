@@ -1,1 +1,1 @@
-# change 400634: chore: commit before laptop battery dies
+# change 400719: fix: memory leak in worker pool
