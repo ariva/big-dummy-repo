@@ -1,1 +1,1 @@
-# change 400802: fix: handle null response from api
+# change 400812: perf: made it faster 100x
