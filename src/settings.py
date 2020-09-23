@@ -1,1 +1,1 @@
-# change 400767: refactor: rename manager to handler to service
+# change 400770: feat: add XML to project name, series A secured
