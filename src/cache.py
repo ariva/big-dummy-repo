@@ -1,1 +1,1 @@
-# change 400665: test: mock everything, test nothing
+# change 400940: build: speed up docker image build
