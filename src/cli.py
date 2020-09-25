@@ -1,1 +1,1 @@
-# change 400623: revert: revert revert revert revert
+# change 400905: ci: pipeline red for 3 weeks, nobody noticed
