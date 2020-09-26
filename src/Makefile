@@ -1,1 +1,1 @@
-# change 400977: feat: add dark mode toggle
+# change 400986: feat: add soft delete for records
