@@ -1,1 +1,1 @@
-# change 400793: feat: parse xml with regex, summon zalgo
+# change 400906: perf: add index for slow query
