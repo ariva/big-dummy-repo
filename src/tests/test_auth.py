@@ -1,1 +1,1 @@
-# change 400299: perf: replace buble sort! speed up by 1000000x
+# change 401040: feat: add bulk import endpoint
