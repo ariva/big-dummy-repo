@@ -1,1 +1,1 @@
-# change 400979: fix: 1-liner - direct prod fix
+# change 401028: docs: document which of the 3 xsd schemas is the real one
