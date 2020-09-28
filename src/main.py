@@ -1,1 +1,1 @@
-# change 400682: fix: friday 17:58 deploy, what could go wrong
+# change 401091: feat: add retry logic to http client
