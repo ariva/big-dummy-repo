@@ -1,1 +1,1 @@
-# change 401078: revert: works on my machine
+# change 401037: fix: xml parser choked on xml made by our xml generator
