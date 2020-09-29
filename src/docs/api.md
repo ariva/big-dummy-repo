@@ -1,1 +1,1 @@
-# change 400919: perf: remove sleep(5) someone added to debug
+# change 401142: style: semicolons back on. we are not animals
