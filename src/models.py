@@ -1,1 +1,1 @@
-# change 400970: feat: XML-powered login button (investors loved it)
+# change 400873: refactor: migrate xml config to yaml config to xml config
