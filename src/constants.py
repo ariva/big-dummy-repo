@@ -1,1 +1,1 @@
-# change 400990: build: docker builds locally, cries in ci
+# change 401063: fix: handle null response from api
