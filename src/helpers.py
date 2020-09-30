@@ -1,1 +1,1 @@
-# change 400792: chore: works on my machine
+# change 401165: fix: crash on empty request body
