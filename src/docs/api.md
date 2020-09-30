@@ -1,1 +1,1 @@
-# change 400919: perf: remove sleep(5) someone added to debug
+# change 400971: ci: pipeline red for 3 weeks, nobody noticed
