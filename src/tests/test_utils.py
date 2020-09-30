@@ -1,1 +1,1 @@
-# change 400943: fix: off-by-one in pagination
+# change 401206: feat: add dark mode toggle
