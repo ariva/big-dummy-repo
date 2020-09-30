@@ -1,1 +1,1 @@
-# change 401016: feat: XML-powered login button (investors loved it)
+# change 401200: fix: it was DNS. it is always DNS
