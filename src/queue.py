@@ -1,1 +1,1 @@
-# change 401120: style: tabs to spaces, prepare for war
+# change 401201: refactor: rename ambiguous helpers
