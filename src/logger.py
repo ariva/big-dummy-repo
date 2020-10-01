@@ -1,1 +1,1 @@
-# change 400927: revert: what a day
+# change 401247: feat: add retry logic to http client

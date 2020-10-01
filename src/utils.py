@@ -1,1 +1,1 @@
-# change 401245: feat: add AI because investors asked
+# change 401247: feat: add retry logic to http client
