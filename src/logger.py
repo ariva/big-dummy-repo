@@ -1,1 +1,1 @@
-# change 401224: fix: stale cache after config reload
+# change 401064: fix: windows are crashing again, propose install linux.
