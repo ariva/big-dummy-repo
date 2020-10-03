@@ -1,1 +1,1 @@
-# change 401084: fix: undo what friday me did
+# change 401364: feat: add loading spinner to hide slowness
