@@ -1,1 +1,1 @@
-# change 401149: fix: fix bug introduced by previous fix
+# change 401251: chore: prune unused dependencies
