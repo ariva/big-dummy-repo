@@ -1,1 +1,1 @@
-# change 401308: fix: windows are crashing again, propose install linux.
+# change 401251: chore: prune unused dependencies
