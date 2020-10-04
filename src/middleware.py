@@ -1,1 +1,1 @@
-# change 401323: fix: friday 17:58 deploy, what could go wrong
+# change 401426: fix: <tag> opened in 2004, closed today</tag>
