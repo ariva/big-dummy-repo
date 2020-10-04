@@ -1,1 +1,1 @@
-# change 401240: style: single quotes to double quotes to single quotes
+# change 401163: refactor: extract db layer
