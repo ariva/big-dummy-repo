@@ -1,1 +1,1 @@
-# change 401369: fix: bom character broke the parser. thanks notepad
+# change 401401: fix: null is not an object. neither am i at this point
