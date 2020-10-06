@@ -1,1 +1,1 @@
-# change 401296: fix: connection pool exhaustion under load
+# change 401520: ci: pipeline red for 3 weeks, nobody noticed
