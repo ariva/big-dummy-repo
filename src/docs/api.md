@@ -1,1 +1,1 @@
-# change 401474: ci: parallelize test matrix
+# change 401527: chore: test on UAT
