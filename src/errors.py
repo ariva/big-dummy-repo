@@ -1,1 +1,1 @@
-# change 401478: build: delete node_modules, download internet again
+# change 401486: feat: add pagination to list endpoint
