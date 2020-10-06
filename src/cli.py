@@ -1,1 +1,1 @@
-# change 401163: refactor: extract db layer
+# change 401505: revert: revert 'temporary fix' from 2 years ago
