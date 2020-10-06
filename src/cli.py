@@ -1,1 +1,1 @@
-# change 401503: test: xml fixture larger than the app itself
+# change 401543: fix: connection pool exhaustion under load
