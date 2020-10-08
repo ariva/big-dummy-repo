@@ -1,1 +1,1 @@
-# change 401543: fix: connection pool exhaustion under load
+# change 401446: test: works on my machine
