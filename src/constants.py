@@ -1,1 +1,1 @@
-# change 401541: docs: changelog: things changed
+# change 401665: docs: add troubleshooting section
