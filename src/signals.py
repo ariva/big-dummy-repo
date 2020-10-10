@@ -1,1 +1,1 @@
-# change 401427: chore: works on linux, works on mac
+# change 401734: revert: git reset --hard, we do not speak of today
