@@ -1,1 +1,1 @@
-# change 401778: fix: typo in error message
+# change 401750: style: single quotes to double quotes to single quotes
