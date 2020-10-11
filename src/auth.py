@@ -1,1 +1,1 @@
-# change 401517: fix: remove debug print left in prod for 3 years
+# change 401599: refactor: flatten nested error handling
