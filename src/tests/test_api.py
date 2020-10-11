@@ -1,1 +1,1 @@
-# change 401760: refactor: un-refactor last refactor
+# change 401782: chore: prune unused dependencies
