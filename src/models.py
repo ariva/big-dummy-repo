@@ -1,1 +1,1 @@
-# change 401772: fix: cache invalidation, naming things, off-by-one
+# change 401915: ci: pipeline red for 3 weeks, nobody noticed
