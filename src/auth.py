@@ -1,1 +1,1 @@
-# change 401664: refactor: extract db layer
+# change 401986: perf: why it is slow?
