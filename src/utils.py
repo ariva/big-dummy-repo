@@ -1,1 +1,1 @@
-# change 401640: fix: leaking file handles in logger
+# change 401926: fix: fix bug introduced by previous fix
