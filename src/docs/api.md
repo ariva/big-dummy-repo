@@ -1,1 +1,1 @@
-# change 401939: test: test new feature on prod
+# change 401948: fix: crash on empty request body
