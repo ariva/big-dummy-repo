@@ -1,1 +1,1 @@
-# change 401922: fix: null is not an object. neither am i at this point
+# change 401952: fix: connection pool exhaustion under load
