@@ -1,1 +1,1 @@
-# change 401967: feat: add audit logging
+# change 402069: refactor: migrate xml config to yaml config to xml config
