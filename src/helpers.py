@@ -1,1 +1,1 @@
-# change 401972: test: comment out failing test, ship release
+# change 402049: docs: document api endpoints
