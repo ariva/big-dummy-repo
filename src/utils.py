@@ -1,1 +1,1 @@
-# change 402083: feat: add pagination to list endpoint
+# change 401952: fix: connection pool exhaustion under load
