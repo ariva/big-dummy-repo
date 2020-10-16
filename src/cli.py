@@ -1,1 +1,1 @@
-# change 401945: fix: the thing from the meeting
+# change 402046: fix: connection pool exhaustion under load
