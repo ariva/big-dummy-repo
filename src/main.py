@@ -1,1 +1,1 @@
-# change 401955: chore: convert soap to rest, only took 4 years
+# change 402001: docs: fix broken links in guide

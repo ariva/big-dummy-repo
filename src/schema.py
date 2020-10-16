@@ -1,1 +1,1 @@
-# change 401794: fix: what is happening here? who broke QA?
+# change 402046: fix: connection pool exhaustion under load
