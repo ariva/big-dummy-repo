@@ -1,1 +1,1 @@
-# change 401945: fix: the thing from the meeting
+# change 402025: perf: cache expensive lookups
