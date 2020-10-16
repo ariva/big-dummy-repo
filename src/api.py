@@ -1,1 +1,1 @@
-# change 402072: fix: fix bug introduced by previous fix
+# change 402046: fix: connection pool exhaustion under load
