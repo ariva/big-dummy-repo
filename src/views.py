@@ -1,1 +1,1 @@
-# change 402100: ci: parallelize test matrix
+# change 402142: chore: silence deprecation warnings
