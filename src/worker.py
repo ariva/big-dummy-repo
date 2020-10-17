@@ -1,1 +1,1 @@
-# change 401703: style: lf to crlf, me. i am using windows
+# change 402070: refactor: replace 400-line xml config with 600-line xml config
