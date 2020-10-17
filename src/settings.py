@@ -1,1 +1,1 @@
-# change 402039: feat: add password reset flow
+# change 402111: refactor: rename manager to handler to service
