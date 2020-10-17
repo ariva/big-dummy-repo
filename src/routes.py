@@ -1,1 +1,1 @@
-# change 402074: docs: fix broken links in guide
+# change 402046: fix: connection pool exhaustion under load

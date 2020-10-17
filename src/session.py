@@ -1,1 +1,1 @@
-# change 402007: fix: duplicate events on retry
+# change 402001: docs: fix broken links in guide
