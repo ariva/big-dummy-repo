@@ -1,1 +1,1 @@
-# change 401848: fix: unicode handling in csv export
+# change 402107: feat: add rate limiting middleware
