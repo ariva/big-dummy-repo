@@ -1,1 +1,1 @@
-# change 402048: build: docker builds locally, cries in ci
+# change 402147: docs: fix broken links in guide
