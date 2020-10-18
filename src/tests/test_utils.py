@@ -1,1 +1,1 @@
-# change 401920: fix: works on linux
+# change 402135: fix: it was DNS. it is always DNS
