@@ -1,1 +1,1 @@
-# change 402062: chore: commit before laptop battery dies
+# change 402179: fix: <tag> opened in 2004, closed today</tag>
