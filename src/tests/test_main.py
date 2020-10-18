@@ -1,1 +1,1 @@
-# change 402095: test: stabilize flaky worker tests
+# change 402001: docs: fix broken links in guide

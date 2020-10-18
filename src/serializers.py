@@ -1,1 +1,1 @@
-# change 402000: chore: update readme nobody reads
+# change 402046: fix: connection pool exhaustion under load
