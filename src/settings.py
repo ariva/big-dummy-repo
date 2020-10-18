@@ -1,1 +1,1 @@
-# change 402165: fix: windows are crashing again, propose install linux.
+# change 402184: feat: parse xml with regex, summon zalgo
