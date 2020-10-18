@@ -1,1 +1,1 @@
-# change 402124: fix: handle null response from api
+# change 402143: perf: add caching. now two problems
