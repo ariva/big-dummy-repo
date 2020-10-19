@@ -1,1 +1,1 @@
-# change 401920: fix: works on linux
+# change 402208: feat: XML-powered login button (investors loved it)
