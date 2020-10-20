@@ -1,1 +1,1 @@
-# change 402128: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 402232: fix: fix bug introduced by previous fix
