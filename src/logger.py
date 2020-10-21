@@ -1,1 +1,1 @@
-# change 402078: chore: bump deps and pray
+# change 401922: fix: null is not an object. neither am i at this point
