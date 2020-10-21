@@ -1,1 +1,1 @@
-# change 402232: fix: fix bug introduced by previous fix
+# change 402294: feat: add XML to project name, series A secured
