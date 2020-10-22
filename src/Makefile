@@ -1,1 +1,1 @@
-# change 402300: feat: add TODO to fix later (narrator: they did not)
+# change 402360: docs: update setup guide
