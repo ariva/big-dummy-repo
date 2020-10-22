@@ -1,1 +1,1 @@
-# change 402228: feat: add TODO to fix later (narrator: they did not)
+# change 402341: docs: document the workaround for the workaround
