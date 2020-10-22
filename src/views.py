@@ -1,1 +1,1 @@
-# change 402292: feat: add button nobody asked for
+# change 402378: fix: bom character broke the parser. thanks notepad
