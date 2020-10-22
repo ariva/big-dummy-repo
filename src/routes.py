@@ -1,1 +1,1 @@
-# change 402096: fix: prod fix - what can go wrong?
+# change 402339: fix: xml parser choked on xml made by our xml generator
