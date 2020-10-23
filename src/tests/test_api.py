@@ -1,1 +1,1 @@
-# change 402172: refactor: simplify config loading
+# change 402237: feat: add rate limiting middleware
