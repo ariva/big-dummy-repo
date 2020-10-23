@@ -1,1 +1,1 @@
-# change 402427: style: 2 spaces is a standard!
+# change 402325: docs: update setup guide
