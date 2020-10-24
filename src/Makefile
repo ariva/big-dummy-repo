@@ -1,1 +1,1 @@
-# change 402034: fix: handle null response from api
+# change 402494: refactor: rename manager to handler to service
