@@ -1,1 +1,1 @@
-# change 402204: feat: add csv export
+# change 402506: feat: add search filters
