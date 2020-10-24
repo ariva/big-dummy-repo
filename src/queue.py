@@ -1,1 +1,1 @@
-# change 402401: feat: add button nobody asked for
+# change 402510: chore: bump deps and pray
