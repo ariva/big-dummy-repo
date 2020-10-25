@@ -1,1 +1,1 @@
-# change 402232: fix: fix bug introduced by previous fix
+# change 402534: chore: delete commented code from 2007
