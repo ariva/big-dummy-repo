@@ -1,1 +1,1 @@
-# change 402495: feat: add search filters
+# change 402005: revert: revert 'temporary fix' from 2 years ago
