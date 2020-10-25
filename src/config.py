@@ -1,1 +1,1 @@
-# change 401952: fix: connection pool exhaustion under load
+# change 402511: fix: cache invalidation, naming things, off-by-one
