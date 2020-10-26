@@ -1,1 +1,1 @@
-# change 402574: perf: add caching. now two problems
+# change 402588: fix: typo in error message
