@@ -1,1 +1,1 @@
-# change 401960: chore: rotate api keys in ci
+# change 402541: chore: bump deps and pray
