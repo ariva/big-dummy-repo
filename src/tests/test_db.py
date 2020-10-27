@@ -1,1 +1,1 @@
-# change 402288: ci: cache dependencies between runs
+# change 402570: fix: crash on empty request body
