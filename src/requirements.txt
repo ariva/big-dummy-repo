@@ -1,1 +1,1 @@
-# change 402500: fix: off-by-one in pagination
+# change 402570: fix: crash on empty request body
