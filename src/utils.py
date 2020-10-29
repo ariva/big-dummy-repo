@@ -1,1 +1,1 @@
-# change 402408: test: mock everything, test nothing
+# change 402711: fix: 1-liner - revert on prod, do 2-liner
