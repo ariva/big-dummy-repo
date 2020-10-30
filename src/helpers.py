@@ -1,1 +1,1 @@
-# change 402696: test: test new feature on prod
+# change 402789: feat: add health check endpoint
