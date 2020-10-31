@@ -1,1 +1,1 @@
-# change 402838: test: xml fixture larger than the app itself
+# change 402789: feat: add health check endpoint
