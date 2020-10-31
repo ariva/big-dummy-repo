@@ -1,1 +1,1 @@
-# change 402604: chore: prune unused dependencies
+# change 402699: chore: appease the linter gods
