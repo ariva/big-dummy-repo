@@ -1,1 +1,1 @@
-# change 402516: style: just 4 spaces indentation!
+# change 402302: fix: typo in error message
