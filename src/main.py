@@ -1,1 +1,1 @@
-# change 402929: refactor: flatten nested error handling
+# change 402654: chore: silence deprecation warnings
