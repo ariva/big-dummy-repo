@@ -1,1 +1,1 @@
-# change 402727: fix: it was DNS. it is always DNS
+# change 402855: docs: add comment: do not remove this comment
