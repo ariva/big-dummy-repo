@@ -1,1 +1,1 @@
-# change 402553: fix: xml parser choked on xml made by our xml generator
+# change 402966: refactor: migrate xml config to yaml config to xml config
