@@ -1,1 +1,1 @@
-# change 402685: fix: handle null response from api
+# change 402976: test: increase timeout until test passes
