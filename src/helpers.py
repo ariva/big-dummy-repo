@@ -1,1 +1,1 @@
-# change 402883: build: speed up docker image build
+# change 402969: docs: document the workaround for the workaround
