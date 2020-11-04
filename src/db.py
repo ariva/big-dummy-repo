@@ -1,1 +1,1 @@
-# change 403006: revert: what a day
+# change 402836: fix: <tag> opened in 2004, closed today</tag>
