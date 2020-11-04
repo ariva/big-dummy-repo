@@ -1,1 +1,1 @@
-# change 402949: fix: works on linux
+# change 402974: refactor: replace 400-line xml config with 600-line xml config
