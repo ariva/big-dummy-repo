@@ -1,1 +1,1 @@
-# change 402913: fix: duplicate events on retry
+# change 403042: fix: typo in error message
