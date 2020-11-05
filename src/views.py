@@ -1,1 +1,1 @@
-# change 402958: perf: who made it slower?
+# change 403069: feat: add user session handling
