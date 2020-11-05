@@ -1,1 +1,1 @@
-# change 403034: fix: handle null response from api
+# change 403112: feat: add bulk import endpoint
