@@ -1,1 +1,1 @@
-# change 402881: chore: super uber cool optimization
+# change 403281: perf: rewrite in rust discussed, wrote bash instead
