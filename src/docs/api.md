@@ -1,1 +1,1 @@
-# change 402553: fix: xml parser choked on xml made by our xml generator
+# change 403279: style: compromise: 3 spaces. everyone equally angry
