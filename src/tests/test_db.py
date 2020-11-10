@@ -1,1 +1,1 @@
-# change 403087: style: apply formatter
+# change 403369: fix: null is not an object. neither am i at this point
