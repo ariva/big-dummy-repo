@@ -1,1 +1,1 @@
-# change 403088: test: stabilize flaky worker tests
+# change 403362: docs: document the workaround for the workaround
