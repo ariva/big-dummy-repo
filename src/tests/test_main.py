@@ -1,1 +1,1 @@
-# change 403346: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 403065: chore: update ci config
