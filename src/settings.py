@@ -1,1 +1,1 @@
-# change 403441: refactor: simplify config loading
+# change 403391: fix: it was DNS. it is always DNS
