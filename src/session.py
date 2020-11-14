@@ -1,1 +1,1 @@
-# change 403347: fix: bom character broke the parser. thanks notepad
+# change 403587: refactor: replace 400-line xml config with 600-line xml config
