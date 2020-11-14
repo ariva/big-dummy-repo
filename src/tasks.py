@@ -1,1 +1,1 @@
-# change 403496: chore: prune unused dependencies
+# change 403561: fix: xml parser choked on xml made by our xml generator
