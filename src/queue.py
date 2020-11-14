@@ -1,1 +1,1 @@
-# change 403490: feat: add AI because investors asked
+# change 403346: fix: ups! undo, undo, undo, remove prod api secrets!

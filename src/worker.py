@@ -1,1 +1,1 @@
-# change 403490: feat: add AI because investors asked
+# change 403510: perf: stream large exports instead of buffering
