@@ -1,1 +1,1 @@
-# change 403601: fix: cache invalidation, naming things, off-by-one
+# change 403514: docs: add troubleshooting section
