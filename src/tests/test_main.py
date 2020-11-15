@@ -1,1 +1,1 @@
-# change 403454: chore: rotate api keys in ci
+# change 403624: fix: connection pool exhaustion under load
