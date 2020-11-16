@@ -1,1 +1,1 @@
-# change 403541: fix: ups! undo, undo, undo, remove prod api secrets!
+# change 403704: fix: it was DNS. it is always DNS
