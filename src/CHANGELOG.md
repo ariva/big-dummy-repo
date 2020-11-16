@@ -1,1 +1,1 @@
-# change 403598: perf: optimize query batching
+# change 403213: docs: changelog: things changed
