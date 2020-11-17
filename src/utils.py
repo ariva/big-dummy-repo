@@ -1,1 +1,1 @@
-# change 403327: test: assert true equals true
+# change 403690: docs: add architecture diagram
