@@ -1,1 +1,1 @@
-# change 403624: fix: connection pool exhaustion under load
+# change 403598: perf: optimize query batching
