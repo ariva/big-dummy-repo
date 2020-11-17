@@ -1,1 +1,1 @@
-# change 403657: fix: leaking file handles in logger
+# change 403715: test: assert true equals true
