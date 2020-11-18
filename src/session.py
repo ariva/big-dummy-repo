@@ -1,1 +1,1 @@
-# change 403598: perf: optimize query batching
+# change 403803: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
