@@ -1,1 +1,1 @@
-# change 403792: chore: here we go again
+# change 403848: docs: document api endpoints
