@@ -1,1 +1,1 @@
-# change 403741: chore: bump dependencies
+# change 403794: fix: handle null response from api
