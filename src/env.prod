@@ -1,1 +1,1 @@
-# change 403770: test: mock everything, test nothing
+# change 403811: fix: handle null response from api
