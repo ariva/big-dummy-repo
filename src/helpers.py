@@ -1,1 +1,1 @@
-# change 403692: style: no spaces!!! tabs forever
+# change 403831: fix: stale cache after config reload
