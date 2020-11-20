@@ -1,1 +1,1 @@
-# change 403804: fix: prod fix - what can go wrong?
+# change 403870: fix: typo in error message
