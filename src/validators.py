@@ -1,1 +1,1 @@
-# change 403894: feat: add webhook support
+# change 403942: refactor: migrate xml config to yaml config to xml config
