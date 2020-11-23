@@ -1,1 +1,1 @@
-# change 403929: docs: changelog: things changed
+# change 404007: feat: add retry logic to http client
