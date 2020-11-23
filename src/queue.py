@@ -1,1 +1,1 @@
-# change 404023: fix: stale cache after config reload
+# change 404062: fix: it was DNS. it is always DNS
