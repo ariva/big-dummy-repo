@@ -1,1 +1,1 @@
-# change 404023: fix: stale cache after config reload
+# change 404031: fix: cache invalidation, naming things, off-by-one
