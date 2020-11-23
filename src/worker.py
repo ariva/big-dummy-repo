@@ -1,1 +1,1 @@
-# change 404042: revert: what a day
+# change 404023: fix: stale cache after config reload
