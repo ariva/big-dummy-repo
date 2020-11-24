@@ -1,1 +1,1 @@
-# change 404000: chore: study hard, work hard, die hard? when to live?
+# change 404023: fix: stale cache after config reload
