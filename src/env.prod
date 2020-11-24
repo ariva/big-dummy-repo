@@ -1,1 +1,1 @@
-# change 404111: chore: here we go again
+# change 403891: feat: make error message less insulting
