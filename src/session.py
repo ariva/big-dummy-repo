@@ -1,1 +1,1 @@
-# change 404029: perf: who made it slower?
+# change 404112: refactor: migrate xml config to yaml config to xml config
