@@ -1,1 +1,1 @@
-# change 403976: feat: same feature, now with XML in the name, +2M funding
+# change 403823: refactor: extract db layer
