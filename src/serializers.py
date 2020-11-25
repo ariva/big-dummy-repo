@@ -1,1 +1,1 @@
-# change 403835: fix: windows are crashing again, propose install linux.
+# change 404102: fix: friday 17:58 deploy, what could go wrong
