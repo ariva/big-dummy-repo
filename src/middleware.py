@@ -1,1 +1,1 @@
-# change 403987: refactor: simplify config loading
+# change 404131: refactor: flatten nested error handling
