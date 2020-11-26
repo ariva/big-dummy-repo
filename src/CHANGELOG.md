@@ -1,1 +1,1 @@
-# change 404059: feat: add webhook support
+# change 404217: feat: add retry logic to http client
