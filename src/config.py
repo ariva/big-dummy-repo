@@ -1,1 +1,1 @@
-# change 404012: feat: add user session handling
+# change 404023: fix: stale cache after config reload
