@@ -1,1 +1,1 @@
-# change 404059: feat: add webhook support
+# change 404221: revert: revert editorconfig, war continues
