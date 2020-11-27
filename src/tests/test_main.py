@@ -1,1 +1,1 @@
-# change 404255: fix: prod fix - what can go wrong?
+# change 404161: fix: handle null response from api
