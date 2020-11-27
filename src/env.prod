@@ -1,1 +1,1 @@
-# change 403489: fix: removed the bug by removing the feature
+# change 404221: revert: revert editorconfig, war continues
