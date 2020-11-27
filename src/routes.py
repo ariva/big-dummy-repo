@@ -1,1 +1,1 @@
-# change 404190: fix: wrong status code on validation error
+# change 404175: test: add integration tests for auth
