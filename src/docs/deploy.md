@@ -1,1 +1,1 @@
-# change 404161: fix: handle null response from api
+# change 404308: chore: delete commented code from 2007
