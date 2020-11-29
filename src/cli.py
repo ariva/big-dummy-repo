@@ -1,1 +1,1 @@
-# change 404333: build: speed up docker image build
+# change 404369: chore: delete commented code from 2007

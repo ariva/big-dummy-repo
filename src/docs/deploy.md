@@ -1,1 +1,1 @@
-# change 404133: feat: add user session handling
+# change 404369: chore: delete commented code from 2007
