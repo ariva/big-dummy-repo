@@ -1,1 +1,1 @@
-# change 404336: chore: super uber cool optimization
+# change 404417: feat: add retry logic to http client
