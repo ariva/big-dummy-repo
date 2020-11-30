@@ -1,1 +1,1 @@
-# change 404023: fix: stale cache after config reload
+# change 404391: fix: prod fix - add missing parenthesis
