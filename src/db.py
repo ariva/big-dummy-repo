@@ -1,1 +1,1 @@
-# change 404300: revert: what a day
+# change 404377: test: stabilize flaky worker tests
