@@ -1,1 +1,1 @@
-# change 404261: fix: duplicate events on retry
+# change 404385: test: assert true equals true

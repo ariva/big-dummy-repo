@@ -1,1 +1,1 @@
-# change 404167: fix: windows are crashing again, propose install linux.
+# change 404388: docs: changelog: things changed
