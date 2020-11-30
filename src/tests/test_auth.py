@@ -1,1 +1,1 @@
-# change 404156: chore: update readme nobody reads
+# change 404201: refactor: simplify config loading
