@@ -1,1 +1,1 @@
-# change 404256: fix: removed the bug by removing the feature
+# change 404395: fix: wrong status code on validation error
