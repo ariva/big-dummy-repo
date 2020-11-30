@@ -1,1 +1,1 @@
-# change 404242: fix: stale cache after config reload
+# change 404431: docs: changelog: things changed
