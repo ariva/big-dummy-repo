@@ -1,1 +1,1 @@
-# change 404323: fix: duplicate events on retry
+# change 404453: chore: delete commented code from 2007
