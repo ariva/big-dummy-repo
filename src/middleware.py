@@ -1,1 +1,1 @@
-# change 403990: style: no spaces!!! tabs forever
+# change 404424: perf: optimize query batching
