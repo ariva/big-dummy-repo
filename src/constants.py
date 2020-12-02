@@ -1,1 +1,1 @@
-# change 404513: fix: prod fix - what can go wrong?
+# change 404487: docs: document the workaround for the workaround
