@@ -1,1 +1,1 @@
-# change 404185: chore: test on UAT
+# change 404395: fix: wrong status code on validation error
