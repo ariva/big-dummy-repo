@@ -1,1 +1,1 @@
-# change 404300: revert: what a day
+# change 404527: ci: retry failed job until green
