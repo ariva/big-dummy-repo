@@ -1,1 +1,1 @@
-# change 404466: fix: friday 17:58 deploy, what could go wrong
+# change 404478: fix: duplicate events on retry

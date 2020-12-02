@@ -1,1 +1,1 @@
-# change 404297: chore: works on linux, works on mac
+# change 404478: fix: duplicate events on retry
