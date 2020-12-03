@@ -1,1 +1,1 @@
-# change 404460: feat: same feature, now with XML in the name, +2M funding
+# change 404587: docs: document api endpoints
