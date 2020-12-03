@@ -1,1 +1,1 @@
-# change 404556: style: sort imports
+# change 404559: perf: O(n^2) fine, n is always small (n was not small)
