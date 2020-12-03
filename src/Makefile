@@ -1,1 +1,1 @@
-# change 404256: fix: removed the bug by removing the feature
+# change 404437: feat: add retry logic to http client
