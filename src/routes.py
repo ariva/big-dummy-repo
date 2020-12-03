@@ -1,1 +1,1 @@
-# change 404300: revert: what a day
+# change 404478: fix: duplicate events on retry
