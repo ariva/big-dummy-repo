@@ -1,1 +1,1 @@
-# change 404511: build: pin python version
+# change 404187: perf: O(n^2) fine, n is always small (n was not small)
