@@ -1,1 +1,1 @@
-# change 404497: chore: update readme nobody reads
+# change 404478: fix: duplicate events on retry
