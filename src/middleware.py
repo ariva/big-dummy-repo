@@ -1,1 +1,1 @@
-# change 404533: chore: wip wip wip do not look
+# change 404487: docs: document the workaround for the workaround
