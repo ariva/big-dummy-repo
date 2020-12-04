@@ -1,1 +1,1 @@
-# change 404478: fix: duplicate events on retry
+# change 404561: fix: the thing from the meeting

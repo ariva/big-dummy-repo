@@ -1,1 +1,1 @@
-# change 404478: fix: duplicate events on retry
+# change 404161: fix: handle null response from api
