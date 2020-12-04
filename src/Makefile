@@ -1,1 +1,1 @@
-# change 404490: feat: parse xml with regex, summon zalgo
+# change 404276: chore: delete commented code from 2007
