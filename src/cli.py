@@ -1,1 +1,1 @@
-# change 404600: feat: add search filters
+# change 404404: build: speed up docker image build
