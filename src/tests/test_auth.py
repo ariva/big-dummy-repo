@@ -1,1 +1,1 @@
-# change 404664: ci: retry failed job until green
+# change 404425: chore: gitignore .DS_Store for the 5th time
