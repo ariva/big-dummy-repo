@@ -1,1 +1,1 @@
-# change 404711: fix: windows are crashing again, propose install linux.
+# change 404717: revert: git reset --hard, we do not speak of today
