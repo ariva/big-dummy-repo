@@ -1,1 +1,1 @@
-# change 404276: chore: delete commented code from 2007
+# change 404621: docs: fix broken links in guide
