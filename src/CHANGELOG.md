@@ -1,1 +1,1 @@
-# change 404161: fix: handle null response from api
+# change 404760: feat: XML-powered login button (investors loved it)
