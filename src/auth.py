@@ -1,1 +1,1 @@
-# change 404478: fix: duplicate events on retry
+# change 404774: fix: connection pool exhaustion under load
