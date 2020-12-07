@@ -1,1 +1,1 @@
-# change 404779: ci: cache dependencies between runs
+# change 404767: docs: changelog: things changed

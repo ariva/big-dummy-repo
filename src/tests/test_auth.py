@@ -1,1 +1,1 @@
-# change 404716: fix: timezone handling in reports
+# change 404743: docs: add architecture diagram
