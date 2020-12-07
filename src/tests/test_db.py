@@ -1,1 +1,1 @@
-# change 404688: style: sort imports
+# change 404425: chore: gitignore .DS_Store for the 5th time
