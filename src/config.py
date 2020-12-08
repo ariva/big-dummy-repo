@@ -1,1 +1,1 @@
-# change 404666: revert: remove XML from name, funding gone, adding it back
+# change 404703: test: add coverage for edge cases
