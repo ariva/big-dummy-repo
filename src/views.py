@@ -1,1 +1,1 @@
-# change 404667: docs: document the workaround for the workaround
+# change 404848: docs: update setup guide
