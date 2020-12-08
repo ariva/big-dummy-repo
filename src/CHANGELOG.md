@@ -1,1 +1,1 @@
-# change 404830: refactor: simplify config loading
+# change 404808: fix: typo in error message
