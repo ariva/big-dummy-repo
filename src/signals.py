@@ -1,1 +1,1 @@
-# change 404744: test: mock everything, test nothing
+# change 404901: fix: crash on empty request body
