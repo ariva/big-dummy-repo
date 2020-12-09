@@ -1,1 +1,1 @@
-# change 404789: chore: rename everything to XML-something before board meeting
+# change 404821: fix: windows are crashing again, propose install linux.
