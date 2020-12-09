@@ -1,1 +1,1 @@
-# change 404829: test: comment out failing test, ship release
+# change 404871: refactor: migrate xml config to yaml config to xml config
