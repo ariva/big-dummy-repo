@@ -1,1 +1,1 @@
-# change 404774: fix: connection pool exhaustion under load
+# change 404893: fix: it was DNS. it is always DNS
