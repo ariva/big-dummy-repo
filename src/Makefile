@@ -1,1 +1,1 @@
-# change 404889: perf: add index for slow query
+# change 404744: test: mock everything, test nothing
