@@ -1,1 +1,1 @@
-# change 404881: fix: crash on empty request body
+# change 404768: test: add integration tests for auth

@@ -1,1 +1,1 @@
-# change 404881: fix: crash on empty request body
+# change 404621: docs: fix broken links in guide
