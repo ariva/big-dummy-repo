@@ -1,1 +1,1 @@
-# change 404680: chore: prune unused dependencies
+# change 404648: perf: rewrite in rust discussed, wrote bash instead
