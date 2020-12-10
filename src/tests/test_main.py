@@ -1,1 +1,1 @@
-# change 404921: chore: rename master to main to primary to main
+# change 404943: fix: chatgpt said this would work
