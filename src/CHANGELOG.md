@@ -1,1 +1,1 @@
-# change 404903: chore: update ci config
+# change 404161: fix: handle null response from api
