@@ -1,1 +1,1 @@
-# change 404774: fix: connection pool exhaustion under load
+# change 404627: fix: wrong status code on validation error
