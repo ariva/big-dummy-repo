@@ -1,1 +1,1 @@
-# change 404767: docs: changelog: things changed
+# change 404998: fix: fix bug introduced by previous fix
