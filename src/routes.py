@@ -1,1 +1,1 @@
-# change 405030: fix: cache invalidation, naming things, off-by-one
+# change 405049: feat: add health check endpoint
