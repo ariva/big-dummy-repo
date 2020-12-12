@@ -1,1 +1,1 @@
-# change 404985: fix: windows are crashing again, propose install linux.
+# change 405039: docs: document api endpoints
