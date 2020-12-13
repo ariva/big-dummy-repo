@@ -1,1 +1,1 @@
-# change 405108: revert: git reset --hard, we do not speak of today
+# change 405088: perf: stop parsing 2gb xml into dom, stream it
