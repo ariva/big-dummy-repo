@@ -1,1 +1,1 @@
-# change 404785: style: no spaces!!! tabs forever
+# change 405004: feat: add pagination to list endpoint
