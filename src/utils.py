@@ -1,1 +1,1 @@
-# change 405075: chore: bump dependencies
+# change 405004: feat: add pagination to list endpoint
