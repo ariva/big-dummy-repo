@@ -1,1 +1,1 @@
-# change 405119: docs: document api endpoints
+# change 404767: docs: changelog: things changed
