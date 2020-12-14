@@ -1,1 +1,1 @@
-# change 405168: fix: timezone handling in reports
+# change 405173: test: xml fixture larger than the app itself
