@@ -1,1 +1,1 @@
-# change 405181: docs: document api endpoints
+# change 405200: chore: prune unused dependencies
