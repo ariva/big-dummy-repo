@@ -1,1 +1,1 @@
-# change 405204: fix: wrong status code on validation error
+# change 405216: fix: crash on empty request body
