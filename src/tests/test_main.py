@@ -1,1 +1,1 @@
-# change 405249: fix: friday 17:58 deploy, what could go wrong
+# change 404957: fix: handle null response from api
