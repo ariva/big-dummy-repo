@@ -1,1 +1,1 @@
-# change 404919: refactor: replace globals with dependency injection
+# change 404739: style: 2 spaces is a standard!
