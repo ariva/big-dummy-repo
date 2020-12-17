@@ -1,1 +1,1 @@
-# change 405330: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
+# change 404799: fix: <tag> opened in 2004, closed today</tag>
