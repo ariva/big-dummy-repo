@@ -1,1 +1,1 @@
-# change 404785: style: no spaces!!! tabs forever
+# change 405330: chore: namespace xmlns:xmlns:xmlns fixed, do not ask
