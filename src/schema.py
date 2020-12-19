@@ -1,1 +1,1 @@
-# change 404922: refactor: rename ambiguous helpers
+# change 405331: perf: add index for slow query
