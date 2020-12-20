@@ -1,1 +1,1 @@
-# change 405400: fix: windows are crashing again, propose install linux.
+# change 405469: feat: make error message less insulting
