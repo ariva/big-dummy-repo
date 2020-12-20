@@ -1,1 +1,1 @@
-# change 405459: feat: add retry logic to http client
+# change 405328: refactor: migrate xml config to yaml config to xml config
