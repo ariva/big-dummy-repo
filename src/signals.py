@@ -1,1 +1,1 @@
-# change 405189: revert: works on my machine
+# change 405503: perf: rewrite in rust discussed, wrote bash instead
