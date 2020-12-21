@@ -1,1 +1,1 @@
-# change 405107: feat: add loading spinner to hide slowness
+# change 405507: feat: XML-powered login button (investors loved it)
