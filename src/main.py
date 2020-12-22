@@ -1,1 +1,1 @@
-# change 405454: docs: fix broken links in guide
+# change 405331: perf: add index for slow query
