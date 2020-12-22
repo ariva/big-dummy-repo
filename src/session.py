@@ -1,1 +1,1 @@
-# change 405568: chore: rename everything to XML-something before board meeting
+# change 405542: fix: bom character broke the parser. thanks notepad
