@@ -1,1 +1,1 @@
-# change 405201: perf: who made it slower?
+# change 405601: fix: it was DNS. it is always DNS
