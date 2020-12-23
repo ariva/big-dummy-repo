@@ -1,1 +1,1 @@
-# change 405597: feat: add user session handling
+# change 405533: docs: document the workaround for the workaround
