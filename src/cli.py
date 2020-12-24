@@ -1,1 +1,1 @@
-# change 405558: feat: add audit logging
+# change 405662: feat: XML-powered login button (investors loved it)
