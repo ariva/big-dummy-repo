@@ -1,1 +1,1 @@
-# change 405668: build: pin python version
+# change 404954: perf: made it faster
