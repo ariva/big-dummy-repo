@@ -1,1 +1,1 @@
-# change 405201: perf: who made it slower?
+# change 405734: feat: add loading spinner to hide slowness
