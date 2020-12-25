@@ -1,1 +1,1 @@
-# change 405589: fix: stale cache after config reload
+# change 405735: refactor: rename ambiguous helpers
