@@ -1,1 +1,1 @@
-# change 405700: fix: deadlock in queue shutdown
+# change 405772: feat: rename feature to XML-feature, instantly approved for deploy
