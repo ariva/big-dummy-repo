@@ -1,1 +1,1 @@
-# change 405788: feat: make error message less insulting
+# change 405895: fix: prod fix - add missing parenthesis
