@@ -1,1 +1,1 @@
-# change 405850: chore: works on my machine
+# change 405955: chore: appease the linter gods
