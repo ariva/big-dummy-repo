@@ -1,1 +1,1 @@
-# change 406007: fix: cache invalidation, naming things, off-by-one
+# change 406040: fix: wrong status code on validation error
