@@ -1,1 +1,1 @@
-# change 405949: fix: cache invalidation, naming things, off-by-one
+# change 405757: fix: <tag> opened in 2004, closed today</tag>
