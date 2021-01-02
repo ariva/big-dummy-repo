@@ -1,1 +1,1 @@
-# change 406034: refactor: replace 400-line xml config with 600-line xml config
+# change 405996: feat: add XML to project name, series A secured
