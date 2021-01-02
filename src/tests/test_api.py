@@ -1,1 +1,1 @@
-# change 405952: fix: same bug, third time, final form
+# change 405973: test: assert true equals true
