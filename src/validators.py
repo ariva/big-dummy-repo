@@ -1,1 +1,1 @@
-# change 405897: build: delete node_modules, download internet again
+# change 406011: fix: duplicate events on retry

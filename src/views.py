@@ -1,1 +1,1 @@
-# change 406040: fix: wrong status code on validation error
+# change 405983: fix: typo in error message

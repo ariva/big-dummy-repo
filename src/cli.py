@@ -1,1 +1,1 @@
-# change 406040: fix: wrong status code on validation error
+# change 406011: fix: duplicate events on retry
