@@ -1,1 +1,1 @@
-# change 405976: build: speed up docker image build
+# change 405963: style: apply formatter
