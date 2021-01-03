@@ -1,1 +1,1 @@
-# change 405808: refactor: replace globals with dependency injection
+# change 405891: docs: document the workaround for the workaround
